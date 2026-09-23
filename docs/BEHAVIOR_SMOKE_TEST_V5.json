@@ -1,0 +1,56 @@
+{
+  "passed": 10,
+  "total": 10,
+  "results": [
+    {
+      "test": "story normalize",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "test": "story txt utf8",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "test": "story minimal docx",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "test": "collaboration asset helpers",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "test": "comfy helpers",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "test": "identity cosine",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "test": "identity association basic",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "test": "dreamina status route",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "test": "dreamina submit dispatch",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "test": "runninghub definition",
+      "ok": true,
+      "detail": true
+    }
+  ]
+}

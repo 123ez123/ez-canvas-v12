@@ -1,0 +1,666 @@
+{
+  "module": "backend.services.canvas_mcp_codex_config",
+  "declared_count": 179,
+  "decoded_count": 179,
+  "decoded_bytes": 2920,
+  "chunk_size": 2921,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "CODEX_HOME",
+      ""
+    ],
+    [
+      "USERPROFILE"
+    ],
+    [
+      "HOME"
+    ],
+    [
+      "ensure_ascii"
+    ],
+    [
+      "int",
+      "float"
+    ],
+    [
+      "command",
+      "args",
+      "cwd",
+      "env",
+      "env_vars",
+      "bearer_token_env_var"
+    ],
+    [
+      "url",
+      "enabled"
+    ],
+    [
+      "\n"
+    ],
+    [
+      "utf-8-sig"
+    ],
+    [
+      "url",
+      ""
+    ],
+    [
+      "Authorization",
+      ""
+    ],
+    [
+      "Bearer "
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "parents",
+      "exist_ok"
+    ],
+    [
+      "config.toml.shuo-canvas.bak"
+    ],
+    [
+      "xb"
+    ],
+    [
+      "prefix",
+      "dir"
+    ],
+    [
+      "shuo-canvas-requests.sqlite"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "CREATE TABLE IF NOT EXISTS requests (key_hash TEXT PRIMARY KEY)"
+    ],
+    [
+      "closing"
+    ],
+    [
+      "Path"
+    ],
+    [
+      "urlparse"
+    ],
+    [
+      "(?m)^[ \\t]*\\[([^\\r\\n]+)\\][ \\t]*(?:\\#[^\\r\\n]*)?\\r?$"
+    ],
+    [
+      ".0",
+      "item"
+    ],
+    [
+      ".0",
+      "key",
+      "item"
+    ],
+    [
+      ".0",
+      "key",
+      "value"
+    ],
+    [
+      "self",
+      "path"
+    ],
+    [
+      "header",
+      "value",
+      "path",
+      "key"
+    ],
+    [
+      "self"
+    ],
+    [
+      "value"
+    ],
+    [
+      "configured",
+      "home"
+    ],
+    [
+      "self",
+      "servers",
+      "entry",
+      "url",
+      "token"
+    ],
+    [
+      "source",
+      "url",
+      "token",
+      "original",
+      "expected",
+      "servers",
+      "entry",
+      "key",
+      "headers",
+      "matches",
+      "spans",
+      "index",
+      "match",
+      "updated",
+      "start",
+      "end",
+      "eol",
+      "section"
+    ],
+    [
+      "self",
+      "url",
+      "token",
+      "original",
+      "updated",
+      "backup",
+      "handle",
+      "descriptor",
+      "temporary"
+    ],
+    [
+      "self",
+      "key",
+      "connection",
+      "result",
+      "exc"
+    ]
+  ],
+  "constants": [
+    "environ",
+    {
+      "_type": "tuple",
+      "items": [
+        "CODEX_HOME",
+        ""
+      ]
+    },
+    "strip",
+    "Path",
+    "expanduser",
+    {
+      "_type": "tuple",
+      "items": [
+        "USERPROFILE"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "HOME"
+      ]
+    },
+    "home",
+    ".codex",
+    "config.toml",
+    "json",
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii"
+      ]
+    },
+    "true",
+    "false",
+    {
+      "_type": "tuple",
+      "items": [
+        "int",
+        "float"
+      ]
+    },
+    "datetime",
+    "date",
+    "time",
+    "isoformat",
+    "[",
+    ", ",
+    "]",
+    "{ ",
+    "items",
+    " }",
+    "Unsupported Codex setting type",
+    "_toml_value",
+    "<genexpr>",
+    "_toml_value.<locals>.<genexpr>",
+    " = ",
+    "tomllib",
+    "loads",
+    "\n__shuo_probe__ = true\n",
+    "value",
+    "__shuo_probe__",
+    "TOMLDecodeError",
+    "copy",
+    "deepcopy",
+    "setdefault",
+    "mcp_servers",
+    "Codex mcp_servers must be a table",
+    "NAME",
+    "Codex shuo_canvas must be a table",
+    {
+      "_type": "tuple",
+      "items": [
+        "command",
+        "args",
+        "cwd",
+        "env",
+        "env_vars",
+        "bearer_token_env_var"
+      ]
+    },
+    "entry",
+    "pop",
+    "update",
+    {
+      "_type": "tuple",
+      "items": [
+        "url",
+        "enabled"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "tool_timeout_sec",
+        30
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "startup_timeout_sec",
+        15
+      ]
+    },
+    "http_headers",
+    "Codex MCP http_headers must be a table",
+    "authorization",
+    "headers",
+    "Bearer ",
+    "Authorization",
+    "HEADER",
+    "finditer",
+    "_header_path",
+    "group",
+    {
+      "_type": "tuple",
+      "items": [
+        0
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        2,
+        null
+      ]
+    },
+    "spans",
+    "start",
+    "updated",
+    "\r\n",
+    "\n",
+    "[mcp_servers.",
+    "endswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "\n"
+      ]
+    },
+    "Cannot safely merge the Codex configuration",
+    "merge_codex_config.<locals>.<genexpr>",
+    "codex_config_path",
+    "resolve",
+    "read_bytes",
+    "_read",
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8-sig"
+      ]
+    },
+    "Codex MCP configuration must contain tables",
+    {
+      "_type": "tuple",
+      "items": [
+        "url",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Authorization",
+        ""
+      ]
+    },
+    "Codex MCP URL and authorization must be strings",
+    "urlparse",
+    "removeprefix",
+    {
+      "_type": "tuple",
+      "items": [
+        "Bearer "
+      ]
+    },
+    "scheme",
+    "http",
+    "hostname",
+    "127.0.0.1",
+    "/mcp",
+    "port",
+    "secrets",
+    "token_urlsafe",
+    {
+      "_type": "tuple",
+      "items": [
+        32
+      ]
+    },
+    "merge_codex_config",
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "hex": "efbbbf",
+          "size": 3
+        }
+      ]
+    },
+    {
+      "_type": "bytes",
+      "hex": "efbbbf",
+      "size": 3
+    },
+    "mkdir",
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "parents",
+        "exist_ok"
+      ]
+    },
+    "with_name",
+    {
+      "_type": "tuple",
+      "items": [
+        "config.toml.shuo-canvas.bak"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "xb"
+      ]
+    },
+    "write",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "chmod",
+    {
+      "_type": "tuple",
+      "items": [
+        384
+      ]
+    },
+    "tempfile",
+    "mkstemp",
+    ".shuo-mcp-",
+    {
+      "_type": "tuple",
+      "items": [
+        "prefix",
+        "dir"
+      ]
+    },
+    "fdopen",
+    "wb",
+    "flush",
+    "fsync",
+    "fileno",
+    "Codex configuration changed during registration; retrying is safe",
+    "st_mode",
+    511,
+    "replace",
+    "unlink",
+    "closing",
+    "sqlite3",
+    "connect",
+    {
+      "_type": "tuple",
+      "items": [
+        "shuo-canvas-requests.sqlite"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        2
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    "execute",
+    {
+      "_type": "tuple",
+      "items": [
+        "CREATE TABLE IF NOT EXISTS requests (key_hash TEXT PRIMARY KEY)"
+      ]
+    },
+    "INSERT OR IGNORE INTO requests VALUES (?)",
+    "hashlib",
+    "sha256",
+    "hexdigest",
+    "rowcount",
+    "Error",
+    "Canvas request history is unavailable; the operation was not submitted",
+    "Register this app's local MCP connection without rewriting unrelated Codex settings.",
+    "origin",
+    "has_location",
+    "contextlib",
+    {
+      "_type": "tuple",
+      "items": [
+        "closing"
+      ]
+    },
+    "os",
+    "pathlib",
+    {
+      "_type": "tuple",
+      "items": [
+        "Path"
+      ]
+    },
+    "re",
+    "urllib.parse",
+    {
+      "_type": "tuple",
+      "items": [
+        "urlparse"
+      ]
+    },
+    "shuo_canvas",
+    {
+      "_type": "tuple",
+      "items": [
+        "(?m)^[ \\t]*\\[([^\\r\\n]+)\\][ \\t]*(?:\\#[^\\r\\n]*)?\\r?$"
+      ]
+    },
+    "backend.services.canvas_mcp_codex_config",
+    "CanvasMcpCodexConfig",
+    "__qualname__",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "CanvasMcpCodexConfig.__init__",
+    "CanvasMcpCodexConfig._read",
+    "connection",
+    "CanvasMcpCodexConfig.connection",
+    "CanvasMcpCodexConfig.register",
+    "reserve_request",
+    "CanvasMcpCodexConfig.reserve_request",
+    "backend/services/canvas_mcp_codex_config.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "key",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "key",
+        "value"
+      ]
+    },
+    "<module backend.services.canvas_mcp_codex_config>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "header",
+        "value",
+        "path",
+        "key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "configured",
+        "home"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "servers",
+        "entry",
+        "url",
+        "token"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "source",
+        "url",
+        "token",
+        "original",
+        "expected",
+        "servers",
+        "entry",
+        "key",
+        "headers",
+        "matches",
+        "spans",
+        "index",
+        "match",
+        "updated",
+        "start",
+        "end",
+        "eol",
+        "section"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "url",
+        "token",
+        "original",
+        "updated",
+        "backup",
+        "handle",
+        "descriptor",
+        "temporary"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "key",
+        "connection",
+        "result",
+        "exc"
+      ]
+    }
+  ]
+}

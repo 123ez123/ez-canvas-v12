@@ -1,0 +1,71 @@
+{
+  "module": "backend.services.canvas_collaboration.document_errors",
+  "declared_count": 20,
+  "decoded_count": 20,
+  "decoded_bytes": 536,
+  "chunk_size": 537,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "Exception"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "code",
+      "message",
+      "status",
+      "__class__"
+    ]
+  ],
+  "constants": [
+    "code",
+    "status",
+    "Shared errors for document validation and property merge, without import cycles.",
+    "origin",
+    "has_location",
+    {
+      "_type": "tuple",
+      "items": [
+        "Exception"
+      ]
+    },
+    "__prepare__",
+    "CollaborationError",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.canvas_collaboration.document_errors",
+    "__qualname__",
+    {
+      "_type": "tuple",
+      "items": [
+        400
+      ]
+    },
+    "CollaborationError.__init__",
+    "__orig_bases__",
+    "backend/services/canvas_collaboration/document_errors.py",
+    "<module backend.services.canvas_collaboration.document_errors>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "code",
+        "message",
+        "status",
+        "__class__"
+      ]
+    }
+  ]
+}

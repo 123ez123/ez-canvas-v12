@@ -1,0 +1,164 @@
+MODULE: backend.services.canvas_mcp_broker
+CHUNK_SIZE: 3975
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_mcp_broker.py
+
+CONSTANT STRINGS:
+json
+dumps
+ensure_ascii
+allow_nan
+encode
+utf-8
+MAX_BYTES
+MCP payload exceeds 1 MiB; request a smaller selection
+content
+text
+isError
+clock
+lease_seconds
+wait_seconds
+threading
+Condition
+RLock
+condition
+session
+secrets
+token_urlsafe
+l atoken
+retired_keys
+reserve_request
+heartbeat
+Canvas MCP is reconnecting. Keep the canvas app open and retry shortly.
+_active
+hmac
+compare_digest
+Invalid canvas MCP token
+id
+nnnuInvalid renderer identity
+Open a canvas before connecting
+Invalid canvas tool catalog
+name
+Invalid tool
+startswith
+canvas_
+catalog
+Invalid or duplicate tool name
+inputSchema
+type
+object
+Invalid tool schema
+copy
+deepcopy
+bounded_json
+owner
+Another canvas window is connected; close that window to move the connection here
+update
+binding
+tools
+allowGeneration
+requests
+notify_all
+token
+self
+Canvas MCP session changed
+success
+ta_renderer
+disable
+Canvas changed; waiting for automatic rebinding
+time
+monotonic
+min
+max
+session_id
+values
+running
+status
+request
+requestId
+arguments
+deadline
+nawait
+queued
+<genexpr>
+CanvasMcpBroker.poll.<locals>.<genexpr>
+Canvas command result must be an object
+completed
+result
+Unknown or settled request
+authorize
+append
+description
+annotations
+canvas_request_status
+Read an earlier request receipt. Pending does not mean failed. Never resubmit an uncertain generation; query its requestId.
+properties
+required
+additionalProperties
+string
+readOnlyHint
+destructiveHint
+openWorldHint
+tFpuTool arguments must be an object
+tool_result
+errorCode
+UNKNOWN_REQUEST
+_receipt
+Unknown or unauthorized canvas tool
+pop
+requestKey
+nuSupply a unique requestKey (8-100 characters); reuse it only for retries of the same operation
+This request belongs to an earlier canvas session. Inspect that canvas; do not replay the operation here.
+Canvas receipt history is full; restart the canvas backend before submitting new work
+sort_keys
+fingerprint
+requestKey was already used for different arguments
+Session receipt limit reached; inspect pending work, then reopen the canvas before submitting more work
+Too many pending canvas requests; query existing receipts
+This request predates the current session. Inspect the original canvas before issuing a new operation.
+disconnected
+message
+Session closed; execution may already have started. Inspect the original canvas before retrying.
+CanvasMcpBroker.call.<locals>.<genexpr>
+Call canvas_request_status with requestId; do not submit a new operation.
+nextAction
+ok
+Session-scoped canvas command mailbox; never executes canvas business logic.
+origin
+has_location
+@ubackend.services.canvas_mcp_broker
+CanvasMcpBroker
+__qualname__
+l-uCanvasMcpBroker.__init__
+CanvasMcpBroker._active
+CanvasMcpBroker.authorize
+enable
+CanvasMcpBroker.enable
+CanvasMcpBroker._renderer
+CanvasMcpBroker.disable
+poll
+CanvasMcpBroker.poll
+complete
+CanvasMcpBroker.complete
+list_tools
+CanvasMcpBroker.list_tools
+call
+CanvasMcpBroker.call
+CanvasMcpBroker._receipt
+backend/services/canvas_mcp_broker.py
+.0
+ru<module backend.services.canvas_mcp_broker>
+__class__
+payload
+value
+args
+key
+previous
+remaining
+request_id
+allow_generation
+tool
+error

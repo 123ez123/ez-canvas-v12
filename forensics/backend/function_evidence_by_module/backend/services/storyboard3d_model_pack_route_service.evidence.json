@@ -1,0 +1,2966 @@
+{
+  "module": "backend.services.storyboard3d_model_pack_route_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/storyboard3d_model_pack_route_service.py"
+    ],
+    "routes": [
+      "/api/v2/storyboard3d/model-pack/status",
+      "/api/v2/storyboard3d/model-pack/install"
+    ],
+    "qualnames": [
+      ".obj",
+      "_discovered_asset.<locals>.<genexpr>",
+      "Storyboard3DModelPackRouteService._begin_install_progress.<locals>.<genexpr>",
+      "manifest.json",
+      "AI-Canvas-Storyboard3D-Model-Pack/1.0",
+      "Storyboard3DModelPackRouteService._sha256.<locals>.<lambda>",
+      "CC0-1.0",
+      "Storyboard3DModelPackRouteService._extract_selected_assets.<locals>.<lambda>",
+      "Storyboard3DModelPackRouteService._extract_selected_assets.<locals>.<genexpr>",
+      ".v",
+      ".zip",
+      "Storyboard3DModelPackRouteService._install.<locals>.on_chunk",
+      "urllib.request",
+      "backend.services",
+      "https://opengameart.org/sites/default/files/kenney_furniturePack.zip",
+      "https://opengameart.org/sites/default/files/kenney_food-kit.zip",
+      "https://opengameart.org/sites/default/files/kenney_building-kit.zip",
+      "https://opengameart.org/sites/default/files/kenney_prototype-kit.zip",
+      "https://kenney.nl/media/pages/assets/nature-kit/37ac38a37b-1677698939/kenney_nature-kit.zip",
+      "https://kenney.nl/media/pages/assets/city-kit-roads/74288c9459-1741864740/kenney_city-kit-roads.zip",
+      "https://kenney.nl/media/pages/assets/city-kit-commercial/a742d900eb-1753115042/kenney_city-kit-commercial_2.1.zip",
+      "https://kenney.nl/media/pages/assets/city-kit-suburban/2c871b7af2-1745479373/kenney_city-kit-suburban_20.zip",
+      "https://kenney.nl/media/pages/assets/city-kit-industrial/5fcb837741-1750838303/kenney_city-kit-industrial_1.0.zip",
+      "https://kenney.nl/media/pages/assets/car-kit/1a312ec241-1775131960/kenney_car-kit.zip",
+      "https://kenney.nl/media/pages/assets/blocky-characters/8369c0cf30-1749547469/kenney_blocky-characters_20.zip",
+      "https://kenney.nl/media/pages/assets/cube-pets/44e58e945f-1774520254/kenney_cube-pets_1.0.zip",
+      "https://kenney.nl/media/pages/assets/fantasy-town-kit/efe948d309-1754222374/kenney_fantasy-town-kit_2.0.zip",
+      "https://kenney.nl/media/pages/assets/graveyard-kit/ba8d4b4517-1760691807/kenney_graveyard-kit_5.0.zip",
+      "https://kenney.nl/media/pages/assets/pirate-kit/e6d4bb1525-1771333093/kenney_pirate-kit.zip",
+      "https://kenney.nl/media/pages/assets/space-kit/20874c75ac-1677698978/kenney_space-kit.zip",
+      "https://kenney.nl/media/pages/assets/modular-dungeon-kit/7bed87605b-1771926065/kenney_modular-dungeon-kit_1.0.zip",
+      "https://kenney.nl/media/pages/assets/train-kit/cf8521d625-1727040883/kenney_train-kit.zip",
+      "backend.services.storyboard3d_model_pack_route_service",
+      "Storyboard3DModelPackRouteService.__init__",
+      "Storyboard3DModelPackRouteService._new_progress",
+      "Storyboard3DModelPackRouteService._set_progress",
+      "Storyboard3DModelPackRouteService._progress_snapshot",
+      "Storyboard3DModelPackRouteService._begin_install_progress",
+      "Storyboard3DModelPackRouteService._set_download_progress",
+      "Storyboard3DModelPackRouteService._mark_installed_progress",
+      "Storyboard3DModelPackRouteService._json_ok",
+      "Storyboard3DModelPackRouteService._json_err",
+      "Storyboard3DModelPackRouteService._pack_dir",
+      "Storyboard3DModelPackRouteService._manifest_path",
+      "Storyboard3DModelPackRouteService._download_to_file",
+      "Storyboard3DModelPackRouteService._sha256",
+      "Storyboard3DModelPackRouteService._public_asset",
+      "Storyboard3DModelPackRouteService._public_manifest_asset",
+      "Storyboard3DModelPackRouteService._read_valid_manifest",
+      "Storyboard3DModelPackRouteService._status_payload",
+      "Storyboard3DModelPackRouteService._extract_selected_assets",
+      "Storyboard3DModelPackRouteService._install",
+      "Storyboard3DModelPackRouteService.handle_get",
+      "Storyboard3DModelPackRouteService.handle_post",
+      ".0",
+      "<module backend.services.storyboard3d_model_pack_route_service>"
+    ],
+    "diagnostic_strings": [
+      "timeout",
+      "required_fields",
+      "JSONDecodeError",
+      "requiredVersion",
+      "ignore_errors",
+      "error"
+    ],
+    "string_count": 824
+  },
+  "functions": [
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__1__asset",
+      "simple_name": "_asset",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__1__asset",
+      "address": "0x0000000100e3d578",
+      "size_to_next_symbol": 2500,
+      "instruction_lines": 625,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "string": 5,
+        "sequence": 4,
+        "exception": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 7
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__2__filename_tokens",
+      "simple_name": "_filename_tokens",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__2__filename_tokens",
+      "address": "0x0000000100e3e02c",
+      "size_to_next_symbol": 2400,
+      "instruction_lines": 600,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 6,
+        "call": 3,
+        "iteration": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$re",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$re",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__3__classify_asset",
+      "simple_name": "_classify_asset",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__3__classify_asset",
+      "address": "0x0000000100e3eb64",
+      "size_to_next_symbol": 10992,
+      "instruction_lines": 2748,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "call": 36,
+        "comparison": 14,
+        "string": 14,
+        "attribute": 7,
+        "exception": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 33
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592da8",
+          "count": 29
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 28
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 14
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$_filename_tokens",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$_filename_tokens",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__4__safe_filename",
+      "simple_name": "_safe_filename",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__4__safe_filename",
+      "address": "0x0000000100e4176c",
+      "size_to_next_symbol": 1188,
+      "instruction_lines": 297,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 2,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$re",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$re",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__5__discovered_asset",
+      "simple_name": "_discovered_asset",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__5__discovered_asset",
+      "address": "0x0000000100e41c10",
+      "size_to_next_symbol": 7784,
+      "instruction_lines": 1946,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c34c4",
+          "cold_index": 1,
+          "size_to_next_symbol": 136
+        },
+        {
+          "address": "0x00000001024c354c",
+          "cold_index": 2,
+          "size_to_next_symbol": 136
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "sequence": 9,
+        "call": 9,
+        "dict": 6,
+        "attribute": 5,
+        "exception": 10,
+        "string": 6,
+        "subscript": 2,
+        "iteration": 3,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 6
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592a90",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$TOKEN_KEYWORDS_ZH",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d84",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__5__discovered_asset.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__5__discovered_asset.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$TOKEN_KEYWORDS_ZH",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$_filename_tokens",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$storyboard3d_model_pack_route_service$$$function__5__discovered_asset$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$SOURCE_KEYWORDS",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__6__expected_asset_count",
+      "simple_name": "_expected_asset_count",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__6__expected_asset_count",
+      "address": "0x0000000100e445f4",
+      "size_to_next_symbol": 1072,
+      "instruction_lines": 268,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$EXPECTED_ASSET_COUNTS",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_SUM1",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$EXPECTED_ASSET_COUNTS",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__7___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__7___init__",
+      "address": "0x0000000100e44b3c",
+      "size_to_next_symbol": 1748,
+      "instruction_lines": 437,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 3,
+        "exception": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$threading",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$threading",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__8__new_progress",
+      "simple_name": "_new_progress",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__8__new_progress",
+      "address": "0x0000000100e45328",
+      "size_to_next_symbol": 1504,
+      "instruction_lines": 376,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._new_progress"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$DOWNLOAD_BYTES",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$SOURCE_PACKAGES",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025928e0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$DOWNLOAD_BYTES",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$SOURCE_PACKAGES",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__9__set_progress",
+      "simple_name": "_set_progress",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__9__set_progress",
+      "address": "0x0000000100e45b38",
+      "size_to_next_symbol": 2896,
+      "instruction_lines": 724,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._set_progress"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 7,
+        "call": 5
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__10__progress_snapshot",
+      "simple_name": "_progress_snapshot",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__10__progress_snapshot",
+      "address": "0x0000000100e46994",
+      "size_to_next_symbol": 2680,
+      "instruction_lines": 670,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._progress_snapshot"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 6,
+        "attribute": 2,
+        "call": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__12__set_download_progress",
+      "simple_name": "_set_download_progress",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__12__set_download_progress",
+      "address": "0x0000000100e47df4",
+      "size_to_next_symbol": 3880,
+      "instruction_lines": 970,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c3624",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024c3634",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024c3644",
+          "cold_index": 3,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._set_download_progress"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "call": 6,
+        "exception": 2,
+        "subscript": 1,
+        "attribute": 1,
+        "string": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__12__set_download_progress.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__12__set_download_progress.cold.3",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__12__set_download_progress.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__12__set_download_progress.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__12__set_download_progress.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__13__mark_installed_progress",
+      "simple_name": "_mark_installed_progress",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__13__mark_installed_progress",
+      "address": "0x0000000100e48d1c",
+      "size_to_next_symbol": 3604,
+      "instruction_lines": 901,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c3654",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024c3664",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._mark_installed_progress"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "call": 7,
+        "exception": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$DOWNLOAD_BYTES",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$SOURCE_PACKAGES",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__13__mark_installed_progress.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__13__mark_installed_progress.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__13__mark_installed_progress.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__13__mark_installed_progress.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$DOWNLOAD_BYTES",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$SOURCE_PACKAGES",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__14__json_ok",
+      "simple_name": "_json_ok",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__14__json_ok",
+      "address": "0x0000000100e49b30",
+      "size_to_next_symbol": 156,
+      "instruction_lines": 39,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._json_ok"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__15__json_err",
+      "simple_name": "_json_err",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__15__json_err",
+      "address": "0x0000000100e49bcc",
+      "size_to_next_symbol": 1464,
+      "instruction_lines": 366,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._json_err"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__16__pack_dir",
+      "simple_name": "_pack_dir",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__16__pack_dir",
+      "address": "0x0000000100e4a184",
+      "size_to_next_symbol": 1864,
+      "instruction_lines": 466,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._pack_dir"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 4,
+        "attribute": 1,
+        "call": 2,
+        "sequence": 1,
+        "string": 1,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_DIRNAME",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_VERSION",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_DIRNAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_VERSION",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__17__manifest_path",
+      "simple_name": "_manifest_path",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__17__manifest_path",
+      "address": "0x0000000100e4aafc",
+      "size_to_next_symbol": 1184,
+      "instruction_lines": 296,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._manifest_path"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__18__download_to_file",
+      "simple_name": "_download_to_file",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__18__download_to_file",
+      "address": "0x0000000100e4af9c",
+      "size_to_next_symbol": 6844,
+      "instruction_lines": 1711,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c3674",
+          "cold_index": 1,
+          "size_to_next_symbol": 136
+        },
+        {
+          "address": "0x00000001024c36fc",
+          "cold_index": 2,
+          "size_to_next_symbol": 136
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._download_to_file"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 18,
+        "attribute": 4,
+        "call": 14,
+        "string": 5,
+        "dict": 2,
+        "iteration": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 4
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 2
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__18__download_to_file.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__18__download_to_file.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__19__sha256",
+      "simple_name": "_sha256",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__19__sha256",
+      "address": "0x0000000100e4cb28",
+      "size_to_next_symbol": 3896,
+      "instruction_lines": 974,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c3784",
+          "cold_index": 1,
+          "size_to_next_symbol": 136
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._sha256"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 9,
+        "call": 7,
+        "attribute": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_OPEN",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$storyboard3d_model_pack_route_service$$$function__19__sha256$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ITER2",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__19__sha256.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$storyboard3d_model_pack_route_service$$$function__19__sha256$$$function__1_lambda",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__19__sha256$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__19__sha256$$$function__1_lambda",
+      "address": "0x0000000100e4dab8",
+      "size_to_next_symbol": 1172,
+      "instruction_lines": 293,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "call": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__20__public_asset",
+      "simple_name": "_public_asset",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__20__public_asset",
+      "address": "0x0000000100e4df4c",
+      "size_to_next_symbol": 2580,
+      "instruction_lines": 645,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._public_asset"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "subscript": 7,
+        "string": 4,
+        "exception": 3,
+        "sequence": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 12
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 7
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_DIRNAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_VERSION",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_DIRNAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_VERSION",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__21__public_manifest_asset",
+      "simple_name": "_public_manifest_asset",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__21__public_manifest_asset",
+      "address": "0x0000000100e4e960",
+      "size_to_next_symbol": 1816,
+      "instruction_lines": 454,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._public_manifest_asset"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "dict": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__22__read_valid_manifest",
+      "simple_name": "_read_valid_manifest",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__22__read_valid_manifest",
+      "address": "0x0000000100e4f078",
+      "size_to_next_symbol": 12140,
+      "instruction_lines": 3035,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._read_valid_manifest"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "exception": 24,
+        "call": 20,
+        "comparison": 5,
+        "sequence": 3,
+        "string": 9,
+        "iteration": 4,
+        "dict": 1,
+        "subscript": 2,
+        "filesystem": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 13
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_VERSION",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$EXPECTED_ASSET_COUNTS",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_ID",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$_expected_asset_count",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_DIRNAME",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__23__status_payload",
+      "simple_name": "_status_payload",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__23__status_payload",
+      "address": "0x0000000100e52450",
+      "size_to_next_symbol": 3740,
+      "instruction_lines": 935,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._status_payload"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "call": 7,
+        "exception": 9,
+        "subscript": 2,
+        "sequence": 2,
+        "comparison": 1,
+        "string": 2,
+        "attribute": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_VERSION",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_ID",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$DOWNLOAD_BYTES",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$_expected_asset_count",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_VERSION",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_ID",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$DOWNLOAD_BYTES",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$_expected_asset_count",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__24__extract_selected_assets",
+      "simple_name": "_extract_selected_assets",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__24__extract_selected_assets",
+      "address": "0x0000000100e532ec",
+      "size_to_next_symbol": 16156,
+      "instruction_lines": 4039,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c380c",
+          "cold_index": 1,
+          "size_to_next_symbol": 136
+        },
+        {
+          "address": "0x00000001024c3894",
+          "cold_index": 2,
+          "size_to_next_symbol": 136
+        },
+        {
+          "address": "0x00000001024c391c",
+          "cold_index": 3,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._extract_selected_assets"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 15,
+        "exception": 31,
+        "call": 31,
+        "string": 8,
+        "iteration": 6,
+        "subscript": 5,
+        "sequence": 4,
+        "filesystem": 4,
+        "dict": 2,
+        "comparison": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 15
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 7
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 6
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__24__extract_selected_assets.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__24__extract_selected_assets.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__24__extract_selected_assets.cold.3",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$EXPECTED_ASSET_COUNTS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$_discovered_asset",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$shutil",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__24__extract_selected_assets$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__24__extract_selected_assets$$$function__1_lambda",
+      "address": "0x0000000100e582a0",
+      "size_to_next_symbol": 1048,
+      "instruction_lines": 262,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__25__install",
+      "simple_name": "_install",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__25__install",
+      "address": "0x0000000100e586b8",
+      "size_to_next_symbol": 21056,
+      "instruction_lines": 5264,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._install"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 20,
+        "string": 21,
+        "exception": 39,
+        "subscript": 15,
+        "call": 40,
+        "filesystem": 8,
+        "sequence": 5,
+        "iteration": 14,
+        "dict": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 20
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 17
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 17
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 17
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 15
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 12
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 4
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$shutil",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_VERSION",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$SOURCE_PACKAGES",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$tempfile",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$storyboard3d_model_pack_route_service$$$function__25__install$$$function__1_on_chunk",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$PACK_ID",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__25__install$$$function__1_on_chunk",
+      "simple_name": "on_chunk",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__25__install$$$function__1_on_chunk",
+      "address": "0x0000000100e5da70",
+      "size_to_next_symbol": 2604,
+      "instruction_lines": 651,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._install.<locals>.on_chunk"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "string": 5,
+        "exception": 3,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_INPLACE_OPERATION_ADD_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__26_handle_get",
+      "simple_name": "handle_get",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__26_handle_get",
+      "address": "0x0000000100e5e49c",
+      "size_to_next_symbol": 1436,
+      "instruction_lines": 359,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService.handle_get"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "comparison": 1,
+        "string": 1,
+        "attribute": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__27_handle_post",
+      "simple_name": "handle_post",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__27_handle_post",
+      "address": "0x0000000100e5ea38",
+      "size_to_next_symbol": 4312,
+      "instruction_lines": 1078,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService.handle_post"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 12,
+        "attribute": 4,
+        "call": 8,
+        "comparison": 1,
+        "string": 3,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.storyboard3d_model_pack_route_service",
+      "function_path": "function__11__begin_install_progress",
+      "simple_name": "_begin_install_progress",
+      "symbol": "_impl_backend$services$storyboard3d_model_pack_route_service$$$function__11__begin_install_progress",
+      "address": "0x00000001024c2b1c",
+      "size_to_next_symbol": 1620,
+      "instruction_lines": 405,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "Storyboard3DModelPackRouteService._begin_install_progress"
+      ],
+      "module_source_paths": [
+        "backend/services/storyboard3d_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/storyboard3d/model-pack/status",
+        "/api/v2/storyboard3d/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "iteration": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_OUTLINED_FUNCTION_0",
+          "count": 7
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_18",
+          "count": 6
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_6",
+          "count": 6
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_28",
+          "count": 5
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_8",
+          "count": 4
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_12",
+          "count": 3
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_32",
+          "count": 3
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_7",
+          "count": 3
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_11",
+          "count": 3
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_29",
+          "count": 2
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_26",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_4",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_27",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_SUM1",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$DOWNLOAD_BYTES",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$storyboard3d_model_pack_route_service$DOWNLOAD_BYTES",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "module": "backend.services.canvas_collaboration.geometry_presence",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/canvas_collaboration/geometry_presence.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "read_geometry_preview.<locals>.<genexpr>",
+      "Bounded transient geometry; only the current editing lease may publish it.",
+      ".0",
+      "<module backend.services.canvas_collaboration.geometry_presence>"
+    ],
+    "diagnostic_strings": [],
+    "string_count": 36
+  },
+  "functions": [
+    {
+      "module": "backend.services.canvas_collaboration.geometry_presence",
+      "function_path": "function__1_read_geometry_preview",
+      "simple_name": "read_geometry_preview",
+      "symbol": "_impl_backend$services$canvas_collaboration$geometry_presence$$$function__1_read_geometry_preview",
+      "address": "0x00000001006bf2ec",
+      "size_to_next_symbol": 8036,
+      "instruction_lines": 2009,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024962cc",
+          "cold_index": 1,
+          "size_to_next_symbol": 128
+        },
+        {
+          "address": "0x000000010249634c",
+          "cold_index": 2,
+          "size_to_next_symbol": 124
+        }
+      ],
+      "co_varnames_candidate": [
+        "service",
+        "room",
+        "actor",
+        "client",
+        "geometry",
+        "result",
+        "node_id",
+        "patch",
+        "lease",
+        "values"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/geometry_presence.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 10,
+        "dict": 5,
+        "call": 10,
+        "string": 4,
+        "comparison": 5,
+        "exception": 7,
+        "iteration": 4,
+        "subscript": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 10
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 2
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$geometry_presence$$$function__1_read_geometry_preview.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$geometry_presence$$$function__1_read_geometry_preview.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$canvas_collaboration$geometry_presence$$$function__1_read_geometry_preview$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

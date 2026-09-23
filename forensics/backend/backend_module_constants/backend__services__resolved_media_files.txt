@@ -1,0 +1,29 @@
+MODULE: backend.services.resolved_media_files
+CHUNK_SIZE: 344
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/resolved_media_files.py
+
+CONSTANT STRINGS:
+makedirs
+exist_ok
+secrets
+token_hex
+.part
+link
+shutil
+copyfile
+replace
+remove
+Prepare a resolved file at the native consumer's trusted virtual path.
+origin
+has_location
+os
+prepare_resolved_media_file
+backend/services/resolved_media_files.py
+<module backend.services.resolved_media_files>
+source
+target
+partial

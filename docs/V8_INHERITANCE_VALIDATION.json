@@ -1,0 +1,24 @@
+{
+  "sourceV7": {
+    "files": 2386,
+    "bytes": 120767563,
+    "sha256": "c0e1bce0f55bf56d139650233a788e98b4b5e72ad421c5f97009d3d98d084685"
+  },
+  "sourceV8": {
+    "files": 2386,
+    "bytes": 120767563,
+    "sha256": "c0e1bce0f55bf56d139650233a788e98b4b5e72ad421c5f97009d3d98d084685"
+  },
+  "runtimeV7": {
+    "files": 2,
+    "bytes": 56894038,
+    "sha256": "4857559ab763e8fe27042e9fc41122250060cade3cf9745df53847ff09d6d5c2"
+  },
+  "runtimeV8": {
+    "files": 2,
+    "bytes": 56894038,
+    "sha256": "4857559ab763e8fe27042e9fc41122250060cade3cf9745df53847ff09d6d5c2"
+  },
+  "sourceUnchanged": true,
+  "runtimeUnchanged": true
+}

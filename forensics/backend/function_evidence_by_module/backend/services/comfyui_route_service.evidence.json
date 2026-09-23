@@ -1,0 +1,2603 @@
+{
+  "module": "backend.services.comfyui_route_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/comfyui_route_service.py"
+    ],
+    "routes": [
+      "/api/v2/comfyui/history",
+      "/api/v2/comfyui/view",
+      "/api/v2/comfyui/system-stats",
+      "/api/v2/comfyui/queue",
+      "/api/v2/comfyui/prompt",
+      "/api/v2/comfyui/upload"
+    ],
+    "qualnames": [
+      ".",
+      "_is_numeric_ipv4_literal_variant.<locals>.<genexpr>",
+      ".localhost",
+      "urllib.error",
+      "urllib.parse",
+      "urllib.request",
+      "backend.services",
+      "backend.services.remote_url_guard",
+      "http://127.0.0.1:8188",
+      "backend.services.comfyui_route_service",
+      "ComfyUiRouteService.__init__",
+      "ComfyUiRouteService._json_ok",
+      "ComfyUiRouteService._json_err",
+      "ComfyUiRouteService._proxy_response",
+      "ComfyUiRouteService._parse_json_object",
+      "ComfyUiRouteService._parse_query",
+      "ComfyUiRouteService._resolve_host_addresses_default",
+      "ComfyUiRouteService._normalize_base_url",
+      "ComfyUiRouteService._requests_module",
+      "ComfyUiRouteService._join_url",
+      "ComfyUiRouteService._post_json",
+      "ComfyUiRouteService._get_remote",
+      "ComfyUiRouteService._handle_prompt",
+      "ComfyUiRouteService._handle_history",
+      "ComfyUiRouteService._handle_view",
+      "ComfyUiRouteService._handle_upload",
+      "ComfyUiRouteService._handle_system_stats",
+      "ComfyUiRouteService._handle_queue",
+      "ComfyUiRouteService.handle_get",
+      "ComfyUiRouteService.handle_post",
+      ".0",
+      "<module backend.services.comfyui_route_service>"
+    ],
+    "diagnostic_strings": [
+      "Invalid JSON",
+      "Invalid ComfyUI baseUrl",
+      "timeout",
+      "error",
+      "HTTPError",
+      "ComfyUI request error: ",
+      "Missing ComfyUI prompt",
+      "Missing ComfyUI promptId",
+      "Missing ComfyUI filename",
+      "ComfyUI upload error: ",
+      "urllib.error",
+      "base_error"
+    ],
+    "string_count": 225
+  },
+  "functions": [
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__1__normalize_host",
+      "simple_name": "_normalize_host",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__1__normalize_host",
+      "address": "0x0000000100817a04",
+      "size_to_next_symbol": 1664,
+      "instruction_lines": 416,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "call": 4,
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__2__parse_ip_address",
+      "simple_name": "_parse_ip_address",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__2__parse_ip_address",
+      "address": "0x0000000100818144",
+      "size_to_next_symbol": 2232,
+      "instruction_lines": 558,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a0148",
+          "cold_index": 1,
+          "size_to_next_symbol": 212
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "exception": 6,
+        "attribute": 2,
+        "string": 1,
+        "call": 2,
+        "subscript": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__2__parse_ip_address.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__2__parse_ip_address.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__3__is_allowed_comfyui_address",
+      "simple_name": "_is_allowed_comfyui_address",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__3__is_allowed_comfyui_address",
+      "address": "0x0000000100818fd4",
+      "size_to_next_symbol": 2084,
+      "instruction_lines": 521,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "call": 2,
+        "attribute": 2,
+        "exception": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_parse_ip_address",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$is_proxy_fake_ip_address",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_parse_ip_address",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$is_proxy_fake_ip_address",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__4__is_public_comfyui_address",
+      "simple_name": "_is_public_comfyui_address",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__4__is_public_comfyui_address",
+      "address": "0x0000000100819a40",
+      "size_to_next_symbol": 1668,
+      "instruction_lines": 417,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 1,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_parse_ip_address",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_parse_ip_address",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__5__is_numeric_ipv4_literal_variant",
+      "simple_name": "_is_numeric_ipv4_literal_variant",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__5__is_numeric_ipv4_literal_variant",
+      "address": "0x000000010081a0c4",
+      "size_to_next_symbol": 2452,
+      "instruction_lines": 613,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 3,
+        "exception": 2,
+        "iteration": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$comfyui_route_service$$$function__5__is_numeric_ipv4_literal_variant$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ANY",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$comfyui_route_service$$$function__5__is_numeric_ipv4_literal_variant$$$genexpr__2_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ALL",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$comfyui_route_service$$$function__5__is_numeric_ipv4_literal_variant$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$comfyui_route_service$$$function__5__is_numeric_ipv4_literal_variant$$$genexpr__2_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__6__is_truthy",
+      "simple_name": "_is_truthy",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__6__is_truthy",
+      "address": "0x000000010081bbfc",
+      "size_to_next_symbol": 1536,
+      "instruction_lines": 384,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "call": 2,
+        "exception": 2,
+        "comparison": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_OBJECT_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__7___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__7___init__",
+      "address": "0x000000010081c1fc",
+      "size_to_next_symbol": 1372,
+      "instruction_lines": 343,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__8__json_ok",
+      "simple_name": "_json_ok",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__8__json_ok",
+      "address": "0x000000010081c758",
+      "size_to_next_symbol": 156,
+      "instruction_lines": 39,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._json_ok"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__9__json_err",
+      "simple_name": "_json_err",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__9__json_err",
+      "address": "0x000000010081c7f4",
+      "size_to_next_symbol": 1464,
+      "instruction_lines": 366,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._json_err"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__10__proxy_response",
+      "simple_name": "_proxy_response",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__10__proxy_response",
+      "address": "0x000000010081cdac",
+      "size_to_next_symbol": 2036,
+      "instruction_lines": 509,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._proxy_response"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_BYTES1",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__11__parse_json_object",
+      "simple_name": "_parse_json_object",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__11__parse_json_object",
+      "address": "0x000000010081d5a0",
+      "size_to_next_symbol": 2408,
+      "instruction_lines": 602,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._parse_json_object"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "exception": 9,
+        "sequence": 3,
+        "call": 3,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$ComfyUiRouteService",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$ComfyUiRouteService",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__12__parse_query",
+      "simple_name": "_parse_query",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__12__parse_query",
+      "address": "0x000000010081e150",
+      "size_to_next_symbol": 2100,
+      "instruction_lines": 525,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._parse_query"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "exception": 4,
+        "string": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$urllib",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__13__resolve_host_addresses_default",
+      "simple_name": "_resolve_host_addresses_default",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__13__resolve_host_addresses_default",
+      "address": "0x000000010081eaa8",
+      "size_to_next_symbol": 3880,
+      "instruction_lines": 970,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._resolve_host_addresses_default"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "exception": 9,
+        "subscript": 2,
+        "string": 2,
+        "call": 1,
+        "sequence": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_MODULE5",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__14__normalize_base_url",
+      "simple_name": "_normalize_base_url",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__14__normalize_base_url",
+      "address": "0x000000010081faa0",
+      "size_to_next_symbol": 13300,
+      "instruction_lines": 3325,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._normalize_base_url"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "attribute": 26,
+        "exception": 29,
+        "sequence": 13,
+        "call": 29,
+        "string": 2,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 26
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 17
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 14
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 13
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 10
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$urllib",
+          "count": 4
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$DEFAULT_COMFYUI_BASE_URL",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_allowed_comfyui_address",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_public_comfyui_address",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$urllib",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$DEFAULT_COMFYUI_BASE_URL",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_allowed_comfyui_address",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_public_comfyui_address",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_normalize_host",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_parse_ip_address",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_numeric_ipv4_literal_variant",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$is_proxy_fake_ip_address",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__15__requests_module",
+      "simple_name": "_requests_module",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__15__requests_module",
+      "address": "0x0000000100823448",
+      "size_to_next_symbol": 1644,
+      "instruction_lines": 411,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._requests_module"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "call": 2,
+        "exception": 3,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$outbound_http_transport",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$outbound_http_transport",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__16__join_url",
+      "simple_name": "_join_url",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__16__join_url",
+      "address": "0x0000000100823bd8",
+      "size_to_next_symbol": 3412,
+      "instruction_lines": 853,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._join_url"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "call": 4,
+        "exception": 4,
+        "string": 4,
+        "sequence": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_UNICODE_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$urllib",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__17__post_json",
+      "simple_name": "_post_json",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__17__post_json",
+      "address": "0x000000010082492c",
+      "size_to_next_symbol": 9224,
+      "instruction_lines": 2306,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._post_json"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "attribute": 18,
+        "exception": 21,
+        "call": 21,
+        "dict": 1,
+        "sequence": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 18
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 6
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 4
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$outbound_http_transport",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__18__get_remote",
+      "simple_name": "_get_remote",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__18__get_remote",
+      "address": "0x0000000100826dcc",
+      "size_to_next_symbol": 9104,
+      "instruction_lines": 2276,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._get_remote"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "attribute": 17,
+        "exception": 20,
+        "call": 18,
+        "dict": 1,
+        "sequence": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 17
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 6
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 4
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$outbound_http_transport",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$outbound_http_transport",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__19__handle_prompt",
+      "simple_name": "_handle_prompt",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__19__handle_prompt",
+      "address": "0x000000010082915c",
+      "size_to_next_symbol": 5264,
+      "instruction_lines": 1316,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a024c",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024a02b4",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._handle_prompt"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "call": 12,
+        "exception": 3,
+        "iteration": 6,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_truthy",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__19__handle_prompt.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__19__handle_prompt.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__19__handle_prompt.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__19__handle_prompt.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_truthy",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__20__handle_history",
+      "simple_name": "_handle_history",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__20__handle_history",
+      "address": "0x000000010082a9a8",
+      "size_to_next_symbol": 8136,
+      "instruction_lines": 2034,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a0414",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024a047c",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._handle_history"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "attribute": 17,
+        "call": 19,
+        "sequence": 4,
+        "subscript": 3,
+        "exception": 5,
+        "iteration": 6,
+        "string": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 17
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_truthy",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__20__handle_history.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__20__handle_history.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_truthy",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$urllib",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__21__handle_view",
+      "simple_name": "_handle_view",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__21__handle_view",
+      "address": "0x000000010082c970",
+      "size_to_next_symbol": 7100,
+      "instruction_lines": 1775,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a04e4",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024a054c",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._handle_view"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "attribute": 14,
+        "call": 14,
+        "sequence": 7,
+        "subscript": 6,
+        "string": 4,
+        "exception": 4,
+        "iteration": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 14
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 6
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_truthy",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__21__handle_view.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__21__handle_view.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_truthy",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$urllib",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__22__handle_upload",
+      "simple_name": "_handle_upload",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__22__handle_upload",
+      "address": "0x000000010082e52c",
+      "size_to_next_symbol": 7352,
+      "instruction_lines": 1838,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a05b4",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024a061c",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._handle_upload"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "attribute": 14,
+        "call": 13,
+        "exception": 7,
+        "sequence": 3,
+        "subscript": 2,
+        "iteration": 2,
+        "string": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 14
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_truthy",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__22__handle_upload.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__22__handle_upload.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_truthy",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__23__handle_system_stats",
+      "simple_name": "_handle_system_stats",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__23__handle_system_stats",
+      "address": "0x00000001008301e4",
+      "size_to_next_symbol": 3692,
+      "instruction_lines": 923,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a0684",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024a06ec",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._handle_system_stats"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "call": 6,
+        "sequence": 2,
+        "subscript": 2,
+        "exception": 3,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_truthy",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__23__handle_system_stats.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__23__handle_system_stats.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__23__handle_system_stats.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__23__handle_system_stats.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_truthy",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__24__handle_queue",
+      "simple_name": "_handle_queue",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__24__handle_queue",
+      "address": "0x0000000100831050",
+      "size_to_next_symbol": 3692,
+      "instruction_lines": 923,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a0754",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024a07bc",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService._handle_queue"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "call": 6,
+        "sequence": 2,
+        "subscript": 2,
+        "exception": 3,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_truthy",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__24__handle_queue.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__24__handle_queue.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__24__handle_queue.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$comfyui_route_service$$$function__24__handle_queue.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$comfyui_route_service$_is_truthy",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__25_handle_get",
+      "simple_name": "handle_get",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__25_handle_get",
+      "address": "0x0000000100831ebc",
+      "size_to_next_symbol": 1468,
+      "instruction_lines": 367,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService.handle_get"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "comparison": 4,
+        "string": 4,
+        "call": 4,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.comfyui_route_service",
+      "function_path": "function__26_handle_post",
+      "simple_name": "handle_post",
+      "symbol": "_impl_backend$services$comfyui_route_service$$$function__26_handle_post",
+      "address": "0x0000000100832478",
+      "size_to_next_symbol": 1720,
+      "instruction_lines": 430,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "ComfyUiRouteService.handle_post"
+      ],
+      "module_source_paths": [
+        "backend/services/comfyui_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/comfyui/history",
+        "/api/v2/comfyui/view",
+        "/api/v2/comfyui/system-stats",
+        "/api/v2/comfyui/queue",
+        "/api/v2/comfyui/prompt",
+        "/api/v2/comfyui/upload"
+      ],
+      "operation_fingerprint": {
+        "comparison": 3,
+        "string": 3,
+        "exception": 2,
+        "call": 3,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

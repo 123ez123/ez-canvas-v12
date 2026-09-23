@@ -1,0 +1,1852 @@
+{
+  "module": "backend.services.smart_clip_segment_planner",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/smart_clip_segment_planner.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "scenedetect.detectors",
+      "SmartClipSegmentPlanner.run_detect_content_boundaries.<locals>.<lambda>",
+      "SmartClipSegmentPlanner.run_detect_adaptive_boundaries.<locals>.<lambda>",
+      "SmartClipSegmentPlanner.postprocess_segments.<locals>.is_in_black",
+      "backend.services.smart_clip_segment_planner",
+      "SmartClipSegmentPlanner._timecode_seconds",
+      "SmartClipSegmentPlanner._run_detector_boundaries",
+      "SmartClipSegmentPlanner.run_detect_content_boundaries",
+      "SmartClipSegmentPlanner.run_detect_adaptive_boundaries",
+      "SmartClipSegmentPlanner.detect_black_intervals",
+      "SmartClipSegmentPlanner.postprocess_segments",
+      "SmartClipSegmentPlanner.merge_segments_to_limit",
+      "SmartClipSegmentPlanner.split_segments_to_duration_limit",
+      "SmartClipSegmentPlanner.equal_split",
+      "<module backend.services.smart_clip_segment_planner>"
+    ],
+    "diagnostic_strings": [],
+    "string_count": 149
+  },
+  "functions": [
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__1_normalize_smart_clip_max_segments",
+      "simple_name": "normalize_smart_clip_max_segments",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__1_normalize_smart_clip_max_segments",
+      "address": "0x0000000100df64d8",
+      "size_to_next_symbol": 2988,
+      "instruction_lines": 747,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c1080",
+          "cold_index": 1,
+          "size_to_next_symbol": 140
+        },
+        {
+          "address": "0x00000001024c110c",
+          "cold_index": 2,
+          "size_to_next_symbol": 140
+        },
+        {
+          "address": "0x00000001024c1198",
+          "cold_index": 3,
+          "size_to_next_symbol": 140
+        },
+        {
+          "address": "0x00000001024c1224",
+          "cold_index": 4,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024c1234",
+          "cold_index": 5,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 6,
+        "dict": 3,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__1_normalize_smart_clip_max_segments.cold.5",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__1_normalize_smart_clip_max_segments.cold.4",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__1_normalize_smart_clip_max_segments.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__1_normalize_smart_clip_max_segments.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__1_normalize_smart_clip_max_segments.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__1_normalize_smart_clip_max_segments.cold.5",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__1_normalize_smart_clip_max_segments.cold.4",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__1_normalize_smart_clip_max_segments.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__1_normalize_smart_clip_max_segments.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__1_normalize_smart_clip_max_segments.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__2_normalize_smart_clip_fps",
+      "simple_name": "normalize_smart_clip_fps",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__2_normalize_smart_clip_fps",
+      "address": "0x0000000100df7520",
+      "size_to_next_symbol": 2124,
+      "instruction_lines": 531,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c1284",
+          "cold_index": 1,
+          "size_to_next_symbol": 140
+        },
+        {
+          "address": "0x00000001024c1310",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 8,
+        "call": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_segment_planner$SMART_CLIP_DEFAULT_FPS",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__2_normalize_smart_clip_fps.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__2_normalize_smart_clip_fps.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__2_normalize_smart_clip_fps.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__2_normalize_smart_clip_fps.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_segment_planner$SMART_CLIP_DEFAULT_FPS",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__3_normalize_smart_clip_max_segment_duration",
+      "simple_name": "normalize_smart_clip_max_segment_duration",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__3_normalize_smart_clip_max_segment_duration",
+      "address": "0x0000000100df7e90",
+      "size_to_next_symbol": 2272,
+      "instruction_lines": 568,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c1320",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024c1330",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 7,
+        "dict": 2,
+        "call": 2,
+        "comparison": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 2
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__3_normalize_smart_clip_max_segment_duration.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__3_normalize_smart_clip_max_segment_duration.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__3_normalize_smart_clip_max_segment_duration.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__3_normalize_smart_clip_max_segment_duration.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__4_normalize_smart_clip_output_mode",
+      "simple_name": "normalize_smart_clip_output_mode",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__4_normalize_smart_clip_output_mode",
+      "address": "0x0000000100df8770",
+      "size_to_next_symbol": 1984,
+      "instruction_lines": 496,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 7,
+        "comparison": 2,
+        "dict": 2,
+        "string": 1,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_segment_planner$SMART_CLIP_OUTPUT_MODE_ANALYSIS",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_segment_planner$SMART_CLIP_OUTPUT_MODE_KEYFRAMES",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_segment_planner$SMART_CLIP_OUTPUT_MODE_ANALYSIS",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_segment_planner$SMART_CLIP_OUTPUT_MODE_KEYFRAMES",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__5__timecode_seconds",
+      "simple_name": "_timecode_seconds",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__5__timecode_seconds",
+      "address": "0x0000000100df9178",
+      "size_to_next_symbol": 1188,
+      "instruction_lines": 297,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipSegmentPlanner._timecode_seconds"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__6__run_detector_boundaries",
+      "simple_name": "_run_detector_boundaries",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__6__run_detector_boundaries",
+      "address": "0x0000000100df961c",
+      "size_to_next_symbol": 8628,
+      "instruction_lines": 2157,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipSegmentPlanner._run_detector_boundaries"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 19,
+        "call": 9,
+        "iteration": 10,
+        "comparison": 4,
+        "attribute": 2,
+        "sequence": 3,
+        "subscript": 2,
+        "string": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 4
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592e14",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_NAME_OR_MODULE",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_NAME_FROM_MODULE",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_segment_planner$SmartClipSegmentPlanner",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_segment_planner$SmartClipSegmentPlanner",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__7_run_detect_content_boundaries",
+      "simple_name": "run_detect_content_boundaries",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__7_run_detect_content_boundaries",
+      "address": "0x0000000100dfc210",
+      "size_to_next_symbol": 2496,
+      "instruction_lines": 624,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipSegmentPlanner.run_detect_content_boundaries"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 6,
+        "call": 1,
+        "sequence": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_MODULE5",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592e14",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_NAME_OR_MODULE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Function_New",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_NAME_FROM_MODULE",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__7_run_detect_content_boundaries$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__7_run_detect_content_boundaries$$$function__1_lambda",
+      "address": "0x0000000100dfcbd0",
+      "size_to_next_symbol": 2584,
+      "instruction_lines": 646,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c143c",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024c144c",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "string": 3,
+        "exception": 2,
+        "call": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__7_run_detect_content_boundaries$$$function__1_lambda.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__7_run_detect_content_boundaries$$$function__1_lambda.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__7_run_detect_content_boundaries$$$function__1_lambda.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__7_run_detect_content_boundaries$$$function__1_lambda.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__8_run_detect_adaptive_boundaries",
+      "simple_name": "run_detect_adaptive_boundaries",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__8_run_detect_adaptive_boundaries",
+      "address": "0x0000000100dfd5e8",
+      "size_to_next_symbol": 2720,
+      "instruction_lines": 680,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipSegmentPlanner.run_detect_adaptive_boundaries"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 6,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_MODULE5",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592e14",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_NAME_OR_MODULE",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_NAME_FROM_MODULE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Function_New",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS4",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__8_run_detect_adaptive_boundaries$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__8_run_detect_adaptive_boundaries$$$function__1_lambda",
+      "address": "0x0000000100dfe088",
+      "size_to_next_symbol": 3016,
+      "instruction_lines": 754,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c145c",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024c146c",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "string": 4,
+        "exception": 2,
+        "call": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__8_run_detect_adaptive_boundaries$$$function__1_lambda.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__8_run_detect_adaptive_boundaries$$$function__1_lambda.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__8_run_detect_adaptive_boundaries$$$function__1_lambda.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__8_run_detect_adaptive_boundaries$$$function__1_lambda.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__9_detect_black_intervals",
+      "simple_name": "detect_black_intervals",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__9_detect_black_intervals",
+      "address": "0x0000000100dfec50",
+      "size_to_next_symbol": 10968,
+      "instruction_lines": 2742,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipSegmentPlanner.detect_black_intervals"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "string": 7,
+        "call": 11,
+        "exception": 23,
+        "attribute": 4,
+        "sequence": 5,
+        "comparison": 9,
+        "iteration": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 6
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_OBJECT_OBJECT_OBJECT",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_INPLACE_OPERATION_ADD_OBJECT_FLOAT",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_GE_NBOOL_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_FLOAT",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_OBJECT_OBJECT",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__10_postprocess_segments",
+      "simple_name": "postprocess_segments",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__10_postprocess_segments",
+      "address": "0x0000000100e01728",
+      "size_to_next_symbol": 19188,
+      "instruction_lines": 4797,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipSegmentPlanner.postprocess_segments"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "string": 13,
+        "sequence": 13,
+        "exception": 24,
+        "iteration": 31,
+        "attribute": 4,
+        "call": 8,
+        "comparison": 11,
+        "subscript": 7
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 13
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 12
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 11
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 11
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 8
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 7
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 7
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 6
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 5
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 5
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_OBJECT",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_LT_NBOOL_OBJECT_OBJECT",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__10_postprocess_segments$$$function__1_is_in_black",
+      "simple_name": "is_in_black",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__10_postprocess_segments$$$function__1_is_in_black",
+      "address": "0x0000000100e065a8",
+      "size_to_next_symbol": 2912,
+      "instruction_lines": 728,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c147c",
+          "cold_index": 1,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024c14e8",
+          "cold_index": 2,
+          "size_to_next_symbol": 108
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipSegmentPlanner.postprocess_segments.<locals>.is_in_black"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 4,
+        "comparison": 3,
+        "string": 1,
+        "iteration": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_GE_NBOOL_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__10_postprocess_segments$$$function__1_is_in_black.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__10_postprocess_segments$$$function__1_is_in_black.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__10_postprocess_segments$$$function__1_is_in_black.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__10_postprocess_segments$$$function__1_is_in_black.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__11_merge_segments_to_limit",
+      "simple_name": "merge_segments_to_limit",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__11_merge_segments_to_limit",
+      "address": "0x0000000100e07108",
+      "size_to_next_symbol": 10652,
+      "instruction_lines": 2663,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c1554",
+          "cold_index": 1,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024c15c0",
+          "cold_index": 2,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024c162c",
+          "cold_index": 3,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024c1698",
+          "cold_index": 4,
+          "size_to_next_symbol": 108
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipSegmentPlanner.merge_segments_to_limit"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 28,
+        "sequence": 7,
+        "attribute": 4,
+        "call": 5,
+        "exception": 7,
+        "iteration": 7,
+        "comparison": 7,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 16
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_LONG",
+          "count": 4
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_LONG",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 3
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_OBJECT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_LONG",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__11_merge_segments_to_limit.cold.4",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__11_merge_segments_to_limit.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__11_merge_segments_to_limit.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__11_merge_segments_to_limit.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__12_split_segments_to_duration_limit",
+      "simple_name": "split_segments_to_duration_limit",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__12_split_segments_to_duration_limit",
+      "address": "0x0000000100e09d14",
+      "size_to_next_symbol": 9508,
+      "instruction_lines": 2377,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c1704",
+          "cold_index": 1,
+          "size_to_next_symbol": 140
+        },
+        {
+          "address": "0x00000001024c1790",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024c17a0",
+          "cold_index": 3,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024c180c",
+          "cold_index": 4,
+          "size_to_next_symbol": 108
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipSegmentPlanner.split_segments_to_duration_limit"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "sequence": 7,
+        "call": 4,
+        "iteration": 6,
+        "dict": 3,
+        "string": 3,
+        "exception": 10,
+        "attribute": 2,
+        "comparison": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 6
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 3
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__12_split_segments_to_duration_limit.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__12_split_segments_to_duration_limit.cold.4",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__12_split_segments_to_duration_limit.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__12_split_segments_to_duration_limit.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_segment_planner",
+      "function_path": "function__13_equal_split",
+      "simple_name": "equal_split",
+      "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__13_equal_split",
+      "address": "0x0000000100e0c238",
+      "size_to_next_symbol": 6200,
+      "instruction_lines": 1550,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c1878",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024c1888",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024c1898",
+          "cold_index": 3,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipSegmentPlanner.equal_split"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_segment_planner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "call": 6,
+        "sequence": 4,
+        "comparison": 6,
+        "exception": 4,
+        "string": 2,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_FLOAT",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_LT_NBOOL_OBJECT_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__13_equal_split.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__13_equal_split.cold.3",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__13_equal_split.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__13_equal_split.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_segment_planner$$$function__13_equal_split.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+MODULE: backend.services.canvas_collaboration.host_identity
+CHUNK_SIZE: 1678
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_collaboration/host_identity.py
+
+CONSTANT STRINGS:
+cryptography
+x509
+cryptography.hazmat.primitives
+hashes
+serialization
+cryptography.hazmat.primitives.asymmetric
+ec
+cryptography.x509.oid
+NameOID
+generate_private_key
+SECP256R1
+Name
+NameAttribute
+COMMON_NAME
+SHUO Canvas room host
+datetime
+now
+timezone
+utc
+CertificateBuilder
+subject_name
+issuer_name
+public_key
+serial_number
+random_serial_number
+not_valid_before
+timedelta
+minutes
+not_valid_after
+days
+sign
+SHA256
+version
+hostId
+secrets
+token_hex
+port
+certificate
+public_bytes
+Encoding
+PEM
+decode
+ascii
+privateKey
+private_bytes
+PrivateFormat
+PKCS8
+NoEncryption
+join
+data_dir
+collaboration
+makedirs
+exist_ok
+host-identity.db
+O_RDWR
+O_CREAT
+sqlite3
+connect
+timeout
+execute
+CREATE TABLE IF NOT EXISTS identity(id INTEGER PRIMARY KEY CHECK(id=1), value TEXT NOT NULL)
+BEGIN IMMEDIATE
+SELECT value FROM identity WHERE id=1
+fetchone
+json
+loads
+new_identity
+require
+HOST_IDENTITY_INVALID
+INSERT OR REPLACE INTO identity VALUES(1,?)
+dumps
+nnnapersistent_host_identity
+Local persistent transport identity, separate from room documents and membership.
+origin
+has_location
+contextlib
+contextmanager
+os
+document
+backend/services/canvas_collaboration/host_identity.py
+<module backend.services.canvas_collaboration.host_identity>
+key
+subject
+cert
+directory
+path
+descriptor
+db
+row
+value

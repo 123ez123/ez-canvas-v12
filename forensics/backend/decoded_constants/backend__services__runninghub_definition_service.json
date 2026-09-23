@@ -1,0 +1,267 @@
+{
+  "module": "backend.services.runninghub_definition_service",
+  "declared_count": 55,
+  "decoded_count": 55,
+  "decoded_bytes": 1355,
+  "chunk_size": 1356,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "resourceId"
+    ],
+    [
+      "sourceType"
+    ],
+    [
+      "providerProfileId"
+    ],
+    [
+      "apiKey"
+    ],
+    [
+      "runninghub-ai-app",
+      "runninghub-workflow"
+    ],
+    [
+      "params",
+      "headers",
+      "timeout",
+      "allow_redirects"
+    ],
+    [
+      "json",
+      "headers",
+      "timeout",
+      "allow_redirects"
+    ],
+    [
+      "code"
+    ],
+    [
+      "msg"
+    ],
+    [
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "webappName",
+      "nodeInfoList",
+      "covers",
+      "accessEncrypted"
+    ],
+    [
+      "prompt"
+    ],
+    [
+      "data",
+      "requests_module",
+      "json_ok",
+      "json_err",
+      "base_urls",
+      "resource_id",
+      "source_type",
+      "profile_id",
+      "api_key",
+      "base_url",
+      "response",
+      "headers",
+      "payload",
+      "message",
+      "definition",
+      "fields"
+    ]
+  ],
+  "constants": [
+    {
+      "_type": "tuple",
+      "items": [
+        "resourceId"
+      ]
+    },
+    "strip",
+    {
+      "_type": "tuple",
+      "items": [
+        "sourceType"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "providerProfileId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "apiKey"
+      ]
+    },
+    "re",
+    "fullmatch",
+    "[0-9]{1,30}",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "请输入有效的 RunningHub ID"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "runninghub-ai-app",
+        "runninghub-workflow"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "不支持的 RunningHub 来源类型"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "请选择 RunningHub 国内或国际站"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "请先配置对应站点的 RunningHub API Key"
+      ]
+    },
+    "Authorization",
+    "Bearer ",
+    "runninghub-ai-app",
+    "/api/webapp/apiCallDemo",
+    "apiKey",
+    "webappId",
+    30,
+    {
+      "_type": "tuple",
+      "items": [
+        "params",
+        "headers",
+        "timeout",
+        "allow_redirects"
+      ]
+    },
+    "post",
+    "/api/openapi/getJsonApiFormat",
+    "workflowId",
+    {
+      "_type": "tuple",
+      "items": [
+        "json",
+        "headers",
+        "timeout",
+        "allow_redirects"
+      ]
+    },
+    "status_code",
+    200,
+    502,
+    "RunningHub 获取失败（HTTP ",
+    "），请检查站点、密钥和资源权限",
+    "json",
+    {
+      "_type": "tuple",
+      "items": [
+        "code"
+      ]
+    },
+    "0",
+    {
+      "_type": "tuple",
+      "items": [
+        "msg"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "message"
+      ]
+    },
+    "获取失败",
+    "返回格式错误",
+    "RunningHub：",
+    "replace",
+    "[redacted]",
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        502,
+        "RunningHub 未返回有效配置"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "webappName",
+        "nodeInfoList",
+        "covers",
+        "accessEncrypted"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prompt"
+      ]
+    },
+    "code",
+    "data",
+    {
+      "_type": "tuple",
+      "items": [
+        502,
+        "RunningHub 配置获取失败，请检查网络后重试"
+      ]
+    },
+    "response",
+    "Read RunningHub publication definitions without exposing credentials in local URLs.",
+    "origin",
+    "has_location",
+    "fetch_runninghub_definition",
+    "backend/services/runninghub_definition_service.py",
+    "<module backend.services.runninghub_definition_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "requests_module",
+        "json_ok",
+        "json_err",
+        "base_urls",
+        "resource_id",
+        "source_type",
+        "profile_id",
+        "api_key",
+        "base_url",
+        "response",
+        "headers",
+        "payload",
+        "message",
+        "definition",
+        "fields"
+      ]
+    }
+  ]
+}

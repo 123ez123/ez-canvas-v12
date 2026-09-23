@@ -1,0 +1,110 @@
+MODULE: backend.services.canvas_collaboration.discussions
+CHUNK_SIZE: 3603
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_collaboration/discussions.py
+
+CONSTANT STRINGS:
+executescript
+    
+preview
+execute
+PRAGMA table_info(activity)
+ALTER TABLE activity ADD COLUMN preview TEXT NOT NULL DEFAULT ''
+SELECT COALESCE(MAX(seq),0) FROM activity WHERE room=?
+fetchone
+INSERT INTO activity(room,actor,name,kind,nodes,mentions,created,preview) VALUES(?,?,?,?,?,?,?,?)
+json
+dumps
+nuDELETE FROM activity WHERE room=? AND seq NOT IN (SELECT seq FROM activity WHERE room=? ORDER BY seq DESC LIMIT 100)
+create
+<lambda>
+graph_activity.<locals>.<lambda>
+delete
+update
+changes
+kind
+nodes
+predicate
+id
+after
+before
+name
+:nlPnarecord
+db
+room
+actor
+now
+SELECT node,COUNT(*) AS count,SUM(CASE WHEN id=thread AND resolved=0 THEN 1 ELSE 0 END) AS unresolved FROM comments WHERE room=? GROUP BY node
+SELECT seq,actor,name,kind,nodes,mentions,created,preview FROM activity WHERE room=? ORDER BY seq DESC LIMIT 100
+loads
+mentions
+revision
+summaries
+activities
+action
+reviewRead
+read_summary
+nodeId
+require
+valid_id
+INVALID_REQUEST
+commentRead
+SELECT id,node,thread,actor,name,body,mentions,created,resolved FROM comments WHERE room=? AND node=? ORDER BY created,id
+comments
+document
+NODE_MISSING
+commentAdd
+commentId
+body
+strip
+sorted
+threadId
+SELECT * FROM comments WHERE room=? AND id=?
+node
+thread
+OPERATION_REUSED
+SELECT actor FROM members WHERE room=?
+SELECT * FROM comments WHERE room=? AND node=? AND id=? AND id=thread
+resolved
+COMMENT_CLOSED
+SELECT COUNT(*) FROM comments WHERE room=? AND node=?
+COMMENT_LIMIT
+SELECT COUNT(*) FROM comments WHERE room=?
+INSERT INTO comments VALUES(?,?,?,?,?,?,?,?,?,0)
+w acomment
+commentResolve
+role
+owner
+admin
+ROLE_FORBIDDEN
+UPDATE comments SET resolved=? WHERE room=? AND id=?
+resolve
+reopen
+<genexpr>
+command.<locals>.<genexpr>
+members
+Room-owned comments and a bounded, transactional activity feed.
+origin
+has_location
+initialize
+nsagraph_activity
+command
+backend/services/canvas_collaboration/discussions.py
+.0
+value
+cu<module backend.services.canvas_collaboration.discussions>
+member
+entry
+data
+node_id
+rows
+row
+graph
+comment_id
+previous
+root
+activity
+item

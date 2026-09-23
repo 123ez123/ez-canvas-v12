@@ -1,0 +1,133 @@
+{
+  "module": "backend.services.canvas_collaboration.media_blocks",
+  "declared_count": 34,
+  "decoded_count": 34,
+  "decoded_bytes": 629,
+  "chunk_size": 630,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "last"
+    ],
+    [
+      "OrderedDict"
+    ],
+    [
+      "self",
+      "max_bytes"
+    ],
+    [
+      "self",
+      "connection",
+      "key"
+    ],
+    [
+      "self",
+      "key",
+      "value"
+    ],
+    [
+      "self",
+      "key",
+      "value",
+      "previous",
+      "_",
+      "removed"
+    ]
+  ],
+  "constants": [
+    "max_bytes",
+    "OrderedDict",
+    "threading",
+    "Lock",
+    "items",
+    "lock",
+    "move_to_end",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "pop",
+    "self",
+    "popitem",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "last"
+      ]
+    },
+    "Small per-process LRU for requested media blocks; never prefetches a file.",
+    "origin",
+    "has_location",
+    "collections",
+    {
+      "_type": "tuple",
+      "items": [
+        "OrderedDict"
+      ]
+    },
+    "backend.services.canvas_collaboration.media_blocks",
+    "MediaBlocks",
+    "__qualname__",
+    {
+      "_type": "tuple",
+      "items": [
+        16777216
+      ]
+    },
+    "MediaBlocks.__init__",
+    "MediaBlocks.get",
+    "put",
+    "MediaBlocks.put",
+    "discard",
+    "MediaBlocks.discard",
+    "backend/services/canvas_collaboration/media_blocks.py",
+    "<module backend.services.canvas_collaboration.media_blocks>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "max_bytes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "connection",
+        "key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "key",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "key",
+        "value",
+        "previous",
+        "_",
+        "removed"
+      ]
+    }
+  ]
+}

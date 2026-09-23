@@ -1,0 +1,463 @@
+{
+  "module": "backend.services.cli_providers.cli_image_inputs",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/cli_providers/cli_image_inputs.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "_urls.<locals>.<genexpr>",
+      "text_image_urls.<locals>.<genexpr>",
+      ".png",
+      ".jpg",
+      ".webp",
+      "Ordered CLI image attachments, constrained to canvas media or inline images.",
+      "backend.services.cli_providers.codex_image_references",
+      "\\.(?:mp4|mov|m4v|webm|mkv|avi|mpeg|mpg|3gp|mp3|wav|m4a|aac|flac|ogg|opus|wma)(?:[?#].*)?$",
+      ".0",
+      "<module backend.services.cli_providers.cli_image_inputs>"
+    ],
+    "diagnostic_strings": [
+      "Error"
+    ],
+    "string_count": 84
+  },
+  "functions": [
+    {
+      "module": "backend.services.cli_providers.cli_image_inputs",
+      "function_path": "function__1__urls",
+      "simple_name": "_urls",
+      "symbol": "_impl_backend$services$cli_providers$cli_image_inputs$$$function__1__urls",
+      "address": "0x00000001007ededc",
+      "size_to_next_symbol": 3600,
+      "instruction_lines": 900,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "payload",
+        "key",
+        "values"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/cli_providers/cli_image_inputs.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 4,
+        "exception": 5,
+        "sequence": 3,
+        "iteration": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ANY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.cli_image_inputs",
+      "function_path": "function__2_text_image_urls",
+      "simple_name": "text_image_urls",
+      "symbol": "_impl_backend$services$cli_providers$cli_image_inputs$$$function__2_text_image_urls",
+      "address": "0x00000001007ef7f8",
+      "size_to_next_symbol": 2952,
+      "instruction_lines": 738,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "payload",
+        "images"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/cli_providers/cli_image_inputs.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 9,
+        "call": 7,
+        "sequence": 3,
+        "string": 2,
+        "iteration": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$cli_image_inputs$_urls",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$cli_image_inputs$MAX_REFERENCE_IMAGES",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function__unpack_list",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$cli_providers$cli_image_inputs$$$function__2_text_image_urls$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ANY",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_LONG_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$cli_image_inputs$_urls",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$cli_image_inputs$MAX_REFERENCE_IMAGES",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$cli_providers$cli_image_inputs$$$function__2_text_image_urls$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.cli_providers.cli_image_inputs",
+      "function_path": "function__3_prepare_reference_images",
+      "simple_name": "prepare_reference_images",
+      "symbol": "_impl_backend$services$cli_providers$cli_image_inputs$$$function__3_prepare_reference_images",
+      "address": "0x00000001007f1054",
+      "size_to_next_symbol": 14160,
+      "instruction_lines": 3540,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249ea5c",
+          "cold_index": 1,
+          "size_to_next_symbol": 148
+        },
+        {
+          "address": "0x000000010249eaf0",
+          "cold_index": 2,
+          "size_to_next_symbol": 148
+        },
+        {
+          "address": "0x000000010249eb84",
+          "cold_index": 3,
+          "size_to_next_symbol": 148
+        },
+        {
+          "address": "0x000000010249ec18",
+          "cold_index": 4,
+          "size_to_next_symbol": 148
+        },
+        {
+          "address": "0x000000010249ecac",
+          "cold_index": 5,
+          "size_to_next_symbol": 128
+        },
+        {
+          "address": "0x000000010249ed2c",
+          "cold_index": 6,
+          "size_to_next_symbol": 124
+        }
+      ],
+      "co_varnames_candidate": [
+        "input_urls",
+        "job_dir",
+        "resolve_local_image",
+        "references",
+        "index",
+        "url",
+        "header",
+        "_",
+        "encoded",
+        "suffix",
+        "content",
+        "exc",
+        "valid",
+        "destination",
+        "source"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/cli_providers/cli_image_inputs.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 10,
+        "call": 19,
+        "exception": 23,
+        "string": 12,
+        "sequence": 5,
+        "dict": 5,
+        "comparison": 4,
+        "iteration": 5,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 9
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 8
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 5
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 4
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_LONG_OBJECT",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL_SINGLE",
+          "count": 3
+        },
+        {
+          "symbol": "_CLEAR_ERROR_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$cli_image_inputs$MAX_REFERENCE_IMAGES",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$cli_providers$cli_image_inputs$$$function__3_prepare_reference_images.cold.4",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$cli_providers$cli_image_inputs$$$function__3_prepare_reference_images.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$cli_providers$cli_image_inputs$$$function__3_prepare_reference_images.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$cli_providers$cli_image_inputs$$$function__3_prepare_reference_images.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$cli_providers$cli_image_inputs$$$function__3_prepare_reference_images.cold.6",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$cli_providers$cli_image_inputs$$$function__3_prepare_reference_images.cold.5",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$cli_image_inputs$MAX_REFERENCE_IMAGES",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$cli_image_inputs$Path",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$cli_image_inputs$MAX_INLINE_BYTES",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$cli_image_inputs$binascii",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1696 @@
+{
+  "module": "backend.services.cli_providers.codex_cli_adapter",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/cli_providers/codex_cli_adapter.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "CodexCliAdapter.parse_status.<locals>.<genexpr>",
+      "1.0.0",
+      "turn.failed",
+      "item.completed",
+      "turn.completed",
+      "OpenAI CLI generation ended before turn.completed",
+      "CodexCliAdapter._event_error.<locals>.<genexpr>",
+      "Pure command and output contract for the OpenAI CLI.",
+      "collections.abc",
+      "backend.services.cli_providers.codex_text_stream_protocol",
+      "backend.services.cli_providers.codex_cli_adapter",
+      "codex.cmd",
+      "codex.exe",
+      "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "CodexCliAdapter.version_args",
+      "CodexCliAdapter.parse_version",
+      "CodexCliAdapter.status_args",
+      "CodexCliAdapter.parse_status",
+      "CodexCliAdapter.login_args",
+      "CodexCliAdapter.logout_args",
+      "CodexCliAdapter.generation_args",
+      "CodexCliAdapter.model_catalog_args",
+      "CodexCliAdapter.text_stream_protocol",
+      "CodexCliAdapter.model_catalog_initialize_request",
+      "CodexCliAdapter.model_catalog_initialized_notification",
+      "CodexCliAdapter.model_catalog_request",
+      "CodexCliAdapter.parse_model_catalog",
+      "CodexCliAdapter.image_generation_args",
+      "CodexCliAdapter.sanitize_env",
+      "CodexCliAdapter.parse_generation",
+      "CodexCliAdapter.parse_generation_failure",
+      "CodexCliAdapter.parse_image_generation",
+      "CodexCliAdapter._normalize_model_id",
+      "CodexCliAdapter._normalize_reasoning_effort",
+      "CodexCliAdapter._as_text",
+      "CodexCliAdapter._command_error",
+      "CodexCliAdapter._event_error",
+      ".0",
+      "<module backend.services.cli_providers.codex_cli_adapter>"
+    ],
+    "diagnostic_strings": [
+      "_command_error",
+      "OpenAI CLI version check failed",
+      "login required",
+      "OpenAI CLI login status check failed",
+      "OpenAI CLI returned an invalid model catalog",
+      "OpenAI CLI model catalog is missing data",
+      "JSONDecodeError",
+      "OpenAI CLI returned invalid JSONL at line ",
+      "turn.failed",
+      "_event_error",
+      "error",
+      "last_item_error",
+      "last_error",
+      "OpenAI CLI image generation returned invalid final JSON",
+      "errors",
+      "unknown error",
+      "OpenAI CLI generation failed: ",
+      "CodexCliAdapter._event_error.<locals>.<genexpr>",
+      "CodexCliAdapter._command_error",
+      "CodexCliAdapter._event_error"
+    ],
+    "string_count": 262
+  },
+  "functions": [
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__1_version_args",
+      "simple_name": "version_args",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__1_version_args",
+      "address": "0x00000001007f7ff0",
+      "size_to_next_symbol": 92,
+      "instruction_lines": 23,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.version_args"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__2_parse_version",
+      "simple_name": "parse_version",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__2_parse_version",
+      "address": "0x00000001007f804c",
+      "size_to_next_symbol": 2920,
+      "instruction_lines": 730,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.parse_version"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "call": 7,
+        "exception": 4,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__3_status_args",
+      "simple_name": "status_args",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__3_status_args",
+      "address": "0x00000001007f8c74",
+      "size_to_next_symbol": 96,
+      "instruction_lines": 24,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.status_args"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_LIST2",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__4_parse_status",
+      "simple_name": "parse_status",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__4_parse_status",
+      "address": "0x00000001007f8cd4",
+      "size_to_next_symbol": 3728,
+      "instruction_lines": 932,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.parse_status"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 7,
+        "exception": 3,
+        "comparison": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR_INFALLIBLE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$cli_providers$codex_cli_adapter$$$function__4_parse_status$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ANY",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$cli_providers$codex_cli_adapter$$$function__4_parse_status$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__5_login_args",
+      "simple_name": "login_args",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__5_login_args",
+      "address": "0x00000001007fa928",
+      "size_to_next_symbol": 92,
+      "instruction_lines": 23,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.login_args"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__6_logout_args",
+      "simple_name": "logout_args",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__6_logout_args",
+      "address": "0x00000001007fa984",
+      "size_to_next_symbol": 92,
+      "instruction_lines": 23,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.logout_args"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__7_generation_args",
+      "simple_name": "generation_args",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__7_generation_args",
+      "address": "0x00000001007fa9e0",
+      "size_to_next_symbol": 4556,
+      "instruction_lines": 1139,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.generation_args"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "sequence": 7,
+        "call": 4,
+        "exception": 5,
+        "string": 4,
+        "attribute": 1,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LIST_EXTEND_FROM_ITERABLE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST3",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__8_model_catalog_args",
+      "simple_name": "model_catalog_args",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__8_model_catalog_args",
+      "address": "0x00000001007fbbac",
+      "size_to_next_symbol": 96,
+      "instruction_lines": 24,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.model_catalog_args"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_LIST2",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__9_text_stream_protocol",
+      "simple_name": "text_stream_protocol",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__9_text_stream_protocol",
+      "address": "0x00000001007fbc0c",
+      "size_to_next_symbol": 1536,
+      "instruction_lines": 384,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.text_stream_protocol"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "dict": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__10_model_catalog_initialize_request",
+      "simple_name": "model_catalog_initialize_request",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__10_model_catalog_initialize_request",
+      "address": "0x00000001007fc20c",
+      "size_to_next_symbol": 236,
+      "instruction_lines": 59,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.model_catalog_initialize_request"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_DEEP_COPY_DICT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__11_model_catalog_initialized_notification",
+      "simple_name": "model_catalog_initialized_notification",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__11_model_catalog_initialized_notification",
+      "address": "0x00000001007fc2f8",
+      "size_to_next_symbol": 12,
+      "instruction_lines": 3,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.model_catalog_initialized_notification"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {},
+      "top_native_calls": [],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__12_model_catalog_request",
+      "simple_name": "model_catalog_request",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__12_model_catalog_request",
+      "address": "0x00000001007fc304",
+      "size_to_next_symbol": 244,
+      "instruction_lines": 61,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.model_catalog_request"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__13_parse_model_catalog",
+      "simple_name": "parse_model_catalog",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__13_parse_model_catalog",
+      "address": "0x00000001007fc3f8",
+      "size_to_next_symbol": 13812,
+      "instruction_lines": 3453,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.parse_model_catalog"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 31,
+        "call": 33,
+        "string": 9,
+        "exception": 18,
+        "sequence": 4,
+        "iteration": 6
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 31
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 12
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 10
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 10
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 9
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 9
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 8
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 8
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$codex_cli_adapter$Mapping",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 3
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$codex_cli_adapter$Mapping",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__14_image_generation_args",
+      "simple_name": "image_generation_args",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__14_image_generation_args",
+      "address": "0x00000001007ffb10",
+      "size_to_next_symbol": 2064,
+      "instruction_lines": 516,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.image_generation_args"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 3,
+        "attribute": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__15_sanitize_env",
+      "simple_name": "sanitize_env",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__15_sanitize_env",
+      "address": "0x0000000100800320",
+      "size_to_next_symbol": 3276,
+      "instruction_lines": 819,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249f290",
+          "cold_index": 1,
+          "size_to_next_symbol": 116
+        },
+        {
+          "address": "0x000000010249f304",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.sanitize_env"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 2,
+        "exception": 4,
+        "iteration": 3,
+        "dict": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__15_sanitize_env.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__15_sanitize_env.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__15_sanitize_env.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__16_parse_generation",
+      "simple_name": "parse_generation",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__16_parse_generation",
+      "address": "0x000000010080121c",
+      "size_to_next_symbol": 9080,
+      "instruction_lines": 2270,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249f3e8",
+          "cold_index": 1,
+          "size_to_next_symbol": 116
+        },
+        {
+          "address": "0x000000010249f45c",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.parse_generation"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 9,
+        "call": 19,
+        "comparison": 6,
+        "string": 12,
+        "exception": 21,
+        "sequence": 2,
+        "iteration": 3,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 8
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 6
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$codex_cli_adapter$json",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__16_parse_generation.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__16_parse_generation.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$codex_cli_adapter$json",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__17_parse_generation_failure",
+      "simple_name": "parse_generation_failure",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__17_parse_generation_failure",
+      "address": "0x0000000100803c54",
+      "size_to_next_symbol": 4152,
+      "instruction_lines": 1038,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.parse_generation_failure"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 7,
+        "exception": 11,
+        "string": 3,
+        "iteration": 1,
+        "sequence": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$codex_cli_adapter$json",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d9c",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$codex_cli_adapter$json",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__18_parse_image_generation",
+      "simple_name": "parse_image_generation",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__18_parse_image_generation",
+      "address": "0x0000000100804c8c",
+      "size_to_next_symbol": 3036,
+      "instruction_lines": 759,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter.parse_image_generation"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 9,
+        "exception": 11
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$codex_cli_adapter$json",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_CAUSE",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_providers$codex_cli_adapter$json",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__19__normalize_model_id",
+      "simple_name": "_normalize_model_id",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__19__normalize_model_id",
+      "address": "0x0000000100805868",
+      "size_to_next_symbol": 2248,
+      "instruction_lines": 562,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter._normalize_model_id"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 5,
+        "exception": 3,
+        "comparison": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__20__normalize_reasoning_effort",
+      "simple_name": "_normalize_reasoning_effort",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__20__normalize_reasoning_effort",
+      "address": "0x0000000100806130",
+      "size_to_next_symbol": 2024,
+      "instruction_lines": 506,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter._normalize_reasoning_effort"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 4,
+        "exception": 3,
+        "comparison": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__21__as_text",
+      "simple_name": "_as_text",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__21__as_text",
+      "address": "0x0000000100806918",
+      "size_to_next_symbol": 1116,
+      "instruction_lines": 279,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter._as_text"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_VECTORCALL",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__22__command_error",
+      "simple_name": "_command_error",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__22__command_error",
+      "address": "0x0000000100806d74",
+      "size_to_next_symbol": 1628,
+      "instruction_lines": 407,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter._command_error"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 2,
+        "attribute": 1,
+        "call": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_cli_adapter",
+      "function_path": "function__23__event_error",
+      "simple_name": "_event_error",
+      "symbol": "_impl_backend$services$cli_providers$codex_cli_adapter$$$function__23__event_error",
+      "address": "0x00000001008073d0",
+      "size_to_next_symbol": 2664,
+      "instruction_lines": 666,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CodexCliAdapter._event_error"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_cli_adapter.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 5,
+        "sequence": 2,
+        "exception": 2,
+        "iteration": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+MODULE: backend.services.cli_providers
+CHUNK_SIZE: 314
+
+ROUTES:
+
+SOURCE_PATHS:
+
+CONSTANT STRINGS:
+_NamespacePath
+backend.services.cli_providers
+join
+environ
+NUITKA_PACKAGE_backend
+/not_existing
+services/cli_providers
+NUITKA_PACKAGE_backend_services
+cli_providers
+NUITKA_PACKAGE_backend_services_cli_providers
+<lambda>
+backend/services/cli_providers
+args
+kw

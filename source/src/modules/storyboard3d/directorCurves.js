@@ -1,0 +1,42 @@
+export const normalizeCurveVector = _0x2221a5 => Array.isArray(_0x2221a5) && _0x2221a5.length === 3 && _0x2221a5.every(Number.isFinite) ? [..._0x2221a5] : undefined;
+export function normalizeEasingCurve(_0x38ec45) {
+  if (!Array.isArray(_0x38ec45) || _0x38ec45.length !== 4 || !_0x38ec45.every(Number.isFinite)) {
+    return undefined;
+  }
+  return _0x38ec45.map((_0x7ea94f, _0x47ddcf) => _0x47ddcf % 2 === 0 ? Math.max(0, Math.min(1, _0x7ea94f)) : Math.max(-4, Math.min(4, _0x7ea94f)));
+}
+const cubic = (_0x22274f, _0x31aa74, _0x4ede05, _0x3873e1, _0x5a6d97) => (1 - _0x5a6d97) ** 3 * _0x22274f + (1 - _0x5a6d97) ** 2 * 3 * _0x5a6d97 * _0x31aa74 + (1 - _0x5a6d97) * 3 * _0x5a6d97 * _0x5a6d97 * _0x4ede05 + _0x5a6d97 ** 3 * _0x3873e1;
+export function sampleBezierEase(_0x31bca, _0x5d62d5) {
+  if (_0x31bca <= 0 || _0x31bca >= 1) {
+    return _0x31bca;
+  }
+  let _0x5861a3 = 0;
+  let _0x12a773 = 1;
+  for (let _0x3970bf = 0; _0x3970bf < 24; _0x3970bf++) {
+    const _0x5bfd83 = (_0x5861a3 + _0x12a773) / 2;
+    if (cubic(0, _0x5d62d5[0], _0x5d62d5[2], 1, _0x5bfd83) < _0x31bca) {
+      _0x5861a3 = _0x5bfd83;
+    } else {
+      _0x12a773 = _0x5bfd83;
+    }
+  }
+  return cubic(0, _0x5d62d5[1], _0x5d62d5[3], 1, (_0x5861a3 + _0x12a773) / 2);
+}
+export function sampleSpatialCurve(_0x32a698, _0x5a30bf, _0x103c15, _0x2c3120 = "value") {
+  const _0x2edd48 = _0x2c3120 === "camera" ? _0x32a698.camera.position : _0x32a698.value;
+  const _0x450b13 = _0x2c3120 === "camera" ? _0x5a30bf.camera.position : _0x5a30bf.value;
+  if (!_0x32a698.outTangent && !_0x5a30bf.inTangent) {
+    return _0x2edd48.map((_0x58d45c, _0x9fffc5) => _0x58d45c + (_0x450b13[_0x9fffc5] - _0x58d45c) * _0x103c15);
+  }
+  return _0x2edd48.map((_0xeb5de6, _0x203237) => cubic(_0xeb5de6, _0xeb5de6 + (_0x32a698.outTangent?.[_0x203237] ?? (_0x450b13[_0x203237] - _0xeb5de6) / 3), _0x450b13[_0x203237] + (_0x5a30bf.inTangent?.[_0x203237] ?? (_0xeb5de6 - _0x450b13[_0x203237]) / 3), _0x450b13[_0x203237], _0x103c15));
+}
+export function smoothDirectorKeys(_0x3f1b42) {
+  _0x3f1b42.forEach((_0x43e27f, _0x3f1b6d) => {
+    const _0x43f69d = _0x98fd90 => _0x98fd90.camera?.position || _0x98fd90.value;
+    const _0x442fc2 = _0x43f69d(_0x3f1b42[Math.max(0, _0x3f1b6d - 1)]);
+    const _0x25c58f = _0x43f69d(_0x3f1b42[Math.min(_0x3f1b42.length - 1, _0x3f1b6d + 1)]);
+    _0x43e27f.outTangent = _0x25c58f.map((_0x536802, _0x146225) => (_0x536802 - _0x442fc2[_0x146225]) / 6);
+    _0x43e27f.inTangent = _0x43e27f.outTangent.map(_0xad84ad => -_0xad84ad);
+  });
+  return _0x3f1b42;
+}

@@ -1,0 +1,221 @@
+{
+  "module": "backend.services.streaming_route_response",
+  "declared_count": 51,
+  "decoded_count": 51,
+  "decoded_bytes": 1027,
+  "chunk_size": 1028,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "decode_content"
+    ],
+    [
+      "chunk_size"
+    ],
+    [
+      "status"
+    ],
+    [
+      "Content-Type",
+      "text/event-stream; charset=utf-8"
+    ],
+    [
+      "Cache-Control",
+      "no-cache"
+    ],
+    [
+      "X-Accel-Buffering",
+      "no"
+    ],
+    [
+      "Connection",
+      "close"
+    ],
+    [
+      "BrokenPipeError",
+      "ConnectionResetError",
+      "ConnectionAbortedError"
+    ],
+    [
+      "raw",
+      "chunk",
+      "line",
+      "urllib_response",
+      "response"
+    ],
+    [
+      "response",
+      "urllib_response"
+    ],
+    [
+      "response",
+      "urllib_response",
+      "chunks"
+    ],
+    [
+      "handler",
+      "response",
+      "send_cors_origin_header",
+      "chunk",
+      "error"
+    ]
+  ],
+  "constants": [
+    "chunks",
+    "create_event_stream_response.<locals>.chunks",
+    "kind",
+    "stream",
+    "status",
+    "status_code",
+    "urllib_response",
+    "response",
+    "raw",
+    "callable",
+    "read1",
+    {
+      "_type": "tuple",
+      "items": [
+        65536
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        65536,
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "decode_content"
+      ]
+    },
+    "iter_lines",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "chunk_size"
+      ]
+    },
+    {
+      "_type": "bytes",
+      "hex": "0a",
+      "size": 1
+    },
+    "send_response",
+    {
+      "_type": "tuple",
+      "items": [
+        "status"
+      ]
+    },
+    200,
+    "send_header",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        "text/event-stream; charset=utf-8"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Cache-Control",
+        "no-cache"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "X-Accel-Buffering",
+        "no"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Connection",
+        "close"
+      ]
+    },
+    "end_headers",
+    "close_connection",
+    "handler",
+    "wfile",
+    "write",
+    "flush",
+    {
+      "_type": "tuple",
+      "items": [
+        "BrokenPipeError",
+        "ConnectionResetError",
+        "ConnectionAbortedError"
+      ]
+    },
+    "json",
+    "dumps",
+    {
+      "error": {
+        "message": "Upstream response interrupted"
+      }
+    },
+    "\n\ndata: ",
+    "\n\n",
+    "utf-8",
+    "Incremental route responses; the sender owns upstream cleanup after handoff.",
+    "origin",
+    "has_location",
+    {
+      "urllib_response": false
+    },
+    "create_event_stream_response",
+    "send_event_stream_response",
+    "backend/services/streaming_route_response.py",
+    "<module backend.services.streaming_route_response>",
+    {
+      "_type": "tuple",
+      "items": [
+        "raw",
+        "chunk",
+        "line",
+        "urllib_response",
+        "response"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "response",
+        "urllib_response"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "response",
+        "urllib_response",
+        "chunks"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "handler",
+        "response",
+        "send_cors_origin_header",
+        "chunk",
+        "error"
+      ]
+    }
+  ]
+}

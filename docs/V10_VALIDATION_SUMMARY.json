@@ -1,0 +1,48 @@
+{
+  "passed": 6,
+  "total": 6,
+  "steps": [
+    {
+      "name": "frontend_inventory",
+      "passed": true,
+      "returncode": 0,
+      "stdoutTail": "{\n  \"methodSpecificCallSites\": 79,\n  \"uniqueMethodRoutes\": 74,\n  \"uniqueRouteLiterals\": 198\n}\n",
+      "stderrTail": ""
+    },
+    {
+      "name": "whole_app_coverage",
+      "passed": true,
+      "returncode": 0,
+      "stdoutTail": "{\n  \"serverRouteTemplates\": 122,\n  \"methodRouteStats\": {\n    \"implemented\": 60,\n    \"limited\": 14,\n    \"captured\": 0,\n    \"missing\": 0,\n    \"total\": 74,\n    \"contractCovered\": 74,\n    \"contractCoveragePercent\": 100.0,\n    \"implementedPercent\": 81.1\n  },\n  \"routeLiteralStats\": {\n    \"implemented\": 108,\n    \"limited\": 90,\n    \"captured\": 0,\n    \"missing\": 0,\n    \"total\": 198,\n    \"contractCovered\": 198,\n    \"contractCoveragePercent\": 100.0,\n    \"implementedPercent\": 54.5\n  }\n}\nMissing literals: []\n",
+      "stderrTail": ""
+    },
+    {
+      "name": "http_contracts",
+      "passed": true,
+      "returncode": 0,
+      "stdoutTail": "lete\",\n      \"passed\": true,\n      \"value\": {\n        \"items\": [\n          {\n            \"id\": \"asset1\",\n            \"name\": \"Hero\",\n            \"category\": \"character\",\n            \"updatedAt\": 1790144377869,\n            \"filename\": \"asset1.json\"\n          }\n        ],\n        \"total\": 1,\n        \"nextOffset\": null,\n        \"hasMore\": false\n      }\n    },\n    {\n      \"name\": \"asset_stage_discard\",\n      \"passed\": true,\n      \"value\": {\n        \"stageId\": \"dd68b25f25184e388287e7971b516e76\"\n      }\n    },\n    {\n      \"name\": \"legacy_upload\",\n      \"passed\": true,\n      \"value\": {\n        \"success\": true,\n        \"stageId\": \"5baa40ef5c764ff5be91053983660879\",\n        \"filename\": \"hello.txt\",\n        \"storedFilename\": \"5baa40ef5c764ff5be91053983660879-hello.txt\",\n        \"sizeBytes\": 5,\n        \"contentType\": \"text/plain\",\n        \"localPath\": \"data/assets/_deferred/5baa40ef5c764ff5be91053983660879-hello.txt\",\n        \"url\": \"/data/assets/_deferred/5baa40ef5c764ff5be91053983660879-hello.txt\"\n      }\n    },\n    {\n      \"name\": \"output_save_list_head_copy_delete\",\n      \"passed\": true,\n      \"value\": {\n        \"deleted\": [\n          \"output/output_1790144377883_b963999b.txt\",\n          \"output/output_1790144377889_f6b1f27d.txt\"\n        ]\n      }\n    },\n    {\n      \"name\": \"smart_clip_analysis\",\n      \"passed\": true,\n      \"value\": {\n        \"count\": 4\n      }\n    },\n    {\n      \"name\": \"smart_clip_keyframes\",\n      \"passed\": true,\n      \"value\": {\n        \"files\": [\n          \"smartclip_001.jpg\",\n          \"smartclip_002.jpg\"\n        ]\n      }\n    },\n    {\n      \"name\": \"smart_clip_video_segments\",\n      \"passed\": true,\n      \"value\": {\n        \"count\": 2\n      }\n    },\n    {\n      \"name\": \"smart_clip_missing_source\",\n      \"passed\": true,\n      \"value\": null\n    },\n    {\n      \"name\": \"video_matting_validation\",\n      \"passed\": true,\n      \"value\": null\n    },\n    {\n      \"name\": \"video_matting_safe_mode\",\n      \"passed\": true,\n      \"value\": {\n        \"error\": \"V10 safe mode blocks external video matting calls\",\n        \"recoveryCode\": \"EXTERNAL_NETWORK_DISABLED\",\n        \"apiUrl\": \"https://www.runninghub.cn\",\n        \"appId\": \"1\"\n      }\n    },\n    {\n      \"name\": \"runninghub_safe_mode\",\n      \"passed\": true,\n      \"value\": null\n    },\n    {\n      \"name\": \"route_inventory_v10\",\n      \"passed\": true,\n      \"value\": {\n        \"routes\": 142\n      }\n    },\n    {\n      \"name\": \"v10_config_roundtrip\",\n      \"passed\": true,\n      \"value\": {\n        \"providers\": {\n          \"comfyui\": {\n            \"apiUrl\": \"http://127.0.0.1:8188\"\n          }\n        },\n        \"marker\": \"v10\"\n      }\n    },\n    {\n      \"name\": \"v10_runtime_info\",\n      \"passed\": true,\n      \"value\": null\n    },\n    {\n      \"name\": \"v10_canvas_shortcuts\",\n      \"passed\": true,\n      \"value\": {\n        \"catalog\": {\n          \"save\": \"Cmd+S\"\n        },\n        \"revision\": 3,\n        \"developerMode\": true\n      }\n    },\n    {\n      \"name\": \"v10_subscription_recovery\",\n      \"passed\": true,\n      \"value\": null\n    },\n    {\n      \"name\": \"v10_update_check\",\n      \"passed\": true,\n      \"value\": null\n    },\n    {\n      \"name\": \"v10_model_catalog\",\n      \"passed\": true,\n      \"value\": null\n    },\n    {\n      \"name\": \"v10_director_camera\",\n      \"passed\": true,\n      \"value\": {\n        \"token\": true\n      }\n    },\n    {\n      \"name\": \"v10_secure_settings\",\n      \"passed\": true,\n      \"value\": {\n        \"success\": true,\n        \"value\": \"secret\"\n      }\n    },\n    {\n      \"name\": \"v10_image_tools\",\n      \"passed\": true,\n      \"value\": {\n        \"tiles\": 6,\n        \"thumb\": \"output/image-derivatives/0b09e0736382300b/thumb.jpg\"\n      }\n    },\n    {\n      \"name\": \"v10_structured_unrecovered\",\n      \"passed\": true,\n      \"value\": {\n        \"desktop\": 501,\n        \"generic\": 501\n      }\n    },\n    {\n      \"name\": \"v10_request_telemetry\",\n      \"passed\": true,\n      \"value\": {\n        \"items\": 50\n      }\n    }\n  ],\n  \"generatedAt\": 1790144378.5814774,\n  \"stateDirWasTemporary\": true\n}\n",
+      "stderrTail": ""
+    },
+    {
+      "name": "frontend_integration",
+      "passed": true,
+      "returncode": 0,
+      "stdoutTail": "{\n  \"passed\": 12,\n  \"total\": 12,\n  \"results\": [\n    {\n      \"name\": \"v10:runtime\",\n      \"passed\": true,\n      \"value\": {\n        \"version\": \"0.7.14\",\n        \"appVersion\": \"0.7.14\",\n        \"isDevBuild\": false,\n        \"isAdvancedMode\": true,\n        \"platform\": \"linux\",\n        \"arch\": \"x86_64\",\n        \"recoveryVersion\": \"V10\",\n        \"nativeBackend\": false,\n        \"compatBackend\": true\n      }\n    },\n    {\n      \"name\": \"v10:config\",\n      \"passed\": true,\n      \"value\": {\n        \"marker\": 1790144380486\n      }\n    },\n    {\n      \"name\": \"v10:canvas-shortcuts\",\n      \"passed\": true,\n      \"value\": {\n        \"catalog\": {\n          \"save\": \"Cmd+S\"\n        },\n        \"revision\": 7,\n        \"developerMode\": true\n      }\n    },\n    {\n      \"name\": \"v10:subscription\",\n      \"passed\": true,\n      \"value\": {\n        \"active\": true,\n        \"plan\": \"recovery\"\n      }\n    },\n    {\n      \"name\": \"v10:update\",\n      \"passed\": true,\n      \"value\": {\n        \"success\": true,\n        \"updateAvailable\": false,\n        \"currentVersion\": \"0.7.14\",\n        \"latestVersion\": \"0.7.14\",\n        \"recoveryMode\": true\n      }\n    },\n    {\n      \"name\": \"v10:director-camera\",\n      \"passed\": true,\n      \"value\": {\n        \"hasToken\": true,\n        \"pose\": null\n      }\n    },\n    {\n      \"name\": \"v10:legacy-projects\",\n      \"passed\": true,\n      \"value\": {\n        \"id\": \"legacy-1790144380486\",\n        \"count\": 1\n      }\n    },\n    {\n      \"name\": \"v10:dreamina-status\",\n      \"passed\": true,\n      \"value\": {\n        \"loggedIn\": false\n      }\n    },\n    {\n      \"name\": \"v10:dreamina-submit-query\",\n      \"passed\": true,\n      \"value\": {\n        \"genStatus\": \"success\"\n      }\n    },\n    {\n      \"name\": \"v10:person-model-status\",\n      \"passed\": true,\n      \"value\": {\n        \"installed\": false\n      }\n    },\n    {\n      \"name\": \"v10:user-settings\",\n      \"passed\": true,\n      \"value\": {\n        \"theme\": \"dark\",\n        \"marker\": 1790144380486\n      }\n    },\n    {\n      \"name\": \"v10:project-crud\",\n      \"passed\": true,\n      \"value\": {\n        \"filename\": \"V10 Frontend 1790144380486.aicanvas\"\n      }\n    }\n  ],\n  \"returncode\": 0\n}\n",
+      "stderrTail": ""
+    },
+    {
+      "name": "legacy_unit_tests",
+      "passed": true,
+      "returncode": 0,
+      "stdoutTail": "...........                                                              [100%]\n11 passed in 0.31s\n",
+      "stderrTail": ""
+    },
+    {
+      "name": "inheritance",
+      "passed": true,
+      "returncode": 0,
+      "stdoutTail": "{\n  \"version\": \"V10\",\n  \"sourceV10\": {\n    \"files\": 2386,\n    \"bytes\": 120767563,\n    \"treeSha256\": \"b3efcb1c816dbf5c7f82bb019f11379fee38edc9d15d3e7e1565c27b7a26eb06\"\n  },\n  \"sourceV9Zip\": {\n    \"files\": 2386,\n    \"bytes\": 120767563,\n    \"treeSha256\": \"b3efcb1c816dbf5c7f82bb019f11379fee38edc9d15d3e7e1565c27b7a26eb06\"\n  },\n  \"runtimeV10\": {\n    \"files\": 2,\n    \"bytes\": 56894038,\n    \"treeSha256\": \"96bc3139429481f957b1d2244fcbe887a27f80691aaf0f9cd2d5fa6840912617\"\n  },\n  \"runtimeV9Zip\": {\n    \"files\": 2,\n    \"bytes\": 56894038,\n    \"treeSha256\": \"96bc3139429481f957b1d2244fcbe887a27f80691aaf0f9cd2d5fa6840912617\"\n  },\n  \"sourceIdentical\": true,\n  \"runtimeIdentical\": true\n}\n",
+      "stderrTail": ""
+    }
+  ]
+}

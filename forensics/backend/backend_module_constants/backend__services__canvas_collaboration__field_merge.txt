@@ -1,0 +1,31 @@
+MODULE: backend.services.canvas_collaboration.field_merge
+CHUNK_SIZE: 536
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_collaboration/field_merge.py
+
+CONSTANT STRINGS:
+MISSING
+copy
+deepcopy
+merge_fields
+before
+after
+current
+result
+pop
+CollaborationError
+EDIT_CONFLICT
+<genexpr>
+merge_fields.<locals>.<genexpr>
+Three-way property merge. Lists and create/delete operations remain atomic.
+origin
+has_location
+document_errors
+backend/services/canvas_collaboration/field_merge.py
+.0
+value
+<module backend.services.canvas_collaboration.field_merge>
+key

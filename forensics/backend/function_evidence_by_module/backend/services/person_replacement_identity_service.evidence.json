@@ -1,0 +1,1785 @@
+{
+  "module": "backend.services.person_replacement_identity_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/person_replacement_identity_service.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "_build_tracklets.<locals>.<lambda>",
+      "_cluster_tracklets.<locals>.<lambda>",
+      "_cluster_tracklets.<locals>.<genexpr>",
+      "associate_person_embeddings.<locals>.<lambda>",
+      "Associate per-frame OSNet embeddings without returning or persisting embeddings.",
+      "associate_person_embeddings.<locals>.<genexpr>",
+      "backend.services.person_replacement_identity_service",
+      "_DisjointSet.__init__",
+      "_DisjointSet.find",
+      "_DisjointSet.union",
+      ".0",
+      "<module backend.services.person_replacement_identity_service>"
+    ],
+    "diagnostic_strings": [
+      "reviewRequired",
+      "review_required"
+    ],
+    "string_count": 168
+  },
+  "functions": [
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__1__clamp",
+      "simple_name": "_clamp",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__1__clamp",
+      "address": "0x0000000100d0027c",
+      "size_to_next_symbol": 1564,
+      "instruction_lines": 391,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bd3f0",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024bd400",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [
+        "value",
+        "minimum",
+        "maximum"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "call": 2,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__1__clamp.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__1__clamp.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__1__clamp.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__1__clamp.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__2__unit_vector",
+      "simple_name": "_unit_vector",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__2__unit_vector",
+      "address": "0x0000000100d00934",
+      "size_to_next_symbol": 2408,
+      "instruction_lines": 602,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "value",
+        "vector",
+        "norm"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 7,
+        "call": 5,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$np",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$np",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__3__similarity",
+      "simple_name": "_similarity",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__3__similarity",
+      "address": "0x0000000100d01480",
+      "size_to_next_symbol": 1292,
+      "instruction_lines": 323,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "left",
+        "right"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_clamp",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$np",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_clamp",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$np",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__4__centroid",
+      "simple_name": "_centroid",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__4__centroid",
+      "address": "0x0000000100d01ab0",
+      "size_to_next_symbol": 2156,
+      "instruction_lines": 539,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "samples"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 5,
+        "attribute": 1,
+        "iteration": 1,
+        "sequence": 1,
+        "subscript": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_unit_vector",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$np",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_unit_vector",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$np",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__5__sample_sort_key",
+      "simple_name": "_sample_sort_key",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__5__sample_sort_key",
+      "address": "0x0000000100d0294c",
+      "size_to_next_symbol": 2704,
+      "instruction_lines": 676,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "sample"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "call": 7,
+        "string": 3,
+        "exception": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__6__normalise_samples",
+      "simple_name": "_normalise_samples",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__6__normalise_samples",
+      "address": "0x0000000100d033dc",
+      "size_to_next_symbol": 9716,
+      "instruction_lines": 2429,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bd420",
+          "cold_index": 1,
+          "size_to_next_symbol": 116
+        },
+        {
+          "address": "0x00000001024bd494",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        },
+        {
+          "address": "0x00000001024bd504",
+          "cold_index": 3,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [
+        "samples",
+        "normalised",
+        "embedding_size",
+        "position",
+        "raw",
+        "shot_id",
+        "person_id",
+        "embedding"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 14,
+        "call": 19,
+        "exception": 10,
+        "string": 6,
+        "sequence": 3,
+        "iteration": 3,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 14
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 10
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 10
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_clamp",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__6__normalise_samples.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__6__normalise_samples.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__6__normalise_samples.cold.3",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_clamp",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_unit_vector",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_sample_sort_key",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__7__append_to_tracklet",
+      "simple_name": "_append_to_tracklet",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__7__append_to_tracklet",
+      "address": "0x0000000100d05e78",
+      "size_to_next_symbol": 2692,
+      "instruction_lines": 673,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "tracklet",
+        "sample",
+        "weak_link"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 11,
+        "call": 3,
+        "attribute": 2,
+        "exception": 3,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_centroid",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_centroid",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__8__build_tracklets",
+      "simple_name": "_build_tracklets",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__8__build_tracklets",
+      "address": "0x0000000100d06b44",
+      "size_to_next_symbol": 18884,
+      "instruction_lines": 4721,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bd620",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [
+        "samples",
+        "auto_threshold",
+        "review_threshold",
+        "max_shot_gap",
+        "by_source",
+        "sample",
+        "tracklets",
+        "_",
+        "source_samples",
+        "by_shot",
+        "active",
+        "shot_key",
+        "shot_index",
+        "detections",
+        "unmatched_tracklets",
+        "unmatched_detections",
+        "threshold",
+        "weak_link",
+        "candidates",
+        "tracklet_index",
+        "detection_index",
+        "similarity",
+        "tracklet"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 23,
+        "call": 18,
+        "iteration": 31,
+        "attribute": 9,
+        "exception": 26,
+        "sequence": 13,
+        "string": 8,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 22
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 10
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 9
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 9
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 9
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 8
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 8
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 7
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 7
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 6
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 6
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592da8",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__8__build_tracklets.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$defaultdict",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$person_replacement_identity_service$$$function__8__build_tracklets$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_sample_sort_key",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_similarity",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$person_replacement_identity_service$$$function__8__build_tracklets$$$function__2_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_append_to_tracklet",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__8__build_tracklets$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__8__build_tracklets$$$function__1_lambda",
+      "address": "0x0000000100d0bcdc",
+      "size_to_next_symbol": 944,
+      "instruction_lines": 236,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__8__build_tracklets$$$function__2_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__8__build_tracklets$$$function__2_lambda",
+      "address": "0x0000000100d0c08c",
+      "size_to_next_symbol": 1112,
+      "instruction_lines": 278,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 3,
+        "exception": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bc8",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__9___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__9___init__",
+      "address": "0x0000000100d0c4e4",
+      "size_to_next_symbol": 1172,
+      "instruction_lines": 293,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "size"
+      ],
+      "qualname_candidates": [
+        "_DisjointSet.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "sequence": 1,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_XRANGE1",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__10_find",
+      "simple_name": "find",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__10_find",
+      "address": "0x0000000100d0c978",
+      "size_to_next_symbol": 2856,
+      "instruction_lines": 714,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "index"
+      ],
+      "qualname_candidates": [
+        "_DisjointSet.find"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "subscript": 5,
+        "string": 2,
+        "exception": 3,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__11_union",
+      "simple_name": "union",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__11_union",
+      "address": "0x0000000100d0d4a0",
+      "size_to_next_symbol": 2616,
+      "instruction_lines": 654,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bd630",
+          "cold_index": 1,
+          "size_to_next_symbol": 148
+        },
+        {
+          "address": "0x00000001024bd6c4",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [
+        "self",
+        "left",
+        "right",
+        "left_root",
+        "right_root",
+        "keep",
+        "merge"
+      ],
+      "qualname_candidates": [
+        "_DisjointSet.union"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 3,
+        "exception": 2,
+        "comparison": 1,
+        "sequence": 1,
+        "iteration": 3,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__11_union.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__11_union.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__11_union.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__11_union.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__12__cluster_tracklets",
+      "simple_name": "_cluster_tracklets",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__12__cluster_tracklets",
+      "address": "0x0000000100d0ded8",
+      "size_to_next_symbol": 22280,
+      "instruction_lines": 5570,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bd6d4",
+          "cold_index": 1,
+          "size_to_next_symbol": 172
+        },
+        {
+          "address": "0x00000001024bd780",
+          "cold_index": 2,
+          "size_to_next_symbol": 116
+        },
+        {
+          "address": "0x00000001024bd7f4",
+          "cold_index": 3,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [
+        "tracklets",
+        "auto_threshold",
+        "review_threshold",
+        "disjoint",
+        "members",
+        "shot_keys",
+        "weak_components",
+        "candidates",
+        "left",
+        "right",
+        "similarity",
+        "left_root",
+        "right_root",
+        "combined_indices",
+        "combined_samples",
+        "combined_centroid",
+        "minimum_tracklet_similarity",
+        "new_root",
+        "removed_root",
+        "clusters",
+        "root",
+        "tracklet_indices",
+        "samples"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 22,
+        "exception": 29,
+        "iteration": 36,
+        "call": 20,
+        "string": 13,
+        "attribute": 7,
+        "sequence": 6,
+        "dict": 4,
+        "comparison": 6
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 19
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 13
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 13
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 12
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 12
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 11
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 11
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 9
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 8
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 7
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 7
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 6
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 4
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__12__cluster_tracklets.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__12__cluster_tracklets.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__12__cluster_tracklets.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_centroid",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_similarity",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$person_replacement_identity_service$$$function__12__cluster_tracklets$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$person_replacement_identity_service$$$function__12__cluster_tracklets$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_sample_sort_key",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$person_replacement_identity_service$$$function__12__cluster_tracklets$$$function__2_lambda",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__12__cluster_tracklets$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__12__cluster_tracklets$$$function__1_lambda",
+      "address": "0x0000000100d136bc",
+      "size_to_next_symbol": 1112,
+      "instruction_lines": 278,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 3,
+        "exception": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bc8",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__12__cluster_tracklets$$$function__2_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__12__cluster_tracklets$$$function__2_lambda",
+      "address": "0x0000000100d145b0",
+      "size_to_next_symbol": 1212,
+      "instruction_lines": 303,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "subscript": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_sample_sort_key",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_sample_sort_key",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__13_associate_person_embeddings",
+      "simple_name": "associate_person_embeddings",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__13_associate_person_embeddings",
+      "address": "0x0000000100d14a6c",
+      "size_to_next_symbol": 22420,
+      "instruction_lines": 5605,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bd864",
+          "cold_index": 1,
+          "size_to_next_symbol": 172
+        },
+        {
+          "address": "0x00000001024bd910",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024bd920",
+          "cold_index": 3,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [
+        "samples",
+        "auto_threshold",
+        "review_threshold",
+        "ambiguity_margin",
+        "max_shot_gap",
+        "normalised",
+        "tracklets",
+        "clusters",
+        "identity_ids",
+        "identities",
+        "assignments",
+        "index",
+        "cluster",
+        "identity_id",
+        "centroid",
+        "member_similarities",
+        "cohesion",
+        "external_scores",
+        "nearest_external",
+        "ambiguous_identity_ids",
+        "minimum_quality",
+        "quality",
+        "cohesion_score",
+        "margin_score",
+        "confidence",
+        "review_required",
+        "first_sample",
+        "sample",
+        "similarity"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 22,
+        "exception": 21,
+        "call": 24,
+        "iteration": 31,
+        "sequence": 10,
+        "string": 7,
+        "dict": 3,
+        "comparison": 7,
+        "attribute": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 24
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 19
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 9
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 8
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 8
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 8
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_clamp",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 6
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 6
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 4
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 4
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__13_associate_person_embeddings.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__13_associate_person_embeddings.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__13_associate_person_embeddings.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_clamp",
+          "count": 6
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_similarity",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_identity_service$_cluster_tracklets",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$person_replacement_identity_service$$$function__13_associate_person_embeddings$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$person_replacement_identity_service$$$function__13_associate_person_embeddings$$$genexpr__2_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$person_replacement_identity_service$$$function__13_associate_person_embeddings$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$person_replacement_identity_service$$$function__13_associate_person_embeddings$$$genexpr__3_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_identity_service",
+      "function_path": "function__13_associate_person_embeddings$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$person_replacement_identity_service$$$function__13_associate_person_embeddings$$$function__1_lambda",
+      "address": "0x0000000100d1b414",
+      "size_to_next_symbol": 1048,
+      "instruction_lines": 262,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_identity_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 2,
+        "exception": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

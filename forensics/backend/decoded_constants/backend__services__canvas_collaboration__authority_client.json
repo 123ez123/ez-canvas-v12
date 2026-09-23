@@ -1,0 +1,411 @@
+{
+  "module": "backend.services.canvas_collaboration.authority_client",
+  "declared_count": 109,
+  "decoded_count": 109,
+  "decoded_bytes": 1874,
+  "chunk_size": 1875,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "/"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "POST"
+    ],
+    [
+      "method"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "success"
+    ],
+    [
+      "ValueError",
+      "OSError"
+    ],
+    [
+      "code",
+      "AUTH_UNAVAILABLE"
+    ],
+    [
+      "message",
+      "请更新官方授权验证接口后重试"
+    ],
+    [
+      "OSError",
+      "ValueError"
+    ],
+    [
+      "ticket"
+    ],
+    [
+      "hostId"
+    ],
+    [
+      "protocol"
+    ],
+    [
+      "version"
+    ],
+    [
+      "actorId"
+    ],
+    [
+      "outbound_http_transport"
+    ],
+    [
+      "CollaborationError",
+      "require"
+    ],
+    [
+      "IDENTITY_PROTOCOL",
+      "IDENTITY_VERSION"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "origin",
+      "clock",
+      "parsed"
+    ],
+    [
+      "self",
+      "action",
+      "payload",
+      "token",
+      "body",
+      "request",
+      "response",
+      "raw",
+      "result",
+      "error"
+    ],
+    [
+      "self",
+      "identity_token",
+      "host_id",
+      "result"
+    ],
+    [
+      "self",
+      "ticket",
+      "host_id",
+      "key",
+      "cached",
+      "result"
+    ]
+  ],
+  "constants": [
+    "urllib",
+    "parse",
+    "urlsplit",
+    "require",
+    "scheme",
+    "https",
+    "http",
+    "hostname",
+    {
+      "_type": "frozenset",
+      "items": [
+        "localhost",
+        "127.0.0.1"
+      ]
+    },
+    "AUTH_UNAVAILABLE",
+    "授权服务地址必须使用 HTTPS",
+    "rstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "origin",
+    "clock",
+    "threading",
+    "RLock",
+    "cache",
+    "lock",
+    {
+      "_type": "frozenset",
+      "items": [
+        "verify",
+        "ticket"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "hostId"
+      ]
+    },
+    "INVALID_REQUEST",
+    "官方服务仅处理激活验证",
+    "json",
+    "dumps",
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "request",
+    "Request",
+    "/api/collaboration/v1/",
+    "Content-Type",
+    "application/json",
+    "Authorization",
+    "Bearer ",
+    {
+      "_type": "tuple",
+      "items": [
+        "POST"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "method"
+      ]
+    },
+    "outbound_http_transport",
+    "urlopen",
+    {
+      "_type": "tuple",
+      "items": [
+        10
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        8193
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "raw",
+    "授权响应无效",
+    503,
+    "loads",
+    {
+      "_type": "tuple",
+      "items": [
+        "success"
+      ]
+    },
+    "授权验证未成功",
+    "error",
+    "HTTPError",
+    {
+      "_type": "tuple",
+      "items": [
+        8192
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ValueError",
+        "OSError"
+      ]
+    },
+    "CollaborationError",
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "AUTH_UNAVAILABLE"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "message",
+        "请更新官方授权验证接口后重试"
+      ]
+    },
+    "code",
+    {
+      "_type": "tuple",
+      "items": [
+        "OSError",
+        "ValueError"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "AUTH_UNAVAILABLE",
+        "无法验证画布授权，请检查网络",
+        503
+      ]
+    },
+    "ticket",
+    "hostId",
+    {
+      "_type": "tuple",
+      "items": [
+        "ticket"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "hostId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "expiresAt",
+        0
+      ]
+    },
+    "授权凭证无效",
+    "hashlib",
+    "sha256",
+    "hexdigest",
+    "verify",
+    {
+      "_type": "tuple",
+      "items": [
+        "protocol"
+      ]
+    },
+    "PROTOCOL",
+    {
+      "_type": "tuple",
+      "items": [
+        "version"
+      ]
+    },
+    "VERSION",
+    {
+      "_type": "tuple",
+      "items": [
+        "actorId"
+      ]
+    },
+    "VERSION_MISMATCH",
+    "协作版本或授权凭证不匹配",
+    426,
+    "items",
+    "self",
+    "min",
+    60,
+    "expiresAt",
+    "Small activation requests only, over the configured official HTTPS authority.",
+    "has_location",
+    "time",
+    "urllib.error",
+    "urllib.parse",
+    "urllib.request",
+    {
+      "_type": "tuple",
+      "items": [
+        "outbound_http_transport"
+      ]
+    },
+    2,
+    "document",
+    {
+      "_type": "tuple",
+      "items": [
+        "CollaborationError",
+        "require"
+      ]
+    },
+    "compatibility",
+    {
+      "_type": "tuple",
+      "items": [
+        "IDENTITY_PROTOCOL",
+        "IDENTITY_VERSION"
+      ]
+    },
+    "IDENTITY_PROTOCOL",
+    "IDENTITY_VERSION",
+    "backend.services.canvas_collaboration.authority_client",
+    "AuthorityClient",
+    "__qualname__",
+    "AuthorityClient.__init__",
+    "AuthorityClient.request",
+    "AuthorityClient.ticket",
+    "AuthorityClient.verify",
+    "backend/services/canvas_collaboration/authority_client.py",
+    "<module backend.services.canvas_collaboration.authority_client>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "origin",
+        "clock",
+        "parsed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "action",
+        "payload",
+        "token",
+        "body",
+        "request",
+        "response",
+        "raw",
+        "result",
+        "error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "identity_token",
+        "host_id",
+        "result"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "ticket",
+        "host_id",
+        "key",
+        "cached",
+        "result"
+      ]
+    }
+  ]
+}

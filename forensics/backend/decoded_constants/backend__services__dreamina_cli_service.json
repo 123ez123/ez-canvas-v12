@@ -1,0 +1,5741 @@
+{
+  "module": "backend.services.dreamina_cli_service",
+  "declared_count": 1185,
+  "decoded_count": 1185,
+  "decoded_bytes": 32204,
+  "chunk_size": 32205,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "dreaminaCli"
+    ],
+    [
+      "commandPath"
+    ],
+    [
+      "command"
+    ],
+    [
+      "loginMode"
+    ],
+    [
+      "AIC_DREAMINA_CLI_EXE"
+    ],
+    [
+      "dreamina"
+    ],
+    [
+      "dreamina.exe"
+    ],
+    [
+      "~"
+    ],
+    [
+      "PYTHONUTF8",
+      "1"
+    ],
+    [
+      "capture_output",
+      "text",
+      "encoding",
+      "errors",
+      "timeout",
+      "env",
+      "creationflags"
+    ],
+    [
+      "key"
+    ],
+    [
+      "verification_uri_complete",
+      "verification_url",
+      "verification_uri"
+    ],
+    [
+      "user_code",
+      "userCode"
+    ],
+    [
+      "device_code",
+      "deviceCode"
+    ],
+    [
+      "verification_uri_complete",
+      "verification_url",
+      "verification_uri"
+    ],
+    [
+      "user_code",
+      "userCode"
+    ],
+    [
+      "device_code",
+      "deviceCode"
+    ],
+    [
+      "verificationUrl"
+    ],
+    [
+      "userCode"
+    ],
+    [
+      "deviceCode"
+    ],
+    [
+      "authorizeUrl"
+    ],
+    [
+      "http://",
+      "https://"
+    ],
+    [
+      "outputTail"
+    ],
+    [
+      "callbackUrl"
+    ],
+    [
+      "loginPageUrl"
+    ],
+    [
+      "active"
+    ],
+    [
+      "phase"
+    ],
+    [
+      "message"
+    ],
+    [
+      "error"
+    ],
+    [
+      "startedAt"
+    ],
+    [
+      "completedAt"
+    ],
+    [
+      "exitCode"
+    ],
+    [
+      "qrPath"
+    ],
+    [
+      "qrVersion"
+    ],
+    [
+      "qrUpdatedAt"
+    ],
+    [
+      "manualLoginAvailable"
+    ],
+    [
+      "success",
+      "reused"
+    ],
+    [
+      "reused"
+    ],
+    [
+      "\r\n"
+    ],
+    [
+      "preparing",
+      "starting"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "success_on_zero"
+    ],
+    [
+      "\"",
+      ""
+    ],
+    [
+      "ProcessId"
+    ],
+    [
+      "CommandLine"
+    ],
+    [
+      "arm64",
+      "aarch64"
+    ],
+    [
+      "amd64",
+      "x86_64",
+      "x64",
+      "i386",
+      "i686"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "timeout",
+      "command_path"
+    ],
+    [
+      "ok"
+    ],
+    [
+      "prefix",
+      "suffix",
+      "dir"
+    ],
+    [
+      "{"
+    ],
+    [
+      "}"
+    ],
+    [
+      "["
+    ],
+    [
+      "]"
+    ],
+    [
+      "dict",
+      "list"
+    ],
+    [
+      "querying",
+      "running",
+      "pending",
+      "processing",
+      "queued"
+    ],
+    [
+      "success",
+      "succeeded",
+      "completed",
+      "done"
+    ],
+    [
+      "fail",
+      "failed",
+      "error"
+    ],
+    [
+      "timeout",
+      "time out",
+      "timed out",
+      "超时",
+      "网络",
+      "network",
+      "connect",
+      "connection",
+      "socket",
+      "econn",
+      "enotfound",
+      "eai_again",
+      "temporary",
+      "temporarily",
+      "暂时",
+      "稍后",
+      "busy",
+      "service unavailable",
+      "rate limit",
+      "too many requests",
+      "429",
+      "500",
+      "502",
+      "503",
+      "504"
+    ],
+    [
+      "http",
+      "https"
+    ],
+    [
+      "image/jpeg",
+      "image/jpg"
+    ],
+    [
+      ","
+    ],
+    [
+      "validate"
+    ],
+    [
+      "\\",
+      "/"
+    ],
+    [
+      "//"
+    ],
+    [
+      "/"
+    ],
+    [
+      "headers",
+      "method"
+    ],
+    [
+      "data:"
+    ],
+    [
+      "submit_id",
+      "submitId"
+    ],
+    [
+      "data",
+      "result",
+      "queryResult",
+      "listTask",
+      "task",
+      "tasks"
+    ],
+    [
+      "gen_status",
+      "genStatus",
+      "status"
+    ],
+    [
+      "fail_reason",
+      "failReason",
+      "failure_reason",
+      "failureReason",
+      "error",
+      "errorMessage",
+      "message",
+      "msg"
+    ],
+    [
+      "fail_reason",
+      "failReason",
+      "failure_reason",
+      "failureReason"
+    ],
+    [
+      "违规",
+      "敏感",
+      "审核未通过",
+      "内容安全",
+      "安全审核",
+      "风控",
+      "拦截",
+      "sensitive",
+      "flagged",
+      "violation",
+      "content filter",
+      "content safety",
+      "review failed"
+    ],
+    [
+      "."
+    ],
+    [
+      "ensure_ascii",
+      "indent"
+    ],
+    [
+      "submitId"
+    ],
+    [
+      "result"
+    ],
+    [
+      "remoteSubmitId"
+    ],
+    [
+      "taskType"
+    ],
+    [
+      "queueLane"
+    ],
+    [
+      "status"
+    ],
+    [
+      "createdAt"
+    ],
+    [
+      "output"
+    ],
+    [
+      "submit_id"
+    ],
+    [
+      "command_path"
+    ],
+    [
+      "gen_status"
+    ],
+    [
+      "genStatus"
+    ],
+    [
+      "querying",
+      "success",
+      "unknown"
+    ],
+    [
+      "raw"
+    ],
+    [
+      "outputs"
+    ],
+    [
+      "failReason"
+    ],
+    [
+      "url",
+      "uri",
+      "download_url",
+      "downloadUrl",
+      "file_url",
+      "fileUrl",
+      "media_url",
+      "mediaUrl",
+      "image_url",
+      "imageUrl",
+      "origin_image_url",
+      "originImageUrl",
+      "original_image_url",
+      "originalImageUrl",
+      "result_image_url",
+      "resultImageUrl",
+      "video_url",
+      "videoUrl",
+      "cover_url",
+      "coverUrl",
+      "src"
+    ],
+    [
+      "local_path",
+      "localPath",
+      "path",
+      "file_path",
+      "filePath",
+      "download_path",
+      "downloadPath",
+      "local_uri",
+      "localUri"
+    ],
+    [
+      "",
+      "",
+      ""
+    ],
+    [
+      "local_path_value"
+    ],
+    [
+      "http://"
+    ],
+    [
+      "https://"
+    ],
+    [
+      "url_value"
+    ],
+    [
+      "mimeType"
+    ],
+    [
+      "mime_type"
+    ],
+    [
+      "url_value",
+      "local_path_value",
+      "mime_type_value"
+    ],
+    [
+      "prefix",
+      "dir"
+    ],
+    [
+      "failed",
+      "fail",
+      "error"
+    ],
+    [
+      "ignore_errors"
+    ],
+    [
+      "local-dreamina-video-"
+    ],
+    [
+      "modelVersion"
+    ],
+    [
+      "model_version"
+    ],
+    [
+      "dreamina/"
+    ],
+    [
+      "_",
+      "-"
+    ],
+    [
+      "AIC_DREAMINA_VIDEO_QUEUE_RETRY_SEC",
+      "15"
+    ],
+    [
+      "target",
+      "args",
+      "name",
+      "daemon"
+    ],
+    [
+      "subcommand"
+    ],
+    [
+      "payload"
+    ],
+    [
+      "argsBuilder"
+    ],
+    [
+      "auto_download"
+    ],
+    [
+      "success",
+      "failed",
+      "cancelled"
+    ],
+    [
+      "success",
+      "failed"
+    ],
+    [
+      "generateNum",
+      "generate_num",
+      "batchSize"
+    ],
+    [
+      "prompt"
+    ],
+    [
+      "ratio"
+    ],
+    [
+      "resolutionType"
+    ],
+    [
+      "images"
+    ],
+    [
+      "required",
+      "max_count"
+    ],
+    [
+      "image"
+    ],
+    [
+      "inputUrls"
+    ],
+    [
+      "resolution_type"
+    ],
+    [
+      "2k",
+      "4k",
+      "8k"
+    ],
+    [
+      "duration"
+    ],
+    [
+      "videoResolution"
+    ],
+    [
+      "allow_ratio",
+      "allow_model_version"
+    ],
+    [
+      "first"
+    ],
+    [
+      "last"
+    ],
+    [
+      "transitionPrompts"
+    ],
+    [
+      "transitionDurations"
+    ],
+    [
+      "videos"
+    ],
+    [
+      "audios"
+    ],
+    [
+      "localPath"
+    ],
+    [
+      "pending",
+      "success"
+    ],
+    [
+      "command_path",
+      "allow_non_video"
+    ],
+    [
+      "raw_extra"
+    ],
+    [
+      "oauth",
+      "web",
+      "headless",
+      "device",
+      "device_flow"
+    ],
+    [
+      "stdout",
+      "stderr",
+      "text",
+      "encoding",
+      "errors",
+      "env",
+      "cwd",
+      "creationflags"
+    ],
+    [
+      "正在等待即梦 OAuth 授权完成..."
+    ],
+    [
+      "finalize"
+    ],
+    [
+      "finalize",
+      "success_on_zero"
+    ],
+    [
+      "phase",
+      "message",
+      "active"
+    ],
+    [
+      "target",
+      "args",
+      "daemon",
+      "name"
+    ],
+    [
+      "force_refresh"
+    ],
+    [
+      "loggedIn"
+    ],
+    [
+      "credit"
+    ],
+    [
+      "checkedAt"
+    ],
+    [
+      "已收到手动登录态 JSON，正在导入..."
+    ],
+    [
+      "手动登录态导入成功，正在同步登录状态..."
+    ],
+    [
+      "outbound_http_transport"
+    ],
+    [
+      "\\x1B\\[[0-9;?]*[ -/]*[@-~]"
+    ],
+    [
+      "即梦登录失败，请重试"
+    ],
+    [
+      ""
+    ],
+    [
+      "default"
+    ],
+    [
+      ".0",
+      "url"
+    ],
+    [
+      ".0",
+      "url",
+      "self"
+    ],
+    [
+      ".0",
+      "hint",
+      "reason"
+    ],
+    [
+      ".0",
+      "hint",
+      "text"
+    ],
+    [
+      ".0",
+      "queue"
+    ],
+    [
+      "self"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "config_file",
+      "output_root_dir",
+      "output_dir_getter",
+      "uploads_dir_getter",
+      "assets_dir_getter",
+      "output_root"
+    ],
+    [
+      "self",
+      "line",
+      "runtime",
+      "tail"
+    ],
+    [
+      "self",
+      "args",
+      "data",
+      "allow_ratio",
+      "allow_model_version",
+      "duration",
+      "ratio",
+      "video_resolution",
+      "model_version"
+    ],
+    [
+      "self",
+      "task_type",
+      "submit_id",
+      "safe_task_type",
+      "safe_submit_id",
+      "target"
+    ],
+    [
+      "self",
+      "submit_id",
+      "download_dir_rel",
+      "fallback",
+      "raw_extra",
+      "raw",
+      "response",
+      "fail_reason"
+    ],
+    [
+      "self",
+      "item",
+      "status",
+      "queue_index",
+      "queue_length",
+      "message",
+      "sid",
+      "remote_submit_id",
+      "cached",
+      "result",
+      "raw"
+    ],
+    [
+      "self",
+      "item",
+      "sid",
+      "result"
+    ],
+    [
+      "self",
+      "settings",
+      "candidates",
+      "push",
+      "home"
+    ],
+    [
+      "self",
+      "path",
+      "stop_dir",
+      "current",
+      "boundary",
+      "parent"
+    ],
+    [
+      "self",
+      "cleaned",
+      "item",
+      "pid"
+    ],
+    [
+      "self",
+      "env"
+    ],
+    [
+      "self",
+      "url",
+      "target_path",
+      "response",
+      "target"
+    ],
+    [
+      "self",
+      "url",
+      "temp_dir",
+      "parsed",
+      "ext",
+      "fd",
+      "temp_path",
+      "req",
+      "resp",
+      "out"
+    ],
+    [
+      "self",
+      "task_type",
+      "subcommand",
+      "payload",
+      "args_builder",
+      "local_submit_id",
+      "queue_lane",
+      "now",
+      "item",
+      "worker",
+      "queue",
+      "queue_index",
+      "queue_length",
+      "should_start"
+    ],
+    [
+      "self",
+      "command_path"
+    ],
+    [
+      "self",
+      "binary",
+      "target_path",
+      "probe",
+      "fd",
+      "temp_path",
+      "exc"
+    ],
+    [
+      "self",
+      "tail_lines",
+      "line",
+      "s"
+    ],
+    [
+      "self",
+      "data",
+      "nested",
+      "key",
+      "value"
+    ],
+    [
+      "self",
+      "data",
+      "fallback",
+      "nested",
+      "key",
+      "value"
+    ],
+    [
+      "self",
+      "text",
+      "raw",
+      "candidates",
+      "decoder",
+      "lines",
+      "push",
+      "line",
+      "s",
+      "whole",
+      "idx",
+      "block",
+      "obj",
+      "end",
+      "start",
+      "m"
+    ],
+    [
+      "self",
+      "lines",
+      "normalized_lines",
+      "urls",
+      "next_authorize_url",
+      "line",
+      "text",
+      "match",
+      "value",
+      "normalized_next",
+      "strict_authorize_url",
+      "callback_url",
+      "fallback_continue_url"
+    ],
+    [
+      "self",
+      "text",
+      "keys",
+      "raw",
+      "key",
+      "pattern",
+      "match"
+    ],
+    [
+      "self",
+      "text",
+      "raw",
+      "material",
+      "parsed",
+      "target_key",
+      "source_keys",
+      "source_key",
+      "value",
+      "verification_url",
+      "user_code",
+      "device_code"
+    ],
+    [
+      "self",
+      "data",
+      "download_dir_abs",
+      "outputs",
+      "seen",
+      "output_container_keys",
+      "url_keys",
+      "local_path_keys",
+      "push",
+      "first_value",
+      "should_visit_output_key",
+      "visit",
+      "root",
+      "_",
+      "files",
+      "name",
+      "full"
+    ],
+    [
+      "self",
+      "returncode",
+      "success_on_zero",
+      "runtime",
+      "phase"
+    ],
+    [
+      "self",
+      "submit_id",
+      "sid",
+      "item",
+      "lane_key",
+      "queue"
+    ],
+    [
+      "self",
+      "local_path",
+      "task_type",
+      "submit_id",
+      "sid",
+      "normalized_task",
+      "source_name"
+    ],
+    [
+      "self",
+      "local_path",
+      "task_type",
+      "submit_id",
+      "rel",
+      "abs_path",
+      "output_dir",
+      "dedupe_key",
+      "cached",
+      "current_dir",
+      "rel_path",
+      "ext",
+      "normalized_task",
+      "base_name",
+      "target_path"
+    ],
+    [
+      "self",
+      "submit_id",
+      "item"
+    ],
+    [
+      "self",
+      "submit_id",
+      "lane_key",
+      "sid",
+      "index",
+      "item",
+      "queue"
+    ],
+    [
+      "self",
+      "lane_key",
+      "key",
+      "queue"
+    ],
+    [
+      "self",
+      "raw",
+      "value"
+    ],
+    [
+      "mime_type",
+      "payload",
+      "normalized_mime"
+    ],
+    [
+      "self",
+      "text",
+      "reason"
+    ],
+    [
+      "self",
+      "value",
+      "parsed"
+    ],
+    [
+      "self",
+      "command_line",
+      "normalized"
+    ],
+    [
+      "path",
+      "root",
+      "path_abs",
+      "root_abs"
+    ],
+    [
+      "self",
+      "text",
+      "reason",
+      "hints"
+    ],
+    [
+      "self",
+      "output",
+      "text",
+      "hints"
+    ],
+    [
+      "self",
+      "error",
+      "text"
+    ],
+    [
+      "self",
+      "submit_id"
+    ],
+    [
+      "self",
+      "task_type",
+      "normalized"
+    ],
+    [
+      "self",
+      "data",
+      "seen",
+      "stack",
+      "current",
+      "current_id",
+      "key",
+      "nested",
+      "item"
+    ],
+    [
+      "self",
+      "creation_flags",
+      "script",
+      "proc",
+      "raw",
+      "data"
+    ],
+    [
+      "self",
+      "f",
+      "data"
+    ],
+    [
+      "self",
+      "cfg",
+      "raw"
+    ],
+    [
+      "self",
+      "dedupe_key",
+      "duplicate_abs_path",
+      "key",
+      "index",
+      "rel",
+      "abs_path",
+      "duplicate"
+    ],
+    [
+      "self",
+      "reused",
+      "runtime"
+    ],
+    [
+      "self",
+      "timeout_sec",
+      "timeout_message",
+      "phase"
+    ],
+    [
+      "self",
+      "qr_path",
+      "runtime"
+    ],
+    [
+      "self",
+      "submit_id",
+      "key",
+      "count"
+    ],
+    [
+      "self",
+      "value",
+      "temp_dir",
+      "raw",
+      "header",
+      "separator",
+      "encoded",
+      "header_match",
+      "max_encoded_chars",
+      "payload",
+      "exc",
+      "mime_type",
+      "extension",
+      "file_descriptor",
+      "local_path",
+      "image_file"
+    ],
+    [
+      "self",
+      "proc",
+      "finalize",
+      "success_on_zero",
+      "on_oauth_ready",
+      "returncode",
+      "line",
+      "clean_line",
+      "oauth_device_code",
+      "qr_path"
+    ],
+    [
+      "self",
+      "source_path",
+      "target_path",
+      "attempts",
+      "delay",
+      "last_error",
+      "total",
+      "attempt",
+      "exc"
+    ],
+    [
+      "self",
+      "output_dir",
+      "base_name",
+      "ext",
+      "target_dir",
+      "safe_base",
+      "safe_ext",
+      "index",
+      "candidate"
+    ],
+    [
+      "self",
+      "value",
+      "s"
+    ],
+    [
+      "self",
+      "data",
+      "raw",
+      "key",
+      "generate_num",
+      "exc"
+    ],
+    [
+      "self",
+      "mode",
+      "raw"
+    ],
+    [
+      "self",
+      "login_response",
+      "text",
+      "parsed"
+    ],
+    [
+      "self",
+      "url",
+      "value"
+    ],
+    [
+      "self",
+      "values",
+      "temp_dir",
+      "required",
+      "max_count",
+      "items",
+      "resolved",
+      "value",
+      "raw",
+      "exc",
+      "local_path"
+    ],
+    [
+      "self",
+      "message",
+      "fallback",
+      "text",
+      "lower"
+    ],
+    [
+      "self",
+      "payload",
+      "raw"
+    ],
+    [
+      "value",
+      "raw",
+      "slash_path",
+      "lower",
+      "path_part",
+      "decoded",
+      "parts",
+      "part",
+      "segment",
+      "normalized"
+    ],
+    [
+      "self",
+      "output",
+      "candidate",
+      "data"
+    ],
+    [
+      "self",
+      "output",
+      "raw",
+      "candidates",
+      "decoder",
+      "lines",
+      "push",
+      "line",
+      "s",
+      "whole",
+      "idx",
+      "stripped",
+      "block",
+      "_",
+      "end",
+      "m",
+      "candidate",
+      "data"
+    ],
+    [
+      "self",
+      "submit_id",
+      "command_path",
+      "sid",
+      "result",
+      "output_text",
+      "data",
+      "item",
+      "item_submit_id"
+    ],
+    [
+      "self",
+      "submit_id",
+      "auto_download",
+      "sid",
+      "index",
+      "entry",
+      "remote_submit_id",
+      "task_type",
+      "queue_lane",
+      "status",
+      "message",
+      "cached_result",
+      "cached_outputs",
+      "result",
+      "result_status",
+      "result_outputs",
+      "raw",
+      "updated"
+    ],
+    [
+      "self",
+      "submit_id",
+      "auto_download",
+      "sid",
+      "item",
+      "restored",
+      "status",
+      "remote_submit_id",
+      "message",
+      "queue_lane",
+      "queue",
+      "queue_index",
+      "queue_length",
+      "cached_outputs",
+      "cached_result"
+    ],
+    [
+      "self",
+      "submit_id",
+      "task_type"
+    ],
+    [
+      "self",
+      "abs_path",
+      "full",
+      "virtual_roots",
+      "root_dir",
+      "root_prefix",
+      "root",
+      "rel"
+    ],
+    [
+      "self",
+      "dedupe_key",
+      "rel_path",
+      "key",
+      "rel",
+      "index"
+    ],
+    [
+      "self",
+      "entry",
+      "sid",
+      "index"
+    ],
+    [
+      "self",
+      "item",
+      "entry"
+    ],
+    [
+      "self",
+      "phase",
+      "message",
+      "active",
+      "now_ms"
+    ],
+    [
+      "self",
+      "candidate",
+      "resolved"
+    ],
+    [
+      "self",
+      "value",
+      "raw",
+      "normalized",
+      "roots",
+      "prefix",
+      "root",
+      "rel",
+      "full"
+    ],
+    [
+      "self",
+      "raw",
+      "timeout_sec"
+    ],
+    [
+      "self",
+      "os_name",
+      "sys_platform",
+      "machine",
+      "runtime_os",
+      "runtime_platform",
+      "runtime_machine",
+      "arch"
+    ],
+    [
+      "self",
+      "payload",
+      "model_version"
+    ],
+    [
+      "self",
+      "stored_path",
+      "raw",
+      "virtual_path"
+    ],
+    [
+      "self",
+      "submit_id",
+      "task_type",
+      "command_path",
+      "allow_non_video",
+      "normalized_task_type",
+      "entry",
+      "list_status",
+      "fail_reason",
+      "explicit_fail_reason",
+      "raw",
+      "outputs"
+    ],
+    [
+      "self",
+      "lane",
+      "current_worker"
+    ],
+    [
+      "self",
+      "args",
+      "timeout",
+      "command_path",
+      "resolved_path",
+      "creation_flags",
+      "proc",
+      "output",
+      "exc"
+    ],
+    [
+      "self",
+      "command_path",
+      "flight",
+      "is_owner",
+      "result",
+      "exc"
+    ],
+    [
+      "self",
+      "force",
+      "mode",
+      "login_mode",
+      "cleaned",
+      "command_path",
+      "proc",
+      "timeout_marker",
+      "timeout_sec",
+      "on_timeout",
+      "timeout_timer",
+      "returncode",
+      "phase",
+      "device_code",
+      "checklogin_proc",
+      "exc"
+    ],
+    [
+      "self",
+      "lane_key",
+      "lane",
+      "queue",
+      "item",
+      "submitted",
+      "remote_submit_id",
+      "exc"
+    ],
+    [
+      "self",
+      "runtime"
+    ],
+    [
+      "getter",
+      "fallback",
+      "value"
+    ],
+    [
+      "self",
+      "data",
+      "temp_path",
+      "f"
+    ],
+    [
+      "self",
+      "message",
+      "normalized"
+    ],
+    [
+      "self",
+      "task_type",
+      "payload",
+      "model_version"
+    ],
+    [
+      "self",
+      "command_path",
+      "args",
+      "creation_flags",
+      "proc"
+    ],
+    [
+      "self",
+      "command_path",
+      "device_code",
+      "timeout_sec",
+      "poll_seconds"
+    ],
+    [
+      "self",
+      "task_type",
+      "subcommand",
+      "payload",
+      "args_builder"
+    ],
+    [
+      "self",
+      "task_type",
+      "subcommand",
+      "payload",
+      "args_builder",
+      "command_path",
+      "temp_dir",
+      "args",
+      "result",
+      "data",
+      "submit_id",
+      "gen_status",
+      "fail_reason",
+      "response"
+    ],
+    [
+      "self",
+      "runtime",
+      "links"
+    ],
+    [
+      "self",
+      "text",
+      "material",
+      "runtime",
+      "verification_url",
+      "user_code",
+      "device_code"
+    ],
+    [
+      "self",
+      "proc",
+      "pid",
+      "terminated"
+    ],
+    [
+      "self",
+      "pid",
+      "creation_flags",
+      "proc"
+    ],
+    [
+      "self",
+      "gen_status",
+      "outputs",
+      "s"
+    ],
+    [
+      "self",
+      "item",
+      "remote_submit_id",
+      "result",
+      "status",
+      "outputs"
+    ],
+    [
+      "data",
+      "temp_dir",
+      "prompt",
+      "first_path",
+      "last_path",
+      "args",
+      "self"
+    ],
+    [
+      "data",
+      "temp_dir",
+      "prompt",
+      "images",
+      "args",
+      "ratio",
+      "resolution_type",
+      "model_version",
+      "generate_num",
+      "self"
+    ],
+    [
+      "data",
+      "temp_dir",
+      "prompt",
+      "image_path",
+      "args",
+      "self"
+    ],
+    [
+      "data",
+      "temp_dir",
+      "image_source",
+      "image_path",
+      "resolution_type",
+      "self"
+    ],
+    [
+      "data",
+      "temp_dir",
+      "images",
+      "args",
+      "prompt",
+      "duration",
+      "prompts",
+      "durations",
+      "expected_count",
+      "index",
+      "duration_value",
+      "self"
+    ],
+    [
+      "data",
+      "temp_dir",
+      "max_images",
+      "max_videos",
+      "max_audios",
+      "images",
+      "videos",
+      "audios",
+      "args",
+      "image_path",
+      "video_path",
+      "audio_path",
+      "prompt",
+      "self"
+    ],
+    [
+      "data",
+      "temp_dir",
+      "prompt",
+      "args",
+      "ratio",
+      "resolution_type",
+      "model_version",
+      "generate_num",
+      "self"
+    ],
+    [
+      "data",
+      "temp_dir",
+      "prompt",
+      "args",
+      "self"
+    ],
+    [
+      "item",
+      "keys",
+      "key",
+      "value"
+    ],
+    [
+      "self",
+      "qr_path",
+      "f"
+    ],
+    [
+      "self",
+      "force_refresh",
+      "settings",
+      "command_path",
+      "installed",
+      "runtime_snapshot",
+      "cache",
+      "status",
+      "now",
+      "result",
+      "message",
+      "logged_in",
+      "credit",
+      "output"
+    ],
+    [
+      "self",
+      "login_response",
+      "payload",
+      "command_path",
+      "fd",
+      "temp_path",
+      "f",
+      "active_proc",
+      "result",
+      "output",
+      "output_lines",
+      "line",
+      "now_ms",
+      "fail_line"
+    ],
+    [
+      "self",
+      "command_path",
+      "result",
+      "output"
+    ],
+    [
+      "timeout_marker",
+      "self",
+      "timeout_sec"
+    ],
+    [
+      "self",
+      "timeout_marker",
+      "timeout_sec"
+    ],
+    [
+      "value",
+      "s",
+      "candidates"
+    ],
+    [
+      "candidates"
+    ],
+    [
+      "candidate",
+      "s",
+      "candidates"
+    ],
+    [
+      "url_value",
+      "local_path_value",
+      "mime_type_value",
+      "url",
+      "local_path",
+      "mime_type",
+      "key",
+      "item",
+      "self",
+      "seen",
+      "outputs"
+    ],
+    [
+      "outputs",
+      "seen",
+      "self"
+    ],
+    [
+      "self",
+      "submit_id",
+      "auto_download",
+      "sid",
+      "command_path",
+      "task_type",
+      "download_dir_abs",
+      "download_dir_rel",
+      "first_call",
+      "should_download",
+      "args",
+      "result",
+      "output_text",
+      "data",
+      "fallback",
+      "submit_from_result",
+      "gen_status",
+      "outputs",
+      "item",
+      "local_path",
+      "status",
+      "fail_reason",
+      "explicit_fail_reason",
+      "explicit_terminal_failure",
+      "response"
+    ],
+    [
+      "key",
+      "normalized_key",
+      "lower_key",
+      "output_container_keys"
+    ],
+    [
+      "output_container_keys"
+    ],
+    [
+      "self",
+      "force",
+      "mode",
+      "login_mode",
+      "worker"
+    ],
+    [
+      "self",
+      "payload",
+      "build_args"
+    ],
+    [
+      "value",
+      "depth",
+      "text",
+      "child",
+      "key",
+      "push",
+      "visit",
+      "first_value",
+      "url_keys",
+      "local_path_keys",
+      "should_visit_output_key"
+    ],
+    [
+      "first_value",
+      "local_path_keys",
+      "push",
+      "should_visit_output_key",
+      "url_keys",
+      "visit"
+    ],
+    [
+      "self",
+      "timeout",
+      "deadline",
+      "remaining"
+    ]
+  ],
+  "constants": [
+    "_config_file",
+    "_user_dir",
+    "_workspace_dir",
+    "callable",
+    "join",
+    "output",
+    "_output_root_dir",
+    "<lambda>",
+    "DreaminaCliService.__init__.<locals>.<lambda>",
+    "_output_dir_getter",
+    "_uploads_dir_getter",
+    "_assets_dir_getter",
+    "dreamina",
+    "_dreamina_output_root",
+    "_dreamina_video_output_dir",
+    "dreamina_downloads",
+    "_dreamina_download_tmp_root",
+    ".dreamina_flatten_index.json",
+    "_flatten_index_file",
+    ".dreamina_video_queue_index.json",
+    "_video_queue_index_file",
+    "tools",
+    "_managed_dir",
+    "_managed_command_path",
+    "threading",
+    "Lock",
+    "_lock",
+    "_credit_cache",
+    "_credit_query_lock",
+    "_credit_query_inflight",
+    "_build_login_runtime",
+    "_login_runtime",
+    "_active_login_proc",
+    "_task_registry",
+    "_query_counts",
+    "_video_queue_lock",
+    "Condition",
+    "_video_queue_idle_condition",
+    "_video_queue",
+    "default",
+    "_video_queues",
+    "_video_queue_items",
+    "_video_queue_workers",
+    "_resolve_login_timeout_sec",
+    "_login_timeout_sec",
+    "self",
+    "data",
+    "uploads",
+    "assets",
+    "environ",
+    "AIC_DREAMINA_LOGIN_TIMEOUT_SEC",
+    "_DEFAULT_LOGIN_TIMEOUT_SEC",
+    "strip",
+    "max",
+    30,
+    "active",
+    "phase",
+    "idle",
+    "message",
+    "error",
+    "startedAt",
+    "completedAt",
+    "exitCode",
+    "qrPath",
+    "qrVersion",
+    "qrUpdatedAt",
+    "verificationUrl",
+    "userCode",
+    "deviceCode",
+    "loginMode",
+    "oauth",
+    "loginPageUrl",
+    "_LOGIN_PAGE_URL",
+    "authorizeUrl",
+    "callbackUrl",
+    "manualLoginAvailable",
+    "outputTail",
+    "utf-8-sig",
+    "json",
+    "load",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "_load_config",
+    {
+      "_type": "tuple",
+      "items": [
+        "dreaminaCli"
+      ]
+    },
+    "commandPath",
+    {
+      "_type": "tuple",
+      "items": [
+        "commandPath"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "command"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "loginMode"
+      ]
+    },
+    "_load_settings",
+    "push",
+    "DreaminaCliService._candidate_commands.<locals>.push",
+    {
+      "_type": "tuple",
+      "items": [
+        "AIC_DREAMINA_CLI_EXE"
+      ]
+    },
+    "shutil",
+    "which",
+    {
+      "_type": "tuple",
+      "items": [
+        "dreamina"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "dreamina.exe"
+      ]
+    },
+    "expanduser",
+    {
+      "_type": "tuple",
+      "items": [
+        "~"
+      ]
+    },
+    "bin",
+    "dreamina.exe",
+    "candidates",
+    "append",
+    "_candidate_commands",
+    "copy",
+    "setdefault",
+    {
+      "_type": "tuple",
+      "items": [
+        "PYTHONUTF8",
+        "1"
+      ]
+    },
+    "utf-8",
+    "PYTHONIOENCODING",
+    "bind:",
+    "only one usage of each socket address",
+    "检测到上次未完成的登录流程，已自动重置，请重新点击登录",
+    "读取二维码响应失败",
+    "empty response body",
+    "即梦二维码获取失败，请重新点击登录",
+    "等待登录超时",
+    "即梦登录已超时，请重新点击登录",
+    "_resolve_command_path",
+    {
+      "ok": false,
+      "installed": false,
+      "commandPath": "",
+      "returncode": null,
+      "output": "即梦组件尚未准备完成"
+    },
+    "subprocess",
+    "run",
+    "replace",
+    "_create_subprocess_env",
+    {
+      "_type": "tuple",
+      "items": [
+        "capture_output",
+        "text",
+        "encoding",
+        "errors",
+        "timeout",
+        "env",
+        "creationflags"
+      ]
+    },
+    "stdout",
+    "stderr",
+    "ok",
+    "returncode",
+    "installed",
+    "TimeoutExpired",
+    "即梦组件执行超时",
+    "_sync_manual_login_links_locked",
+    "_ANSI_ESCAPE_RE",
+    "sub",
+    "_OAUTH_VALUE_RE_TEMPLATE",
+    "re",
+    "escape",
+    {
+      "_type": "tuple",
+      "items": [
+        "key"
+      ]
+    },
+    "search",
+    "raw",
+    "group",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    "_parse_json_from_output",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": [
+            "verificationUrl",
+            {
+              "_type": "tuple",
+              "items": [
+                "verification_uri_complete",
+                "verification_url",
+                "verification_uri"
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "tuple",
+          "items": [
+            "userCode",
+            {
+              "_type": "tuple",
+              "items": [
+                "user_code",
+                "userCode"
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "tuple",
+          "items": [
+            "deviceCode",
+            {
+              "_type": "tuple",
+              "items": [
+                "device_code",
+                "deviceCode"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "parsed",
+    "material",
+    "_extract_oauth_labeled_value",
+    {
+      "_type": "tuple",
+      "items": [
+        "verification_uri_complete",
+        "verification_url",
+        "verification_uri"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "user_code",
+        "userCode"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "device_code",
+        "deviceCode"
+      ]
+    },
+    "_normalize_manual_url_candidate",
+    "_extract_oauth_material_from_text",
+    {
+      "_type": "tuple",
+      "items": [
+        "verificationUrl"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "userCode"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "deviceCode"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "authorizeUrl"
+      ]
+    },
+    "oauth_ready",
+    "_build_oauth_waiting_message_locked",
+    "^[<（(【\\[\"\\'“‘]+",
+    "[>）)】\\]\"\\'”’]+$",
+    "[，。；;、]+$",
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": [
+            "http://",
+            "https://"
+          ]
+        }
+      ]
+    },
+    "next_authorize_url",
+    "请在浏览器中打开以下链接",
+    "__PENDING__",
+    "findall",
+    "https?://[^\\s]+",
+    "urls",
+    "strictAuthorizeUrl",
+    "/passport/web_login",
+    "<genexpr>",
+    "DreaminaCliService._extract_manual_login_links_from_lines.<locals>.<genexpr>",
+    "/passport/web/web_login",
+    "/dreamina/cli/v1/dreamina_cli_login",
+    "_extract_manual_login_links_from_lines",
+    {
+      "_type": "tuple",
+      "items": [
+        "outputTail"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "callbackUrl"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "loginPageUrl"
+      ]
+    },
+    "_QR_READY_MARKER",
+    {
+      "_type": "tuple",
+      "items": [
+        "active"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "phase"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "startedAt"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "completedAt"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exitCode"
+      ]
+    },
+    "qrAvailable",
+    {
+      "_type": "tuple",
+      "items": [
+        "qrPath"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "qrVersion"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "qrUpdatedAt"
+      ]
+    },
+    "deviceCodeAvailable",
+    {
+      "_type": "tuple",
+      "items": [
+        "manualLoginAvailable"
+      ]
+    },
+    "time",
+    1000,
+    "failed",
+    "_normalize_runtime_message",
+    "qr_ready",
+    "请使用抖音 App 扫码，并在手机上确认即梦授权",
+    "reused",
+    "success",
+    "当前即梦登录态仍然有效",
+    "即梦已登录成功",
+    {
+      "_type": "tuple",
+      "items": [
+        "success",
+        "reused"
+      ]
+    },
+    "_mark_login_success",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "reused"
+      ]
+    },
+    "done",
+    "即梦登录流程已完成",
+    "_extract_error_from_tail",
+    "即梦登录失败，请重试",
+    "proc",
+    "readline",
+    "poll",
+    "sleep",
+    {
+      "_type": "tuple",
+      "items": [
+        0.05
+      ]
+    },
+    "rstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "\r\n"
+      ]
+    },
+    "_append_runtime_output",
+    "_mark_qr_ready",
+    "_LOGIN_SUCCESS_MARKER",
+    "_LOGIN_REUSED_MARKER",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    "_sync_oauth_material_locked",
+    {
+      "_type": "tuple",
+      "items": [
+        "preparing",
+        "starting"
+      ]
+    },
+    "即梦登录已启动，正在等待授权链接",
+    "starting",
+    "on_oauth_ready",
+    "wait",
+    {
+      "_type": "tuple",
+      "items": [
+        8
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    "_terminate_login_process",
+    {
+      "_type": "tuple",
+      "items": [
+        3
+      ]
+    },
+    "_finalize_login_runtime",
+    {
+      "_type": "tuple",
+      "items": [
+        "success_on_zero"
+      ]
+    },
+    "等待登录超时（",
+    " 秒）",
+    "即梦登录超时，正在结束本次登录流程...",
+    "pid",
+    "terminate",
+    {
+      "_type": "tuple",
+      "items": [
+        2
+      ]
+    },
+    "kill",
+    "outbound_http_transport",
+    "urlopen",
+    {
+      "_type": "tuple",
+      "items": [
+        90
+      ]
+    },
+    "wb",
+    "copyfileobj",
+    " ",
+    {
+      "_type": "tuple",
+      "items": [
+        "\"",
+        ""
+      ]
+    },
+    " login ",
+    " relogin ",
+    "_list_windows_dreamina_processes",
+    {
+      "_type": "tuple",
+      "items": [
+        "ProcessId"
+      ]
+    },
+    "_is_login_command",
+    {
+      "_type": "tuple",
+      "items": [
+        "CommandLine"
+      ]
+    },
+    "_terminate_process_tree",
+    "cleaned",
+    {
+      "_type": "tuple",
+      "items": [
+        0.4
+      ]
+    },
+    "posix",
+    "darwin",
+    "platform",
+    "machine",
+    "nt",
+    "url",
+    "_WINDOWS_BINARY_URL",
+    "suffix",
+    ".exe",
+    "label",
+    "Windows",
+    {
+      "_type": "tuple",
+      "items": [
+        "arm64",
+        "aarch64"
+      ]
+    },
+    "_DARWIN_ARM64_BINARY_URL",
+    "macOS arm64",
+    {
+      "_type": "tuple",
+      "items": [
+        "amd64",
+        "x86_64",
+        "x64",
+        "i386",
+        "i686"
+      ]
+    },
+    "_DARWIN_AMD64_BINARY_URL",
+    "macOS amd64",
+    "当前 macOS 架构暂不支持自动准备即梦组件：",
+    "unknown",
+    "当前平台暂不支持自动准备即梦组件，请在设置中配置 dreaminaCli.commandPath",
+    "_resolve_managed_cli_binary",
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    "_run_command",
+    15,
+    {
+      "_type": "tuple",
+      "items": [
+        [
+          "version"
+        ]
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout",
+        "command_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ok"
+      ]
+    },
+    "tempfile",
+    "mkstemp",
+    "dreamina-",
+    {
+      "_type": "tuple",
+      "items": [
+        "prefix",
+        "suffix",
+        "dir"
+      ]
+    },
+    "_download_file",
+    "chmod",
+    493,
+    "即梦组件校验失败",
+    "remove",
+    " 即梦组件准备失败，请检查网络后重试",
+    "_ensure_managed_cli",
+    "JSONDecoder",
+    "splitlines",
+    "DreaminaCliService._extract_json_candidates.<locals>.push",
+    {
+      "_type": "tuple",
+      "items": [
+        "{"
+      ]
+    },
+    "endswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "}"
+      ]
+    },
+    "lstrip",
+    "\n",
+    "{",
+    "decoder",
+    "raw_decode",
+    "{\n",
+    "\n}",
+    "find",
+    "rfind",
+    "finditer",
+    "\\{",
+    "start",
+    "_extract_json_candidates",
+    "loads",
+    "DreaminaCliService._parse_json_value_from_output.<locals>.push",
+    {
+      "_type": "tuple",
+      "items": [
+        "["
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "]"
+      ]
+    },
+    "[{",
+    "]}",
+    "[\\{\\[]",
+    {
+      "_type": "tuple",
+      "items": [
+        "dict",
+        "list"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "querying",
+        "running",
+        "pending",
+        "processing",
+        "queued"
+      ]
+    },
+    "querying",
+    {
+      "_type": "tuple",
+      "items": [
+        "success",
+        "succeeded",
+        "completed",
+        "done"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "fail",
+        "failed",
+        "error"
+      ]
+    },
+    "_normalize_gen_status",
+    "pending",
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout",
+        "time out",
+        "timed out",
+        "超时",
+        "网络",
+        "network",
+        "connect",
+        "connection",
+        "socket",
+        "econn",
+        "enotfound",
+        "eai_again",
+        "temporary",
+        "temporarily",
+        "暂时",
+        "稍后",
+        "busy",
+        "service unavailable",
+        "rate limit",
+        "too many requests",
+        "429",
+        "500",
+        "502",
+        "503",
+        "504"
+      ]
+    },
+    "text",
+    "DreaminaCliService._is_transient_query_error.<locals>.<genexpr>",
+    "video",
+    "urllib",
+    "parse",
+    "urlparse",
+    "scheme",
+    {
+      "_type": "tuple",
+      "items": [
+        "http",
+        "https"
+      ]
+    },
+    "commonpath",
+    "_safe_get_dir",
+    "_output_dir",
+    "image/png",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "hex": "89504e470d0a1a0a",
+          "size": 8
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "image/jpeg",
+        "image/jpg"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "hex": "ffd8ff",
+          "size": 3
+        }
+      ]
+    },
+    "image/webp",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "text": "RIFF",
+          "hex": "52494646",
+          "size": 4
+        }
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        8,
+        12,
+        null
+      ]
+    },
+    {
+      "_type": "bytes",
+      "text": "WEBP",
+      "hex": "57454250",
+      "size": 4
+    },
+    "partition",
+    {
+      "_type": "tuple",
+      "items": [
+        ","
+      ]
+    },
+    "_INLINE_IMAGE_DATA_URL_HEADER_RE",
+    "fullmatch",
+    "仅支持 PNG、JPEG 或 WebP 的 Base64 图片素材",
+    "_MAX_INLINE_IMAGE_BYTES",
+    2,
+    3,
+    4,
+    "Base64 图片素材为空或超过 20 MB 限制",
+    "base64",
+    "b64decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "validate"
+      ]
+    },
+    "binascii",
+    "Error",
+    "Base64 图片素材无效",
+    "_inline_image_signature_matches",
+    "Base64 图片素材内容与格式不匹配",
+    {
+      "image/png": ".png",
+      "image/jpeg": ".jpg",
+      "image/jpg": ".jpg",
+      "image/webp": ".webp"
+    },
+    "dreamina-inline-image-",
+    "fdopen",
+    "write",
+    {
+      "_type": "tuple",
+      "items": [
+        "\\",
+        "/"
+      ]
+    },
+    "match",
+    "^[a-z][a-z0-9+.-]*:",
+    "^[a-zA-Z]:/",
+    {
+      "_type": "tuple",
+      "items": [
+        "//"
+      ]
+    },
+    "urlsplit",
+    "unquote",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "..",
+    "parts",
+    "output/",
+    "data/uploads/",
+    "data/assets/",
+    "_normalize_virtual_media_path",
+    "_uploads_dir",
+    "_assets_dir",
+    "normalized",
+    "_is_path_inside",
+    "splitext",
+    ".bin",
+    "dreamina-input-",
+    "request",
+    "Request",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "User-Agent": "Mozilla/5.0"
+        },
+        "GET"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "headers",
+        "method"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data:"
+      ]
+    },
+    "resolved",
+    "_materialize_inline_image_data_url",
+    "temp_dir",
+    "_is_http_url",
+    "_download_remote_media",
+    "下载输入素材失败: ",
+    "_resolve_local_media_path",
+    "输入素材不存在: ",
+    "输入素材数量不能超过 ",
+    " 张",
+    "缺少必填输入素材",
+    "_iter_payload_dicts",
+    {
+      "_type": "tuple",
+      "items": [
+        "submit_id",
+        "submitId"
+      ]
+    },
+    "nested",
+    "stack",
+    "pop",
+    {
+      "_type": "tuple",
+      "items": [
+        0
+      ]
+    },
+    "seen",
+    "add",
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "result",
+        "queryResult",
+        "listTask",
+        "task",
+        "tasks"
+      ]
+    },
+    "current",
+    "DreaminaCliService._iter_payload_dicts",
+    {
+      "_type": "tuple",
+      "items": [
+        "gen_status",
+        "genStatus",
+        "status"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "fail_reason",
+        "failReason",
+        "failure_reason",
+        "failureReason",
+        "error",
+        "errorMessage",
+        "message",
+        "msg"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "fail_reason",
+        "failReason",
+        "failure_reason",
+        "failureReason"
+      ]
+    },
+    "_is_transient_query_error",
+    {
+      "_type": "tuple",
+      "items": [
+        "违规",
+        "敏感",
+        "审核未通过",
+        "内容安全",
+        "安全审核",
+        "风控",
+        "拦截",
+        "sensitive",
+        "flagged",
+        "violation",
+        "content filter",
+        "content safety",
+        "review failed"
+      ]
+    },
+    "reason",
+    "DreaminaCliService._is_terminal_query_fail_reason.<locals>.<genexpr>",
+    "data/uploads",
+    "data/assets",
+    "full",
+    "relpath",
+    "[^a-z0-9_-]+",
+    "[^a-zA-Z0-9_-]+",
+    "_download_tmp_root",
+    "即梦文件",
+    {
+      "_type": "tuple",
+      "items": [
+        "."
+      ]
+    },
+    "target_dir",
+    "index",
+    "04d",
+    "safe_ext",
+    "move",
+    "source_path",
+    "target_path",
+    "winerror",
+    32,
+    "total",
+    0.05,
+    0.25,
+    "last_error",
+    ".tmp",
+    "dump",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        2
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii",
+        "indent"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "submitId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "result"
+      ]
+    },
+    "submitId",
+    "remoteSubmitId",
+    {
+      "_type": "tuple",
+      "items": [
+        "remoteSubmitId"
+      ]
+    },
+    "taskType",
+    {
+      "_type": "tuple",
+      "items": [
+        "taskType"
+      ]
+    },
+    "queueLane",
+    {
+      "_type": "tuple",
+      "items": [
+        "queueLane"
+      ]
+    },
+    "status",
+    {
+      "_type": "tuple",
+      "items": [
+        "status"
+      ]
+    },
+    "result",
+    "createdAt",
+    {
+      "_type": "tuple",
+      "items": [
+        "createdAt"
+      ]
+    },
+    "updatedAt",
+    "_load_video_queue_index",
+    "_save_video_queue_index",
+    "_build_video_queue_index_entry",
+    "_remember_video_queue_index_entry",
+    ":",
+    "_load_flatten_index",
+    "_resolve_stored_output_path",
+    "_relative_output_path",
+    "_save_flatten_index",
+    "_flatten_dedupe_key",
+    "_lookup_flattened_output",
+    "_remember_flattened_output",
+    "dreamina_video",
+    "image",
+    "dreamina_image",
+    "dreamina_file",
+    "_next_flat_output_path",
+    "_move_file_with_retry",
+    "boundary",
+    "rmdir",
+    "list_task",
+    "--submit_id",
+    "--limit",
+    "5",
+    20,
+    {
+      "_type": "tuple",
+      "items": [
+        "output"
+      ]
+    },
+    "_parse_json_value_from_output",
+    {
+      "_type": "tuple",
+      "items": [
+        "submit_id"
+      ]
+    },
+    "_is_video_task_type",
+    "_query_task_list_entry",
+    {
+      "_type": "tuple",
+      "items": [
+        "command_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "gen_status"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "genStatus"
+      ]
+    },
+    "_extract_fail_reason",
+    "_extract_explicit_fail_reason",
+    "listTask",
+    "_extract_outputs",
+    "_is_explicit_terminal_fail_reason",
+    "_is_terminal_query_fail_reason",
+    "failReason",
+    "outputs",
+    {
+      "_type": "tuple",
+      "items": [
+        "querying",
+        "success",
+        "unknown"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "raw"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "outputs"
+      ]
+    },
+    "downloadDir",
+    {
+      "_type": "tuple",
+      "items": [
+        "failReason"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "contents",
+        "content",
+        "videoInfos",
+        "mediaList",
+        "medias",
+        "items",
+        "outputs",
+        "item",
+        "file",
+        "fileList",
+        "video_infos",
+        "video_list",
+        "imageList",
+        "files",
+        "resources",
+        "downloads",
+        "image_infos",
+        "image",
+        "image_list",
+        "media",
+        "video",
+        "output",
+        "imageInfos",
+        "download",
+        "resource",
+        "media_list",
+        "data",
+        "result",
+        "file_list",
+        "tasks",
+        "results",
+        "videos",
+        "task",
+        "videoList",
+        "images"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "url",
+        "uri",
+        "download_url",
+        "downloadUrl",
+        "file_url",
+        "fileUrl",
+        "media_url",
+        "mediaUrl",
+        "image_url",
+        "imageUrl",
+        "origin_image_url",
+        "originImageUrl",
+        "original_image_url",
+        "originalImageUrl",
+        "result_image_url",
+        "resultImageUrl",
+        "video_url",
+        "videoUrl",
+        "cover_url",
+        "coverUrl",
+        "src"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "local_path",
+        "localPath",
+        "path",
+        "file_path",
+        "filePath",
+        "download_path",
+        "downloadPath",
+        "local_uri",
+        "localUri"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        "",
+        ""
+      ]
+    },
+    "DreaminaCliService._extract_outputs.<locals>.push",
+    "first_value",
+    "DreaminaCliService._extract_outputs.<locals>.first_value",
+    "should_visit_output_key",
+    "DreaminaCliService._extract_outputs.<locals>.should_visit_output_key",
+    "visit",
+    "DreaminaCliService._extract_outputs.<locals>.visit",
+    "walk",
+    "sorted",
+    "root",
+    {
+      "_type": "tuple",
+      "items": [
+        "local_path_value"
+      ]
+    },
+    "|",
+    "local_path",
+    "localPath",
+    "mimetypes",
+    "guess_type",
+    "mimeType",
+    "item",
+    "input",
+    "reference",
+    "prompt",
+    "output_container_keys",
+    "media",
+    "uri",
+    8,
+    {
+      "_type": "tuple",
+      "items": [
+        "http://"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "https://"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "url_value"
+      ]
+    },
+    "depth",
+    "url_keys",
+    "local_path_keys",
+    {
+      "_type": "tuple",
+      "items": [
+        "mimeType"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "mime_type"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "url_value",
+        "local_path_value",
+        "mime_type_value"
+      ]
+    },
+    "items",
+    "请求体必须是 JSON 对象",
+    "_ensure_command_path",
+    "mkdtemp",
+    "dreamina-submit-",
+    {
+      "_type": "tuple",
+      "items": [
+        "prefix",
+        "dir"
+      ]
+    },
+    "--poll",
+    "0",
+    45,
+    "_extract_submit_id",
+    "_extract_gen_status",
+    {
+      "_type": "tuple",
+      "items": [
+        "failed",
+        "fail",
+        "error"
+      ]
+    },
+    "即梦提交失败",
+    "即梦提交失败，未返回 submitId",
+    "_register_submit_task",
+    "genStatus",
+    "rmtree",
+    {
+      "_type": "tuple",
+      "items": [
+        "ignore_errors"
+      ]
+    },
+    "local-dreamina-video-",
+    "uuid",
+    "uuid4",
+    "hex",
+    {
+      "_type": "tuple",
+      "items": [
+        "local-dreamina-video-"
+      ]
+    },
+    "exceedconcurrencylimit",
+    "concurrency",
+    "ret=1310",
+    {
+      "_type": "tuple",
+      "items": [
+        "modelVersion"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "model_version"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "dreamina/"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        9,
+        null,
+        null
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "_",
+        "-"
+      ]
+    },
+    "_normalize_video_model_version_for_queue",
+    {
+      "_type": "frozenset",
+      "items": [
+        "seedance2.0fast",
+        "seedance-2.0-fast"
+      ]
+    },
+    "seedance2-fast",
+    {
+      "_type": "frozenset",
+      "items": [
+        "seedance-2.0",
+        "seedance-2.5",
+        "seedance2.5",
+        "seedance2.0"
+      ]
+    },
+    "seedance2-standard",
+    "_SEEDANCE25_MODEL_VERSIONS",
+    "_SEEDANCE25_MULTIMODAL_INPUT_LIMITS",
+    "_SEEDANCE2_MULTIMODAL_INPUT_LIMITS",
+    "queue",
+    "current_thread",
+    "notify_all",
+    "monotonic",
+    "values",
+    "deadline",
+    "DreaminaCliService.wait_for_video_queue_idle.<locals>.<genexpr>",
+    "vip",
+    {
+      "_type": "frozenset",
+      "items": [
+        "seedance2.0",
+        "seedance-2.0",
+        "seedance-2.0-fast",
+        "seedance-2.5",
+        "seedance2.5",
+        "seedance2.0fast"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "AIC_DREAMINA_VIDEO_QUEUE_RETRY_SEC",
+        "15"
+      ]
+    },
+    "min",
+    300,
+    "submitId is required",
+    "_is_video_queue_submit_id",
+    "Only local Dreamina video queue tasks can be cancelled",
+    "Task not found",
+    "cancelled",
+    "Cancelled by user",
+    "_get_video_queue_locked",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "_remember_video_queue_item",
+    "Request body must be a JSON object",
+    "_build_video_queue_submit_id",
+    "_resolve_video_queue_lane",
+    "subcommand",
+    "payload",
+    "argsBuilder",
+    "queued",
+    "localQueue",
+    "_get_video_queue_index_locked",
+    "Thread",
+    "_run_video_queue_worker",
+    "DreaminaVideoQueue-",
+    {
+      "_type": "tuple",
+      "items": [
+        "target",
+        "args",
+        "name",
+        "daemon"
+      ]
+    },
+    "worker",
+    "queueStatus",
+    "queueIndex",
+    "queue_index",
+    "queueLength",
+    "queue_length",
+    "lane",
+    "_retire_video_queue_worker_locked",
+    "submitting",
+    "_submit_generation_task_direct",
+    {
+      "_type": "tuple",
+      "items": [
+        "subcommand"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "argsBuilder"
+      ]
+    },
+    "running",
+    "_wait_video_queue_item_done",
+    "_is_video_concurrency_error",
+    "Dreamina official account is busy; waiting to retry",
+    {
+      "genStatus": "querying",
+      "queueStatus": "waiting_official"
+    },
+    "_get_video_queue_retry_delay_sec",
+    "_finish_video_queue_item",
+    "query_result",
+    "remote_submit_id",
+    {
+      "_type": "tuple",
+      "items": [
+        "auto_download"
+      ]
+    },
+    "entry",
+    {
+      "_type": "tuple",
+      "items": [
+        "success",
+        "failed",
+        "cancelled"
+      ]
+    },
+    "_build_video_queue_cached_result",
+    "即梦本地队列已中断，且尚未记录官方 submitId，请重新提交任务",
+    "localQueueSubmitId",
+    "queue_status",
+    "missing",
+    "queue_lane",
+    "restoredFromLocalQueueIndex",
+    "restored",
+    {
+      "queue_idx": 0
+    },
+    {
+      "queue_length": 0
+    },
+    {
+      "restoredFromLocalQueueIndex": true
+    },
+    "queue_idx",
+    "_query_video_queue_index_item",
+    "Dreamina local queue item not found",
+    {
+      "queue_status": "missing"
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "success",
+        "failed"
+      ]
+    },
+    "Dreamina queued task failed",
+    "_should_queue_video_generation_task",
+    "_enqueue_video_generation_task",
+    {
+      "_type": "tuple",
+      "items": [
+        "generateNum",
+        "generate_num",
+        "batchSize"
+      ]
+    },
+    "generate_num 必须是 1-10 的整数",
+    10,
+    "build_args",
+    "DreaminaCliService.submit_text2image.<locals>.build_args",
+    "_submit_generation_task",
+    "text2image",
+    {
+      "_type": "tuple",
+      "items": [
+        "prompt"
+      ]
+    },
+    "prompt 为必填项",
+    "--prompt",
+    {
+      "_type": "tuple",
+      "items": [
+        "ratio"
+      ]
+    },
+    "--ratio",
+    {
+      "_type": "tuple",
+      "items": [
+        "resolutionType"
+      ]
+    },
+    "--resolution_type",
+    "--model_version",
+    "_normalize_image_generate_num",
+    "--generate_num",
+    "DreaminaCliService.submit_image2image.<locals>.build_args",
+    "image2image",
+    "_normalize_media_inputs",
+    {
+      "_type": "tuple",
+      "items": [
+        "images"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        10
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "required",
+        "max_count"
+      ]
+    },
+    "--images",
+    ",",
+    "DreaminaCliService.submit_image_upscale.<locals>.build_args",
+    "image_upscale",
+    {
+      "_type": "tuple",
+      "items": [
+        "image"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "inputUrls"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "resolution_type"
+      ]
+    },
+    "2k",
+    {
+      "_type": "tuple",
+      "items": [
+        "2k",
+        "4k",
+        "8k"
+      ]
+    },
+    "resolution_type 必须是 2k、4k 或 8k",
+    "--image",
+    {
+      "_type": "tuple",
+      "items": [
+        "duration"
+      ]
+    },
+    "extend",
+    "--duration",
+    {
+      "_type": "tuple",
+      "items": [
+        "videoResolution"
+      ]
+    },
+    "--video_resolution",
+    "DreaminaCliService.submit_text2video.<locals>.build_args",
+    "text2video",
+    "_append_video_submit_common_args",
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "allow_ratio",
+        "allow_model_version"
+      ]
+    },
+    "DreaminaCliService.submit_image2video.<locals>.build_args",
+    "image2video",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        true
+      ]
+    },
+    "DreaminaCliService.submit_frames2video.<locals>.build_args",
+    "frames2video",
+    {
+      "_type": "tuple",
+      "items": [
+        "first"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "last"
+      ]
+    },
+    "--first",
+    "--last",
+    "DreaminaCliService.submit_multiframe2video.<locals>.build_args",
+    "multiframe2video",
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        20
+      ]
+    },
+    "多帧叙事至少需要 2 张图片",
+    "两张图的多帧叙事需要 prompt",
+    {
+      "_type": "tuple",
+      "items": [
+        "transitionPrompts"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "transitionDurations"
+      ]
+    },
+    "transitionPrompts 数量不足",
+    "transitionPrompts 不能为空",
+    "--transition-prompt",
+    "--transition-duration",
+    "DreaminaCliService.submit_multimodal2video.<locals>.build_args",
+    "multimodal2video",
+    "_resolve_multimodal_input_limits",
+    {
+      "_type": "tuple",
+      "items": [
+        "videos"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "audios"
+      ]
+    },
+    "全能参考至少需要 1 个图片或视频参考",
+    "--video",
+    "--audio",
+    "submitId 为必填项",
+    "_query_video_queue_item",
+    "_get_registered_task_type",
+    "_build_download_dir",
+    "_mark_query_called",
+    "--download_dir",
+    40,
+    "_resolve_video_query_fallback",
+    "查询失败",
+    {
+      "_type": "tuple",
+      "items": [
+        "localPath"
+      ]
+    },
+    "_flatten_local_output_path",
+    "task_type",
+    "sid",
+    "_cleanup_empty_parents",
+    "_to_status_phase",
+    {
+      "_type": "tuple",
+      "items": [
+        "pending",
+        "success"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "command_path",
+        "allow_non_video"
+      ]
+    },
+    "_build_query_fallback_response",
+    "queryResult",
+    {
+      "_type": "tuple",
+      "items": [
+        "raw_extra"
+      ]
+    },
+    "fallback",
+    "fail_reason",
+    {
+      "_type": "tuple",
+      "items": [
+        "oauth",
+        "web",
+        "headless",
+        "device",
+        "device_flow"
+      ]
+    },
+    "当前仅支持即梦 OAuth 登录",
+    "Popen",
+    "PIPE",
+    "STDOUT",
+    {
+      "_type": "tuple",
+      "items": [
+        "stdout",
+        "stderr",
+        "text",
+        "encoding",
+        "errors",
+        "env",
+        "cwd",
+        "creationflags"
+      ]
+    },
+    "polling",
+    {
+      "_type": "tuple",
+      "items": [
+        "正在等待即梦 OAuth 授权完成..."
+      ]
+    },
+    "_start_login_subprocess",
+    "login",
+    "checklogin",
+    "--device_code=",
+    "--poll=",
+    "_normalize_login_mode",
+    "_cleanup_stale_login_processes",
+    "preparing",
+    "正在恢复上次未完成的登录流程...",
+    "首次使用正在准备即梦组件...",
+    "正在启动即梦 OAuth 登录...",
+    "relogin",
+    "--headless",
+    "Event",
+    "on_timeout",
+    "DreaminaCliService._run_login_sequence.<locals>.on_timeout",
+    "Timer",
+    "daemon",
+    "_monitor_login_process",
+    {
+      "_type": "tuple",
+      "items": [
+        "finalize"
+      ]
+    },
+    "device_code",
+    "_start_oauth_checklogin",
+    {
+      "_type": "tuple",
+      "items": [
+        "finalize",
+        "success_on_zero"
+      ]
+    },
+    "set",
+    "cancel",
+    "_set_runtime_failure",
+    "即梦登录失败",
+    "timeout_marker",
+    "is_set",
+    "_mark_login_timeout",
+    "timeout_sec",
+    "_get_active_login_proc",
+    "_runtime_snapshot",
+    "_reset_runtime_locked",
+    {
+      "_type": "tuple",
+      "items": [
+        "preparing",
+        "正在准备即梦 OAuth 登录...",
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "phase",
+        "message",
+        "active"
+      ]
+    },
+    "_run_login_sequence",
+    "DreaminaOAuthLogin",
+    {
+      "_type": "tuple",
+      "items": [
+        "target",
+        "args",
+        "daemon",
+        "name"
+      ]
+    },
+    "get_login_runtime",
+    "请先完成当前登录流程，再退出登录",
+    {
+      "_type": "tuple",
+      "items": [
+        [
+          "logout"
+        ]
+      ]
+    },
+    "未检测到有效登录态",
+    "退出登录失败，请重试",
+    "checkedAt",
+    "loggedIn",
+    "credit",
+    "已退出登录",
+    {
+      "_type": "tuple",
+      "items": [
+        "done",
+        "已退出登录",
+        false
+      ]
+    },
+    "get_status",
+    {
+      "_type": "tuple",
+      "items": [
+        "force_refresh"
+      ]
+    },
+    "event",
+    "exception",
+    "is_owner",
+    "flight",
+    {
+      "_type": "tuple",
+      "items": [
+        [
+          "user_credit"
+        ]
+      ]
+    },
+    "headless",
+    "首次登录时会自动准备即梦组件",
+    "runtime",
+    "runtime_snapshot",
+    "cache",
+    {
+      "_type": "tuple",
+      "items": [
+        "loggedIn"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "credit"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "checkedAt"
+      ]
+    },
+    "未登录，点击登录即可使用",
+    "_run_credit_query_singleflight",
+    "{}",
+    "即梦已登录",
+    "即梦状态暂不可用",
+    "读取即梦状态失败",
+    "qr_path",
+    "登录响应 JSON 不能为空",
+    "请先粘贴导入页返回的完整 JSON",
+    "登录响应 JSON 格式无效，请检查后重试",
+    "_normalize_login_response_payload",
+    "dreamina-login-response-",
+    ".json",
+    {
+      "_type": "tuple",
+      "items": [
+        "已收到手动登录态 JSON，正在导入..."
+      ]
+    },
+    "正在导入手动登录态...",
+    "import_login_response",
+    "--file",
+    {
+      "_type": "slice",
+      "items": [
+        -20,
+        null,
+        null
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "手动登录态导入成功，正在同步登录状态..."
+      ]
+    },
+    "手动登录态已导入，登录状态同步中...",
+    "手动登录态导入失败",
+    "手动登录态导入失败：",
+    "active_proc",
+    "origin",
+    "has_location",
+    "os",
+    "sys",
+    "urllib.parse",
+    "urllib.request",
+    "backend.services",
+    {
+      "_type": "tuple",
+      "items": [
+        "outbound_http_transport"
+      ]
+    },
+    "backend.services.dreamina_cli_service",
+    "DreaminaCliService",
+    "__qualname__",
+    "https://lf3-static.bytednsdoc.com/obj/eden-cn/psj_hupthlyk/ljhwZthlaukjlkulzlp/dreamina_cli_beta",
+    "_DOWNLOAD_BASE",
+    "/dreamina_cli_windows_amd64.exe",
+    "/dreamina_cli_darwin_amd64",
+    "/dreamina_cli_darwin_arm64",
+    "[DREAMINA:LOGIN_SUCCESS]",
+    "[DREAMINA:LOGIN_REUSED]",
+    "[DREAMINA:QR_READY]",
+    90,
+    {
+      "_type": "tuple",
+      "items": [
+        9,
+        3,
+        3
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        30,
+        10,
+        10
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        "seedance-2.5",
+        "seedance2.5"
+      ]
+    },
+    "https://jimeng.jianying.com/",
+    {
+      "_type": "tuple",
+      "items": [
+        "\\x1B\\[[0-9;?]*[ -/]*[@-~]"
+      ]
+    },
+    "(?i)(?:^|[\\s,{{]){key}\\s*[:=]\\s*['\\\"]?([^'\\\"\\s,;}}]+)",
+    "data:(image/(?:png|jpe?g|webp));base64",
+    "IGNORECASE",
+    20971520,
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "DreaminaCliService.__init__",
+    "DreaminaCliService._resolve_login_timeout_sec",
+    "DreaminaCliService._build_login_runtime",
+    "DreaminaCliService._load_config",
+    "DreaminaCliService._load_settings",
+    "DreaminaCliService._candidate_commands",
+    "DreaminaCliService._resolve_command_path",
+    "DreaminaCliService._create_subprocess_env",
+    {
+      "_type": "tuple",
+      "items": [
+        "即梦登录失败，请重试"
+      ]
+    },
+    "DreaminaCliService._normalize_runtime_message",
+    {
+      "_type": "tuple",
+      "items": [
+        30,
+        ""
+      ]
+    },
+    "DreaminaCliService._run_command",
+    "DreaminaCliService._append_runtime_output",
+    "DreaminaCliService._extract_oauth_labeled_value",
+    "DreaminaCliService._extract_oauth_material_from_text",
+    "DreaminaCliService._sync_oauth_material_locked",
+    "请打开即梦授权网页完成登录确认",
+    "DreaminaCliService._build_oauth_waiting_message_locked",
+    "DreaminaCliService._normalize_manual_url_candidate",
+    "DreaminaCliService._extract_manual_login_links_from_lines",
+    "DreaminaCliService._sync_manual_login_links_locked",
+    "DreaminaCliService._extract_error_from_tail",
+    "DreaminaCliService._runtime_snapshot",
+    {
+      "_type": "tuple",
+      "items": [
+        "idle",
+        "",
+        false
+      ]
+    },
+    "DreaminaCliService._reset_runtime_locked",
+    "DreaminaCliService._set_runtime_failure",
+    "DreaminaCliService._mark_qr_ready",
+    "DreaminaCliService._mark_login_success",
+    "DreaminaCliService._finalize_login_runtime",
+    {
+      "finalize": true,
+      "success_on_zero": false,
+      "on_oauth_ready": null
+    },
+    "DreaminaCliService._monitor_login_process",
+    "DreaminaCliService._mark_login_timeout",
+    "DreaminaCliService._terminate_login_process",
+    "DreaminaCliService._download_file",
+    "DreaminaCliService._list_windows_dreamina_processes",
+    "DreaminaCliService._is_login_command",
+    "DreaminaCliService._terminate_process_tree",
+    "DreaminaCliService._cleanup_stale_login_processes",
+    "DreaminaCliService._resolve_managed_cli_binary",
+    "DreaminaCliService._ensure_managed_cli",
+    "DreaminaCliService._ensure_command_path",
+    "DreaminaCliService._extract_json_candidates",
+    "DreaminaCliService._parse_json_from_output",
+    "DreaminaCliService._parse_json_value_from_output",
+    "DreaminaCliService._normalize_gen_status",
+    "DreaminaCliService._to_status_phase",
+    "DreaminaCliService._is_transient_query_error",
+    "DreaminaCliService._is_video_task_type",
+    "DreaminaCliService._is_http_url",
+    "DreaminaCliService._is_path_inside",
+    "DreaminaCliService._safe_get_dir",
+    "DreaminaCliService._output_dir",
+    "DreaminaCliService._download_tmp_root",
+    "DreaminaCliService._uploads_dir",
+    "DreaminaCliService._assets_dir",
+    "DreaminaCliService._inline_image_signature_matches",
+    "DreaminaCliService._materialize_inline_image_data_url",
+    "DreaminaCliService._normalize_virtual_media_path",
+    "DreaminaCliService._resolve_local_media_path",
+    "DreaminaCliService._download_remote_media",
+    {
+      "required": false,
+      "max_count": null
+    },
+    "DreaminaCliService._normalize_media_inputs",
+    "DreaminaCliService._extract_submit_id",
+    {
+      "_type": "tuple",
+      "items": [
+        ""
+      ]
+    },
+    "DreaminaCliService._extract_gen_status",
+    "DreaminaCliService._extract_fail_reason",
+    "DreaminaCliService._extract_explicit_fail_reason",
+    "DreaminaCliService._is_terminal_query_fail_reason",
+    "DreaminaCliService._is_explicit_terminal_fail_reason",
+    "DreaminaCliService._relative_output_path",
+    "DreaminaCliService._resolve_stored_output_path",
+    "DreaminaCliService._build_download_dir",
+    "DreaminaCliService._next_flat_output_path",
+    {
+      "_type": "tuple",
+      "items": [
+        8,
+        0.25
+      ]
+    },
+    "DreaminaCliService._move_file_with_retry",
+    "DreaminaCliService._load_flatten_index",
+    "DreaminaCliService._save_flatten_index",
+    "DreaminaCliService._load_video_queue_index",
+    "DreaminaCliService._save_video_queue_index",
+    "DreaminaCliService._build_video_queue_index_entry",
+    "DreaminaCliService._remember_video_queue_index_entry",
+    "DreaminaCliService._remember_video_queue_item",
+    "DreaminaCliService._flatten_dedupe_key",
+    "DreaminaCliService._lookup_flattened_output",
+    "DreaminaCliService._remember_flattened_output",
+    "DreaminaCliService._flatten_local_output_path",
+    "DreaminaCliService._cleanup_empty_parents",
+    "DreaminaCliService._register_submit_task",
+    "DreaminaCliService._get_registered_task_type",
+    "DreaminaCliService._mark_query_called",
+    "DreaminaCliService._query_task_list_entry",
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        false
+      ]
+    },
+    "DreaminaCliService._resolve_video_query_fallback",
+    {
+      "raw_extra": null
+    },
+    "DreaminaCliService._build_query_fallback_response",
+    "DreaminaCliService._extract_outputs",
+    "DreaminaCliService._submit_generation_task_direct",
+    "DreaminaCliService._build_video_queue_submit_id",
+    "DreaminaCliService._is_video_queue_submit_id",
+    "DreaminaCliService._is_video_concurrency_error",
+    "DreaminaCliService._normalize_video_model_version_for_queue",
+    "DreaminaCliService._resolve_video_queue_lane",
+    "DreaminaCliService._resolve_multimodal_input_limits",
+    "DreaminaCliService._get_video_queue_locked",
+    "DreaminaCliService._retire_video_queue_worker_locked",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "wait_for_video_queue_idle",
+    "DreaminaCliService.wait_for_video_queue_idle",
+    "DreaminaCliService._should_queue_video_generation_task",
+    "DreaminaCliService._get_video_queue_retry_delay_sec",
+    "cancel_video_queue_task",
+    "DreaminaCliService.cancel_video_queue_task",
+    "DreaminaCliService._get_video_queue_index_locked",
+    "DreaminaCliService._enqueue_video_generation_task",
+    {
+      "_type": "tuple",
+      "items": [
+        "default"
+      ]
+    },
+    "DreaminaCliService._run_video_queue_worker",
+    "DreaminaCliService._wait_video_queue_item_done",
+    "DreaminaCliService._finish_video_queue_item",
+    "DreaminaCliService._query_video_queue_index_item",
+    "DreaminaCliService._build_video_queue_cached_result",
+    "DreaminaCliService._query_video_queue_item",
+    "DreaminaCliService._submit_generation_task",
+    "DreaminaCliService._normalize_image_generate_num",
+    "submit_text2image",
+    "DreaminaCliService.submit_text2image",
+    "submit_image2image",
+    "DreaminaCliService.submit_image2image",
+    "submit_image_upscale",
+    "DreaminaCliService.submit_image_upscale",
+    {
+      "allow_ratio": false,
+      "allow_model_version": true
+    },
+    "DreaminaCliService._append_video_submit_common_args",
+    "submit_text2video",
+    "DreaminaCliService.submit_text2video",
+    "submit_image2video",
+    "DreaminaCliService.submit_image2video",
+    "submit_frames2video",
+    "DreaminaCliService.submit_frames2video",
+    "submit_multiframe2video",
+    "DreaminaCliService.submit_multiframe2video",
+    "submit_multimodal2video",
+    "DreaminaCliService.submit_multimodal2video",
+    "DreaminaCliService.query_result",
+    "DreaminaCliService._normalize_login_mode",
+    "DreaminaCliService._get_active_login_proc",
+    "DreaminaCliService._start_login_subprocess",
+    "DreaminaCliService._start_oauth_checklogin",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        "oauth"
+      ]
+    },
+    "DreaminaCliService._run_login_sequence",
+    "start_login",
+    "DreaminaCliService.start_login",
+    "logout",
+    "DreaminaCliService.logout",
+    "DreaminaCliService._run_credit_query_singleflight",
+    "DreaminaCliService.get_status",
+    "DreaminaCliService.get_login_runtime",
+    "get_qr_png",
+    "DreaminaCliService.get_qr_png",
+    "DreaminaCliService._normalize_login_response_payload",
+    "DreaminaCliService.import_login_response",
+    "backend/services/dreamina_cli_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "url"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "url",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "hint",
+        "reason"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "hint",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "queue"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    "<module backend.services.dreamina_cli_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "config_file",
+        "output_root_dir",
+        "output_dir_getter",
+        "uploads_dir_getter",
+        "assets_dir_getter",
+        "output_root"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "line",
+        "runtime",
+        "tail"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "args",
+        "data",
+        "allow_ratio",
+        "allow_model_version",
+        "duration",
+        "ratio",
+        "video_resolution",
+        "model_version"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "task_type",
+        "submit_id",
+        "safe_task_type",
+        "safe_submit_id",
+        "target"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "submit_id",
+        "download_dir_rel",
+        "fallback",
+        "raw_extra",
+        "raw",
+        "response",
+        "fail_reason"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "item",
+        "status",
+        "queue_index",
+        "queue_length",
+        "message",
+        "sid",
+        "remote_submit_id",
+        "cached",
+        "result",
+        "raw"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "item",
+        "sid",
+        "result"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "settings",
+        "candidates",
+        "push",
+        "home"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "stop_dir",
+        "current",
+        "boundary",
+        "parent"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "cleaned",
+        "item",
+        "pid"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "env"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "url",
+        "target_path",
+        "response",
+        "target"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "url",
+        "temp_dir",
+        "parsed",
+        "ext",
+        "fd",
+        "temp_path",
+        "req",
+        "resp",
+        "out"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "task_type",
+        "subcommand",
+        "payload",
+        "args_builder",
+        "local_submit_id",
+        "queue_lane",
+        "now",
+        "item",
+        "worker",
+        "queue",
+        "queue_index",
+        "queue_length",
+        "should_start"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "command_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "binary",
+        "target_path",
+        "probe",
+        "fd",
+        "temp_path",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "tail_lines",
+        "line",
+        "s"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "nested",
+        "key",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "fallback",
+        "nested",
+        "key",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "text",
+        "raw",
+        "candidates",
+        "decoder",
+        "lines",
+        "push",
+        "line",
+        "s",
+        "whole",
+        "idx",
+        "block",
+        "obj",
+        "end",
+        "start",
+        "m"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "lines",
+        "normalized_lines",
+        "urls",
+        "next_authorize_url",
+        "line",
+        "text",
+        "match",
+        "value",
+        "normalized_next",
+        "strict_authorize_url",
+        "callback_url",
+        "fallback_continue_url"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "text",
+        "keys",
+        "raw",
+        "key",
+        "pattern",
+        "match"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "text",
+        "raw",
+        "material",
+        "parsed",
+        "target_key",
+        "source_keys",
+        "source_key",
+        "value",
+        "verification_url",
+        "user_code",
+        "device_code"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "download_dir_abs",
+        "outputs",
+        "seen",
+        "output_container_keys",
+        "url_keys",
+        "local_path_keys",
+        "push",
+        "first_value",
+        "should_visit_output_key",
+        "visit",
+        "root",
+        "_",
+        "files",
+        "name",
+        "full"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "returncode",
+        "success_on_zero",
+        "runtime",
+        "phase"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "submit_id",
+        "sid",
+        "item",
+        "lane_key",
+        "queue"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "local_path",
+        "task_type",
+        "submit_id",
+        "sid",
+        "normalized_task",
+        "source_name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "local_path",
+        "task_type",
+        "submit_id",
+        "rel",
+        "abs_path",
+        "output_dir",
+        "dedupe_key",
+        "cached",
+        "current_dir",
+        "rel_path",
+        "ext",
+        "normalized_task",
+        "base_name",
+        "target_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "submit_id",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "submit_id",
+        "lane_key",
+        "sid",
+        "index",
+        "item",
+        "queue"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "lane_key",
+        "key",
+        "queue"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "raw",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "mime_type",
+        "payload",
+        "normalized_mime"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "text",
+        "reason"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "value",
+        "parsed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "command_line",
+        "normalized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path",
+        "root",
+        "path_abs",
+        "root_abs"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "text",
+        "reason",
+        "hints"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "output",
+        "text",
+        "hints"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "error",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "submit_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "task_type",
+        "normalized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "seen",
+        "stack",
+        "current",
+        "current_id",
+        "key",
+        "nested",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "creation_flags",
+        "script",
+        "proc",
+        "raw",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "f",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "cfg",
+        "raw"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "dedupe_key",
+        "duplicate_abs_path",
+        "key",
+        "index",
+        "rel",
+        "abs_path",
+        "duplicate"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "reused",
+        "runtime"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "timeout_sec",
+        "timeout_message",
+        "phase"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "qr_path",
+        "runtime"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "submit_id",
+        "key",
+        "count"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "value",
+        "temp_dir",
+        "raw",
+        "header",
+        "separator",
+        "encoded",
+        "header_match",
+        "max_encoded_chars",
+        "payload",
+        "exc",
+        "mime_type",
+        "extension",
+        "file_descriptor",
+        "local_path",
+        "image_file"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "proc",
+        "finalize",
+        "success_on_zero",
+        "on_oauth_ready",
+        "returncode",
+        "line",
+        "clean_line",
+        "oauth_device_code",
+        "qr_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "source_path",
+        "target_path",
+        "attempts",
+        "delay",
+        "last_error",
+        "total",
+        "attempt",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "output_dir",
+        "base_name",
+        "ext",
+        "target_dir",
+        "safe_base",
+        "safe_ext",
+        "index",
+        "candidate"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "value",
+        "s"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "raw",
+        "key",
+        "generate_num",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "mode",
+        "raw"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "login_response",
+        "text",
+        "parsed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "url",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "values",
+        "temp_dir",
+        "required",
+        "max_count",
+        "items",
+        "resolved",
+        "value",
+        "raw",
+        "exc",
+        "local_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "message",
+        "fallback",
+        "text",
+        "lower"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "payload",
+        "raw"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "raw",
+        "slash_path",
+        "lower",
+        "path_part",
+        "decoded",
+        "parts",
+        "part",
+        "segment",
+        "normalized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "output",
+        "candidate",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "output",
+        "raw",
+        "candidates",
+        "decoder",
+        "lines",
+        "push",
+        "line",
+        "s",
+        "whole",
+        "idx",
+        "stripped",
+        "block",
+        "_",
+        "end",
+        "m",
+        "candidate",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "submit_id",
+        "command_path",
+        "sid",
+        "result",
+        "output_text",
+        "data",
+        "item",
+        "item_submit_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "submit_id",
+        "auto_download",
+        "sid",
+        "index",
+        "entry",
+        "remote_submit_id",
+        "task_type",
+        "queue_lane",
+        "status",
+        "message",
+        "cached_result",
+        "cached_outputs",
+        "result",
+        "result_status",
+        "result_outputs",
+        "raw",
+        "updated"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "submit_id",
+        "auto_download",
+        "sid",
+        "item",
+        "restored",
+        "status",
+        "remote_submit_id",
+        "message",
+        "queue_lane",
+        "queue",
+        "queue_index",
+        "queue_length",
+        "cached_outputs",
+        "cached_result"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "submit_id",
+        "task_type"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "abs_path",
+        "full",
+        "virtual_roots",
+        "root_dir",
+        "root_prefix",
+        "root",
+        "rel"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "dedupe_key",
+        "rel_path",
+        "key",
+        "rel",
+        "index"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "entry",
+        "sid",
+        "index"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "item",
+        "entry"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "phase",
+        "message",
+        "active",
+        "now_ms"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "candidate",
+        "resolved"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "value",
+        "raw",
+        "normalized",
+        "roots",
+        "prefix",
+        "root",
+        "rel",
+        "full"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "raw",
+        "timeout_sec"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "os_name",
+        "sys_platform",
+        "machine",
+        "runtime_os",
+        "runtime_platform",
+        "runtime_machine",
+        "arch"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "payload",
+        "model_version"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "stored_path",
+        "raw",
+        "virtual_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "submit_id",
+        "task_type",
+        "command_path",
+        "allow_non_video",
+        "normalized_task_type",
+        "entry",
+        "list_status",
+        "fail_reason",
+        "explicit_fail_reason",
+        "raw",
+        "outputs"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "lane",
+        "current_worker"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "args",
+        "timeout",
+        "command_path",
+        "resolved_path",
+        "creation_flags",
+        "proc",
+        "output",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "command_path",
+        "flight",
+        "is_owner",
+        "result",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "force",
+        "mode",
+        "login_mode",
+        "cleaned",
+        "command_path",
+        "proc",
+        "timeout_marker",
+        "timeout_sec",
+        "on_timeout",
+        "timeout_timer",
+        "returncode",
+        "phase",
+        "device_code",
+        "checklogin_proc",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "lane_key",
+        "lane",
+        "queue",
+        "item",
+        "submitted",
+        "remote_submit_id",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "runtime"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "getter",
+        "fallback",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "temp_path",
+        "f"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "message",
+        "normalized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "task_type",
+        "payload",
+        "model_version"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "command_path",
+        "args",
+        "creation_flags",
+        "proc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "command_path",
+        "device_code",
+        "timeout_sec",
+        "poll_seconds"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "task_type",
+        "subcommand",
+        "payload",
+        "args_builder"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "task_type",
+        "subcommand",
+        "payload",
+        "args_builder",
+        "command_path",
+        "temp_dir",
+        "args",
+        "result",
+        "data",
+        "submit_id",
+        "gen_status",
+        "fail_reason",
+        "response"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "runtime",
+        "links"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "text",
+        "material",
+        "runtime",
+        "verification_url",
+        "user_code",
+        "device_code"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "proc",
+        "pid",
+        "terminated"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "pid",
+        "creation_flags",
+        "proc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "gen_status",
+        "outputs",
+        "s"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "item",
+        "remote_submit_id",
+        "result",
+        "status",
+        "outputs"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "temp_dir",
+        "prompt",
+        "first_path",
+        "last_path",
+        "args",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "temp_dir",
+        "prompt",
+        "images",
+        "args",
+        "ratio",
+        "resolution_type",
+        "model_version",
+        "generate_num",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "temp_dir",
+        "prompt",
+        "image_path",
+        "args",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "temp_dir",
+        "image_source",
+        "image_path",
+        "resolution_type",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "temp_dir",
+        "images",
+        "args",
+        "prompt",
+        "duration",
+        "prompts",
+        "durations",
+        "expected_count",
+        "index",
+        "duration_value",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "temp_dir",
+        "max_images",
+        "max_videos",
+        "max_audios",
+        "images",
+        "videos",
+        "audios",
+        "args",
+        "image_path",
+        "video_path",
+        "audio_path",
+        "prompt",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "temp_dir",
+        "prompt",
+        "args",
+        "ratio",
+        "resolution_type",
+        "model_version",
+        "generate_num",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "temp_dir",
+        "prompt",
+        "args",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "item",
+        "keys",
+        "key",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "qr_path",
+        "f"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "force_refresh",
+        "settings",
+        "command_path",
+        "installed",
+        "runtime_snapshot",
+        "cache",
+        "status",
+        "now",
+        "result",
+        "message",
+        "logged_in",
+        "credit",
+        "output"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "login_response",
+        "payload",
+        "command_path",
+        "fd",
+        "temp_path",
+        "f",
+        "active_proc",
+        "result",
+        "output",
+        "output_lines",
+        "line",
+        "now_ms",
+        "fail_line"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "command_path",
+        "result",
+        "output"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout_marker",
+        "self",
+        "timeout_sec"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "timeout_marker",
+        "timeout_sec"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "s",
+        "candidates"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "candidates"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "candidate",
+        "s",
+        "candidates"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "url_value",
+        "local_path_value",
+        "mime_type_value",
+        "url",
+        "local_path",
+        "mime_type",
+        "key",
+        "item",
+        "self",
+        "seen",
+        "outputs"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "outputs",
+        "seen",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "submit_id",
+        "auto_download",
+        "sid",
+        "command_path",
+        "task_type",
+        "download_dir_abs",
+        "download_dir_rel",
+        "first_call",
+        "should_download",
+        "args",
+        "result",
+        "output_text",
+        "data",
+        "fallback",
+        "submit_from_result",
+        "gen_status",
+        "outputs",
+        "item",
+        "local_path",
+        "status",
+        "fail_reason",
+        "explicit_fail_reason",
+        "explicit_terminal_failure",
+        "response"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "key",
+        "normalized_key",
+        "lower_key",
+        "output_container_keys"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "output_container_keys"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "force",
+        "mode",
+        "login_mode",
+        "worker"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "payload",
+        "build_args"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "depth",
+        "text",
+        "child",
+        "key",
+        "push",
+        "visit",
+        "first_value",
+        "url_keys",
+        "local_path_keys",
+        "should_visit_output_key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "first_value",
+        "local_path_keys",
+        "push",
+        "should_visit_output_key",
+        "url_keys",
+        "visit"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "timeout",
+        "deadline",
+        "remaining"
+      ]
+    }
+  ]
+}

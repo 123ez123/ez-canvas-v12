@@ -1,0 +1,51 @@
+{
+  "version": "V12",
+  "ok": true,
+  "passed": 4,
+  "total": 4,
+  "results": [
+    {
+      "name": "python-syntax",
+      "ok": true,
+      "detail": {
+        "files": 2
+      }
+    },
+    {
+      "name": "direct-v12-launcher",
+      "ok": true,
+      "detail": {
+        "port": 12476,
+        "rootBytes": 154265,
+        "cssBytes": 2318,
+        "jsBytes": 347,
+        "serverHeader": "AI CanvasPro"
+      }
+    },
+    {
+      "name": "electron-server-shim",
+      "ok": true,
+      "detail": {
+        "port": 12648,
+        "rootBytes": 154265,
+        "cssBytes": 2318,
+        "jsBytes": 347,
+        "serverHeader": "AI CanvasPro"
+      }
+    },
+    {
+      "name": "package-and-windows-launchers",
+      "ok": true,
+      "detail": {
+        "scripts": {
+          "start": "electron .",
+          "start:recovery": "electron .",
+          "validate:syntax": "node --check electron/main.js"
+        },
+        "windowsLaunchers": 5,
+        "desktopIcon": "source\\build\\app-icon.ico"
+      }
+    }
+  ],
+  "timestamp": 1790155974
+}

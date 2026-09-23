@@ -1,0 +1,1110 @@
+{
+  "module": "backend.services.canvas_mcp_codex_config",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/canvas_mcp_codex_config.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      ".codex",
+      "config.toml",
+      "_toml_value.<locals>.<genexpr>",
+      "[mcp_servers.",
+      "merge_codex_config.<locals>.<genexpr>",
+      "127.0.0.1",
+      "config.toml.shuo-canvas.bak",
+      ".shuo-mcp-",
+      "shuo-canvas-requests.sqlite",
+      "Register this app's local MCP connection without rewriting unrelated Codex settings.",
+      "urllib.parse",
+      "backend.services.canvas_mcp_codex_config",
+      "CanvasMcpCodexConfig.__init__",
+      "CanvasMcpCodexConfig._read",
+      "CanvasMcpCodexConfig.connection",
+      "CanvasMcpCodexConfig.register",
+      "CanvasMcpCodexConfig.reserve_request",
+      ".0",
+      "<module backend.services.canvas_mcp_codex_config>"
+    ],
+    "diagnostic_strings": [
+      "TOMLDecodeError",
+      "tool_timeout_sec",
+      "startup_timeout_sec",
+      "timeout",
+      "Error",
+      "Canvas request history is unavailable; the operation was not submitted"
+    ],
+    "string_count": 182
+  },
+  "functions": [
+    {
+      "module": "backend.services.canvas_mcp_codex_config",
+      "function_path": "function__1_codex_config_path",
+      "simple_name": "codex_config_path",
+      "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__1_codex_config_path",
+      "address": "0x0000000100777fb4",
+      "size_to_next_symbol": 2596,
+      "instruction_lines": 649,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "configured",
+        "home"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_codex_config.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "filesystem": 3,
+        "exception": 3,
+        "call": 8
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$Path",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$Path",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_codex_config",
+      "function_path": "function__2__toml_value",
+      "simple_name": "_toml_value",
+      "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__2__toml_value",
+      "address": "0x0000000100778bbc",
+      "size_to_next_symbol": 2864,
+      "instruction_lines": 716,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "value"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_codex_config.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "exception": 6,
+        "string": 5,
+        "iteration": 2,
+        "call": 4,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$datetime",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_UNICODE_UNICODE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 2
+        },
+        {
+          "symbol": "_UNICODE_JOIN",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$json",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d00",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$datetime",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$json",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$canvas_mcp_codex_config$$$function__2__toml_value$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$canvas_mcp_codex_config$$$function__2__toml_value$$$genexpr__2_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_codex_config",
+      "function_path": "function__3__header_path",
+      "simple_name": "_header_path",
+      "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__3__header_path",
+      "address": "0x000000010077b390",
+      "size_to_next_symbol": 3760,
+      "instruction_lines": 940,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249bbe8",
+          "cold_index": 1,
+          "size_to_next_symbol": 120
+        },
+        {
+          "address": "0x000000010249bc60",
+          "cold_index": 2,
+          "size_to_next_symbol": 124
+        }
+      ],
+      "co_varnames_candidate": [
+        "header",
+        "value",
+        "path",
+        "key"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_codex_config.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 11,
+        "string": 3,
+        "call": 2,
+        "sequence": 1,
+        "comparison": 1,
+        "iteration": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$tomllib",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_CBOOL_LONG_DIGIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__3__header_path.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__3__header_path.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$tomllib",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_codex_config",
+      "function_path": "function__4_merge_codex_config",
+      "simple_name": "merge_codex_config",
+      "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__4_merge_codex_config",
+      "address": "0x000000010077c768",
+      "size_to_next_symbol": 13688,
+      "instruction_lines": 3422,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249bcdc",
+          "cold_index": 1,
+          "size_to_next_symbol": 148
+        }
+      ],
+      "co_varnames_candidate": [
+        "source",
+        "url",
+        "token",
+        "original",
+        "expected",
+        "servers",
+        "entry",
+        "key",
+        "headers",
+        "matches",
+        "spans",
+        "index",
+        "match",
+        "updated",
+        "start",
+        "end",
+        "eol",
+        "section"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_codex_config.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 10,
+        "call": 24,
+        "exception": 18,
+        "sequence": 9,
+        "iteration": 16,
+        "subscript": 5,
+        "dict": 4,
+        "string": 10,
+        "comparison": 5
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 7
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 4
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$NAME",
+          "count": 3
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_UNICODE_UNICODE",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$tomllib",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__4_merge_codex_config.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$NAME",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$tomllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$HEADER",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$_header_path",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$canvas_mcp_codex_config$$$function__4_merge_codex_config$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_codex_config",
+      "function_path": "function__5___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__5___init__",
+      "address": "0x0000000100781054",
+      "size_to_next_symbol": 1780,
+      "instruction_lines": 445,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249be44",
+          "cold_index": 1,
+          "size_to_next_symbol": 148
+        }
+      ],
+      "co_varnames_candidate": [
+        "self",
+        "path"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpCodexConfig.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_codex_config.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 3,
+        "attribute": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$Path",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__5___init__.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__5___init__.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$Path",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_codex_config",
+      "function_path": "function__6__read",
+      "simple_name": "_read",
+      "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__6__read",
+      "address": "0x0000000100781748",
+      "size_to_next_symbol": 1424,
+      "instruction_lines": 356,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpCodexConfig._read"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_codex_config.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "call": 2,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.canvas_mcp_codex_config",
+      "function_path": "function__7_connection",
+      "simple_name": "connection",
+      "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__7_connection",
+      "address": "0x0000000100781cd8",
+      "size_to_next_symbol": 5296,
+      "instruction_lines": 1324,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "servers",
+        "entry",
+        "url",
+        "token"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpCodexConfig.connection"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_codex_config.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 17,
+        "dict": 6,
+        "call": 19,
+        "exception": 10,
+        "comparison": 4,
+        "string": 3,
+        "sequence": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 17
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$NAME",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$tomllib",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$NAME",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$tomllib",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$urlparse",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$secrets",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_codex_config",
+      "function_path": "function__8_register",
+      "simple_name": "register",
+      "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__8_register",
+      "address": "0x00000001007833d0",
+      "size_to_next_symbol": 10372,
+      "instruction_lines": 2593,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249bed8",
+          "cold_index": 1,
+          "size_to_next_symbol": 148
+        }
+      ],
+      "co_varnames_candidate": [
+        "self",
+        "url",
+        "token",
+        "original",
+        "updated",
+        "backup",
+        "handle",
+        "descriptor",
+        "temporary"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpCodexConfig.register"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_codex_config.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 17,
+        "exception": 21,
+        "call": 32,
+        "filesystem": 8,
+        "iteration": 4,
+        "comparison": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 17
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 6
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 4
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 2
+        },
+        {
+          "symbol": "_OS_PATH_FILE_EXISTS",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__8_register.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$tempfile",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_codex_config",
+      "function_path": "function__9_reserve_request",
+      "simple_name": "reserve_request",
+      "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__9_reserve_request",
+      "address": "0x0000000100785e10",
+      "size_to_next_symbol": 6940,
+      "instruction_lines": 1735,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249bf6c",
+          "cold_index": 1,
+          "size_to_next_symbol": 148
+        }
+      ],
+      "co_varnames_candidate": [
+        "self",
+        "key",
+        "connection",
+        "result",
+        "exc"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpCodexConfig.reserve_request"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_codex_config.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "exception": 22,
+        "call": 18,
+        "dict": 1,
+        "sequence": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 7
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$sqlite3",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$hashlib",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_CAUSE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_mcp_codex_config$$$function__9_reserve_request.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$sqlite3",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_codex_config$hashlib",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

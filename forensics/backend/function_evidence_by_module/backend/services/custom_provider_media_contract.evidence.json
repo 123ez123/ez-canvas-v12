@@ -1,0 +1,222 @@
+{
+  "module": "backend.services.custom_provider_media_contract",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/custom_provider_media_contract.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "safe_asset_input_kinds.<locals>.<genexpr>",
+      "Shared declarative media field vocabulary and upload form constants.",
+      ".0",
+      "<module backend.services.custom_provider_media_contract>"
+    ],
+    "diagnostic_strings": [],
+    "string_count": 49
+  },
+  "functions": [
+    {
+      "module": "backend.services.custom_provider_media_contract",
+      "function_path": "function__1_safe_asset_input_kinds",
+      "simple_name": "safe_asset_input_kinds",
+      "symbol": "_impl_backend$services$custom_provider_media_contract$$$function__1_safe_asset_input_kinds",
+      "address": "0x00000001009b500c",
+      "size_to_next_symbol": 1256,
+      "instruction_lines": 314,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "values"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/custom_provider_media_contract.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "sequence": 2,
+        "iteration": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_media_contract",
+      "function_path": "function__2_asset_form_fields",
+      "simple_name": "asset_form_fields",
+      "symbol": "_impl_backend$services$custom_provider_media_contract$$$function__2_asset_form_fields",
+      "address": "0x00000001009b61cc",
+      "size_to_next_symbol": 3940,
+      "instruction_lines": 985,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024acfc8",
+          "cold_index": 1,
+          "size_to_next_symbol": 112
+        },
+        {
+          "address": "0x00000001024ad038",
+          "cold_index": 2,
+          "size_to_next_symbol": 64
+        }
+      ],
+      "co_varnames_candidate": [
+        "upload",
+        "fields"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/custom_provider_media_contract.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 6,
+        "dict": 2,
+        "call": 2,
+        "iteration": 1,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL_SINGLE",
+          "count": 2
+        },
+        {
+          "symbol": "_CLEAR_ERROR_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592e8c",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d54",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Type_IsSubtype",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_CBOOL_LONG_DIGIT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_media_contract$$$function__2_asset_form_fields.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_media_contract$$$function__2_asset_form_fields.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    }
+  ]
+}

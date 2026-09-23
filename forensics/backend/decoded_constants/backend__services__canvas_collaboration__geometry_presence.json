@@ -1,0 +1,139 @@
+{
+  "module": "backend.services.canvas_collaboration.geometry_presence",
+  "declared_count": 27,
+  "decoded_count": 27,
+  "decoded_bytes": 579,
+  "chunk_size": 580,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "actorId"
+    ],
+    [
+      "clientId"
+    ],
+    [
+      "editId"
+    ],
+    [
+      "x",
+      "y",
+      "width",
+      "height"
+    ],
+    [
+      "int",
+      "float"
+    ],
+    [
+      ".0",
+      "key",
+      "value"
+    ],
+    [
+      "service",
+      "room",
+      "actor",
+      "client",
+      "geometry",
+      "result",
+      "node_id",
+      "patch",
+      "lease",
+      "values"
+    ]
+  ],
+  "constants": [
+    "items",
+    "service",
+    "leases",
+    "room",
+    {
+      "_type": "tuple",
+      "items": [
+        "actorId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "clientId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "expiresAt",
+        0
+      ]
+    },
+    "clock",
+    {
+      "_type": "tuple",
+      "items": [
+        "editId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ]
+    },
+    "editId",
+    "result",
+    {
+      "_type": "tuple",
+      "items": [
+        "int",
+        "float"
+      ]
+    },
+    "math",
+    "isfinite",
+    100000000.0,
+    {
+      "_type": "frozenset",
+      "items": [
+        "width",
+        "height"
+      ]
+    },
+    "<genexpr>",
+    "read_geometry_preview.<locals>.<genexpr>",
+    "Bounded transient geometry; only the current editing lease may publish it.",
+    "origin",
+    "has_location",
+    "read_geometry_preview",
+    "backend/services/canvas_collaboration/geometry_presence.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "key",
+        "value"
+      ]
+    },
+    "<module backend.services.canvas_collaboration.geometry_presence>",
+    {
+      "_type": "tuple",
+      "items": [
+        "service",
+        "room",
+        "actor",
+        "client",
+        "geometry",
+        "result",
+        "node_id",
+        "patch",
+        "lease",
+        "values"
+      ]
+    }
+  ]
+}

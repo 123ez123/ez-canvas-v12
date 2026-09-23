@@ -1,0 +1,33 @@
+{
+  "version": "V7",
+  "source": {
+    "files": 2386,
+    "bytes": 120767563,
+    "tree_sha256": "74559e4cca3504049a1bc0ff45428f5f02b36a9fbabd9be32a70617ce800a87c"
+  },
+  "runtime": {
+    "files": 2,
+    "bytes": 56894038,
+    "tree_sha256": "01f30d6234679cc4ff3aa8029e9122d8b0d2c6cad0aa5ef3dbfa1ed4b5e4c7b8"
+  },
+  "behavior": {
+    "python_files": 17,
+    "syntax_ok": 17,
+    "syntax_failed": 0,
+    "behavior_files": 16,
+    "behavior_function_defs": 402,
+    "behavior_class_defs": 14,
+    "behavior_unique_function_names": 321
+  },
+  "smoke_tests": {
+    "passed": 15,
+    "failed": 0,
+    "total": 15
+  },
+  "native_backend_sha256": "a9613591ff345d486e2f33c6a6b5ee5a735317508a9d043dc8adf7ac7fb276e3",
+  "recovery_estimate": {
+    "published_release_content": "99-100%",
+    "overall_source_equivalent": "81-84%",
+    "midpoint": "82%"
+  }
+}

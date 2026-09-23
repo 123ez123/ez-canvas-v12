@@ -1,0 +1,805 @@
+{
+  "module": "backend.services.custom_provider_image_catalog",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/custom_provider_image_catalog.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "image_capabilities.<locals>.<genexpr>",
+      "data[].url",
+      "data[].b64_json",
+      "image_profiles.<locals>.<genexpr>",
+      "compile_image_catalog.<locals>.<genexpr>",
+      "Image model tables and explicit per-model /models capabilities.",
+      "urllib.parse",
+      "html.parser",
+      "%s.__prepare__() must return a mapping, not %s",
+      "backend.services.custom_provider_image_catalog",
+      "_ModelTableParser.__init__",
+      "_ModelTableParser.handle_starttag",
+      "_ModelTableParser.handle_data",
+      "_ModelTableParser.handle_endtag",
+      ".0",
+      "<module backend.services.custom_provider_image_catalog>"
+    ],
+    "diagnostic_strings": [
+      "required"
+    ],
+    "string_count": 168
+  },
+  "functions": [
+    {
+      "module": "backend.services.custom_provider_image_catalog",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$custom_provider_image_catalog$$$function__1___init__",
+      "address": "0x000000010096a418",
+      "size_to_next_symbol": 1728,
+      "instruction_lines": 432,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_ModelTableParser.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_image_catalog.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "exception": 2,
+        "string": 1,
+        "call": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_SUPER0",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_image_catalog",
+      "function_path": "function__2_handle_starttag",
+      "simple_name": "handle_starttag",
+      "symbol": "_impl_backend$services$custom_provider_image_catalog$$$function__2_handle_starttag",
+      "address": "0x000000010096aba8",
+      "size_to_next_symbol": 1788,
+      "instruction_lines": 447,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_ModelTableParser.handle_starttag"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_image_catalog.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "sequence": 3,
+        "attribute": 5,
+        "comparison": 2,
+        "string": 2,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_image_catalog",
+      "function_path": "function__3_handle_data",
+      "simple_name": "handle_data",
+      "symbol": "_impl_backend$services$custom_provider_image_catalog$$$function__3_handle_data",
+      "address": "0x000000010096b2a4",
+      "size_to_next_symbol": 1368,
+      "instruction_lines": 342,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_ModelTableParser.handle_data"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_image_catalog.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_image_catalog",
+      "function_path": "function__4_handle_endtag",
+      "simple_name": "handle_endtag",
+      "symbol": "_impl_backend$services$custom_provider_image_catalog$$$function__4_handle_endtag",
+      "address": "0x000000010096b7fc",
+      "size_to_next_symbol": 2756,
+      "instruction_lines": 689,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_ModelTableParser.handle_endtag"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_image_catalog.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 15,
+        "call": 3,
+        "comparison": 2,
+        "string": 4,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 12
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_UNICODE_JOIN",
+          "count": 1
+        },
+        {
+          "symbol": "_UNICODE_STRIP1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_image_catalog",
+      "function_path": "function__5_documented_image_models",
+      "simple_name": "documented_image_models",
+      "symbol": "_impl_backend$services$custom_provider_image_catalog$$$function__5_documented_image_models",
+      "address": "0x000000010096c2c0",
+      "size_to_next_symbol": 5316,
+      "instruction_lines": 1329,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a7a94",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/custom_provider_image_catalog.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 7,
+        "attribute": 5,
+        "call": 6,
+        "sequence": 2,
+        "exception": 8,
+        "iteration": 3,
+        "string": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_image_catalog$re",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_image_catalog$$$function__5_documented_image_models.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_image_catalog$re",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_image_catalog",
+      "function_path": "function__6_image_capabilities",
+      "simple_name": "image_capabilities",
+      "symbol": "_impl_backend$services$custom_provider_image_catalog$$$function__6_image_capabilities",
+      "address": "0x000000010096ddb4",
+      "size_to_next_symbol": 10384,
+      "instruction_lines": 2596,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a7b34",
+          "cold_index": 1,
+          "size_to_next_symbol": 128
+        },
+        {
+          "address": "0x00000001024a7bb4",
+          "cold_index": 2,
+          "size_to_next_symbol": 124
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/custom_provider_image_catalog.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 9,
+        "call": 11,
+        "sequence": 6,
+        "subscript": 7,
+        "iteration": 7,
+        "comparison": 8,
+        "exception": 8,
+        "string": 3,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 12
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 10
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 4
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_CBOOL_LONG_DIGIT",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_CBOOL_LONG_DIGIT",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_ALL",
+          "count": 2
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_image_catalog$$$function__6_image_capabilities.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_image_catalog$$$function__6_image_capabilities.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_image_catalog$re",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$custom_provider_image_catalog$$$function__6_image_capabilities$$$genexpr__2_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_image_catalog",
+      "function_path": "function__7_image_profiles",
+      "simple_name": "image_profiles",
+      "symbol": "_impl_backend$services$custom_provider_image_catalog$$$function__7_image_profiles",
+      "address": "0x0000000100971f60",
+      "size_to_next_symbol": 11000,
+      "instruction_lines": 2750,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a7d30",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/custom_provider_image_catalog.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 20,
+        "attribute": 10,
+        "sequence": 9,
+        "dict": 4,
+        "call": 11,
+        "exception": 9,
+        "iteration": 2,
+        "string": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 36
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 17
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 11
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 10
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_UNICODE",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_image_catalog$$$function__7_image_profiles.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_image_catalog$json",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_image_catalog",
+      "function_path": "function__8_compile_image_catalog",
+      "simple_name": "compile_image_catalog",
+      "symbol": "_impl_backend$services$custom_provider_image_catalog$$$function__8_compile_image_catalog",
+      "address": "0x00000001009753dc",
+      "size_to_next_symbol": 6520,
+      "instruction_lines": 1630,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a7dd0",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        },
+        {
+          "address": "0x00000001024a7e70",
+          "cold_index": 2,
+          "size_to_next_symbol": 60
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/custom_provider_image_catalog.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "call": 7,
+        "dict": 4,
+        "exception": 4,
+        "iteration": 6,
+        "subscript": 3,
+        "sequence": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 9
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592da8",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d90",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_image_catalog$$$function__8_compile_image_catalog.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_image_catalog$$$function__8_compile_image_catalog.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_image_catalog$json",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

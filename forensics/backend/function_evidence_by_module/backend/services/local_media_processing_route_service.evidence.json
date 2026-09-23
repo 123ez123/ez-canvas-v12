@@ -1,0 +1,4502 @@
+{
+  "module": "backend.services.local_media_processing_route_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/local_media_processing_route_service.py"
+    ],
+    "routes": [
+      "/api/v2/video/cut",
+      "/api/v2/audio/cut",
+      "/api/v2/video/clip_export",
+      "/api/v2/audio/compose",
+      "/api/v2/video/reverse",
+      "/api/v2/video/separate_audio_video",
+      "/api/v2/video/compose",
+      "/api/v2/video/meta",
+      "/api/v2/video/first_frame",
+      "/api/v2/video/storyboard_frames"
+    ],
+    "qualnames": [
+      "..",
+      "../",
+      "..\\",
+      ".jpg",
+      ".3f",
+      "LocalMediaProcessingRouteService._merge_storyboard_segments_to_limit.<locals>.<lambda>",
+      "scenedetect.detectors",
+      "backend.services.local_media_processing_route_service",
+      "LocalMediaProcessingRouteService.<lambda>",
+      "LocalMediaProcessingRouteService.__init__",
+      "LocalMediaProcessingRouteService._json_ok",
+      "LocalMediaProcessingRouteService._json_err",
+      "LocalMediaProcessingRouteService._parse_json_object",
+      "LocalMediaProcessingRouteService._startupinfo",
+      "LocalMediaProcessingRouteService._parse_ratio",
+      "LocalMediaProcessingRouteService._normalize_fps_int",
+      "LocalMediaProcessingRouteService._normalize_requested_clip_fps",
+      "LocalMediaProcessingRouteService._output_dir",
+      "LocalMediaProcessingRouteService._ffmpeg",
+      "LocalMediaProcessingRouteService._ffprobe",
+      "LocalMediaProcessingRouteService._read_json_request",
+      "LocalMediaProcessingRouteService._validate_src_path",
+      "LocalMediaProcessingRouteService._new_filename",
+      "LocalMediaProcessingRouteService._run_process",
+      "LocalMediaProcessingRouteService._read_ffprobe_json",
+      "LocalMediaProcessingRouteService._ffprobe_video_fps_int",
+      "LocalMediaProcessingRouteService._ffprobe_has_audio",
+      "LocalMediaProcessingRouteService._ffprobe_video_wh",
+      "LocalMediaProcessingRouteService._extract_video_poster_fields",
+      "LocalMediaProcessingRouteService._normalize_storyboard_frame_count",
+      "LocalMediaProcessingRouteService._format_storyboard_frame_time",
+      "LocalMediaProcessingRouteService._ffprobe_duration_sec",
+      "LocalMediaProcessingRouteService._merge_storyboard_segments_to_limit",
+      "LocalMediaProcessingRouteService._build_equal_storyboard_segments",
+      "LocalMediaProcessingRouteService._detect_storyboard_scene_segments",
+      "LocalMediaProcessingRouteService._resolve_storyboard_frame_segments",
+      "LocalMediaProcessingRouteService._handle_video_storyboard_frames",
+      "LocalMediaProcessingRouteService._handle_video_cut",
+      "LocalMediaProcessingRouteService._handle_audio_cut",
+      "LocalMediaProcessingRouteService._handle_video_clip_export",
+      "LocalMediaProcessingRouteService._handle_audio_compose",
+      "LocalMediaProcessingRouteService._handle_video_reverse",
+      "LocalMediaProcessingRouteService._handle_video_separate_audio_video",
+      "LocalMediaProcessingRouteService._handle_video_compose",
+      "LocalMediaProcessingRouteService._handle_video_meta",
+      "LocalMediaProcessingRouteService._handle_video_first_frame",
+      "LocalMediaProcessingRouteService.handle_post",
+      "<module backend.services.local_media_processing_route_service>"
+    ],
+    "diagnostic_strings": [
+      "Invalid JSON",
+      "Missing src",
+      "Invalid src path",
+      "timeout",
+      "TimeoutExpired",
+      "errors",
+      "error",
+      "FFmpeg first_frame error: ",
+      "FFmpeg processing failed",
+      "FFmpeg process timeout",
+      "Error extracting first frame: ",
+      "Source video not found",
+      "missing_message",
+      "FFprobe process timeout",
+      "Error reading video duration: ",
+      "FFmpeg storyboard frame error: ",
+      "Invalid parameters",
+      "FFmpeg error: ",
+      "Error processing video: ",
+      "Source audio not found",
+      "Error processing audio: ",
+      "Invalid audio parameters",
+      "FFprobe failed: missing width/height",
+      "FFmpeg clip export failed: ",
+      "unknown error",
+      "Error exporting clip: ",
+      "Invalid srcs",
+      "FFmpeg audio compose failed: ",
+      "Error composing audio: ",
+      "FFmpeg video reverse failed: ",
+      "Error reversing video: ",
+      "FFmpeg video separation failed: ",
+      "FFmpeg audio separation failed: ",
+      "Error separating video audio: ",
+      "FFmpeg compose failed: ",
+      "Error composing video: ",
+      "FFprobe failed: ",
+      "Error reading video meta: ",
+      "poster_error"
+    ],
+    "string_count": 467
+  },
+  "functions": [
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__1___init__",
+      "address": "0x0000000100c10278",
+      "size_to_next_symbol": 1792,
+      "instruction_lines": 448,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__4__json_ok",
+      "simple_name": "_json_ok",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__4__json_ok",
+      "address": "0x0000000100c10978",
+      "size_to_next_symbol": 156,
+      "instruction_lines": 39,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._json_ok"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__5__json_err",
+      "simple_name": "_json_err",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__5__json_err",
+      "address": "0x0000000100c10a14",
+      "size_to_next_symbol": 1476,
+      "instruction_lines": 369,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._json_err"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__6__parse_json_object",
+      "simple_name": "_parse_json_object",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__6__parse_json_object",
+      "address": "0x0000000100c11098",
+      "size_to_next_symbol": 2408,
+      "instruction_lines": 602,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._parse_json_object"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "exception": 9,
+        "sequence": 3,
+        "call": 3,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$LocalMediaProcessingRouteService",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$LocalMediaProcessingRouteService",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__8__parse_ratio",
+      "simple_name": "_parse_ratio",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__8__parse_ratio",
+      "address": "0x0000000100c11f70",
+      "size_to_next_symbol": 3280,
+      "instruction_lines": 820,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._parse_ratio"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "exception": 6,
+        "attribute": 2,
+        "iteration": 4,
+        "call": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__9__normalize_fps_int",
+      "simple_name": "_normalize_fps_int",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__9__normalize_fps_int",
+      "address": "0x0000000100c12f34",
+      "size_to_next_symbol": 3608,
+      "instruction_lines": 902,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._normalize_fps_int"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "comparison": 5,
+        "exception": 5,
+        "string": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_LT_NBOOL_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ABS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__10__normalize_requested_clip_fps",
+      "simple_name": "_normalize_requested_clip_fps",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__10__normalize_requested_clip_fps",
+      "address": "0x0000000100c1411c",
+      "size_to_next_symbol": 2080,
+      "instruction_lines": 520,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b9598",
+          "cold_index": 1,
+          "size_to_next_symbol": 136
+        },
+        {
+          "address": "0x00000001024b9620",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._normalize_requested_clip_fps"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "exception": 6,
+        "comparison": 1,
+        "string": 1,
+        "call": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__10__normalize_requested_clip_fps.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__10__normalize_requested_clip_fps.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__10__normalize_requested_clip_fps.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__10__normalize_requested_clip_fps.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__11__output_dir",
+      "simple_name": "_output_dir",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__11__output_dir",
+      "address": "0x0000000100c1493c",
+      "size_to_next_symbol": 996,
+      "instruction_lines": 249,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._output_dir"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "call": 1,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__12__ffmpeg",
+      "simple_name": "_ffmpeg",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__12__ffmpeg",
+      "address": "0x0000000100c14d20",
+      "size_to_next_symbol": 1272,
+      "instruction_lines": 318,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._ffmpeg"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "call": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__13__ffprobe",
+      "simple_name": "_ffprobe",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__13__ffprobe",
+      "address": "0x0000000100c15218",
+      "size_to_next_symbol": 1272,
+      "instruction_lines": 318,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._ffprobe"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "call": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__14__read_json_request",
+      "simple_name": "_read_json_request",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__14__read_json_request",
+      "address": "0x0000000100c15710",
+      "size_to_next_symbol": 1232,
+      "instruction_lines": 308,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._read_json_request"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__15__validate_src_path",
+      "simple_name": "_validate_src_path",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__15__validate_src_path",
+      "address": "0x0000000100c15be0",
+      "size_to_next_symbol": 3624,
+      "instruction_lines": 906,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._validate_src_path"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 10,
+        "sequence": 4,
+        "exception": 2,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_NORMPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__16__new_filename",
+      "simple_name": "_new_filename",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__16__new_filename",
+      "address": "0x0000000100c16a08",
+      "size_to_next_symbol": 2392,
+      "instruction_lines": 598,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b9630",
+          "cold_index": 1,
+          "size_to_next_symbol": 136
+        },
+        {
+          "address": "0x00000001024b96b8",
+          "cold_index": 2,
+          "size_to_next_symbol": 136
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._new_filename"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "string": 4,
+        "exception": 2,
+        "dict": 2,
+        "call": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__16__new_filename.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__16__new_filename.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__16__new_filename.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__16__new_filename.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__17__run_process",
+      "simple_name": "_run_process",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__17__run_process",
+      "address": "0x0000000100c17360",
+      "size_to_next_symbol": 3720,
+      "instruction_lines": 930,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b9740",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024b97a8",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._run_process"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "exception": 15,
+        "call": 3,
+        "iteration": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$subprocess",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__17__run_process.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__17__run_process.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__17__run_process.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__17__run_process.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$subprocess",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__18__read_ffprobe_json",
+      "simple_name": "_read_ffprobe_json",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__18__read_ffprobe_json",
+      "address": "0x0000000100c18300",
+      "size_to_next_symbol": 3188,
+      "instruction_lines": 797,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b9810",
+          "cold_index": 1,
+          "size_to_next_symbol": 120
+        },
+        {
+          "address": "0x00000001024b9888",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        },
+        {
+          "address": "0x00000001024b98f8",
+          "cold_index": 3,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._read_ffprobe_json"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 7,
+        "call": 4,
+        "iteration": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_VECTORCALL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__18__read_ffprobe_json.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__18__read_ffprobe_json.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__18__read_ffprobe_json.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__18__read_ffprobe_json.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__18__read_ffprobe_json.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__18__read_ffprobe_json.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__19__ffprobe_video_fps_int",
+      "simple_name": "_ffprobe_video_fps_int",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__19__ffprobe_video_fps_int",
+      "address": "0x0000000100c18f74",
+      "size_to_next_symbol": 4192,
+      "instruction_lines": 1048,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._ffprobe_video_fps_int"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "call": 9,
+        "sequence": 2,
+        "subscript": 2,
+        "exception": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__20__ffprobe_has_audio",
+      "simple_name": "_ffprobe_has_audio",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__20__ffprobe_has_audio",
+      "address": "0x0000000100c1a2e4",
+      "size_to_next_symbol": 3152,
+      "instruction_lines": 788,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b9968",
+          "cold_index": 1,
+          "size_to_next_symbol": 120
+        },
+        {
+          "address": "0x00000001024b99e0",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        },
+        {
+          "address": "0x00000001024b9a50",
+          "cold_index": 3,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._ffprobe_has_audio"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 2,
+        "call": 5,
+        "sequence": 1,
+        "iteration": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_VECTORCALL",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__20__ffprobe_has_audio.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__20__ffprobe_has_audio.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__20__ffprobe_has_audio.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__20__ffprobe_has_audio.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__20__ffprobe_has_audio.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__20__ffprobe_has_audio.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__21__ffprobe_video_wh",
+      "simple_name": "_ffprobe_video_wh",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__21__ffprobe_video_wh",
+      "address": "0x0000000100c1af34",
+      "size_to_next_symbol": 3996,
+      "instruction_lines": 999,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._ffprobe_video_wh"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "call": 5,
+        "exception": 6,
+        "sequence": 3,
+        "subscript": 2,
+        "comparison": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__22__extract_video_poster_fields",
+      "simple_name": "_extract_video_poster_fields",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__22__extract_video_poster_fields",
+      "address": "0x0000000100c1bed0",
+      "size_to_next_symbol": 10072,
+      "instruction_lines": 2518,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._extract_video_poster_fields"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "sequence": 13,
+        "attribute": 11,
+        "string": 9,
+        "exception": 13,
+        "call": 15,
+        "iteration": 5,
+        "filesystem": 3,
+        "subscript": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 12
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 7
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 4
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$hashlib",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$subprocess",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__23__normalize_storyboard_frame_count",
+      "simple_name": "_normalize_storyboard_frame_count",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__23__normalize_storyboard_frame_count",
+      "address": "0x0000000100c1e9a8",
+      "size_to_next_symbol": 2656,
+      "instruction_lines": 664,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b9ac0",
+          "cold_index": 1,
+          "size_to_next_symbol": 136
+        },
+        {
+          "address": "0x00000001024b9b48",
+          "cold_index": 2,
+          "size_to_next_symbol": 136
+        },
+        {
+          "address": "0x00000001024b9bd0",
+          "cold_index": 3,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024b9be0",
+          "cold_index": 4,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024b9bf0",
+          "cold_index": 5,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._normalize_storyboard_frame_count"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "exception": 6,
+        "call": 3,
+        "dict": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__23__normalize_storyboard_frame_count.cold.5",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__23__normalize_storyboard_frame_count.cold.4",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__23__normalize_storyboard_frame_count.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__23__normalize_storyboard_frame_count.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__23__normalize_storyboard_frame_count.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__23__normalize_storyboard_frame_count.cold.5",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__23__normalize_storyboard_frame_count.cold.4",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__23__normalize_storyboard_frame_count.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__23__normalize_storyboard_frame_count.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__23__normalize_storyboard_frame_count.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__24__format_storyboard_frame_time",
+      "simple_name": "_format_storyboard_frame_time",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__24__format_storyboard_frame_time",
+      "address": "0x0000000100c1f408",
+      "size_to_next_symbol": 2100,
+      "instruction_lines": 525,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b9c00",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._format_storyboard_frame_time"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "exception": 6,
+        "string": 4,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_UNICODE_RSTRIP2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__24__format_storyboard_frame_time.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__24__format_storyboard_frame_time.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__25__ffprobe_duration_sec",
+      "simple_name": "_ffprobe_duration_sec",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__25__ffprobe_duration_sec",
+      "address": "0x0000000100c1fc3c",
+      "size_to_next_symbol": 3804,
+      "instruction_lines": 951,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b9c10",
+          "cold_index": 1,
+          "size_to_next_symbol": 120
+        },
+        {
+          "address": "0x00000001024b9c88",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        },
+        {
+          "address": "0x00000001024b9cf8",
+          "cold_index": 3,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._ffprobe_duration_sec"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 6,
+        "comparison": 3,
+        "call": 4,
+        "sequence": 1,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_VECTORCALL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__25__ffprobe_duration_sec.cold.3",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__25__ffprobe_duration_sec.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__25__ffprobe_duration_sec.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__25__ffprobe_duration_sec.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__26__merge_storyboard_segments_to_limit",
+      "simple_name": "_merge_storyboard_segments_to_limit",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__26__merge_storyboard_segments_to_limit",
+      "address": "0x0000000100c20b18",
+      "size_to_next_symbol": 11292,
+      "instruction_lines": 2823,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b9d68",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._merge_storyboard_segments_to_limit"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "string": 20,
+        "subscript": 30,
+        "exception": 19,
+        "sequence": 8,
+        "attribute": 4,
+        "comparison": 8,
+        "call": 5,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 20
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 20
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 18
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 14
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 7
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 5
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_LONG",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_LONG",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__26__merge_storyboard_segments_to_limit.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__26__merge_storyboard_segments_to_limit$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__26__merge_storyboard_segments_to_limit$$$function__1_lambda",
+      "address": "0x0000000100c23ac8",
+      "size_to_next_symbol": 1824,
+      "instruction_lines": 456,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "subscript": 4,
+        "string": 2,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__27__build_equal_storyboard_segments",
+      "simple_name": "_build_equal_storyboard_segments",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__27__build_equal_storyboard_segments",
+      "address": "0x0000000100c241e8",
+      "size_to_next_symbol": 4148,
+      "instruction_lines": 1037,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._build_equal_storyboard_segments"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "sequence": 3,
+        "string": 3,
+        "comparison": 4,
+        "exception": 5,
+        "iteration": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_XRANGE1",
+          "count": 1
+        },
+        {
+          "symbol": "_DEEP_COPY_LIST_GUIDED",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__28__detect_storyboard_scene_segments",
+      "simple_name": "_detect_storyboard_scene_segments",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__28__detect_storyboard_scene_segments",
+      "address": "0x0000000100c2521c",
+      "size_to_next_symbol": 8792,
+      "instruction_lines": 2198,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._detect_storyboard_scene_segments"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "exception": 22,
+        "sequence": 6,
+        "call": 11,
+        "attribute": 3,
+        "iteration": 6,
+        "string": 2,
+        "comparison": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 6
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 4
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592e14",
+          "count": 3
+        },
+        {
+          "symbol": "_IMPORT_NAME_OR_MODULE",
+          "count": 3
+        },
+        {
+          "symbol": "_IMPORT_NAME_FROM_MODULE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_IMPORT_MODULE5",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__29__resolve_storyboard_frame_segments",
+      "simple_name": "_resolve_storyboard_frame_segments",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__29__resolve_storyboard_frame_segments",
+      "address": "0x0000000100c27474",
+      "size_to_next_symbol": 2812,
+      "instruction_lines": 703,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._resolve_storyboard_frame_segments"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "call": 6,
+        "exception": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__30__handle_video_storyboard_frames",
+      "simple_name": "_handle_video_storyboard_frames",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__30__handle_video_storyboard_frames",
+      "address": "0x0000000100c27f70",
+      "size_to_next_symbol": 24312,
+      "instruction_lines": 6078,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b9d78",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024b9de0",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._handle_video_storyboard_frames"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 24,
+        "call": 44,
+        "string": 18,
+        "iteration": 21,
+        "exception": 23,
+        "sequence": 7,
+        "subscript": 2,
+        "comparison": 3,
+        "dict": 1,
+        "filesystem": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 24
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 13
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 11
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 11
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 10
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 7
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 5
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__30__handle_video_storyboard_frames.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__30__handle_video_storyboard_frames.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$subprocess",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$hashlib",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__31__handle_video_cut",
+      "simple_name": "_handle_video_cut",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__31__handle_video_cut",
+      "address": "0x0000000100c2de68",
+      "size_to_next_symbol": 12388,
+      "instruction_lines": 3097,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b9e48",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024b9eb0",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._handle_video_cut"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 15,
+        "call": 25,
+        "iteration": 11,
+        "sequence": 6,
+        "string": 9,
+        "exception": 12,
+        "comparison": 3,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 15
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 5
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__31__handle_video_cut.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__31__handle_video_cut.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$subprocess",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__32__handle_audio_cut",
+      "simple_name": "_handle_audio_cut",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__32__handle_audio_cut",
+      "address": "0x0000000100c30ecc",
+      "size_to_next_symbol": 10776,
+      "instruction_lines": 2694,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b9f18",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024b9f80",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._handle_audio_cut"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 13,
+        "call": 22,
+        "iteration": 11,
+        "sequence": 6,
+        "string": 8,
+        "exception": 12,
+        "comparison": 3,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 13
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 5
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__32__handle_audio_cut.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__32__handle_audio_cut.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$subprocess",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__33__handle_video_clip_export",
+      "simple_name": "_handle_video_clip_export",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__33__handle_video_clip_export",
+      "address": "0x0000000100c338e4",
+      "size_to_next_symbol": 17988,
+      "instruction_lines": 4497,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b9fe8",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024ba050",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._handle_video_clip_export"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 26,
+        "call": 37,
+        "iteration": 15,
+        "string": 10,
+        "exception": 12,
+        "sequence": 10,
+        "comparison": 4,
+        "subscript": 2,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 26
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 12
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 7
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 7
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 7
+        },
+        {
+          "symbol": "_LIST_EXTEND_FROM_ITERABLE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 4
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__33__handle_video_clip_export.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__33__handle_video_clip_export.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$subprocess",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__34__handle_audio_compose",
+      "simple_name": "_handle_audio_compose",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__34__handle_audio_compose",
+      "address": "0x0000000100c37f28",
+      "size_to_next_symbol": 17828,
+      "instruction_lines": 4457,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024ba0b8",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024ba120",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._handle_audio_compose"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 15,
+        "string": 18,
+        "exception": 21,
+        "sequence": 14,
+        "call": 24,
+        "iteration": 21,
+        "comparison": 3,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 15
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 8
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 8
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 8
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 7
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 6
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 5
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 5
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__34__handle_audio_compose.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__34__handle_audio_compose.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$subprocess",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__35__handle_video_reverse",
+      "simple_name": "_handle_video_reverse",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__35__handle_video_reverse",
+      "address": "0x0000000100c3c4cc",
+      "size_to_next_symbol": 11480,
+      "instruction_lines": 2870,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024ba188",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024ba1f0",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._handle_video_reverse"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 13,
+        "call": 23,
+        "iteration": 11,
+        "sequence": 10,
+        "exception": 8,
+        "string": 5,
+        "comparison": 2,
+        "subscript": 2,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 13
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 9
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 7
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_LIST_EXTEND_FROM_ITERABLE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__35__handle_video_reverse.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__35__handle_video_reverse.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$subprocess",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__36__handle_video_separate_audio_video",
+      "simple_name": "_handle_video_separate_audio_video",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__36__handle_video_separate_audio_video",
+      "address": "0x0000000100c3f1a4",
+      "size_to_next_symbol": 13724,
+      "instruction_lines": 3431,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024ba258",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024ba2c0",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._handle_video_separate_audio_video"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 20,
+        "iteration": 16,
+        "call": 32,
+        "sequence": 9,
+        "string": 6,
+        "comparison": 4,
+        "exception": 8,
+        "filesystem": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 20
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 11
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 8
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 4
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 4
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 4
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_LONG",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__36__handle_video_separate_audio_video.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__36__handle_video_separate_audio_video.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$subprocess",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__37__handle_video_compose",
+      "simple_name": "_handle_video_compose",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__37__handle_video_compose",
+      "address": "0x0000000100c42740",
+      "size_to_next_symbol": 25108,
+      "instruction_lines": 6277,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024ba328",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024ba390",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._handle_video_compose"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 21,
+        "string": 30,
+        "sequence": 21,
+        "iteration": 32,
+        "exception": 22,
+        "call": 30,
+        "subscript": 2,
+        "comparison": 3,
+        "filesystem": 1,
+        "dict": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 21
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 17
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 11
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 11
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 9
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 9
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 9
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 9
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 9
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 9
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 8
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 7
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 7
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 6
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 5
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 5
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__37__handle_video_compose.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__37__handle_video_compose.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$subprocess",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__38__handle_video_meta",
+      "simple_name": "_handle_video_meta",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__38__handle_video_meta",
+      "address": "0x0000000100c48954",
+      "size_to_next_symbol": 16108,
+      "instruction_lines": 4027,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024ba3f8",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024ba460",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._handle_video_meta"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 24,
+        "call": 28,
+        "exception": 34,
+        "comparison": 11,
+        "iteration": 11,
+        "dict": 3,
+        "sequence": 4,
+        "string": 3,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 24
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 14
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 11
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 10
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 8
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 7
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 7
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_OBJECT_LONG",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 6
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__38__handle_video_meta.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__38__handle_video_meta.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$subprocess",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$local_media_processing_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__39__handle_video_first_frame",
+      "simple_name": "_handle_video_first_frame",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__39__handle_video_first_frame",
+      "address": "0x0000000100c4c840",
+      "size_to_next_symbol": 4884,
+      "instruction_lines": 1221,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024ba4c8",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024ba530",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService._handle_video_first_frame"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "iteration": 10,
+        "exception": 2,
+        "subscript": 2,
+        "call": 7,
+        "dict": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__39__handle_video_first_frame.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__39__handle_video_first_frame.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__39__handle_video_first_frame.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__39__handle_video_first_frame.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.local_media_processing_route_service",
+      "function_path": "function__40_handle_post",
+      "simple_name": "handle_post",
+      "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__40_handle_post",
+      "address": "0x0000000100c4db54",
+      "size_to_next_symbol": 2472,
+      "instruction_lines": 618,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "LocalMediaProcessingRouteService.handle_post"
+      ],
+      "module_source_paths": [
+        "backend/services/local_media_processing_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/cut",
+        "/api/v2/audio/cut",
+        "/api/v2/video/clip_export",
+        "/api/v2/audio/compose",
+        "/api/v2/video/reverse",
+        "/api/v2/video/separate_audio_video",
+        "/api/v2/video/compose",
+        "/api/v2/video/meta",
+        "/api/v2/video/first_frame",
+        "/api/v2/video/storyboard_frames"
+      ],
+      "operation_fingerprint": {
+        "comparison": 10,
+        "string": 11,
+        "call": 11,
+        "exception": 2,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 10
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

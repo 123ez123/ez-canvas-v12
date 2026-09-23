@@ -1,0 +1,51 @@
+{
+  "version": "V8",
+  "generatedAt": 1790137888.5862024,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 579,
+      "sha256": "709d270991d5a3e2100c4b23fab77fff2494c1aeda781b13fd8e4aa5cf78d151"
+    },
+    {
+      "path": "docs/RECOVERY_REPORT_V8.md",
+      "bytes": 5057,
+      "sha256": "f5cc8377b768a12dfb01281aae7d242349bf225d6bb6c906260ef3ea64234ed5"
+    },
+    {
+      "path": "docs/RECOVERY_PROGRESS_V8.md",
+      "bytes": 562,
+      "sha256": "c4a0d7a846c88a3761c8594a9968c0b36f35060dd9ff6dc11bb32ddff1247eca"
+    },
+    {
+      "path": "docs/COMPAT_ROUTE_COVERAGE_V8.json",
+      "bytes": 3293,
+      "sha256": "54be25f43b7b85928269dbd222267b16d762d6441e3e677aeee848dfd11942a4"
+    },
+    {
+      "path": "docs/COMPAT_HTTP_TESTS_V8.json",
+      "bytes": 962,
+      "sha256": "49bc213b8d3472f55f94b29756049343f922e4ab00abf614493e5c5eb43192bc"
+    },
+    {
+      "path": "docs/FRONTEND_INTEGRATION_V8.json",
+      "bytes": 946,
+      "sha256": "14c0551287e62d11ec4250c889b651305bb7bba986c0db5525b311433b758711"
+    },
+    {
+      "path": "docs/V8_INHERITANCE_VALIDATION.json",
+      "bytes": 631,
+      "sha256": "b44448fa14b6897e883fb9ec52c0d8fe17df947313955ebbc23637f5da10b7e3"
+    },
+    {
+      "path": "compat_server_v8/app.py",
+      "bytes": 12082,
+      "sha256": "b78c75efcb0634c7707b747e2b27a89fd3bb361e60b80ee27f48c8926988be87"
+    },
+    {
+      "path": "compat_server_v8/native_diff_replay.py",
+      "bytes": 2437,
+      "sha256": "1c5c30b5424166df486a82102f7132115b2a39651c294c32e901b63f8f71a278"
+    }
+  ]
+}

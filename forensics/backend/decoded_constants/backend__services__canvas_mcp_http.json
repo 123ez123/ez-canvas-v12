@@ -1,0 +1,563 @@
+{
+  "module": "backend.services.canvas_mcp_http",
+  "declared_count": 142,
+  "decoded_count": 142,
+  "decoded_bytes": 2764,
+  "chunk_size": 2765,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "target",
+      "name",
+      "daemon"
+    ],
+    [
+      "ensure_ascii",
+      "allow_nan"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "Content-Type",
+      "application/json; charset=utf-8"
+    ],
+    [
+      "Cache-Control",
+      "no-store"
+    ],
+    [
+      "Connection",
+      "close"
+    ],
+    [
+      "BrokenPipeError",
+      "ConnectionResetError"
+    ],
+    [
+      "Host"
+    ],
+    [
+      "Origin"
+    ],
+    [
+      "Authorization",
+      ""
+    ],
+    [
+      "Bearer "
+    ],
+    [
+      "Content-Length",
+      "0"
+    ],
+    [
+      "Transfer-Encoding"
+    ],
+    [
+      "Content-Type",
+      ""
+    ],
+    [
+      ";"
+    ],
+    [
+      "jsonrpc"
+    ],
+    [
+      "method"
+    ],
+    [
+      "id"
+    ],
+    [
+      "int",
+      "str"
+    ],
+    [
+      "protocolVersion"
+    ],
+    [
+      "name"
+    ],
+    [
+      "ValueError",
+      "PermissionError"
+    ],
+    [
+      "ValueError",
+      "TypeError",
+      "TimeoutError"
+    ],
+    [
+      "BaseHTTPRequestHandler",
+      "ThreadingHTTPServer"
+    ],
+    [
+      "MAX_BYTES",
+      "tool_result"
+    ],
+    [
+      "2025-11-25",
+      "2025-06-18",
+      "2025-03-26",
+      "2024-11-05"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "expected_host",
+      "token",
+      "exc",
+      "broker"
+    ],
+    [
+      "broker"
+    ],
+    [
+      "self"
+    ],
+    [
+      "self",
+      "token",
+      "request_id",
+      "length",
+      "message",
+      "method",
+      "params",
+      "version",
+      "result",
+      "exc",
+      "broker"
+    ],
+    [
+      "self",
+      "_args"
+    ],
+    [
+      "self",
+      "status",
+      "value",
+      "body"
+    ],
+    [
+      "broker",
+      "port",
+      "Handler",
+      "server"
+    ]
+  ],
+  "constants": [
+    "BaseHTTPRequestHandler",
+    "__prepare__",
+    "Handler",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.canvas_mcp_http",
+    "start_mcp_server.<locals>.Handler",
+    "__qualname__",
+    "log_message",
+    "start_mcp_server.<locals>.Handler.log_message",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "reply",
+    "start_mcp_server.<locals>.Handler.reply",
+    "authenticated",
+    "start_mcp_server.<locals>.Handler.authenticated",
+    "do_GET",
+    "start_mcp_server.<locals>.Handler.do_GET",
+    "do_DELETE",
+    "do_POST",
+    "start_mcp_server.<locals>.Handler.do_POST",
+    "__orig_bases__",
+    "ThreadingHTTPServer",
+    "127.0.0.1",
+    "daemon_threads",
+    "threading",
+    "Thread",
+    "serve_forever",
+    "canvas-mcp",
+    {
+      "_type": "tuple",
+      "items": [
+        "target",
+        "name",
+        "daemon"
+      ]
+    },
+    "start",
+    "json",
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii",
+        "allow_nan"
+      ]
+    },
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "send_response",
+    "send_header",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        "application/json; charset=utf-8"
+      ]
+    },
+    "Content-Length",
+    {
+      "_type": "tuple",
+      "items": [
+        "Cache-Control",
+        "no-store"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Connection",
+        "close"
+      ]
+    },
+    "end_headers",
+    "wfile",
+    "write",
+    {
+      "_type": "tuple",
+      "items": [
+        "BrokenPipeError",
+        "ConnectionResetError"
+      ]
+    },
+    "/mcp",
+    {
+      "_type": "tuple",
+      "items": [
+        404
+      ]
+    },
+    "127.0.0.1:",
+    "server",
+    "server_port",
+    "headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "Host"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Origin"
+      ]
+    },
+    403,
+    {
+      "error": "Only local MCP clients are accepted"
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Authorization",
+        ""
+      ]
+    },
+    "removeprefix",
+    {
+      "_type": "tuple",
+      "items": [
+        "Bearer "
+      ]
+    },
+    "broker",
+    "authorize",
+    401,
+    "error",
+    {
+      "_type": "tuple",
+      "items": [
+        405
+      ]
+    },
+    "connection",
+    "settimeout",
+    {
+      "_type": "tuple",
+      "items": [
+        25
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Length",
+        "0"
+      ]
+    },
+    "MAX_BYTES",
+    {
+      "_type": "tuple",
+      "items": [
+        "Transfer-Encoding"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        413
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ";"
+      ]
+    },
+    "application/json",
+    {
+      "_type": "tuple",
+      "items": [
+        415
+      ]
+    },
+    "loads",
+    "rfile",
+    {
+      "_type": "tuple",
+      "items": [
+        "jsonrpc"
+      ]
+    },
+    "2.0",
+    {
+      "_type": "tuple",
+      "items": [
+        "method"
+      ]
+    },
+    "Invalid JSON-RPC request",
+    {
+      "_type": "tuple",
+      "items": [
+        "id"
+      ]
+    },
+    "id",
+    {
+      "_type": "tuple",
+      "items": [
+        202
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "int",
+        "str"
+      ]
+    },
+    "Invalid request id",
+    "method",
+    "params",
+    "Invalid params",
+    "initialize",
+    {
+      "_type": "tuple",
+      "items": [
+        "protocolVersion"
+      ]
+    },
+    "protocolVersion",
+    "PROTOCOL_VERSIONS",
+    "capabilities",
+    {
+      "tools": {
+        "listChanged": false
+      }
+    },
+    "serverInfo",
+    {
+      "name": "shuo-canvas",
+      "version": "1.0.0"
+    },
+    "instructions",
+    "Operate only the connected canvas. First read canvas_graph_getCanvasSummary; discover model parameters with canvas_models. Each tool call needs a unique requestKey; reuse it for transport retries. Pending receipts are not completion. Query canvas_request_status, and generation status separately. Never infer success from submission.",
+    "ping",
+    "tools/list",
+    "tools",
+    "list_tools",
+    "tools/call",
+    "call",
+    {
+      "_type": "tuple",
+      "items": [
+        "name"
+      ]
+    },
+    "arguments",
+    {
+      "_type": "tuple",
+      "items": [
+        "ValueError",
+        "PermissionError"
+      ]
+    },
+    "tool_result",
+    "errorCode",
+    "MCP_REQUEST_REJECTED",
+    "message",
+    200,
+    "jsonrpc",
+    {
+      "code": -32601,
+      "message": "Method not found"
+    },
+    "result",
+    {
+      "_type": "tuple",
+      "items": [
+        "ValueError",
+        "TypeError",
+        "TimeoutError"
+      ]
+    },
+    400,
+    "request_id",
+    "code",
+    -32600,
+    "Authenticated loopback Streamable HTTP MCP transport (JSON response mode).",
+    "origin",
+    "has_location",
+    "http.server",
+    {
+      "_type": "tuple",
+      "items": [
+        "BaseHTTPRequestHandler",
+        "ThreadingHTTPServer"
+      ]
+    },
+    "canvas_mcp_broker",
+    {
+      "_type": "tuple",
+      "items": [
+        "MAX_BYTES",
+        "tool_result"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26",
+        "2024-11-05"
+      ]
+    },
+    {
+      "port": 0
+    },
+    "start_mcp_server",
+    "backend/services/canvas_mcp_http.py",
+    "<module backend.services.canvas_mcp_http>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "expected_host",
+        "token",
+        "exc",
+        "broker"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "broker"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "token",
+        "request_id",
+        "length",
+        "message",
+        "method",
+        "params",
+        "version",
+        "result",
+        "exc",
+        "broker"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "_args"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "status",
+        "value",
+        "body"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "broker",
+        "port",
+        "Handler",
+        "server"
+      ]
+    }
+  ]
+}

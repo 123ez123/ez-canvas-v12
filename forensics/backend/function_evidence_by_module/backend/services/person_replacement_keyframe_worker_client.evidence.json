@@ -1,0 +1,126 @@
+{
+  "module": "backend.services.person_replacement_keyframe_worker_client",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/person_replacement_keyframe_worker_client.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "backend.workers.person_replacement_keyframe_worker",
+      "backend.services.person_replacement_keyframe_worker_client",
+      "PersonReplacementKeyframeWorkerClient.select",
+      "<module backend.services.person_replacement_keyframe_worker_client>"
+    ],
+    "diagnostic_strings": [],
+    "string_count": 25
+  },
+  "functions": [
+    {
+      "module": "backend.services.person_replacement_keyframe_worker_client",
+      "function_path": "function__1_select",
+      "simple_name": "select",
+      "symbol": "_impl_backend$services$person_replacement_keyframe_worker_client$$$function__1_select",
+      "address": "0x0000000100d1d03c",
+      "size_to_next_symbol": 2992,
+      "instruction_lines": 748,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bdb9c",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        },
+        {
+          "address": "0x00000001024bdc3c",
+          "cold_index": 2,
+          "size_to_next_symbol": 160
+        },
+        {
+          "address": "0x00000001024bdcdc",
+          "cold_index": 3,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [
+        "self",
+        "video_path",
+        "start_sec",
+        "end_sec",
+        "output_path",
+        "output_fps",
+        "cv2_module",
+        "detect_people",
+        "preserve_whole_video",
+        "on_progress"
+      ],
+      "qualname_candidates": [
+        "PersonReplacementKeyframeWorkerClient.select"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_keyframe_worker_client.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "dict": 3,
+        "exception": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 6
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_keyframe_worker_client$$$function__1_select.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_keyframe_worker_client$$$function__1_select.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_keyframe_worker_client$$$function__1_select.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_keyframe_worker_client$$$function__1_select.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_keyframe_worker_client$$$function__1_select.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_keyframe_worker_client$$$function__1_select.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    }
+  ]
+}

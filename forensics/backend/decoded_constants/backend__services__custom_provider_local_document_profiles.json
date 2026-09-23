@@ -1,0 +1,2010 @@
+{
+  "module": "backend.services.custom_provider_local_document_profiles",
+  "declared_count": 446,
+  "decoded_count": 446,
+  "decoded_bytes": 13780,
+  "chunk_size": 13781,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "|"
+    ],
+    [
+      "-",
+      "—",
+      "–"
+    ],
+    [
+      "model",
+      "resolution",
+      "duration"
+    ],
+    [
+      "",
+      "-",
+      "—",
+      "–",
+      "否"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "enum"
+    ],
+    [
+      "int",
+      "float"
+    ],
+    [
+      "minimum"
+    ],
+    [
+      "maximum"
+    ],
+    [
+      "default"
+    ],
+    [
+      "requestSchema"
+    ],
+    [
+      "properties"
+    ],
+    [
+      "required"
+    ],
+    [
+      "resolutionValues"
+    ],
+    [
+      "durationSchema"
+    ],
+    [
+      "type",
+      "enum",
+      "default"
+    ],
+    [
+      "images"
+    ],
+    [
+      "videos"
+    ],
+    [
+      "audios"
+    ],
+    [
+      "-",
+      "_"
+    ],
+    [
+      "maxItems"
+    ],
+    [
+      "minItems"
+    ],
+    [
+      "n",
+      "count",
+      "num_images"
+    ],
+    [
+      "generateAudio"
+    ],
+    [
+      "fixedParams"
+    ],
+    [
+      "uiMappings"
+    ],
+    [
+      "parameters"
+    ],
+    [
+      "ratio",
+      "aspect_ratio"
+    ],
+    [
+      "kinds"
+    ],
+    [
+      "modelIds"
+    ],
+    [
+      "values"
+    ],
+    [
+      "fail_reason",
+      "failure_reason",
+      "error_message"
+    ],
+    [
+      "error"
+    ],
+    [
+      "path"
+    ],
+    [
+      "(?im)^\\s*(?P<name>[A-Za-z_][A-Za-z0-9_.-]{0,63})\\s*\\n\\s*(?P<type>string|integer|number|boolean|file|array|object)\\s*\\n\\s*(?P<required>是|否|required|optional|条件|conditional)\\s*(?:\\n|$)"
+    ],
+    [
+      "name"
+    ],
+    [
+      "type"
+    ],
+    [
+      "是",
+      "required"
+    ],
+    [
+      "prefix"
+    ],
+    [
+      "first"
+    ],
+    [
+      "rest"
+    ],
+    [
+      "/"
+    ],
+    [
+      "(?im)^\\s*(?P<label>[A-Za-z0-9][A-Za-z0-9._/-]{1,80})\\s*\\n\\s*[：:]\\s*(?:\\n|$)"
+    ],
+    [
+      "label"
+    ],
+    [
+      "model"
+    ],
+    [
+      "prompt"
+    ],
+    [
+      "text"
+    ],
+    [
+      "n"
+    ],
+    [
+      "size"
+    ],
+    [
+      "auto"
+    ],
+    [
+      "quality"
+    ],
+    [
+      "low",
+      "medium",
+      "high",
+      "auto"
+    ],
+    [
+      "image"
+    ],
+    [
+      "model",
+      "n"
+    ],
+    [
+      "low",
+      "medium",
+      "high",
+      "auto"
+    ],
+    [
+      "transparent",
+      "opaque",
+      "auto"
+    ],
+    [
+      "low",
+      "auto"
+    ],
+    [
+      "inline[_\\s.-]?data",
+      "generationConfig",
+      "imageConfig",
+      "\\bimage_bytes\\b"
+    ],
+    [
+      "endpoint"
+    ],
+    [
+      "models"
+    ],
+    [
+      "kind"
+    ],
+    [
+      "is_seedance2_custom_provider_model"
+    ],
+    [
+      ".0",
+      "name"
+    ],
+    [
+      ".0",
+      "marker",
+      "segment"
+    ],
+    [
+      ".0",
+      "value"
+    ],
+    [
+      ".0",
+      "item"
+    ],
+    [
+      ".0",
+      "cell"
+    ],
+    [
+      ".0",
+      "key",
+      "column_indexes"
+    ],
+    [
+      ".0",
+      "label",
+      "normalized_header"
+    ],
+    [
+      ".0",
+      "profile",
+      "cls",
+      "model"
+    ],
+    [
+      "cls",
+      "profiles",
+      "document_text",
+      "asset_upload",
+      "updated_profiles",
+      "profile",
+      "kinds"
+    ],
+    [
+      "cls",
+      "profiles",
+      "document_text",
+      "ratio_values",
+      "updated_profiles",
+      "profile",
+      "kinds",
+      "request_schema",
+      "properties",
+      "ratio_property_names",
+      "updated_properties",
+      "name",
+      "raw_schema",
+      "property_schema",
+      "default_value",
+      "updated_profile",
+      "raw_ui_mappings",
+      "raw_parameters",
+      "updated_parameters",
+      "raw_mapping"
+    ],
+    [
+      "cls",
+      "profiles",
+      "document_text",
+      "documented_models",
+      "ratio_values",
+      "updated_profiles",
+      "profile",
+      "kinds",
+      "model_ids",
+      "matched_model_ids",
+      "unmatched_model_ids",
+      "model_id"
+    ],
+    [
+      "cls",
+      "profiles",
+      "document_text",
+      "lifecycle",
+      "updated_profiles",
+      "profile",
+      "kinds"
+    ],
+    [
+      "cls",
+      "profile",
+      "capability",
+      "ratio_values",
+      "updated",
+      "request_schema",
+      "properties",
+      "required",
+      "resolution_values",
+      "duration_schema",
+      "ratio_property",
+      "existing_ratio",
+      "ratio_default",
+      "media_contracts",
+      "property_name",
+      "contract",
+      "aliases",
+      "existing_name",
+      "max_items",
+      "min_items",
+      "normalized_name",
+      "fixed_params",
+      "raw_ui_mappings",
+      "raw_parameters",
+      "reset_names"
+    ],
+    [
+      "document_text",
+      "endpoint",
+      "text",
+      "segments",
+      "endpoint_re",
+      "next_operation_re",
+      "match",
+      "tail",
+      "next_match",
+      "end",
+      "segment"
+    ],
+    [
+      "label",
+      "normalized",
+      "values",
+      "shorthand",
+      "prefix"
+    ],
+    [
+      "segment",
+      "header_re",
+      "matches",
+      "blocks",
+      "index",
+      "match",
+      "name",
+      "end"
+    ],
+    [
+      "cls",
+      "model_id",
+      "block_text",
+      "text",
+      "normalized_model_id",
+      "label_re",
+      "matches",
+      "index",
+      "match",
+      "end"
+    ],
+    [
+      "cls",
+      "value",
+      "text",
+      "values"
+    ],
+    [
+      "cls",
+      "document_text",
+      "text",
+      "endpoint_match",
+      "segment",
+      "required_markers",
+      "aspect_match",
+      "image_size_match",
+      "aspect_end",
+      "aspect_ratios",
+      "image_size_values",
+      "max_images_match",
+      "max_images"
+    ],
+    [
+      "schema",
+      "value",
+      "enum_values",
+      "minimum",
+      "maximum"
+    ],
+    [
+      "value",
+      "text",
+      "range_match",
+      "minimum",
+      "maximum",
+      "values",
+      "fixed_match"
+    ],
+    [
+      "cls",
+      "text",
+      "document_text",
+      "endpoint_match",
+      "constraints_by_kind",
+      "media_patterns",
+      "asset_section",
+      "line",
+      "media_kind",
+      "pattern",
+      "size_match",
+      "is_media_limit_row",
+      "extensions",
+      "normalized_extensions"
+    ],
+    [
+      "cls",
+      "text",
+      "richest_values",
+      "line",
+      "values",
+      "width",
+      "height",
+      "canonical"
+    ],
+    [
+      "cls",
+      "text",
+      "lines",
+      "capabilities",
+      "index",
+      "headers",
+      "separator",
+      "column_indexes",
+      "row_index",
+      "cells",
+      "model_cell",
+      "model_ids",
+      "resolution_values",
+      "value",
+      "canonical",
+      "duration_schema",
+      "capability",
+      "model_id"
+    ],
+    [
+      "cls",
+      "text",
+      "document_text",
+      "status_endpoint_match",
+      "documented_statuses",
+      "success_statuses",
+      "failed_statuses",
+      "error_paths"
+    ],
+    [
+      "model_id",
+      "normalized"
+    ],
+    [
+      "line",
+      "text"
+    ],
+    [
+      "headers",
+      "labels",
+      "normalized_labels",
+      "index",
+      "header",
+      "normalized_header"
+    ],
+    [
+      "cls",
+      "existing",
+      "documented",
+      "preserved",
+      "merged",
+      "existing_default"
+    ],
+    [
+      "cls",
+      "profiles",
+      "model",
+      "documented_profile",
+      "endpoint_pattern",
+      "matching_indexes",
+      "index"
+    ],
+    [
+      "cls",
+      "model_id",
+      "segment",
+      "blocks",
+      "image_block",
+      "prompt_block",
+      "max_items_match",
+      "max_items",
+      "properties",
+      "required",
+      "ui_parameters",
+      "name",
+      "block",
+      "size_block",
+      "size_values",
+      "dimension_mapping",
+      "documented_enums",
+      "candidates",
+      "values",
+      "base64_paths"
+    ],
+    [
+      "cls",
+      "model_id",
+      "segment",
+      "blocks",
+      "model_block",
+      "prompt_block",
+      "normalized_model_id",
+      "properties",
+      "required",
+      "n_block",
+      "ui_parameters",
+      "size_block",
+      "size_text",
+      "size_values",
+      "dimension_mapping",
+      "quality_block",
+      "quality_values",
+      "base64_paths"
+    ],
+    [
+      "cls",
+      "bundle",
+      "profiles",
+      "document_text",
+      "supplemented",
+      "edit_segments",
+      "model",
+      "upstream_model_id",
+      "profile",
+      "segment"
+    ],
+    [
+      "cls",
+      "bundle",
+      "profiles",
+      "document_text",
+      "supplemented",
+      "generation_segments",
+      "model",
+      "upstream_model_id",
+      "documented_profile",
+      "segment"
+    ],
+    [
+      "cls",
+      "bundle",
+      "profiles",
+      "document_text",
+      "supplemented",
+      "documented_profile",
+      "model",
+      "upstream_model_id"
+    ],
+    [
+      "values",
+      "output",
+      "value",
+      "normalized"
+    ]
+  ],
+  "constants": [
+    "splitlines",
+    "cls",
+    "_LOCAL_RATIO_PARAMETER_RE",
+    "search",
+    "_LOCAL_RATIO_VALUE_RE",
+    "findall",
+    ":",
+    "values",
+    "richest_values",
+    "_MAX_ENUM_OPTIONS",
+    "strip",
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "|"
+      ]
+    },
+    "endswith",
+    {
+      "_type": "slice",
+      "items": [
+        1,
+        -1,
+        null
+      ]
+    },
+    "casefold",
+    "re",
+    "sub",
+    "[`*_\\s]",
+    "normalized_labels",
+    "normalized_header",
+    "<genexpr>",
+    "CustomProviderLocalDocumentProfiles._markdown_table_header_index.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "-",
+        "—",
+        "–"
+      ]
+    },
+    {
+      "maxItems": 0,
+      "minItems": 0
+    },
+    "\\d+",
+    "maxItems",
+    "min",
+    "_MAX_MEDIA_INPUTS_PER_KIND",
+    "max",
+    "minItems",
+    "必填",
+    "(\\d+)\\s*[-–—~～]\\s*(\\d+)\\s*[sS秒]",
+    "group",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        2
+      ]
+    },
+    "integer",
+    "minimum",
+    "maximum",
+    "multipleOf",
+    "／",
+    "enum",
+    "default",
+    "(?:固定)?(\\d+)\\s*[sS秒]",
+    "固定",
+    "fullmatch",
+    "\\d+[sS秒]",
+    "CustomProviderLocalDocumentProfiles._documented_video_duration_schema.<locals>.<genexpr>",
+    "index",
+    "lines",
+    "_markdown_table_cells",
+    "model",
+    "_markdown_table_header_index",
+    "模型",
+    "resolution",
+    "分辨率",
+    "duration",
+    "时长",
+    "images",
+    "参考图",
+    "videos",
+    "参考视频",
+    "referencevideos",
+    "audios",
+    "参考音频",
+    "referenceaudios",
+    "generateAudio",
+    "出声",
+    "generateaudio",
+    {
+      "_type": "tuple",
+      "items": [
+        "model",
+        "resolution",
+        "duration"
+      ]
+    },
+    "row_index",
+    "column_indexes",
+    "`([^`]+)`",
+    "(?<![A-Za-z0-9])(?:480|540|720|1080)\\s*[pP]|4\\s*[kK](?![A-Za-z0-9])",
+    "\\s+",
+    "upper",
+    "resolution_values",
+    "_documented_video_duration_schema",
+    "resolutionValues",
+    "durationSchema",
+    "_documented_media_limit",
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        "-",
+        "—",
+        "–",
+        "否"
+      ]
+    },
+    "json",
+    "loads",
+    "dumps",
+    "capability",
+    "capabilities",
+    ":?-{3,}:?",
+    "replace",
+    {
+      "_type": "tuple",
+      "items": [
+        " ",
+        ""
+      ]
+    },
+    "CustomProviderLocalDocumentProfiles._local_document_video_model_capabilities.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "enum"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "int",
+        "float"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "minimum"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "maximum"
+      ]
+    },
+    "items",
+    {
+      "_type": "frozenset",
+      "items": [
+        "minimum",
+        "default",
+        "type",
+        "maximum",
+        "enum",
+        "multipleOf"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "default"
+      ]
+    },
+    "_documented_schema_default_is_valid",
+    {
+      "_type": "tuple",
+      "items": [
+        "requestSchema"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "properties"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "required"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "resolutionValues"
+      ]
+    },
+    "_merge_documented_parameter_schema",
+    "string",
+    {
+      "_type": "tuple",
+      "items": [
+        "durationSchema"
+      ]
+    },
+    "ratio",
+    {
+      "_type": "tuple",
+      "items": [
+        "type",
+        "enum",
+        "default"
+      ]
+    },
+    {
+      "type": "string"
+    },
+    "16:9",
+    {
+      "_type": "tuple",
+      "items": [
+        "images"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "image_url",
+        "input_images",
+        "image_urls",
+        "image",
+        "reference_images",
+        "reference_image",
+        "images",
+        "input_image"
+      ]
+    },
+    "reference_videos",
+    {
+      "_type": "tuple",
+      "items": [
+        "videos"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "input_videos",
+        "reference_video",
+        "video_url",
+        "video_urls",
+        "input_video",
+        "video",
+        "reference_videos"
+      ]
+    },
+    "reference_audios",
+    {
+      "_type": "tuple",
+      "items": [
+        "audios"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "reference_audio",
+        "reference_audios",
+        "input_audio",
+        "audio",
+        "audio_url",
+        "input_audios",
+        "audio_urls"
+      ]
+    },
+    "properties",
+    {
+      "_type": "tuple",
+      "items": [
+        "-",
+        "_"
+      ]
+    },
+    "pop",
+    "required",
+    "discard",
+    {
+      "_type": "tuple",
+      "items": [
+        "maxItems"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "minItems"
+      ]
+    },
+    "array",
+    {
+      "type": "string",
+      "format": "uri"
+    },
+    "add",
+    {
+      "_type": "tuple",
+      "items": [
+        "n",
+        "count",
+        "num_images"
+      ]
+    },
+    "generate_audio",
+    {
+      "_type": "tuple",
+      "items": [
+        "generateAudio"
+      ]
+    },
+    {
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "fixedParams"
+      ]
+    },
+    "n",
+    "fixedParams",
+    {
+      "type": "object"
+    },
+    "sorted",
+    "requestSchema",
+    {
+      "_type": "tuple",
+      "items": [
+        "uiMappings"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "parameters"
+      ]
+    },
+    "reference_images",
+    "count",
+    "parameters",
+    "uiMappings",
+    {
+      "_type": "tuple",
+      "items": [
+        "ratio",
+        "aspect_ratio"
+      ]
+    },
+    "CustomProviderLocalDocumentProfiles._apply_seedance2_documented_capability.<locals>.<genexpr>",
+    "_local_document_video_model_capabilities",
+    "_local_document_ratio_enum",
+    "updated_profiles",
+    {
+      "_type": "tuple",
+      "items": [
+        "kinds"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "modelIds"
+      ]
+    },
+    "is_seedance2_custom_provider_model",
+    "video",
+    "modelIds",
+    "append",
+    "_apply_seedance2_documented_capability",
+    "profile",
+    "ratio_values",
+    "updated_properties",
+    "raw_parameters",
+    {
+      "_type": "tuple",
+      "items": [
+        "values"
+      ]
+    },
+    "uiValue",
+    "requestValue",
+    "label",
+    "updated_parameters",
+    "_LOCAL_VIDEO_TASK_STATUS_ENDPOINT_RE",
+    "(?:异步|asynchronous)",
+    "IGNORECASE",
+    "(?<![A-Za-z0-9_])task_id(?![A-Za-z0-9_])",
+    "result_url",
+    "\"status\"",
+    "_safe_task_statuses",
+    "_LOCAL_TASK_STATUS_VALUE_RE",
+    "_TASK_SUCCESS_STATUS_ALIASES",
+    "succeeded",
+    "_TASK_FAILURE_STATUS_ALIASES",
+    "failed",
+    {
+      "_type": "tuple",
+      "items": [
+        "fail_reason",
+        "failure_reason",
+        "error_message"
+      ]
+    },
+    "[\"']",
+    "escape",
+    "[\"']\\s*:",
+    "document_text",
+    {
+      "_type": "tuple",
+      "items": [
+        "error"
+      ]
+    },
+    "taskIdPath",
+    "task_id",
+    "statusEndpoint",
+    {
+      "_type": "tuple",
+      "items": [
+        "path"
+      ]
+    },
+    "/{taskId}",
+    "statusPath",
+    "status",
+    "resultPaths",
+    "url",
+    "errorPaths",
+    "successStatuses",
+    "failedStatuses",
+    "pollIntervalMs",
+    5000,
+    "maxWaitMs",
+    1800000,
+    "_LOCAL_ASSET_UPLOAD_ENDPOINT_RE",
+    "multipart",
+    "(?:字段名[^\\n]{0,120}[`'\\\"]?file|(?:-F|form-data)[^\\n]{0,120}\\bfile\\b)",
+    "(?<![A-Za-z0-9_])url(?![A-Za-z0-9_])",
+    {
+      "image": {
+        "label": "(?:图片|\\bimage\\b)",
+        "extensions": "(?:jpg|jpeg|png|webp)"
+      },
+      "audio": {
+        "label": "(?:音频|\\baudio\\b)",
+        "extensions": "(?:mp3|wav|m4a|aac|ogg|flac|webm)"
+      },
+      "video": {
+        "label": "(?:视频|\\bvideo\\b)",
+        "extensions": "(?:mp4|mov|m4v|webm|avi|mkv)"
+      }
+    },
+    "start",
+    6000,
+    "line",
+    "(\\d+(?:\\.\\d+)?)\\s*(?:MB|MiB)",
+    "match",
+    "^\\s*\\|\\s*",
+    "\\s*\\|",
+    "(?<![A-Za-z0-9])",
+    "extensions",
+    "(?![A-Za-z0-9])",
+    "jpeg",
+    "jpg",
+    "allowedExtensions",
+    "maxBytes",
+    1024,
+    "constraints_by_kind",
+    "endpoint",
+    "method",
+    "POST",
+    "multipartField",
+    "responsePath",
+    "inputKinds",
+    "constraintsByKind",
+    "\\n\\s*(?:GET|POST|PUT|PATCH|DELETE)\\s*(?:\\n|\\s)+/[A-Za-z0-9{}._~:/-]+",
+    "finditer",
+    "next_operation_re",
+    {
+      "_type": "slice",
+      "items": [
+        16,
+        null,
+        null
+      ]
+    },
+    16,
+    240,
+    "(?:请求体参数|request\\s+body|multipart/form-data)",
+    "segments",
+    {
+      "_type": "tuple",
+      "items": [
+        "(?im)^\\s*(?P<name>[A-Za-z_][A-Za-z0-9_.-]{0,63})\\s*\\n\\s*(?P<type>string|integer|number|boolean|file|array|object)\\s*\\n\\s*(?P<required>是|否|required|optional|条件|conditional)\\s*(?:\\n|$)"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "type"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "是",
+        "required"
+      ]
+    },
+    "text",
+    "blocks",
+    "output",
+    "(?P<prefix>.*?)(?P<first>[A-Za-z0-9]+)(?P<rest>(?:/[A-Za-z0-9]+)+)",
+    {
+      "_type": "tuple",
+      "items": [
+        "prefix"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "first"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "rest"
+      ]
+    },
+    "lstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "(?im)^\\s*(?P<label>[A-Za-z0-9][A-Za-z0-9._/-]{1,80})\\s*\\n\\s*[：:]\\s*(?:\\n|$)"
+      ]
+    },
+    "_document_model_label_values",
+    {
+      "_type": "tuple",
+      "items": [
+        "label"
+      ]
+    },
+    "_document_parameter_blocks",
+    {
+      "_type": "tuple",
+      "items": [
+        "model"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prompt"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "text"
+      ]
+    },
+    "multipart/form-data",
+    {
+      "model": {
+        "type": "string"
+      },
+      "prompt": {
+        "type": "string"
+      }
+    },
+    "prompt",
+    {
+      "_type": "tuple",
+      "items": [
+        "n"
+      ]
+    },
+    {
+      "type": "integer"
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "size"
+      ]
+    },
+    "_document_parameter_text_for_model",
+    "_unique_document_values",
+    "\\b\\d{2,5}\\s*[xX×]\\s*\\d{2,5}\\b",
+    "(?<![A-Za-z])auto(?![A-Za-z])",
+    {
+      "_type": "tuple",
+      "items": [
+        "auto"
+      ]
+    },
+    "size",
+    "_size_aspect_ratio_mapping_from_schema",
+    {
+      "role": "advanced"
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "quality"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "low",
+        "medium",
+        "high",
+        "auto"
+      ]
+    },
+    "(?<![A-Za-z])",
+    "(?![A-Za-z])",
+    "quality_block",
+    "auto",
+    "quality",
+    {
+      "role": "quality"
+    },
+    "data\\s*\\[[^\\]]*\\]\\s*\\.?\\s*b64_json",
+    "data[].b64_json",
+    "data\\s*\\.\\s*b64_json",
+    "data.b64_json",
+    {
+      "kinds": [
+        "image"
+      ]
+    },
+    {
+      "endpoint": "/v1/images/generations"
+    },
+    {
+      "method": "POST"
+    },
+    {
+      "requestEncoding": "application/json"
+    },
+    "object",
+    {
+      "responsePaths": []
+    },
+    "responseBase64",
+    "dataPaths",
+    "defaultMimeType",
+    "image/png",
+    {
+      "operationId": "documentedImageGeneration"
+    },
+    "\\s*[xX×]\\s*",
+    "x",
+    "CustomProviderLocalDocumentProfiles._standard_image_generation_profile_from_segment.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "image"
+      ]
+    },
+    "(?:最多|max(?:imum)?(?:\\s+of)?)\\s*(\\d{1,3})\\s*(?:张|images?|files?)",
+    8,
+    "image",
+    {
+      "type": "string",
+      "format": "binary"
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "model",
+        "n"
+      ]
+    },
+    {
+      "quality": {
+        "_type": "tuple",
+        "items": [
+          "low",
+          "medium",
+          "high",
+          "auto"
+        ]
+      },
+      "background": {
+        "_type": "tuple",
+        "items": [
+          "transparent",
+          "opaque",
+          "auto"
+        ]
+      },
+      "moderation": {
+        "_type": "tuple",
+        "items": [
+          "low",
+          "auto"
+        ]
+      }
+    },
+    "ui_parameters",
+    {
+      "endpoint": "/v1/images/edits"
+    },
+    {
+      "requestEncoding": "multipart/form-data"
+    },
+    {
+      "operationId": "documentedImageEdit"
+    },
+    "/v1(?:alpha|beta)?/models/\\{model\\}:generateContent",
+    8000,
+    {
+      "_type": "tuple",
+      "items": [
+        "inline[_\\s.-]?data",
+        "generationConfig",
+        "imageConfig",
+        "\\bimage_bytes\\b"
+      ]
+    },
+    "aspectRatio",
+    "imageSize",
+    1200,
+    "(?<!\\d)(\\d{1,2}:\\d{1,2})(?!\\d)",
+    "(?<![A-Za-z0-9])(?:0\\.5K|1K|2K|4K)(?![A-Za-z0-9])",
+    "(?:最多(?:支持)?|up\\s+to|max(?:imum)?(?:\\s+of)?)\\s*(\\d{1,2})\\s*(?:张(?:图片)?|images?|files?)",
+    "kinds",
+    {
+      "_type": "tuple",
+      "items": [
+        0
+      ]
+    },
+    "requestEncoding",
+    "application/json",
+    "contents",
+    "parts",
+    {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "inline_data": {
+          "type": "object",
+          "properties": {
+            "mime_type": {
+              "type": "string"
+            },
+            "data": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "generationConfig",
+    "responseModalities",
+    {
+      "type": "array"
+    },
+    "imageConfig",
+    "responsePaths",
+    {
+      "dataPaths": [
+        "image.image_bytes"
+      ],
+      "defaultMimeType": "image/png"
+    },
+    "operationId",
+    "documentedNativeGeminiImageGeneration",
+    "segment",
+    "CustomProviderLocalDocumentProfiles._documented_native_gemini_image_profile.<locals>.<genexpr>",
+    "gemini",
+    "banana",
+    "_profile_matches_model",
+    "endpoint_pattern",
+    {
+      "_type": "tuple",
+      "items": [
+        "endpoint"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        1,
+        null,
+        null
+      ]
+    },
+    "profiles",
+    "_detailed_document_operation_segments",
+    "/v1/images/generations",
+    {
+      "_type": "tuple",
+      "items": [
+        "models"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "kind"
+      ]
+    },
+    "_model_upstream_id",
+    "generation_segments",
+    "_standard_image_generation_profile_from_segment",
+    "upstream_model_id",
+    "documented_profile",
+    "_replace_or_append_documented_profile",
+    "supplemented",
+    "/images?/generations/?$",
+    "_documented_native_gemini_image_profile",
+    "_looks_like_native_gemini_image_model",
+    "CustomProviderLocalDocumentProfiles._supplement_documented_native_gemini_image_profiles.<locals>.<genexpr>",
+    "/v1/images/edits",
+    "edit_segments",
+    "_standard_image_edit_profile_from_segment",
+    "/images?/edits/?$",
+    "_local_document_asset_upload",
+    "intersection",
+    {
+      "_type": "set",
+      "items": [
+        "audio",
+        "image",
+        "video"
+      ]
+    },
+    "assetUpload",
+    "_local_document_video_task_lifecycle",
+    {
+      "responsePaths": [
+        "task_id"
+      ]
+    },
+    "taskLifecycle",
+    "lifecycle",
+    "origin",
+    "has_location",
+    "backend.services.custom_provider_model_family",
+    {
+      "_type": "tuple",
+      "items": [
+        "is_seedance2_custom_provider_model"
+      ]
+    },
+    "backend.services.custom_provider_local_document_profiles",
+    "CustomProviderLocalDocumentProfiles",
+    "__qualname__",
+    "CustomProviderLocalDocumentProfiles._local_document_ratio_enum",
+    "CustomProviderLocalDocumentProfiles._markdown_table_cells",
+    "CustomProviderLocalDocumentProfiles._markdown_table_header_index",
+    "CustomProviderLocalDocumentProfiles._documented_media_limit",
+    "CustomProviderLocalDocumentProfiles._documented_video_duration_schema",
+    "CustomProviderLocalDocumentProfiles._local_document_video_model_capabilities",
+    "CustomProviderLocalDocumentProfiles._documented_schema_default_is_valid",
+    "CustomProviderLocalDocumentProfiles._merge_documented_parameter_schema",
+    "CustomProviderLocalDocumentProfiles._apply_seedance2_documented_capability",
+    "_apply_local_document_seedance2_capabilities",
+    "CustomProviderLocalDocumentProfiles._apply_local_document_seedance2_capabilities",
+    "_apply_local_document_ratio_enum",
+    "CustomProviderLocalDocumentProfiles._apply_local_document_ratio_enum",
+    "CustomProviderLocalDocumentProfiles._local_document_video_task_lifecycle",
+    "CustomProviderLocalDocumentProfiles._local_document_asset_upload",
+    "CustomProviderLocalDocumentProfiles._detailed_document_operation_segments",
+    "CustomProviderLocalDocumentProfiles._document_parameter_blocks",
+    "CustomProviderLocalDocumentProfiles._unique_document_values",
+    "CustomProviderLocalDocumentProfiles._document_model_label_values",
+    "CustomProviderLocalDocumentProfiles._document_parameter_text_for_model",
+    "CustomProviderLocalDocumentProfiles._standard_image_generation_profile_from_segment",
+    "CustomProviderLocalDocumentProfiles._standard_image_edit_profile_from_segment",
+    "CustomProviderLocalDocumentProfiles._documented_native_gemini_image_profile",
+    "CustomProviderLocalDocumentProfiles._looks_like_native_gemini_image_model",
+    "CustomProviderLocalDocumentProfiles._replace_or_append_documented_profile",
+    "_supplement_documented_image_generation_profiles",
+    "CustomProviderLocalDocumentProfiles._supplement_documented_image_generation_profiles",
+    "_supplement_documented_native_gemini_image_profiles",
+    "CustomProviderLocalDocumentProfiles._supplement_documented_native_gemini_image_profiles",
+    "_supplement_documented_image_edit_profiles",
+    "CustomProviderLocalDocumentProfiles._supplement_documented_image_edit_profiles",
+    "_apply_document_asset_upload",
+    "CustomProviderLocalDocumentProfiles._apply_document_asset_upload",
+    "_apply_local_document_video_task_lifecycle",
+    "CustomProviderLocalDocumentProfiles._apply_local_document_video_task_lifecycle",
+    "backend/services/custom_provider_local_document_profiles.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "marker",
+        "segment"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "cell"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "key",
+        "column_indexes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "label",
+        "normalized_header"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "profile",
+        "cls",
+        "model"
+      ]
+    },
+    "<module backend.services.custom_provider_local_document_profiles>",
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profiles",
+        "document_text",
+        "asset_upload",
+        "updated_profiles",
+        "profile",
+        "kinds"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profiles",
+        "document_text",
+        "ratio_values",
+        "updated_profiles",
+        "profile",
+        "kinds",
+        "request_schema",
+        "properties",
+        "ratio_property_names",
+        "updated_properties",
+        "name",
+        "raw_schema",
+        "property_schema",
+        "default_value",
+        "updated_profile",
+        "raw_ui_mappings",
+        "raw_parameters",
+        "updated_parameters",
+        "raw_mapping"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profiles",
+        "document_text",
+        "documented_models",
+        "ratio_values",
+        "updated_profiles",
+        "profile",
+        "kinds",
+        "model_ids",
+        "matched_model_ids",
+        "unmatched_model_ids",
+        "model_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profiles",
+        "document_text",
+        "lifecycle",
+        "updated_profiles",
+        "profile",
+        "kinds"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profile",
+        "capability",
+        "ratio_values",
+        "updated",
+        "request_schema",
+        "properties",
+        "required",
+        "resolution_values",
+        "duration_schema",
+        "ratio_property",
+        "existing_ratio",
+        "ratio_default",
+        "media_contracts",
+        "property_name",
+        "contract",
+        "aliases",
+        "existing_name",
+        "max_items",
+        "min_items",
+        "normalized_name",
+        "fixed_params",
+        "raw_ui_mappings",
+        "raw_parameters",
+        "reset_names"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "document_text",
+        "endpoint",
+        "text",
+        "segments",
+        "endpoint_re",
+        "next_operation_re",
+        "match",
+        "tail",
+        "next_match",
+        "end",
+        "segment"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "label",
+        "normalized",
+        "values",
+        "shorthand",
+        "prefix"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "segment",
+        "header_re",
+        "matches",
+        "blocks",
+        "index",
+        "match",
+        "name",
+        "end"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "model_id",
+        "block_text",
+        "text",
+        "normalized_model_id",
+        "label_re",
+        "matches",
+        "index",
+        "match",
+        "end"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "value",
+        "text",
+        "values"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "document_text",
+        "text",
+        "endpoint_match",
+        "segment",
+        "required_markers",
+        "aspect_match",
+        "image_size_match",
+        "aspect_end",
+        "aspect_ratios",
+        "image_size_values",
+        "max_images_match",
+        "max_images"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "schema",
+        "value",
+        "enum_values",
+        "minimum",
+        "maximum"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "text",
+        "range_match",
+        "minimum",
+        "maximum",
+        "values",
+        "fixed_match"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "text",
+        "document_text",
+        "endpoint_match",
+        "constraints_by_kind",
+        "media_patterns",
+        "asset_section",
+        "line",
+        "media_kind",
+        "pattern",
+        "size_match",
+        "is_media_limit_row",
+        "extensions",
+        "normalized_extensions"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "text",
+        "richest_values",
+        "line",
+        "values",
+        "width",
+        "height",
+        "canonical"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "text",
+        "lines",
+        "capabilities",
+        "index",
+        "headers",
+        "separator",
+        "column_indexes",
+        "row_index",
+        "cells",
+        "model_cell",
+        "model_ids",
+        "resolution_values",
+        "value",
+        "canonical",
+        "duration_schema",
+        "capability",
+        "model_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "text",
+        "document_text",
+        "status_endpoint_match",
+        "documented_statuses",
+        "success_statuses",
+        "failed_statuses",
+        "error_paths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "model_id",
+        "normalized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "line",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "headers",
+        "labels",
+        "normalized_labels",
+        "index",
+        "header",
+        "normalized_header"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "existing",
+        "documented",
+        "preserved",
+        "merged",
+        "existing_default"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profiles",
+        "model",
+        "documented_profile",
+        "endpoint_pattern",
+        "matching_indexes",
+        "index"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "model_id",
+        "segment",
+        "blocks",
+        "image_block",
+        "prompt_block",
+        "max_items_match",
+        "max_items",
+        "properties",
+        "required",
+        "ui_parameters",
+        "name",
+        "block",
+        "size_block",
+        "size_values",
+        "dimension_mapping",
+        "documented_enums",
+        "candidates",
+        "values",
+        "base64_paths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "model_id",
+        "segment",
+        "blocks",
+        "model_block",
+        "prompt_block",
+        "normalized_model_id",
+        "properties",
+        "required",
+        "n_block",
+        "ui_parameters",
+        "size_block",
+        "size_text",
+        "size_values",
+        "dimension_mapping",
+        "quality_block",
+        "quality_values",
+        "base64_paths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "bundle",
+        "profiles",
+        "document_text",
+        "supplemented",
+        "edit_segments",
+        "model",
+        "upstream_model_id",
+        "profile",
+        "segment"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "bundle",
+        "profiles",
+        "document_text",
+        "supplemented",
+        "generation_segments",
+        "model",
+        "upstream_model_id",
+        "documented_profile",
+        "segment"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "bundle",
+        "profiles",
+        "document_text",
+        "supplemented",
+        "documented_profile",
+        "model",
+        "upstream_model_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "values",
+        "output",
+        "value",
+        "normalized"
+      ]
+    }
+  ]
+}

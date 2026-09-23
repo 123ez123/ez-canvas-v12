@@ -1,0 +1,14 @@
+{
+  "v1_obfuscated_identifier_occurrences": 588759,
+  "v2_obfuscated_identifier_occurrences": 467136,
+  "reduced_occurrences": 121623,
+  "reduction_percent": 20.66,
+  "v2_js_files": 1789,
+  "v2_js_files_with_remaining_obfuscated_identifiers": 1695,
+  "strategy": [
+    "rename obfuscated import aliases from module filenames/imported names",
+    "rename high-confidence locals from resolver/getter/builder return names and member names",
+    "rename only high-confidence object parameters from observed property sets",
+    "leave uncertain identifiers unchanged"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "version": "V11",
+  "generatedAt": 1790146037,
+  "totalFiles": 3331,
+  "totalBytes": 390331239,
+  "recoveryEstimate": {
+    "overallMaintainableFunctionalEquivalent": "90-92%",
+    "workingMidpoint": "~91%",
+    "publishedContentsPreserved": "99-100%"
+  },
+  "wholeAppCoverage": {
+    "implemented": 62,
+    "limited": 12,
+    "captured": 0,
+    "missing": 0,
+    "total": 74,
+    "contractCovered": 74,
+    "contractCoveragePercent": 100.0,
+    "implementedPercent": 83.8
+  },
+  "routeLiteralCoverage": {
+    "implemented": 110,
+    "limited": 88,
+    "captured": 0,
+    "missing": 0,
+    "total": 198,
+    "contractCovered": 198,
+    "contractCoveragePercent": 100.0,
+    "implementedPercent": 55.6
+  },
+  "workflowReplay": {
+    "passed": 32,
+    "total": 32,
+    "passPercent": 100,
+    "telemetry": {
+      "requests": 50,
+      "statusCounts": {
+        "200": 50
+      },
+      "recoveryCodeCounts": {}
+    }
+  },
+  "validationPipeline": {
+    "passed": 7,
+    "total": 7
+  },
+  "sourceIdenticalToPreservedBaseline": true,
+  "runtimeIdenticalToPreservedBaseline": true,
+  "sourceTreeSha256": "b3efcb1c816dbf5c7f82bb019f11379fee38edc9d15d3e7e1565c27b7a26eb06",
+  "runtimeTreeSha256": "96bc3139429481f957b1d2244fcbe887a27f80691aaf0f9cd2d5fa6840912617",
+  "remainingMethodSpecificLimits": [
+    {
+      "method": "POST",
+      "route": "/api/v2/cli-providers/generate-image",
+      "sources": [
+        "api/cliProviderApi.js"
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/cli-providers/generate-text",
+      "sources": [
+        "api/cliProviderApi.js",
+        "api/cliTextStream.js"
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/matting/sam3/prepare",
+      "sources": [
+        "api/mattingApi.js"
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/matting/sam3/segment",
+      "sources": [
+        "api/mattingApi.js"
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/matting/sam3/segment_raw",
+      "sources": [
+        "api/mattingApi.js"
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/proxy/apimart-upload",
+      "sources": [
+        "api/apimartUploadApi.js",
+        "api/providerConnectionTestApi.js"
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/proxy/completions",
+      "sources": [
+        "api/providerConnectionTestApi.js"
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/proxy/image",
+      "sources": [
+        "api/apimartPrivateAvatarApi.js",
+        "api/providerConnectionTestApi.js",
+        "api/runninghubWorkflowApi.js"
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/proxy/task",
+      "sources": [
+        "api/apimartPrivateAvatarApi.js",
+        "api/volcengineFileApi.js"
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/proxy/upload",
+      "sources": [
+        "api/volcengineFileApi.js"
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/runninghubwf/cancel",
+      "sources": [
+        "api/runninghubTaskApi.js"
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/runninghubwf/run",
+      "sources": [
+        "api/runninghubWorkflowApi.js"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "passed": 12,
+  "total": 12,
+  "tests": [
+    {
+      "name": "health",
+      "passed": true
+    },
+    {
+      "name": "dreamina_status",
+      "passed": true
+    },
+    {
+      "name": "dreamina_query_missing_id",
+      "passed": true
+    },
+    {
+      "name": "dreamina_empty_text2image_rejected",
+      "passed": true
+    },
+    {
+      "name": "comfy_prompt_validation",
+      "passed": true
+    },
+    {
+      "name": "comfy_history_validation",
+      "passed": true
+    },
+    {
+      "name": "person_pack_status",
+      "passed": true
+    },
+    {
+      "name": "person_pack_install_native_required",
+      "passed": true
+    },
+    {
+      "name": "media_missing_src",
+      "passed": true
+    },
+    {
+      "name": "story_txt_multipart",
+      "passed": true
+    },
+    {
+      "name": "runninghub_safe_mode",
+      "passed": true
+    },
+    {
+      "name": "recovery_header",
+      "passed": true
+    }
+  ],
+  "generatedAt": 1790137886.7330143
+}

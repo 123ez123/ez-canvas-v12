@@ -1,0 +1,5588 @@
+{
+  "module": "backend.services.json_file_route_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/json_file_route_service.py"
+    ],
+    "routes": [
+      "/api/v2/projects",
+      "/api/v2/projects/",
+      "/api/v2/assets",
+      "/api/v2/workflows",
+      "/api/v2/user/file-save-paths/migration/status",
+      "/api/v2/user/",
+      "/api/v2/user/presets",
+      "/api/v2/projects/save",
+      "/api/v2/assets/save",
+      "/api/v2/workflows/save",
+      "/api/v2/user/file-save-paths/migration/start",
+      "/api/v2/assets/",
+      "/api/v2/workflows/"
+    ],
+    "qualnames": [
+      ".json",
+      "JsonFileRouteService._safe_flat_filename.<locals>.<genexpr>",
+      ".bak",
+      ".bak.",
+      ".corrupt-",
+      "JsonFileRouteService._list_projects.<locals>.<lambda>",
+      "JsonFileRouteService._asset_primary_media_paths.<locals>.push",
+      ".thumb.",
+      ".display.",
+      "JsonFileRouteService._list_assets.<locals>.<lambda>",
+      "settings.json",
+      "JsonFileRouteService._rename_project.<locals>.<genexpr>",
+      "urllib.parse",
+      "backend.services.media_file_route_service",
+      "backend.services.json_file_route_service",
+      ".aicanvas",
+      "JsonFileRouteService.__init__",
+      "JsonFileRouteService._json_ok",
+      "JsonFileRouteService._json_err",
+      "JsonFileRouteService._parse_json_object",
+      "JsonFileRouteService._parse_json_value",
+      "JsonFileRouteService._safe_json_filename",
+      "JsonFileRouteService._valid_json_path_fragment",
+      "JsonFileRouteService._safe_project_path_fragment",
+      "JsonFileRouteService._safe_flat_filename",
+      "JsonFileRouteService._resolve_flat_file_path",
+      "JsonFileRouteService._project_name_from_filename",
+      "JsonFileRouteService._safe_name",
+      "JsonFileRouteService._load_json_file",
+      "JsonFileRouteService._write_json_file",
+      "JsonFileRouteService._read_json_file",
+      "JsonFileRouteService._user_json_backup_path",
+      "JsonFileRouteService._validate_project_payload",
+      "JsonFileRouteService._project_has_meaningful_content",
+      "JsonFileRouteService._read_project_file",
+      "JsonFileRouteService._project_backup_path",
+      "JsonFileRouteService._project_backup_paths",
+      "JsonFileRouteService._read_valid_project_backup",
+      "JsonFileRouteService._write_project_backup_chain",
+      "JsonFileRouteService._preserve_corrupt_project_file",
+      "JsonFileRouteService._list_projects",
+      "JsonFileRouteService._load_project",
+      "JsonFileRouteService._list_json_objects",
+      "JsonFileRouteService._first_query_value",
+      "JsonFileRouteService._parse_int",
+      "JsonFileRouteService._normalize_virtual_path",
+      "JsonFileRouteService._asset_primary_media_paths",
+      "JsonFileRouteService._looks_like_preview_derivative",
+      "JsonFileRouteService._virtual_media_path_exists",
+      "JsonFileRouteService._generation_history_media_exists",
+      "JsonFileRouteService._list_assets",
+      "JsonFileRouteService._load_user_json",
+      "JsonFileRouteService._save_project",
+      "JsonFileRouteService._save_asset",
+      "JsonFileRouteService._save_workflow",
+      "JsonFileRouteService._save_user_json",
+      "JsonFileRouteService._start_file_save_migration_job",
+      "JsonFileRouteService._load_file_save_migration_status",
+      "JsonFileRouteService._delete_json_file",
+      "JsonFileRouteService._delete_project_file",
+      "JsonFileRouteService._rename_project",
+      "JsonFileRouteService.handle_get",
+      "JsonFileRouteService.handle_post",
+      "JsonFileRouteService.handle_delete",
+      "JsonFileRouteService.handle_patch",
+      ".0",
+      "<module backend.services.json_file_route_service>"
+    ],
+    "diagnostic_strings": [
+      "JSONDecodeError",
+      "Invalid JSON",
+      "Invalid request",
+      "Project not found",
+      "Project data file is unavailable or corrupted",
+      "User data file is unavailable or corrupted",
+      "Failed to preserve corrupted project data",
+      "Failed to back up project data",
+      "Failed to save project data",
+      "Asset ID required",
+      "Workflow ID required",
+      "Invalid filename",
+      "Failed to back up user data",
+      "Failed to save user data",
+      "File save migration is unavailable",
+      "Failed to delete project data",
+      "Name required",
+      "Failed to rename project data",
+      "Asset not found",
+      "Workflow not found",
+      "error"
+    ],
+    "string_count": 363
+  },
+  "functions": [
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__1___init__",
+      "address": "0x0000000100bbe8b8",
+      "size_to_next_symbol": 3192,
+      "instruction_lines": 798,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 13,
+        "call": 2,
+        "exception": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 13
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$threading",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$threading",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__2__json_ok",
+      "simple_name": "_json_ok",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__2__json_ok",
+      "address": "0x0000000100bbf654",
+      "size_to_next_symbol": 156,
+      "instruction_lines": 39,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._json_ok"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__3__json_err",
+      "simple_name": "_json_err",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__3__json_err",
+      "address": "0x0000000100bbf6f0",
+      "size_to_next_symbol": 1476,
+      "instruction_lines": 369,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._json_err"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__4__parse_json_object",
+      "simple_name": "_parse_json_object",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__4__parse_json_object",
+      "address": "0x0000000100bbfd74",
+      "size_to_next_symbol": 2232,
+      "instruction_lines": 558,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._parse_json_object"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 10,
+        "sequence": 3,
+        "call": 3,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$JsonFileRouteService",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$JsonFileRouteService",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__5__parse_json_value",
+      "simple_name": "_parse_json_value",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__5__parse_json_value",
+      "address": "0x0000000100bc0bb4",
+      "size_to_next_symbol": 1768,
+      "instruction_lines": 442,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._parse_json_value"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 9,
+        "sequence": 2,
+        "call": 2,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$JsonFileRouteService",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$JsonFileRouteService",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__6__safe_json_filename",
+      "simple_name": "_safe_json_filename",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__6__safe_json_filename",
+      "address": "0x0000000100bc129c",
+      "size_to_next_symbol": 1124,
+      "instruction_lines": 281,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._safe_json_filename"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$JsonFileRouteService",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$JsonFileRouteService",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__7__valid_json_path_fragment",
+      "simple_name": "_valid_json_path_fragment",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__7__valid_json_path_fragment",
+      "address": "0x0000000100bc1700",
+      "size_to_next_symbol": 1124,
+      "instruction_lines": 281,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._valid_json_path_fragment"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$JsonFileRouteService",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$JsonFileRouteService",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__8__safe_project_path_fragment",
+      "simple_name": "_safe_project_path_fragment",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__8__safe_project_path_fragment",
+      "address": "0x0000000100bc1b64",
+      "size_to_next_symbol": 1348,
+      "instruction_lines": 337,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._safe_project_path_fragment"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__9__safe_flat_filename",
+      "simple_name": "_safe_flat_filename",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__9__safe_flat_filename",
+      "address": "0x0000000100bc20a8",
+      "size_to_next_symbol": 2916,
+      "instruction_lines": 729,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._safe_flat_filename"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "call": 5,
+        "exception": 3,
+        "string": 1,
+        "subscript": 1,
+        "filesystem": 1,
+        "comparison": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$unquote",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_BASENAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$unquote",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$json_file_route_service$$$function__9__safe_flat_filename$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__10__resolve_flat_file_path",
+      "simple_name": "_resolve_flat_file_path",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__10__resolve_flat_file_path",
+      "address": "0x0000000100bc3dd4",
+      "size_to_next_symbol": 2752,
+      "instruction_lines": 688,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._resolve_flat_file_path"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 6,
+        "filesystem": 2,
+        "call": 3,
+        "attribute": 1,
+        "sequence": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__11__project_name_from_filename",
+      "simple_name": "_project_name_from_filename",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__11__project_name_from_filename",
+      "address": "0x0000000100bc4894",
+      "size_to_next_symbol": 3004,
+      "instruction_lines": 751,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._project_name_from_filename"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 4,
+        "string": 1,
+        "call": 2,
+        "iteration": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bc8",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Slice_New",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__12__safe_name",
+      "simple_name": "_safe_name",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__12__safe_name",
+      "address": "0x0000000100bc56b8",
+      "size_to_next_symbol": 1656,
+      "instruction_lines": 414,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b61f8",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._safe_name"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "string": 1,
+        "call": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__12__safe_name.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__12__safe_name.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__13__load_json_file",
+      "simple_name": "_load_json_file",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__13__load_json_file",
+      "address": "0x0000000100bc5d30",
+      "size_to_next_symbol": 3424,
+      "instruction_lines": 856,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._load_json_file"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 13,
+        "call": 5
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_OPEN",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__14__write_json_file",
+      "simple_name": "_write_json_file",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__14__write_json_file",
+      "address": "0x0000000100bc6b28",
+      "size_to_next_symbol": 3036,
+      "instruction_lines": 759,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._write_json_file"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 8,
+        "attribute": 2,
+        "call": 6,
+        "filesystem": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_DIRNAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_OPEN",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__15__read_json_file",
+      "simple_name": "_read_json_file",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__15__read_json_file",
+      "address": "0x0000000100bc7704",
+      "size_to_next_symbol": 2844,
+      "instruction_lines": 711,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._read_json_file"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 7,
+        "call": 5
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_OPEN",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__16__user_json_backup_path",
+      "simple_name": "_user_json_backup_path",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__16__user_json_backup_path",
+      "address": "0x0000000100bc8220",
+      "size_to_next_symbol": 1036,
+      "instruction_lines": 259,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._user_json_backup_path"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__17__validate_project_payload",
+      "simple_name": "_validate_project_payload",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__17__validate_project_payload",
+      "address": "0x0000000100bc862c",
+      "size_to_next_symbol": 1384,
+      "instruction_lines": 346,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._validate_project_payload"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 2,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__18__project_has_meaningful_content",
+      "simple_name": "_project_has_meaningful_content",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__18__project_has_meaningful_content",
+      "address": "0x0000000100bc8b94",
+      "size_to_next_symbol": 4816,
+      "instruction_lines": 1204,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._project_has_meaningful_content"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 5,
+        "call": 3,
+        "comparison": 2,
+        "string": 1,
+        "iteration": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_CBOOL_LONG_DIGIT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR_INFALLIBLE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__19__read_project_file",
+      "simple_name": "_read_project_file",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__19__read_project_file",
+      "address": "0x0000000100bc9f48",
+      "size_to_next_symbol": 1232,
+      "instruction_lines": 308,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._read_project_file"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__20__project_backup_path",
+      "simple_name": "_project_backup_path",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__20__project_backup_path",
+      "address": "0x0000000100bca418",
+      "size_to_next_symbol": 1316,
+      "instruction_lines": 329,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._project_backup_path"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "string": 3,
+        "sequence": 2,
+        "exception": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__21__project_backup_paths",
+      "simple_name": "_project_backup_paths",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__21__project_backup_paths",
+      "address": "0x0000000100bca93c",
+      "size_to_next_symbol": 2556,
+      "instruction_lines": 639,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._project_backup_paths"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 3,
+        "string": 2,
+        "iteration": 1,
+        "sequence": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_XRANGE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__22__read_valid_project_backup",
+      "simple_name": "_read_valid_project_backup",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__22__read_valid_project_backup",
+      "address": "0x0000000100bcb338",
+      "size_to_next_symbol": 3760,
+      "instruction_lines": 940,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._read_valid_project_backup"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 7,
+        "string": 2,
+        "iteration": 1,
+        "call": 2,
+        "filesystem": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_XRANGE1",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_FILE_EXISTS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__23__write_project_backup_chain",
+      "simple_name": "_write_project_backup_chain",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__23__write_project_backup_chain",
+      "address": "0x0000000100bcc1e8",
+      "size_to_next_symbol": 5308,
+      "instruction_lines": 1327,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._write_project_backup_chain"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "call": 6,
+        "string": 4,
+        "exception": 9,
+        "iteration": 1,
+        "filesystem": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_XRANGE3",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_FILE_EXISTS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__24__preserve_corrupt_project_file",
+      "simple_name": "_preserve_corrupt_project_file",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__24__preserve_corrupt_project_file",
+      "address": "0x0000000100bcd6a4",
+      "size_to_next_symbol": 1976,
+      "instruction_lines": 494,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b6298",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        },
+        {
+          "address": "0x00000001024b6338",
+          "cold_index": 2,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._preserve_corrupt_project_file"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "string": 2,
+        "exception": 2,
+        "dict": 2,
+        "sequence": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__24__preserve_corrupt_project_file.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__24__preserve_corrupt_project_file.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__24__preserve_corrupt_project_file.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__24__preserve_corrupt_project_file.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__25__list_projects",
+      "simple_name": "_list_projects",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__25__list_projects",
+      "address": "0x0000000100bcde5c",
+      "size_to_next_symbol": 4032,
+      "instruction_lines": 1008,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._list_projects"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "string": 3,
+        "exception": 5,
+        "call": 7,
+        "sequence": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_LISTDIR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$json_file_route_service$$$function__25__list_projects$$$function__1_lambda",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__25__list_projects$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__25__list_projects$$$function__1_lambda",
+      "address": "0x0000000100bcee70",
+      "size_to_next_symbol": 936,
+      "instruction_lines": 234,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__26__load_project",
+      "simple_name": "_load_project",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__26__load_project",
+      "address": "0x0000000100bcf218",
+      "size_to_next_symbol": 5536,
+      "instruction_lines": 1384,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._load_project"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "exception": 14,
+        "call": 14,
+        "subscript": 1,
+        "filesystem": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$unquote",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_FILE_EXISTS",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$unquote",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__27__list_json_objects",
+      "simple_name": "_list_json_objects",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__27__list_json_objects",
+      "address": "0x0000000100bd07b8",
+      "size_to_next_symbol": 5024,
+      "instruction_lines": 1256,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._list_json_objects"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "string": 4,
+        "attribute": 3,
+        "exception": 4,
+        "call": 4,
+        "sequence": 1,
+        "filesystem": 1,
+        "iteration": 1,
+        "subscript": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_FILE_EXISTS",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_LISTDIR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__28__first_query_value",
+      "simple_name": "_first_query_value",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__28__first_query_value",
+      "address": "0x0000000100bd1c7c",
+      "size_to_next_symbol": 2368,
+      "instruction_lines": 592,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._first_query_value"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "string": 2,
+        "exception": 2,
+        "call": 2,
+        "sequence": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__29__parse_int",
+      "simple_name": "_parse_int",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__29__parse_int",
+      "address": "0x0000000100bd25bc",
+      "size_to_next_symbol": 2584,
+      "instruction_lines": 646,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b63d8",
+          "cold_index": 1,
+          "size_to_next_symbol": 20
+        },
+        {
+          "address": "0x00000001024b63ec",
+          "cold_index": 2,
+          "size_to_next_symbol": 20
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._parse_int"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 6,
+        "call": 3,
+        "string": 1,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__29__parse_int.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__29__parse_int.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__29__parse_int.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__29__parse_int.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__30__normalize_virtual_path",
+      "simple_name": "_normalize_virtual_path",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__30__normalize_virtual_path",
+      "address": "0x0000000100bd2fd4",
+      "size_to_next_symbol": 1368,
+      "instruction_lines": 342,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._normalize_virtual_path"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "dict": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__31__asset_primary_media_paths",
+      "simple_name": "_asset_primary_media_paths",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__31__asset_primary_media_paths",
+      "address": "0x0000000100bd352c",
+      "size_to_next_symbol": 3716,
+      "instruction_lines": 929,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._asset_primary_media_paths"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "call": 3,
+        "subscript": 2,
+        "exception": 3,
+        "sequence": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Function_New",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__31__asset_primary_media_paths$$$function__1_push",
+      "simple_name": "push",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__31__asset_primary_media_paths$$$function__1_push",
+      "address": "0x0000000100bd43b0",
+      "size_to_next_symbol": 1980,
+      "instruction_lines": 495,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._asset_primary_media_paths.<locals>.push"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2,
+        "string": 2,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__32__looks_like_preview_derivative",
+      "simple_name": "_looks_like_preview_derivative",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__32__looks_like_preview_derivative",
+      "address": "0x0000000100bd4b6c",
+      "size_to_next_symbol": 1924,
+      "instruction_lines": 481,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._looks_like_preview_derivative"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2,
+        "string": 2,
+        "call": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__33__virtual_media_path_exists",
+      "simple_name": "_virtual_media_path_exists",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__33__virtual_media_path_exists",
+      "address": "0x0000000100bd52f0",
+      "size_to_next_symbol": 5600,
+      "instruction_lines": 1400,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._virtual_media_path_exists"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "call": 13,
+        "filesystem": 5,
+        "exception": 6,
+        "subscript": 3,
+        "sequence": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 7
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_list",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_FILE_EXISTS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__34__generation_history_media_exists",
+      "simple_name": "_generation_history_media_exists",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__34__generation_history_media_exists",
+      "address": "0x0000000100bd68d0",
+      "size_to_next_symbol": 4448,
+      "instruction_lines": 1112,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._generation_history_media_exists"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 9,
+        "exception": 4,
+        "string": 3,
+        "comparison": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__35__list_assets",
+      "simple_name": "_list_assets",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__35__list_assets",
+      "address": "0x0000000100bd7a30",
+      "size_to_next_symbol": 11484,
+      "instruction_lines": 2871,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._list_assets"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 16,
+        "call": 26,
+        "string": 10,
+        "comparison": 6,
+        "exception": 8,
+        "sequence": 1,
+        "iteration": 2,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 16
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 7
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS3",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$parse_qs",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$urlparse",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$json_file_route_service$$$function__35__list_assets$$$function__1_lambda",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__35__list_assets$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__35__list_assets$$$function__1_lambda",
+      "address": "0x0000000100bda9a8",
+      "size_to_next_symbol": 1632,
+      "instruction_lines": 408,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 2,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__36__load_user_json",
+      "simple_name": "_load_user_json",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__36__load_user_json",
+      "address": "0x0000000100bdb008",
+      "size_to_next_symbol": 6888,
+      "instruction_lines": 1722,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._load_user_json"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "exception": 18,
+        "call": 16,
+        "filesystem": 2,
+        "sequence": 2,
+        "subscript": 1,
+        "comparison": 1,
+        "string": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_OS_PATH_FILE_EXISTS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__37__save_project",
+      "simple_name": "_save_project",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__37__save_project",
+      "address": "0x0000000100bdcaf0",
+      "size_to_next_symbol": 10832,
+      "instruction_lines": 2708,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b6400",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024b6468",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._save_project"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 12,
+        "call": 31,
+        "exception": 28,
+        "dict": 3,
+        "string": 2,
+        "iteration": 2,
+        "subscript": 1,
+        "filesystem": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 12
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 9
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 9
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 7
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 6
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 6
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 3
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__37__save_project.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__37__save_project.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__38__save_asset",
+      "simple_name": "_save_asset",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__38__save_asset",
+      "address": "0x0000000100bdf7d8",
+      "size_to_next_symbol": 3176,
+      "instruction_lines": 794,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b65d8",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024b6640",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._save_asset"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "call": 8,
+        "attribute": 3,
+        "exception": 2,
+        "iteration": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__38__save_asset.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__38__save_asset.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__38__save_asset.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__38__save_asset.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__39__save_workflow",
+      "simple_name": "_save_workflow",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__39__save_workflow",
+      "address": "0x0000000100be0440",
+      "size_to_next_symbol": 3396,
+      "instruction_lines": 849,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b66a8",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024b6710",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._save_workflow"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "call": 9,
+        "exception": 2,
+        "iteration": 2,
+        "string": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__39__save_workflow.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__39__save_workflow.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__39__save_workflow.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__39__save_workflow.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__40__save_user_json",
+      "simple_name": "_save_user_json",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__40__save_user_json",
+      "address": "0x0000000100be1184",
+      "size_to_next_symbol": 8492,
+      "instruction_lines": 2123,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b6778",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._save_user_json"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 24,
+        "call": 22,
+        "attribute": 6,
+        "subscript": 1,
+        "iteration": 3,
+        "comparison": 1,
+        "string": 2,
+        "filesystem": 1,
+        "dict": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 5
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 5
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__40__save_user_json.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__41__start_file_save_migration_job",
+      "simple_name": "_start_file_save_migration_job",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__41__start_file_save_migration_job",
+      "address": "0x0000000100be32b0",
+      "size_to_next_symbol": 4056,
+      "instruction_lines": 1014,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b67e0",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024b6848",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._start_file_save_migration_job"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "exception": 8,
+        "string": 3,
+        "call": 7,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__41__start_file_save_migration_job.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__41__start_file_save_migration_job.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__41__start_file_save_migration_job.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__41__start_file_save_migration_job.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__42__load_file_save_migration_status",
+      "simple_name": "_load_file_save_migration_status",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__42__load_file_save_migration_status",
+      "address": "0x0000000100be4288",
+      "size_to_next_symbol": 4384,
+      "instruction_lines": 1096,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._load_file_save_migration_status"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "string": 4,
+        "exception": 9,
+        "call": 9
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$parse_qs",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$urlparse",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$parse_qs",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$urlparse",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__43__delete_json_file",
+      "simple_name": "_delete_json_file",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__43__delete_json_file",
+      "address": "0x0000000100be53a8",
+      "size_to_next_symbol": 2956,
+      "instruction_lines": 739,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._delete_json_file"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "call": 6,
+        "exception": 3,
+        "subscript": 1,
+        "filesystem": 2,
+        "attribute": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$unquote",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Slice_New",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_FILE_EXISTS",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$unquote",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__44__delete_project_file",
+      "simple_name": "_delete_project_file",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__44__delete_project_file",
+      "address": "0x0000000100be5f34",
+      "size_to_next_symbol": 6000,
+      "instruction_lines": 1500,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._delete_project_file"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "exception": 15,
+        "call": 15,
+        "filesystem": 3,
+        "subscript": 1,
+        "dict": 1,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_OS_PATH_FILE_EXISTS",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$unquote",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$unquote",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$os",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__45__rename_project",
+      "simple_name": "_rename_project",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__45__rename_project",
+      "address": "0x0000000100be77c8",
+      "size_to_next_symbol": 14928,
+      "instruction_lines": 3732,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b68b0",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService._rename_project"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 9,
+        "call": 29,
+        "iteration": 22,
+        "exception": 22,
+        "string": 5,
+        "sequence": 5,
+        "filesystem": 6,
+        "subscript": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 7
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 4
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$json_file_route_service$$$function__45__rename_project.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$json_file_route_service$unquote",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$json_file_route_service$$$function__45__rename_project$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__46_handle_get",
+      "simple_name": "handle_get",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__46_handle_get",
+      "address": "0x0000000100bebb94",
+      "size_to_next_symbol": 3544,
+      "instruction_lines": 886,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService.handle_get"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "comparison": 4,
+        "string": 4,
+        "call": 14,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__47_handle_post",
+      "simple_name": "handle_post",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__47_handle_post",
+      "address": "0x0000000100bec96c",
+      "size_to_next_symbol": 2108,
+      "instruction_lines": 527,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService.handle_post"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "comparison": 4,
+        "string": 4,
+        "call": 6,
+        "exception": 2,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__48_handle_delete",
+      "simple_name": "handle_delete",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__48_handle_delete",
+      "address": "0x0000000100bed1a8",
+      "size_to_next_symbol": 3096,
+      "instruction_lines": 774,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService.handle_delete"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 8,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.json_file_route_service",
+      "function_path": "function__49_handle_patch",
+      "simple_name": "handle_patch",
+      "symbol": "_impl_backend$services$json_file_route_service$$$function__49_handle_patch",
+      "address": "0x0000000100beddc0",
+      "size_to_next_symbol": 1820,
+      "instruction_lines": 455,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "JsonFileRouteService.handle_patch"
+      ],
+      "module_source_paths": [
+        "backend/services/json_file_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/projects",
+        "/api/v2/projects/",
+        "/api/v2/assets",
+        "/api/v2/workflows",
+        "/api/v2/user/file-save-paths/migration/status",
+        "/api/v2/user/",
+        "/api/v2/user/presets",
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save",
+        "/api/v2/user/file-save-paths/migration/start",
+        "/api/v2/assets/",
+        "/api/v2/workflows/"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

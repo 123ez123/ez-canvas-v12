@@ -1,0 +1,289 @@
+{
+  "module": "backend.services.cli_providers.cli_image_inputs",
+  "declared_count": 80,
+  "decoded_count": 80,
+  "decoded_bytes": 1652,
+  "chunk_size": 1653,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "data:video/",
+      "data:audio/"
+    ],
+    [
+      "start"
+    ],
+    [
+      "data:"
+    ],
+    [
+      ","
+    ],
+    [
+      "validate"
+    ],
+    [
+      "Path"
+    ],
+    [
+      "compact_image_reference"
+    ],
+    [
+      ".0",
+      "value"
+    ],
+    [
+      ".0",
+      "url"
+    ],
+    [
+      "payload",
+      "key",
+      "values"
+    ],
+    [
+      "input_urls",
+      "job_dir",
+      "resolve_local_image",
+      "references",
+      "index",
+      "url",
+      "header",
+      "_",
+      "encoded",
+      "suffix",
+      "content",
+      "exc",
+      "valid",
+      "destination",
+      "source"
+    ],
+    [
+      "payload",
+      "images"
+    ]
+  ],
+  "constants": [
+    "CLI ",
+    " 必须是图片地址数组",
+    "strip",
+    "<genexpr>",
+    "_urls.<locals>.<genexpr>",
+    "_urls",
+    "inputImageUrls",
+    "inputUrls",
+    "inputVideoUrls",
+    "inputAudioUrls",
+    "CLI 文本模型不支持视频或音频参考，请仅使用文本和图片",
+    "MAX_REFERENCE_IMAGES",
+    "OpenAI CLI 最多支持 ",
+    " 张参考图，当前共 ",
+    " 张",
+    "_UNSUPPORTED_MEDIA",
+    "search",
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": [
+            "data:video/",
+            "data:audio/"
+          ]
+        }
+      ]
+    },
+    "text_image_urls.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "start"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data:"
+      ]
+    },
+    "partition",
+    {
+      "_type": "tuple",
+      "items": [
+        ","
+      ]
+    },
+    "_INLINE_TYPES",
+    "MAX_INLINE_BYTES",
+    2,
+    3,
+    4,
+    "CLI 内嵌参考图仅支持不超过 20 MB 的 Base64 PNG、JPEG 或 WebP",
+    "base64",
+    "b64decode",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "validate"
+      ]
+    },
+    "binascii",
+    "Error",
+    "CLI 内嵌参考图 Base64 无效",
+    ".png",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "hex": "89504e470d0a1a0a",
+          "size": 8
+        }
+      ]
+    },
+    ".jpg",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "hex": "ffd8ff",
+          "size": 3
+        }
+      ]
+    },
+    ".webp",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "text": "RIFF",
+          "hex": "52494646",
+          "size": 4
+        }
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        8,
+        12,
+        null
+      ]
+    },
+    {
+      "_type": "bytes",
+      "text": "WEBP",
+      "hex": "57454250",
+      "size": 4
+    },
+    "CLI 内嵌参考图不是有效的 PNG、JPEG 或 WebP",
+    "Path",
+    "job_dir",
+    "reference-",
+    "write_bytes",
+    "resolve_local_image",
+    "suffix",
+    "shutil",
+    "copy2",
+    "references",
+    "compact_image_reference",
+    "destination",
+    "Ordered CLI image attachments, constrained to canvas media or inline images.",
+    "origin",
+    "has_location",
+    "re",
+    "pathlib",
+    {
+      "_type": "tuple",
+      "items": [
+        "Path"
+      ]
+    },
+    "backend.services.cli_providers.codex_image_references",
+    {
+      "_type": "tuple",
+      "items": [
+        "compact_image_reference"
+      ]
+    },
+    5,
+    20971520,
+    {
+      "data:image/png;base64": ".png",
+      "data:image/jpeg;base64": ".jpg",
+      "data:image/webp;base64": ".webp"
+    },
+    "\\.(?:mp4|mov|m4v|webm|mkv|avi|mpeg|mpg|3gp|mp3|wav|m4a|aac|flac|ogg|opus|wma)(?:[?#].*)?$",
+    "I",
+    "text_image_urls",
+    "prepare_reference_images",
+    "backend/services/cli_providers/cli_image_inputs.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "url"
+      ]
+    },
+    "<module backend.services.cli_providers.cli_image_inputs>",
+    {
+      "_type": "tuple",
+      "items": [
+        "payload",
+        "key",
+        "values"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "input_urls",
+        "job_dir",
+        "resolve_local_image",
+        "references",
+        "index",
+        "url",
+        "header",
+        "_",
+        "encoded",
+        "suffix",
+        "content",
+        "exc",
+        "valid",
+        "destination",
+        "source"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "payload",
+        "images"
+      ]
+    }
+  ]
+}

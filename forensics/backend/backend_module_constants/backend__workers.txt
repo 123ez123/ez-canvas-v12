@@ -1,0 +1,20 @@
+MODULE: backend.workers
+CHUNK_SIZE: 189
+
+ROUTES:
+
+SOURCE_PATHS:
+
+CONSTANT STRINGS:
+_NamespacePath
+backend.workers
+join
+environ
+NUITKA_PACKAGE_backend
+/not_existing
+workers
+NUITKA_PACKAGE_backend_workers
+<lambda>
+backend/workers
+args
+kw

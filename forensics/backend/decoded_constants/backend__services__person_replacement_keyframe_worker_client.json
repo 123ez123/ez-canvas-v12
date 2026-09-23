@@ -1,0 +1,96 @@
+{
+  "module": "backend.services.person_replacement_keyframe_worker_client",
+  "declared_count": 17,
+  "decoded_count": 17,
+  "decoded_bytes": 861,
+  "chunk_size": 862,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "video_path",
+      "start_sec",
+      "end_sec",
+      "output_path",
+      "output_fps",
+      "cv2_module",
+      "detect_people",
+      "max_samples",
+      "on_progress"
+    ],
+    [
+      "PERSON_KEYFRAME_MAX_SAMPLES_PER_SHOT",
+      "PERSON_KEYFRAME_MAX_SAMPLES_WHOLE_VIDEO",
+      "select_person_keyframe"
+    ],
+    [
+      "self",
+      "video_path",
+      "start_sec",
+      "end_sec",
+      "output_path",
+      "output_fps",
+      "cv2_module",
+      "detect_people",
+      "preserve_whole_video",
+      "on_progress"
+    ]
+  ],
+  "constants": [
+    "select_person_keyframe",
+    "PERSON_KEYFRAME_MAX_SAMPLES_WHOLE_VIDEO",
+    "PERSON_KEYFRAME_MAX_SAMPLES_PER_SHOT",
+    {
+      "_type": "tuple",
+      "items": [
+        "video_path",
+        "start_sec",
+        "end_sec",
+        "output_path",
+        "output_fps",
+        "cv2_module",
+        "detect_people",
+        "max_samples",
+        "on_progress"
+      ]
+    },
+    "origin",
+    "has_location",
+    "backend.workers.person_replacement_keyframe_worker",
+    {
+      "_type": "tuple",
+      "items": [
+        "PERSON_KEYFRAME_MAX_SAMPLES_PER_SHOT",
+        "PERSON_KEYFRAME_MAX_SAMPLES_WHOLE_VIDEO",
+        "select_person_keyframe"
+      ]
+    },
+    "backend.services.person_replacement_keyframe_worker_client",
+    "PersonReplacementKeyframeWorkerClient",
+    "__qualname__",
+    {
+      "preserve_whole_video": false,
+      "on_progress": null
+    },
+    "select",
+    "PersonReplacementKeyframeWorkerClient.select",
+    "backend/services/person_replacement_keyframe_worker_client.py",
+    "<module backend.services.person_replacement_keyframe_worker_client>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "video_path",
+        "start_sec",
+        "end_sec",
+        "output_path",
+        "output_fps",
+        "cv2_module",
+        "detect_people",
+        "preserve_whole_video",
+        "on_progress"
+      ]
+    }
+  ]
+}

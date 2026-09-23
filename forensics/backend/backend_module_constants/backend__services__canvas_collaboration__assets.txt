@@ -1,0 +1,186 @@
+MODULE: backend.services.canvas_collaboration.assets
+CHUNK_SIZE: 3538
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_collaboration/assets.py
+
+CONSTANT STRINGS:
+LOCAL_MIMES
+splitext
+mimetypes
+guess_type
+require
+ASSET_EMPTY
+MAX_ASSET_BYTES
+ASSET_LIMIT
+ 2 GiB
+MIMES
+ASSET_TYPE
+hashlib
+sha256
+<lambda>
+file_hash.<locals>.<lambda>
+hasher
+update
+nnnahexdigest
+source
+CHUNK_BYTES
+execute
+SELECT * FROM asset_sources WHERE room=? AND hash=?
+fetchone
+st_size
+size
+st_mtime_ns
+mtime
+ASSET_CHANGED
+aASSET_MISSING
+join
+ASSET_MISSING
+source_mime
+validate_media
+hash
+file_hash
+mime
+SELECT hash FROM asset_sources WHERE room=? AND path=? AND size=? AND mtime=?
+SELECT COALESCE(SUM(size),0) FROM assets WHERE room=? AND hash!=?
+MAX_ROOM_BYTES
+ROOM_STORAGE_FULL
+ 5 GiB
+INSERT OR REPLACE INTO assets VALUES(?,?,?,?)
+INSERT OR REPLACE INTO asset_sources VALUES(?,?,?,?,?)
+Only the local room owner may call this with a resolved, trusted path.
+roomId
+action
+re
+fullmatch
+[a-f0-9]{64}
+INVALID_ASSET
+makedirs
+exist_ok
+asset_source
+.part
+SELECT * FROM assets WHERE room=? AND hash=?
+assetGet
+offset
+INVALID_OFFSET
+seek
+length
+INVALID_CHUNK
+min
+data
+binary
+chunk
+base64
+b64encode
+decode
+ascii
+assetStatus
+complete
+getsize
+assetPut
+UNKNOWN_ACTION
+DELETE FROM assets WHERE room=? AND hash=?
+b64decode
+validate
+ValueError
+TypeError
+INSERT INTO assets VALUES(?,?,?,?)
+remove
+scandir
+SELECT COALESCE(SUM(size),0) FROM asset_sources WHERE room=?
+ab
+write
+needsFinalize
+aASSET_HASH_MISMATCH
+replace
+Internal room implementation; caller owns authorization and the transaction.
+is_file
+<genexpr>
+transfer_asset.<locals>.<genexpr>
+Bounded, resumable room media transfers. Never fetch a client supplied URL.
+origin
+has_location
+os
+document
+image/png
+image/jpeg
+image/webp
+image/gif
+image/avif
+video/mp4
+video/webm
+video/quicktime
+audio/mpeg
+audio/wav
+audio/x-wav
+audio/vnd.wave
+audio/x-pn-wav
+audio/ogg
+audio/mp4
+audio/x-m4a
+audio/webm
+audio/aac
+audio/vnd.dlna.adts
+audio/flac
+audio/x-flac
+image/bmp
+image/x-ms-bmp
+image/svg+xml
+video/x-msvideo
+video/avi
+video/x-matroska
+video/x-m4v
+png
+jpg
+webp
+gif
+avif
+mp4
+webm
+mov
+mp3
+wav
+ogg
+m4a
+aac
+flac
+bmp
+svg
+avi
+mkv
+m4v
+EXTENSIONS
+.jpeg
+.bmp
+.avi
+.m4v
+.wav
+.m4a
+.aac
+.flac
+.webm
+describe_source
+naregister_source
+transfer_asset
+backend/services/canvas_collaboration/assets.py
+.0
+entry
+<module backend.services.canvas_collaboration.assets>
+db
+directory
+room
+key
+record
+stat
+path
+block
+prepared
+previous
+after
+occupied
+target
+partial
+current
+output

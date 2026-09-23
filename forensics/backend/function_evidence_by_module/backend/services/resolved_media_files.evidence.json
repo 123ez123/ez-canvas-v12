@@ -1,0 +1,136 @@
+{
+  "module": "backend.services.resolved_media_files",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/resolved_media_files.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      ".part",
+      "Prepare a resolved file at the native consumer's trusted virtual path.",
+      "<module backend.services.resolved_media_files>"
+    ],
+    "diagnostic_strings": [],
+    "string_count": 21
+  },
+  "functions": [
+    {
+      "module": "backend.services.resolved_media_files",
+      "function_path": "function__1_prepare_resolved_media_file",
+      "simple_name": "prepare_resolved_media_file",
+      "symbol": "_impl_backend$services$resolved_media_files$$$function__1_prepare_resolved_media_file",
+      "address": "0x0000000100dccd68",
+      "size_to_next_symbol": 4164,
+      "instruction_lines": 1041,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "source",
+        "target",
+        "partial"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/resolved_media_files.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "filesystem": 10,
+        "exception": 12,
+        "attribute": 4,
+        "string": 2,
+        "call": 7,
+        "comparison": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_UNICODE",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_OS_PATH_FILE_ISFILE",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_DIRNAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$resolved_media_files$shutil",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

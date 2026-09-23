@@ -1,0 +1,32 @@
+MODULE: backend.services.bailian_proxy_headers
+CHUNK_SIZE: 483
+
+ROUTES:
+/api/v1/services/aigc/video-generation/video-synthesis
+
+SOURCE_PATHS:
+backend/services/bailian_proxy_headers.py
+
+CONSTANT STRINGS:
+urlsplit
+hostname
+dashscope.aliyuncs.com
+endswith
+.cn-beijing.maas.aliyuncs.com
+scheme
+https
+port
+/api/v1/services/aigc/video-generation/video-synthesis
+X-DashScope-Async
+enable
+Headers required by the official DashScope asynchronous generation protocol.
+origin
+has_location
+urllib.parse
+bailian_generation_headers
+backend/services/bailian_proxy_headers.py
+<module backend.services.bailian_proxy_headers>
+api_url
+parsed
+host
+official

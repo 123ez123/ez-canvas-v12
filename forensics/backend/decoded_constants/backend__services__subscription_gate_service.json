@@ -1,0 +1,823 @@
+{
+  "module": "backend.services.subscription_gate_service",
+  "declared_count": 167,
+  "decoded_count": 167,
+  "decoded_bytes": 4795,
+  "chunk_size": 4796,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "runninghub/"
+    ],
+    [
+      "dreamina/"
+    ],
+    [
+      "data"
+    ],
+    [
+      "entitledModelIds"
+    ],
+    [
+      "entitled_model_ids"
+    ],
+    [
+      "catalogModelEntitlements"
+    ],
+    [
+      "catalog_model_entitlements"
+    ],
+    [
+      "modelId"
+    ],
+    [
+      "providerModelId"
+    ],
+    [
+      "expiresAt"
+    ],
+    [
+      "expires_at"
+    ],
+    [
+      "expireAt"
+    ],
+    [
+      "expire_at"
+    ],
+    [
+      "status"
+    ],
+    [
+      "cachedAt"
+    ],
+    [
+      "last"
+    ],
+    [
+      "fallback_install_id"
+    ],
+    [
+      "allowed"
+    ],
+    [
+      "reasonCode"
+    ],
+    [
+      "installId"
+    ],
+    [
+      "install_id",
+      "device_id",
+      "model_id",
+      "provider_model_id"
+    ],
+    [
+      "device_id"
+    ],
+    [
+      "payload",
+      "entitled_ids",
+      "model_entitlements",
+      "device_id"
+    ],
+    [
+      "OrderedDict"
+    ],
+    [
+      ""
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      ".0",
+      "item",
+      "model_id",
+      "provider_model_id"
+    ],
+    [
+      ".0",
+      "item",
+      "model",
+      "required_provider_model_id"
+    ],
+    [
+      "self",
+      "client",
+      "status_active",
+      "status_none",
+      "error_model_not_entitled",
+      "model_name_map",
+      "model_id_normalizer",
+      "active_only_model_ids",
+      "cache_max",
+      "cache_ttl_seconds",
+      "now",
+      "success_logger"
+    ],
+    [
+      "self",
+      "install_id",
+      "device_id",
+      "install",
+      "device"
+    ],
+    [
+      "self",
+      "install_id",
+      "payload",
+      "entitled_ids",
+      "model_entitlements",
+      "device_id",
+      "install",
+      "device",
+      "key",
+      "entry"
+    ],
+    [
+      "self",
+      "install_id",
+      "device_id",
+      "model_id",
+      "provider_model_id",
+      "decision",
+      "active_only_gate",
+      "entitled_ids",
+      "model_entitlements",
+      "entitled",
+      "identity_matches",
+      "model_name"
+    ],
+    [
+      "self",
+      "handler",
+      "payload",
+      "fallback_install_id",
+      "extractor"
+    ],
+    [
+      "self",
+      "install_id",
+      "model_id",
+      "device_id",
+      "provider_model_id",
+      "install",
+      "device",
+      "model",
+      "key",
+      "cached",
+      "status",
+      "now_ts",
+      "cached_at",
+      "expires_at",
+      "entitled_ids",
+      "required_provider_model_id",
+      "model_entitlements"
+    ],
+    [
+      "self",
+      "install_id",
+      "model_id",
+      "device_id"
+    ],
+    [
+      "self",
+      "decision",
+      "status",
+      "reason"
+    ],
+    [
+      "self",
+      "install_id",
+      "install"
+    ],
+    [
+      "self",
+      "decision",
+      "denial"
+    ],
+    [
+      "self",
+      "handler",
+      "payload",
+      "required_model_id",
+      "required_provider_model_id",
+      "install_id",
+      "device_id",
+      "model_id",
+      "provider_model_id",
+      "cached_decision"
+    ],
+    [
+      "self",
+      "install_id",
+      "device_id",
+      "install",
+      "key",
+      "cache_key"
+    ],
+    [
+      "self",
+      "payload",
+      "base",
+      "raw",
+      "out",
+      "seen",
+      "item",
+      "model_id",
+      "provider_model_id",
+      "key"
+    ],
+    [
+      "self",
+      "payload",
+      "base",
+      "raw",
+      "out",
+      "item",
+      "text"
+    ],
+    [
+      "self",
+      "payload",
+      "base",
+      "raw",
+      "n"
+    ],
+    [
+      "self",
+      "handler",
+      "payload"
+    ],
+    [
+      "self",
+      "value",
+      "s",
+      "normalized"
+    ]
+  ],
+  "constants": [
+    "client",
+    "active",
+    "strip",
+    "status_active",
+    "none",
+    "status_none",
+    "SUBSCRIPTION_MODEL_NOT_ENTITLED",
+    "error_model_not_entitled",
+    "model_name_map",
+    "callable",
+    "model_id_normalizer",
+    "active_only_model_ids",
+    "max",
+    2048,
+    "cache_max",
+    "cache_ttl_seconds",
+    "time",
+    "_now",
+    "success_logger",
+    "OrderedDict",
+    "_allow_cache",
+    "_success_logged_installs",
+    "threading",
+    "Lock",
+    "_lock",
+    "_verification_lock",
+    "extract_install_id_from_request",
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "runninghub/"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "dreamina/"
+      ]
+    },
+    "re",
+    "match",
+    "^\\d+$",
+    "runninghub/",
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "entitledModelIds"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "entitled_model_ids"
+      ]
+    },
+    "self",
+    "normalize_vip_model_id",
+    "out",
+    {
+      "_type": "tuple",
+      "items": [
+        "catalogModelEntitlements"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "catalog_model_entitlements"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "modelId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "providerModelId"
+      ]
+    },
+    "seen",
+    "add",
+    "modelId",
+    "providerModelId",
+    {
+      "_type": "tuple",
+      "items": [
+        "expiresAt"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "expires_at"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "expireAt"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "expire_at"
+      ]
+    },
+    100000000000,
+    1000,
+    "\n",
+    "_cache_key",
+    "pop",
+    {
+      "_type": "tuple",
+      "items": [
+        "\n",
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "cached",
+    {
+      "_type": "tuple",
+      "items": [
+        "status"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cachedAt"
+      ]
+    },
+    "extract_entitled_model_ids",
+    "extract_catalog_model_entitlements",
+    "allowed",
+    "installId",
+    "deviceId",
+    "status",
+    "reasonCode",
+    "ACTIVE_CACHE_HIT",
+    "reasonMessage",
+    "requiredModelId",
+    "payload",
+    "expiresAt",
+    "entitledModelIds",
+    "catalogModelEntitlements",
+    "model",
+    "required_provider_model_id",
+    "<genexpr>",
+    "SubscriptionGateService._get_cached_vip_allow_decision.<locals>.<genexpr>",
+    "extract_expires_at",
+    "cachedAt",
+    "popitem",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "last"
+      ]
+    },
+    "extract_device_id_from_request",
+    {
+      "_type": "tuple",
+      "items": [
+        "fallback_install_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "allowed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "reasonCode"
+      ]
+    },
+    "upper",
+    "ACTIVE",
+    "_mark_first_vip_gate_success_log",
+    {
+      "_type": "tuple",
+      "items": [
+        "installId"
+      ]
+    },
+    "_extract_device_id_from_request",
+    "_get_cached_vip_allow_decision",
+    "_check_vip_subscription_gate_uncached",
+    {
+      "_type": "tuple",
+      "items": [
+        "install_id",
+        "device_id",
+        "model_id",
+        "provider_model_id"
+      ]
+    },
+    "evaluate_install_active",
+    {
+      "_type": "tuple",
+      "items": [
+        "device_id"
+      ]
+    },
+    "_is_install_entitled_for_model",
+    "模型身份与授权目录不一致：",
+    "当前订阅未包含 ",
+    "clear_vip_allow_cache",
+    "_cache_vip_allow_decision",
+    {
+      "_type": "tuple",
+      "items": [
+        "payload",
+        "entitled_ids",
+        "model_entitlements",
+        "device_id"
+      ]
+    },
+    "_log_first_vip_gate_success",
+    "model_id",
+    "provider_model_id",
+    "SubscriptionGateService._check_vip_subscription_gate_uncached.<locals>.<genexpr>",
+    "is_install_entitled_for_model",
+    "subscription_required_payload",
+    "未激活",
+    "subscriptionStatus",
+    "origin",
+    "has_location",
+    "collections",
+    {
+      "_type": "tuple",
+      "items": [
+        "OrderedDict"
+      ]
+    },
+    "backend.services.subscription_gate_service",
+    "SubscriptionGateService",
+    "__qualname__",
+    {
+      "status_active": "active",
+      "status_none": "none",
+      "error_model_not_entitled": "SUBSCRIPTION_MODEL_NOT_ENTITLED",
+      "model_name_map": null,
+      "model_id_normalizer": null,
+      "active_only_model_ids": null,
+      "cache_max": 2048,
+      "cache_ttl_seconds": 0,
+      "now": null,
+      "success_logger": null
+    },
+    "SubscriptionGateService.__init__",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "SubscriptionGateService.extract_install_id_from_request",
+    "SubscriptionGateService.normalize_vip_model_id",
+    "SubscriptionGateService.extract_entitled_model_ids",
+    "SubscriptionGateService.extract_catalog_model_entitlements",
+    "SubscriptionGateService.extract_expires_at",
+    {
+      "_type": "tuple",
+      "items": [
+        ""
+      ]
+    },
+    "SubscriptionGateService._cache_key",
+    "SubscriptionGateService.clear_vip_allow_cache",
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        ""
+      ]
+    },
+    "SubscriptionGateService._get_cached_vip_allow_decision",
+    {
+      "model_entitlements": null,
+      "device_id": ""
+    },
+    "SubscriptionGateService._cache_vip_allow_decision",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        ""
+      ]
+    },
+    "SubscriptionGateService._extract_device_id_from_request",
+    "SubscriptionGateService._mark_first_vip_gate_success_log",
+    "SubscriptionGateService._log_first_vip_gate_success",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        "",
+        ""
+      ]
+    },
+    "check_vip_subscription_gate",
+    "SubscriptionGateService.check_vip_subscription_gate",
+    "SubscriptionGateService._check_vip_subscription_gate_uncached",
+    "SubscriptionGateService._is_install_entitled_for_model",
+    "build_subscription_denial_payload",
+    "SubscriptionGateService.build_subscription_denial_payload",
+    "backend/services/subscription_gate_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "item",
+        "model_id",
+        "provider_model_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "item",
+        "model",
+        "required_provider_model_id"
+      ]
+    },
+    "<module backend.services.subscription_gate_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "client",
+        "status_active",
+        "status_none",
+        "error_model_not_entitled",
+        "model_name_map",
+        "model_id_normalizer",
+        "active_only_model_ids",
+        "cache_max",
+        "cache_ttl_seconds",
+        "now",
+        "success_logger"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "install_id",
+        "device_id",
+        "install",
+        "device"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "install_id",
+        "payload",
+        "entitled_ids",
+        "model_entitlements",
+        "device_id",
+        "install",
+        "device",
+        "key",
+        "entry"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "install_id",
+        "device_id",
+        "model_id",
+        "provider_model_id",
+        "decision",
+        "active_only_gate",
+        "entitled_ids",
+        "model_entitlements",
+        "entitled",
+        "identity_matches",
+        "model_name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "payload",
+        "fallback_install_id",
+        "extractor"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "install_id",
+        "model_id",
+        "device_id",
+        "provider_model_id",
+        "install",
+        "device",
+        "model",
+        "key",
+        "cached",
+        "status",
+        "now_ts",
+        "cached_at",
+        "expires_at",
+        "entitled_ids",
+        "required_provider_model_id",
+        "model_entitlements"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "install_id",
+        "model_id",
+        "device_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "decision",
+        "status",
+        "reason"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "install_id",
+        "install"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "decision",
+        "denial"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "payload",
+        "required_model_id",
+        "required_provider_model_id",
+        "install_id",
+        "device_id",
+        "model_id",
+        "provider_model_id",
+        "cached_decision"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "install_id",
+        "device_id",
+        "install",
+        "key",
+        "cache_key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "payload",
+        "base",
+        "raw",
+        "out",
+        "seen",
+        "item",
+        "model_id",
+        "provider_model_id",
+        "key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "payload",
+        "base",
+        "raw",
+        "out",
+        "item",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "payload",
+        "base",
+        "raw",
+        "n"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "value",
+        "s",
+        "normalized"
+      ]
+    }
+  ]
+}

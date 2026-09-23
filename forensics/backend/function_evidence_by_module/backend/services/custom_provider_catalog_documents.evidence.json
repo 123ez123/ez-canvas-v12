@@ -1,0 +1,286 @@
+{
+  "module": "backend.services.custom_provider_catalog_documents",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/custom_provider_catalog_documents.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "collect_catalog_documents.<locals>.bounded_fetch",
+      ".yaml",
+      ".yml",
+      ".json",
+      "Bounded, credential-free document collection for model discovery.",
+      "urllib.parse",
+      "<module backend.services.custom_provider_catalog_documents>"
+    ],
+    "diagnostic_strings": [
+      "RuntimeError",
+      "ValueError",
+      "OSError",
+      "documentation-unavailable",
+      "documentation-source-unavailable",
+      "timeout"
+    ],
+    "string_count": 57
+  },
+  "functions": [
+    {
+      "module": "backend.services.custom_provider_catalog_documents",
+      "function_path": "function__1_collect_catalog_documents",
+      "simple_name": "collect_catalog_documents",
+      "symbol": "_impl_backend$services$custom_provider_catalog_documents$$$function__1_collect_catalog_documents",
+      "address": "0x000000010089d048",
+      "size_to_next_symbol": 12272,
+      "instruction_lines": 3068,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a29c0",
+          "cold_index": 1,
+          "size_to_next_symbol": 20
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/custom_provider_catalog_documents.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 15,
+        "sequence": 11,
+        "call": 17,
+        "exception": 25,
+        "string": 9,
+        "dict": 4,
+        "iteration": 3,
+        "subscript": 1,
+        "comparison": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 14
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 5
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 3
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_catalog_documents$$$function__1_collect_catalog_documents.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_catalog_documents$urlsplit",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_catalog_documents$time",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_catalog_documents",
+      "function_path": "function__1_collect_catalog_documents$$$function__1_bounded_fetch",
+      "simple_name": "bounded_fetch",
+      "symbol": "_impl_backend$services$custom_provider_catalog_documents$$$function__1_collect_catalog_documents$$$function__1_bounded_fetch",
+      "address": "0x00000001008a0acc",
+      "size_to_next_symbol": 3180,
+      "instruction_lines": 795,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a2a04",
+          "cold_index": 1,
+          "size_to_next_symbol": 20
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "collect_catalog_documents.<locals>.bounded_fetch"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_catalog_documents.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "string": 5,
+        "exception": 7,
+        "call": 5,
+        "comparison": 1,
+        "attribute": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_catalog_documents$time",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_LT_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592b68",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592940",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_catalog_documents$$$function__1_collect_catalog_documents$$$function__1_bounded_fetch.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_catalog_documents$time",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

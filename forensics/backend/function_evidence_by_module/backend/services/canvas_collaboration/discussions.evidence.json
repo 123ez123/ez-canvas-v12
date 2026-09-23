@@ -1,0 +1,871 @@
+{
+  "module": "backend.services.canvas_collaboration.discussions",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/canvas_collaboration/discussions.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "graph_activity.<locals>.<lambda>",
+      "command.<locals>.<genexpr>",
+      "Room-owned comments and a bounded, transactional activity feed.",
+      ".0",
+      "<module backend.services.canvas_collaboration.discussions>"
+    ],
+    "diagnostic_strings": [
+      "INVALID_REQUEST",
+      "NODE_MISSING"
+    ],
+    "string_count": 120
+  },
+  "functions": [
+    {
+      "module": "backend.services.canvas_collaboration.discussions",
+      "function_path": "function__1_initialize",
+      "simple_name": "initialize",
+      "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__1_initialize",
+      "address": "0x0000000100692970",
+      "size_to_next_symbol": 2052,
+      "instruction_lines": 513,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "db"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/discussions.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "call": 3,
+        "exception": 4,
+        "iteration": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592da8",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d90",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.canvas_collaboration.discussions",
+      "function_path": "function__2_revision",
+      "simple_name": "revision",
+      "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__2_revision",
+      "address": "0x00000001006936f4",
+      "size_to_next_symbol": 1312,
+      "instruction_lines": 328,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "db",
+        "room"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/discussions.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "sequence": 1,
+        "call": 2,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.canvas_collaboration.discussions",
+      "function_path": "function__3_record",
+      "simple_name": "record",
+      "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__3_record",
+      "address": "0x0000000100693c14",
+      "size_to_next_symbol": 3304,
+      "instruction_lines": 826,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "db",
+        "room",
+        "actor",
+        "name",
+        "kind",
+        "nodes",
+        "now",
+        "mentions",
+        "preview"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/discussions.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "sequence": 3,
+        "call": 4,
+        "exception": 4,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$discussions$json",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$discussions$json",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_collaboration.discussions",
+      "function_path": "function__4_graph_activity",
+      "simple_name": "graph_activity",
+      "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__4_graph_activity",
+      "address": "0x0000000100694d48",
+      "size_to_next_symbol": 7592,
+      "instruction_lines": 1898,
+      "cold_blocks": [
+        {
+          "address": "0x0000000102494474",
+          "cold_index": 1,
+          "size_to_next_symbol": 80
+        },
+        {
+          "address": "0x00000001024944c4",
+          "cold_index": 2,
+          "size_to_next_symbol": 116
+        },
+        {
+          "address": "0x0000000102494538",
+          "cold_index": 3,
+          "size_to_next_symbol": 112
+        },
+        {
+          "address": "0x00000001024945a8",
+          "cold_index": 4,
+          "size_to_next_symbol": 64
+        }
+      ],
+      "co_varnames_candidate": [
+        "db",
+        "room",
+        "actor",
+        "name",
+        "changes",
+        "now",
+        "kind",
+        "predicate",
+        "nodes"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/discussions.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 6,
+        "string": 8,
+        "sequence": 5,
+        "exception": 6,
+        "iteration": 2,
+        "comparison": 1,
+        "call": 3,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 6
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 6
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Function_New",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d54",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__4_graph_activity.cold.4",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__4_graph_activity.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__4_graph_activity.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__4_graph_activity.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$discussions$record",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_collaboration.discussions",
+      "function_path": "function__4_graph_activity$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__4_graph_activity$$$function__1_lambda",
+      "address": "0x0000000100696f08",
+      "size_to_next_symbol": 1000,
+      "instruction_lines": 250,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/discussions.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.canvas_collaboration.discussions",
+      "function_path": "function__4_graph_activity$$$function__2_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__4_graph_activity$$$function__2_lambda",
+      "address": "0x00000001006972f0",
+      "size_to_next_symbol": 1000,
+      "instruction_lines": 250,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/discussions.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.canvas_collaboration.discussions",
+      "function_path": "function__4_graph_activity$$$function__3_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__4_graph_activity$$$function__3_lambda",
+      "address": "0x00000001006976d8",
+      "size_to_next_symbol": 1308,
+      "instruction_lines": 327,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/discussions.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 4,
+        "exception": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.canvas_collaboration.discussions",
+      "function_path": "function__5_read_summary",
+      "simple_name": "read_summary",
+      "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__5_read_summary",
+      "address": "0x0000000100697c98",
+      "size_to_next_symbol": 5268,
+      "instruction_lines": 1317,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024946ec",
+          "cold_index": 1,
+          "size_to_next_symbol": 116
+        },
+        {
+          "address": "0x0000000102494760",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [
+        "db",
+        "room",
+        "summaries",
+        "activity",
+        "item"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/discussions.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "sequence": 5,
+        "iteration": 5,
+        "exception": 11,
+        "call": 5,
+        "attribute": 2,
+        "subscript": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 2
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$discussions$json",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__5_read_summary.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__5_read_summary.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$discussions$json",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$discussions$revision",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_collaboration.discussions",
+      "function_path": "function__6_command",
+      "simple_name": "command",
+      "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__6_command",
+      "address": "0x0000000100699374",
+      "size_to_next_symbol": 22260,
+      "instruction_lines": 5565,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024947d0",
+          "cold_index": 1,
+          "size_to_next_symbol": 212
+        }
+      ],
+      "co_varnames_candidate": [
+        "db",
+        "room",
+        "actor",
+        "member",
+        "entry",
+        "data",
+        "now",
+        "action",
+        "node_id",
+        "rows",
+        "row",
+        "graph",
+        "node",
+        "comment_id",
+        "body",
+        "mentions",
+        "thread",
+        "previous",
+        "members",
+        "root",
+        "preview",
+        "resolved"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/discussions.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 28,
+        "subscript": 25,
+        "attribute": 19,
+        "call": 56,
+        "sequence": 14,
+        "comparison": 18,
+        "iteration": 12,
+        "string": 7,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 22
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 21
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 19
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 17
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$discussions$require",
+          "count": 15
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 11
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 6
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 6
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_OBJECT_OBJECT_OBJECT",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$discussions$valid_id",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$discussions$json",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 4
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$discussions$$$function__6_command.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$discussions$require",
+          "count": 15
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$discussions$valid_id",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$discussions$json",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$discussions$revision",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$discussions$record",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$canvas_collaboration$discussions$$$function__6_command$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$canvas_collaboration$discussions$$$function__6_command$$$genexpr__2_genexpr",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

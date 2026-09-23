@@ -1,0 +1,4067 @@
+{
+  "module": "backend.services.file_save_path_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/file_save_path_service.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "unique_storage_paths.<locals>.<genexpr>",
+      "config.json",
+      "settings.json",
+      ".gen_seq_state.json",
+      "FileSavePathService.should_ignore_system_file_save_paths.<locals>.<genexpr>",
+      "FileSavePathService.legacy_default_file_save_path_sets.<locals>.<genexpr>",
+      "backend.services.file_save_path_service",
+      "FileSavePathService.__init__",
+      "FileSavePathService.jobs",
+      "FileSavePathService.lock",
+      "FileSavePathService.configure",
+      "FileSavePathService._normalize_current_paths",
+      "FileSavePathService.derive_runtime_paths",
+      "FileSavePathService.ensure_storage_dirs",
+      "FileSavePathService._legacy_default_candidates",
+      "FileSavePathService._replace_legacy_default_path",
+      "FileSavePathService.migrate_legacy_default_file_save_paths",
+      "FileSavePathService._is_path_inside_system_temp",
+      "FileSavePathService._is_path_policy_test_residue",
+      "FileSavePathService.should_ignore_system_file_save_paths",
+      "FileSavePathService.has_file_save_paths",
+      "FileSavePathService.is_user_managed_file_save_paths",
+      "FileSavePathService.read_system_file_save_paths",
+      "FileSavePathService.clear_system_file_save_paths",
+      "FileSavePathService.migrate_system_file_save_paths_to_user_settings",
+      "FileSavePathService.persist_local_file_save_paths_if_needed",
+      "FileSavePathService.infer_data_dir_from_temp_dir",
+      "FileSavePathService.file_save_paths_from_settings",
+      "FileSavePathService.normalize_file_save_paths_for_policy",
+      "FileSavePathService.current_file_save_paths",
+      "FileSavePathService.validate_file_save_paths",
+      "FileSavePathService.remove_empty_dirs",
+      "FileSavePathService.move_missing_tree",
+      "FileSavePathService.is_using_default_file_save_paths",
+      "FileSavePathService._path_at",
+      "FileSavePathService.legacy_default_file_save_path_sets",
+      "FileSavePathService.move_legacy_default_tree",
+      "FileSavePathService.migrate_legacy_default_files_to_current",
+      "FileSavePathService.build_file_save_migration_steps",
+      "FileSavePathService._new_file_save_migration_job_id",
+      "FileSavePathService.snapshot_file_save_migration_job",
+      "FileSavePathService.update_file_save_migration_job",
+      "FileSavePathService.file_save_migration_public_job",
+      "FileSavePathService.count_file_save_migration_files",
+      "FileSavePathService.move_missing_tree_with_file_save_progress",
+      "FileSavePathService.run_file_save_migration_job",
+      "FileSavePathService._read_user_settings",
+      "FileSavePathService.start_file_save_migration",
+      "FileSavePathService.get_file_save_migration_status",
+      "FileSavePathService.apply_file_save_paths",
+      ".0",
+      "<module backend.services.file_save_path_service>"
+    ],
+    "diagnostic_strings": [
+      "move_missing_tree",
+      "errors",
+      "move_missing_tree_with_progress",
+      "move_missing_tree_with_file_save_progress",
+      "failedCount",
+      "File save settings writer is unavailable",
+      "error",
+      "Missing fileSavePaths",
+      "Missing jobId",
+      "Migration job not found",
+      "FileSavePathService.move_missing_tree",
+      "FileSavePathService.move_missing_tree_with_file_save_progress",
+      "failed_count"
+    ],
+    "string_count": 341
+  },
+  "functions": [
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__1_normalize_storage_dir",
+      "simple_name": "normalize_storage_dir",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__1_normalize_storage_dir",
+      "address": "0x0000000100b57f6c",
+      "size_to_next_symbol": 2052,
+      "instruction_lines": 513,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2,
+        "filesystem": 2,
+        "string": 1,
+        "call": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__2_same_storage_path",
+      "simple_name": "same_storage_path",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__2_same_storage_path",
+      "address": "0x0000000100b58830",
+      "size_to_next_symbol": 2380,
+      "instruction_lines": 595,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 6,
+        "attribute": 2,
+        "filesystem": 2,
+        "call": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__3_unique_storage_paths",
+      "simple_name": "unique_storage_paths",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__3_unique_storage_paths",
+      "address": "0x0000000100b594b0",
+      "size_to_next_symbol": 3432,
+      "instruction_lines": 858,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "iteration": 3,
+        "exception": 4,
+        "string": 2,
+        "sequence": 1,
+        "attribute": 1,
+        "filesystem": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ANY",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__4_is_path_inside",
+      "simple_name": "is_path_inside",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__4_is_path_inside",
+      "address": "0x0000000100b5afc8",
+      "size_to_next_symbol": 2336,
+      "instruction_lines": 584,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 6,
+        "attribute": 2,
+        "filesystem": 2,
+        "call": 3,
+        "sequence": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__5_is_same_or_nested_path",
+      "simple_name": "is_same_or_nested_path",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__5_is_same_or_nested_path",
+      "address": "0x0000000100b5b8e8",
+      "size_to_next_symbol": 2388,
+      "instruction_lines": 597,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "filesystem": 2,
+        "call": 4,
+        "exception": 3,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$is_path_inside",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$is_path_inside",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__6___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__6___init__",
+      "address": "0x0000000100b5c360",
+      "size_to_next_symbol": 3228,
+      "instruction_lines": 807,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "exception": 7,
+        "dict": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$threading",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$FileSaveMigrationRunner",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$same_storage_path",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$is_same_or_nested_path",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$time",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$threading",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$FileSaveMigrationRunner",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$same_storage_path",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$is_same_or_nested_path",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$time",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__7_jobs",
+      "simple_name": "jobs",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__7_jobs",
+      "address": "0x0000000100b5d48c",
+      "size_to_next_symbol": 936,
+      "instruction_lines": 234,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.jobs"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__8_lock",
+      "simple_name": "lock",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__8_lock",
+      "address": "0x0000000100b5d834",
+      "size_to_next_symbol": 936,
+      "instruction_lines": 234,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.lock"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__9_configure",
+      "simple_name": "configure",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__9_configure",
+      "address": "0x0000000100b5dbdc",
+      "size_to_next_symbol": 5760,
+      "instruction_lines": 1440,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.configure"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "dict": 18,
+        "attribute": 19,
+        "sequence": 12,
+        "exception": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 18
+        },
+        {
+          "symbol": "_DICT_GET_ITEM1",
+          "count": 18
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 18
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 8
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_LIST",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__10__normalize_current_paths",
+      "simple_name": "_normalize_current_paths",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__10__normalize_current_paths",
+      "address": "0x0000000100b5f25c",
+      "size_to_next_symbol": 3984,
+      "instruction_lines": 996,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService._normalize_current_paths"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 10,
+        "call": 6,
+        "filesystem": 5,
+        "exception": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 5
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__11_derive_runtime_paths",
+      "simple_name": "derive_runtime_paths",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__11_derive_runtime_paths",
+      "address": "0x0000000100b601ec",
+      "size_to_next_symbol": 4056,
+      "instruction_lines": 1014,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.derive_runtime_paths"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "call": 9,
+        "subscript": 4,
+        "exception": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 8
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 8
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 7
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function__unpack_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__12_ensure_storage_dirs",
+      "simple_name": "ensure_storage_dirs",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__12_ensure_storage_dirs",
+      "address": "0x0000000100b6142c",
+      "size_to_next_symbol": 2764,
+      "instruction_lines": 691,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.ensure_storage_dirs"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 3,
+        "filesystem": 1,
+        "subscript": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__13__legacy_default_candidates",
+      "simple_name": "_legacy_default_candidates",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__13__legacy_default_candidates",
+      "address": "0x0000000100b61ef8",
+      "size_to_next_symbol": 1928,
+      "instruction_lines": 482,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b4970",
+          "cold_index": 1,
+          "size_to_next_symbol": 172
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService._legacy_default_candidates"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "sequence": 2,
+        "exception": 2,
+        "call": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function__unpack_list",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d84",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$file_save_path_service$$$function__13__legacy_default_candidates.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$file_save_path_service$$$function__13__legacy_default_candidates.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__14__replace_legacy_default_path",
+      "simple_name": "_replace_legacy_default_path",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__14__replace_legacy_default_path",
+      "address": "0x0000000100b62680",
+      "size_to_next_symbol": 3388,
+      "instruction_lines": 847,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService._replace_legacy_default_path"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "iteration": 2,
+        "string": 2,
+        "exception": 5,
+        "call": 1,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$same_storage_path",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$same_storage_path",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__15_migrate_legacy_default_file_save_paths",
+      "simple_name": "migrate_legacy_default_file_save_paths",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__15_migrate_legacy_default_file_save_paths",
+      "address": "0x0000000100b633bc",
+      "size_to_next_symbol": 7272,
+      "instruction_lines": 1818,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.migrate_legacy_default_file_save_paths"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 16,
+        "sequence": 5,
+        "call": 5,
+        "exception": 8,
+        "string": 2,
+        "iteration": 3,
+        "dict": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 16
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL_SINGLE",
+          "count": 3
+        },
+        {
+          "symbol": "_CLEAR_ERROR_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592e8c",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_GET_ITEM_WITH_HASH_ERROR1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__16__is_path_inside_system_temp",
+      "simple_name": "_is_path_inside_system_temp",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__16__is_path_inside_system_temp",
+      "address": "0x0000000100b652d8",
+      "size_to_next_symbol": 3004,
+      "instruction_lines": 751,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService._is_path_inside_system_temp"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 7,
+        "attribute": 2,
+        "filesystem": 2,
+        "call": 4,
+        "dict": 1,
+        "sequence": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__17__is_path_policy_test_residue",
+      "simple_name": "_is_path_policy_test_residue",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__17__is_path_policy_test_residue",
+      "address": "0x0000000100b65e94",
+      "size_to_next_symbol": 1912,
+      "instruction_lines": 478,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService._is_path_policy_test_residue"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 2,
+        "call": 4,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__18_should_ignore_system_file_save_paths",
+      "simple_name": "should_ignore_system_file_save_paths",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__18_should_ignore_system_file_save_paths",
+      "address": "0x0000000100b6660c",
+      "size_to_next_symbol": 2232,
+      "instruction_lines": 558,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.should_ignore_system_file_save_paths"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 4,
+        "exception": 2,
+        "sequence": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ANY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__19_has_file_save_paths",
+      "simple_name": "has_file_save_paths",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__19_has_file_save_paths",
+      "address": "0x0000000100b675f0",
+      "size_to_next_symbol": 1256,
+      "instruction_lines": 314,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.has_file_save_paths"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__20_is_user_managed_file_save_paths",
+      "simple_name": "is_user_managed_file_save_paths",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__20_is_user_managed_file_save_paths",
+      "address": "0x0000000100b67ad8",
+      "size_to_next_symbol": 1948,
+      "instruction_lines": 487,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.is_user_managed_file_save_paths"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "call": 4,
+        "exception": 2,
+        "string": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_OBJECT_OBJECT_UNICODE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__21_read_system_file_save_paths",
+      "simple_name": "read_system_file_save_paths",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__21_read_system_file_save_paths",
+      "address": "0x0000000100b68274",
+      "size_to_next_symbol": 2244,
+      "instruction_lines": 561,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.read_system_file_save_paths"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 2,
+        "dict": 1,
+        "call": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__22_clear_system_file_save_paths",
+      "simple_name": "clear_system_file_save_paths",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__22_clear_system_file_save_paths",
+      "address": "0x0000000100b68b38",
+      "size_to_next_symbol": 2740,
+      "instruction_lines": 685,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.clear_system_file_save_paths"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "exception": 6,
+        "call": 2,
+        "dict": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_POP3",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__23_migrate_system_file_save_paths_to_user_settings",
+      "simple_name": "migrate_system_file_save_paths_to_user_settings",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__23_migrate_system_file_save_paths_to_user_settings",
+      "address": "0x0000000100b695ec",
+      "size_to_next_symbol": 2764,
+      "instruction_lines": 691,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.migrate_system_file_save_paths_to_user_settings"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 6,
+        "call": 4,
+        "attribute": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__24_persist_local_file_save_paths_if_needed",
+      "simple_name": "persist_local_file_save_paths_if_needed",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__24_persist_local_file_save_paths_if_needed",
+      "address": "0x0000000100b6a0b8",
+      "size_to_next_symbol": 3116,
+      "instruction_lines": 779,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.persist_local_file_save_paths_if_needed"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 6,
+        "call": 4,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__25_infer_data_dir_from_temp_dir",
+      "simple_name": "infer_data_dir_from_temp_dir",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__25_infer_data_dir_from_temp_dir",
+      "address": "0x0000000100b6ace4",
+      "size_to_next_symbol": 1980,
+      "instruction_lines": 495,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.infer_data_dir_from_temp_dir"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "call": 2,
+        "exception": 2,
+        "string": 2,
+        "filesystem": 3,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_BASENAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_DIRNAME",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__26_file_save_paths_from_settings",
+      "simple_name": "file_save_paths_from_settings",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__26_file_save_paths_from_settings",
+      "address": "0x0000000100b6b4a0",
+      "size_to_next_symbol": 6056,
+      "instruction_lines": 1514,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.file_save_paths_from_settings"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 15,
+        "call": 17,
+        "exception": 7,
+        "dict": 2,
+        "string": 1,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 15
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 7
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$normalize_storage_dir",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$normalize_storage_dir",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__27_normalize_file_save_paths_for_policy",
+      "simple_name": "normalize_file_save_paths_for_policy",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__27_normalize_file_save_paths_for_policy",
+      "address": "0x0000000100b6cd6c",
+      "size_to_next_symbol": 2008,
+      "instruction_lines": 502,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.normalize_file_save_paths_for_policy"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 2,
+        "call": 2,
+        "filesystem": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__28_current_file_save_paths",
+      "simple_name": "current_file_save_paths",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__28_current_file_save_paths",
+      "address": "0x0000000100b6d668",
+      "size_to_next_symbol": 992,
+      "instruction_lines": 248,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.current_file_save_paths"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__29_validate_file_save_paths",
+      "simple_name": "validate_file_save_paths",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__29_validate_file_save_paths",
+      "address": "0x0000000100b6da48",
+      "size_to_next_symbol": 8184,
+      "instruction_lines": 2046,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b4b38",
+          "cold_index": 1,
+          "size_to_next_symbol": 124
+        },
+        {
+          "address": "0x00000001024b4bb4",
+          "cold_index": 2,
+          "size_to_next_symbol": 120
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.validate_file_save_paths"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "sequence": 13,
+        "subscript": 12,
+        "string": 4,
+        "iteration": 10,
+        "call": 6,
+        "exception": 7,
+        "attribute": 1,
+        "filesystem": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 13
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 12
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 4
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_FILE_EXISTS",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_FILE_ISDIR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$file_save_path_service$$$function__29_validate_file_save_paths.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$file_save_path_service$$$function__29_validate_file_save_paths.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$is_same_or_nested_path",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__30_remove_empty_dirs",
+      "simple_name": "remove_empty_dirs",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__30_remove_empty_dirs",
+      "address": "0x0000000100b6fa40",
+      "size_to_next_symbol": 1176,
+      "instruction_lines": 294,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.remove_empty_dirs"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__31_move_missing_tree",
+      "simple_name": "move_missing_tree",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__31_move_missing_tree",
+      "address": "0x0000000100b6fed8",
+      "size_to_next_symbol": 1332,
+      "instruction_lines": 333,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.move_missing_tree"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__32_is_using_default_file_save_paths",
+      "simple_name": "is_using_default_file_save_paths",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__32_is_using_default_file_save_paths",
+      "address": "0x0000000100b7040c",
+      "size_to_next_symbol": 3128,
+      "instruction_lines": 782,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.is_using_default_file_save_paths"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "call": 8,
+        "exception": 6
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$same_storage_path",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$same_storage_path",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__33__path_at",
+      "simple_name": "_path_at",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__33__path_at",
+      "address": "0x0000000100b71044",
+      "size_to_next_symbol": 1156,
+      "instruction_lines": 289,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService._path_at"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "comparison": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_LT_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__34_legacy_default_file_save_path_sets",
+      "simple_name": "legacy_default_file_save_path_sets",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__34_legacy_default_file_save_path_sets",
+      "address": "0x0000000100b714c8",
+      "size_to_next_symbol": 8288,
+      "instruction_lines": 2072,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b4c2c",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.legacy_default_file_save_path_sets"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 18,
+        "call": 10,
+        "string": 3,
+        "exception": 6,
+        "sequence": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 18
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 9
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS5",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_XRANGE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$file_save_path_service$$$function__34_legacy_default_file_save_path_sets.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__35_move_legacy_default_tree",
+      "simple_name": "move_legacy_default_tree",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__35_move_legacy_default_tree",
+      "address": "0x0000000100b73d4c",
+      "size_to_next_symbol": 1432,
+      "instruction_lines": 358,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.move_legacy_default_tree"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__36_migrate_legacy_default_files_to_current",
+      "simple_name": "migrate_legacy_default_files_to_current",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__36_migrate_legacy_default_files_to_current",
+      "address": "0x0000000100b742e4",
+      "size_to_next_symbol": 7164,
+      "instruction_lines": 1791,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.migrate_legacy_default_files_to_current"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 13,
+        "call": 15,
+        "exception": 5,
+        "string": 2,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 13
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 8
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__37_build_file_save_migration_steps",
+      "simple_name": "build_file_save_migration_steps",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__37_build_file_save_migration_steps",
+      "address": "0x0000000100b75ee0",
+      "size_to_next_symbol": 4952,
+      "instruction_lines": 1238,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.build_file_save_migration_steps"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 13,
+        "filesystem": 12,
+        "attribute": 6,
+        "call": 6,
+        "exception": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 24
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 13
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 12
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 6
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__38__new_file_save_migration_job_id",
+      "simple_name": "_new_file_save_migration_job_id",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__38__new_file_save_migration_job_id",
+      "address": "0x0000000100b77238",
+      "size_to_next_symbol": 1748,
+      "instruction_lines": 437,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b4c4c",
+          "cold_index": 1,
+          "size_to_next_symbol": 172
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService._new_file_save_migration_job_id"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "string": 2,
+        "call": 2,
+        "sequence": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$time",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$file_save_path_service$$$function__38__new_file_save_migration_job_id.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$file_save_path_service$$$function__38__new_file_save_migration_job_id.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$time",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__39_snapshot_file_save_migration_job",
+      "simple_name": "snapshot_file_save_migration_job",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__39_snapshot_file_save_migration_job",
+      "address": "0x0000000100b7790c",
+      "size_to_next_symbol": 2944,
+      "instruction_lines": 736,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.snapshot_file_save_migration_job"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 7,
+        "call": 5
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__40_update_file_save_migration_job",
+      "simple_name": "update_file_save_migration_job",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__40_update_file_save_migration_job",
+      "address": "0x0000000100b78524",
+      "size_to_next_symbol": 3536,
+      "instruction_lines": 884,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.update_file_save_migration_job"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 7,
+        "call": 8,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$time",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$time",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__41_file_save_migration_public_job",
+      "simple_name": "file_save_migration_public_job",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__41_file_save_migration_public_job",
+      "address": "0x0000000100b792f4",
+      "size_to_next_symbol": 1512,
+      "instruction_lines": 378,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.file_save_migration_public_job"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "dict": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_GET_ITEM1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__42_count_file_save_migration_files",
+      "simple_name": "count_file_save_migration_files",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__42_count_file_save_migration_files",
+      "address": "0x0000000100b798dc",
+      "size_to_next_symbol": 1116,
+      "instruction_lines": 279,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.count_file_save_migration_files"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$FileSaveMigrationRunner",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$FileSaveMigrationRunner",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__43_move_missing_tree_with_file_save_progress",
+      "simple_name": "move_missing_tree_with_file_save_progress",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__43_move_missing_tree_with_file_save_progress",
+      "address": "0x0000000100b79d38",
+      "size_to_next_symbol": 1332,
+      "instruction_lines": 333,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.move_missing_tree_with_file_save_progress"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__44_run_file_save_migration_job",
+      "simple_name": "run_file_save_migration_job",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__44_run_file_save_migration_job",
+      "address": "0x0000000100b7a26c",
+      "size_to_next_symbol": 12128,
+      "instruction_lines": 3032,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.run_file_save_migration_job"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 15,
+        "string": 12,
+        "exception": 24,
+        "call": 21,
+        "subscript": 7,
+        "iteration": 4,
+        "dict": 2,
+        "filesystem": 1,
+        "sequence": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 15
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 10
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 10
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 7
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$time",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$time",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$same_storage_path",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__45__read_user_settings",
+      "simple_name": "_read_user_settings",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__45__read_user_settings",
+      "address": "0x0000000100b7d1cc",
+      "size_to_next_symbol": 2452,
+      "instruction_lines": 613,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b4cf8",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService._read_user_settings"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 6,
+        "dict": 3,
+        "call": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$file_save_path_service$$$function__45__read_user_settings.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$file_save_path_service$$$function__45__read_user_settings.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__46_start_file_save_migration",
+      "simple_name": "start_file_save_migration",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__46_start_file_save_migration",
+      "address": "0x0000000100b7db60",
+      "size_to_next_symbol": 7776,
+      "instruction_lines": 1944,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.start_file_save_migration"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 9,
+        "call": 17,
+        "dict": 4,
+        "exception": 13,
+        "sequence": 3,
+        "string": 2,
+        "iteration": 2,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 18
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 9
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_DICT_GET_ITEM1",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$time",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$threading",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$time",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_path_service$threading",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__47_get_file_save_migration_status",
+      "simple_name": "get_file_save_migration_status",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__47_get_file_save_migration_status",
+      "address": "0x0000000100b7f9c0",
+      "size_to_next_symbol": 2060,
+      "instruction_lines": 515,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.get_file_save_migration_status"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 4,
+        "call": 5,
+        "string": 1,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_path_service",
+      "function_path": "function__48_apply_file_save_paths",
+      "simple_name": "apply_file_save_paths",
+      "symbol": "_impl_backend$services$file_save_path_service$$$function__48_apply_file_save_paths",
+      "address": "0x0000000100b801cc",
+      "size_to_next_symbol": 5572,
+      "instruction_lines": 1393,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSavePathService.apply_file_save_paths"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_path_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "string": 4,
+        "exception": 9,
+        "call": 13,
+        "iteration": 3,
+        "subscript": 2,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

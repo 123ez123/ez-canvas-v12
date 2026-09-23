@@ -1,0 +1,1805 @@
+{
+  "version": "V12",
+  "methodSpecificCallSites": 79,
+  "uniqueMethodRoutes": 74,
+  "uniqueRouteLiterals": 198,
+  "methodRoutes": [
+    {
+      "method": "GET",
+      "route": "/api/config",
+      "source": "api/configApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/config",
+      "source": "api/configApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/projects",
+      "source": "api/legacyProjectsApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/projects",
+      "source": "api/legacyProjectsApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/projects",
+      "source": "api/legacyProjectsApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/upload",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/v2/assets",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/assets",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/assets/save",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/assets/stage",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/assets/stage/discard",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/assets/thumb/save",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/cli-providers",
+      "source": "api/cliProviderApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/cli-providers",
+      "source": "api/cliProviderApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/cli-providers/generate-image",
+      "source": "api/cliProviderApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/cli-providers/generate-text",
+      "source": "api/cliProviderApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/cli-providers/generate-text",
+      "source": "api/cliTextStream.js",
+      "evidence": "fetch-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/cli-providers/status",
+      "source": "api/cliProviderApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/desktop/diagnostics/log-event",
+      "source": "api/rendererStartupApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/desktop/project/discard-staged-package",
+      "source": "api/projectPackageApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/desktop/project/stage-package",
+      "source": "api/projectPackageApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/dreamina/login",
+      "source": "api/dreaminaCliApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/dreamina/login/import",
+      "source": "api/dreaminaCliApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/dreamina/login/web",
+      "source": "api/dreaminaCliApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/dreamina/logout",
+      "source": "api/dreaminaCliApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/dreamina/relogin",
+      "source": "api/dreaminaCliApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/dreamina/status",
+      "source": "api/dreaminaCliApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/grid_tiles/crop",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/images/derivatives/ensure",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/matting/sam3/info",
+      "source": "api/mattingApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/matting/sam3/prepare",
+      "source": "api/mattingApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/matting/sam3/segment",
+      "source": "api/mattingApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/matting/sam3/segment_raw",
+      "source": "api/mattingApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/output-files",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/output-files/delete",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/output-files/video-thumbnail",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/person-replacement/detect",
+      "source": "api/personReplacementModelPackApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/person-replacement/identify",
+      "source": "api/personReplacementModelPackApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/v2/projects",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/projects",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/projects/save",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/proxy/apimart-upload",
+      "source": "api/apimartUploadApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/proxy/apimart-upload",
+      "source": "api/providerConnectionTestApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/proxy/completions",
+      "source": "api/providerConnectionTestApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/proxy/image",
+      "source": "api/apimartPrivateAvatarApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/proxy/image",
+      "source": "api/providerConnectionTestApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/proxy/image",
+      "source": "api/runninghubWorkflowApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/proxy/task",
+      "source": "api/apimartPrivateAvatarApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/proxy/task",
+      "source": "api/volcengineFileApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/proxy/upload",
+      "source": "api/volcengineFileApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/runninghubwf/cancel",
+      "source": "api/runninghubTaskApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/runninghubwf/definition",
+      "source": "api/runningHubDefinitionApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/runninghubwf/run",
+      "source": "api/runninghubWorkflowApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/runtime/info",
+      "source": "api/runtimeApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/save_output",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/save_output_from_url",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/update/apply",
+      "source": "api/updateApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/update/check",
+      "source": "api/updateApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/update/local-preview",
+      "source": "api/updateApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/user",
+      "source": "api/shortcutsApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/user",
+      "source": "api/shortcutsApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/user/file-save-paths/migration/start",
+      "source": "api/userSettingsApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/user/file-save-paths/migration/status",
+      "source": "api/userSettingsApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/user/presets",
+      "source": "api/promptPresetsApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/user/presets/delete",
+      "source": "api/promptPresetsApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/user/presets/save",
+      "source": "api/promptPresetsApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/user/presets/settings",
+      "source": "api/promptPresetsApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/user/presets/settings",
+      "source": "api/promptPresetsApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/user/settings.json",
+      "source": "api/userSettingsApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/user/settings.json",
+      "source": "api/userSettingsApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/video/first_frame",
+      "source": "api/videoThumbApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/video/meta",
+      "source": "api/videoMetaApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/video/reverse",
+      "source": "api/videoReverseApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/video/separate_audio_video",
+      "source": "api/videoAudioSeparationApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/video/storyboard_frames",
+      "source": "api/storyboardVideoFrameApi.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/v2/workflows",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/workflows",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/workflows/save",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/workflows/thumb/save",
+      "source": "api/projectsV2Api.js",
+      "evidence": "wrapper-call"
+    }
+  ],
+  "routeLiterals": [
+    {
+      "route": "/api/collaboration/v1",
+      "sources": [
+        "api/canvasCollaborationApi.js"
+      ]
+    },
+    {
+      "route": "/api/config",
+      "sources": [
+        "api/configApi.js"
+      ]
+    },
+    {
+      "route": "/api/projects",
+      "sources": [
+        "api/legacyProjectsApi.js"
+      ]
+    },
+    {
+      "route": "/api/upload",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/app-activity/startup",
+      "sources": [
+        "api/appActivityApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/assets",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/assets/resolve-files",
+      "sources": [
+        "api/deferredMediaApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/assets/save",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/assets/stage",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/assets/stage/discard",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/assets/thumb/save",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/audio/compose",
+      "sources": [
+        "src/modules/VideoComposeController.js"
+      ]
+    },
+    {
+      "route": "/api/v2/audio/cut",
+      "sources": [
+        "api/localMediaTaskApi.js",
+        "src/modules/AudioClipController.js"
+      ]
+    },
+    {
+      "route": "/api/v2/canvas-mcp/control",
+      "sources": [
+        "api/canvasMcpApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/canvas-shortcuts",
+      "sources": [
+        "api/canvasShortcutsApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/cli-providers",
+      "sources": [
+        "api/cliProviderApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/cli-providers/generate-image",
+      "sources": [
+        "api/cliProviderApi.js",
+        "api/openAiCliImageGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/cli-providers/generate-text",
+      "sources": [
+        "api/cliProviderApi.js",
+        "api/cliTextStream.js"
+      ]
+    },
+    {
+      "route": "/api/v2/cli-providers/status",
+      "sources": [
+        "api/cliProviderApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/collaboration/config",
+      "sources": [
+        "api/canvasCollaborationApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/collaboration/control",
+      "sources": [
+        "api/canvasCollaborationApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/comfyui/history",
+      "sources": [
+        "api/aiAudioApi.js",
+        "api/aiImageApi.js",
+        "api/aiVideoApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/comfyui/prompt",
+      "sources": [
+        "api/adapters/ComfyUiAdapter.js"
+      ]
+    },
+    {
+      "route": "/api/v2/comfyui/system-stats",
+      "sources": [
+        "api/providerConnectionTestApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/comfyui/upload",
+      "sources": [
+        "api/comfyUiUploadApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/comfyui/view",
+      "sources": [
+        "api/adapters/ComfyUiAdapter.js"
+      ]
+    },
+    {
+      "route": "/api/v2/custom-providers",
+      "sources": [
+        "api/customProviderDiscoveryApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-information/read-url",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-skills/delete-installed",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-skills/install-folder",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-skills/list",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-skills/open-root",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-skills/save-managed",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/cancel-update-download",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/check-for-updates",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/download-update",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/get-device-id",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/get-version",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/install-downloaded-update",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/update-state",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/asset/consume-updates",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/asset/import",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/asset/import-remote",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/clipboard/read-file-references",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/clipboard/read-image",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/clipboard/read-text",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/clipboard/write-file-references",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/clipboard/write-text",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/custom-ai-apps/read",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/custom-ai-apps/write",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/diagnostics/create-package",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/diagnostics/log-event",
+      "sources": [
+        "api/rendererStartupApi.js",
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/diagnostics/open-logs-folder",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/dialog/select-directory",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/file/import-local",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/local-asset-cleanup/scan",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/local-asset-cleanup/trash",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/local-preview",
+      "sources": [
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/media-task/cancel",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/media-task/enqueue",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/media-task/list",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/export-selected",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/open-jianying",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/save-media",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/save-media-files",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/save-text",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/save-timeline",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification-sound/list-mp3-files",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification-sound/list-system-sounds",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification-sound/open-system-sound-folder",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification-sound/play",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification/consume-generation-complete-clicks",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification/show-generation-complete",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/clear-recovery-snapshot",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/consume-external-open-requests",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/consume-package-progress-events",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/discard-staged-package",
+      "sources": [
+        "api/projectPackageApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/export-package",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/get-recovery-snapshot-info",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/import-package",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/list-recent",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/open",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/read-recovery-snapshot",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/remove-recent",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/save",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/set-unsaved-state",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/stage-package",
+      "sources": [
+        "api/projectPackageApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/write-recovery-snapshot",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/screenshot/capture-display",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/screenshot/consume-global-capture-events",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/screenshot/get-global-shortcut-status",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/screenshot/update-global-shortcut",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/secure-settings/delete",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/secure-settings/get",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/secure-settings/set",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/shell/open-external",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/shell/open-known-folder",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/shell/show-item-in-folder",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/storage-migration/complete",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/storage-migration/read",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/text-preset/acknowledge-event",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/text-preset/claim-event",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/text-preset/consume-events",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/text-preset/get-global-shortcut-status",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/text-preset/update-global-shortcut",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/web-preview/consume-events",
+      "sources": [
+        "electron/desktopHttpBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/web-preview/control-view",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/web-preview/dispose-views",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/web-preview/sync-views",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/web-preview/wait-events",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/frames2video",
+      "sources": [
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/image2image",
+      "sources": [
+        "api/aiImageApi.js",
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/image2video",
+      "sources": [
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/image_upscale",
+      "sources": [
+        "api/aiImageApi.js",
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/login",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/login/import",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/login/qr",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/login/runtime",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/login/web",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/logout",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/multiframe2video",
+      "sources": [
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/multimodal2video",
+      "sources": [
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/query_result",
+      "sources": [
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/relogin",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/status",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/text2image",
+      "sources": [
+        "api/aiImageApi.js",
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/text2video",
+      "sources": [
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/video_queue/cancel",
+      "sources": [
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/grid_tiles/crop",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/heartbeat_stream",
+      "sources": [
+        "api/connectionMonitorApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/images",
+      "sources": [
+        "src/utils/constants.js"
+      ]
+    },
+    {
+      "route": "/api/v2/images/derivatives/ensure",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/matting/sam3/info",
+      "sources": [
+        "api/mattingApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/matting/sam3/prepare",
+      "sources": [
+        "api/mattingApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/matting/sam3/segment",
+      "sources": [
+        "api/mattingApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/matting/sam3/segment_raw",
+      "sources": [
+        "api/mattingApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/model-catalog",
+      "sources": [
+        "api/modelCatalogApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/object-storage/test",
+      "sources": [
+        "api/objectStorageApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/object-storage/upload",
+      "sources": [
+        "api/objectStorageApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/output-files",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/output-files/delete",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/output-files/video-thumbnail",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/person-replacement/detect",
+      "sources": [
+        "api/personReplacementModelPackApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/person-replacement/identify",
+      "sources": [
+        "api/personReplacementModelPackApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/person-replacement/model-pack",
+      "sources": [
+        "api/personReplacementModelPackApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/projects",
+      "sources": [
+        "api/projectsV2Api.js",
+        "src/utils/constants.js"
+      ]
+    },
+    {
+      "route": "/api/v2/projects/save",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/proxy",
+      "sources": [
+        "src/utils/debugRequestPreview.js"
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/apimart-upload",
+      "sources": [
+        "api/apimartUploadApi.js",
+        "api/providerConnectionTestApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/completions",
+      "sources": [
+        "api/adapters/ModelApiManifestNormalizer.js",
+        "api/aiTextApi.js",
+        "api/providerConnectionTestApi.js",
+        "api/textEventStream.js"
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/image",
+      "sources": [
+        "api/adapters/ApimartAdapter.js",
+        "api/adapters/ModelApiManifestNormalizer.js",
+        "api/adapters/PpioAdapter.js",
+        "api/adapters/RunningHubAdapter.js",
+        "api/adapters/RunningHubAudioModelApiAdapter.js",
+        "api/aiAudioApi.js",
+        "api/aiImageApi.js",
+        "api/aiTextApi.js",
+        "api/aiVideoApi.js",
+        "api/apimartPrivateAvatarApi.js",
+        "api/providerConnectionTestApi.js",
+        "api/runninghubWorkflowApi.js",
+        "api/sceneDetectionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/task",
+      "sources": [
+        "api/adapters/ModelApiManifestNormalizer.js",
+        "api/aiAudioApi.js",
+        "api/aiImageApi.js",
+        "api/aiVideoApi.js",
+        "api/apimartPrivateAvatarApi.js",
+        "api/modelApiVideoContent.js",
+        "api/providerConnectionTestApi.js",
+        "api/runningHubQueueStatusApi.js",
+        "api/volcengineFileApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/upload",
+      "sources": [
+        "api/adapters/ModelApiManifestNormalizer.js",
+        "api/audioUploadApi.js",
+        "api/customProviderAssetUploadApi.js",
+        "api/freeImageHostApi.js",
+        "api/imageUploadApi.js",
+        "api/providerConnectionTestApi.js",
+        "api/videoUploadApi.js",
+        "api/volcengineFileApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/upload-local-media",
+      "sources": [
+        "api/videoUploadApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/runninghubwf/cancel",
+      "sources": [
+        "api/runninghubTaskApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/runninghubwf/definition",
+      "sources": [
+        "api/runningHubDefinitionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/runninghubwf/query",
+      "sources": [
+        "api/aiAudioApi.js",
+        "api/aiImageApi.js",
+        "api/aiVideoApi.js",
+        "api/runninghubWorkflowApi.js",
+        "api/sceneDetectionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/runninghubwf/run",
+      "sources": [
+        "api/adapters/RunningHubAdapter.js",
+        "api/runninghubWorkflowApi.js",
+        "src/utils/debugRequestPreview.js"
+      ]
+    },
+    {
+      "route": "/api/v2/runninghubwf/scene-detection",
+      "sources": [
+        "api/sceneDetectionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/runtime/info",
+      "sources": [
+        "api/runtimeApi.js",
+        "electron/localRuntimeKeepAlive.js",
+        "electron/main.js"
+      ]
+    },
+    {
+      "route": "/api/v2/save_output",
+      "sources": [
+        "api/aiAudioApi.js",
+        "api/aiVideoApi.js",
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/save_output_from_url",
+      "sources": [
+        "api/aiVideoApi.js",
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/story-workspace/assets/extract-local",
+      "sources": [
+        "api/storyAssetLocalExtractionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/story-workspace/document/extract",
+      "sources": [
+        "api/storyDocumentApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/storyboard3d/director-camera",
+      "sources": [
+        "api/directorCameraApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/storyboard3d/model-pack",
+      "sources": [
+        "api/storyboard3dModelPackApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/subscription/activate",
+      "sources": [
+        "api/subscriptionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/subscription/authorization/clear",
+      "sources": [
+        "api/subscriptionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/subscription/status",
+      "sources": [
+        "api/subscriptionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/update/apply",
+      "sources": [
+        "api/updateApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/update/check",
+      "sources": [
+        "api/updateApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/update/local-preview",
+      "sources": [
+        "api/updateApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user",
+      "sources": [
+        "api/shortcutsApi.js",
+        "src/utils/constants.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/asset-categories.json",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/file-save-paths/migration/start",
+      "sources": [
+        "api/userSettingsApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/file-save-paths/migration/status",
+      "sources": [
+        "api/userSettingsApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/person-replacement-workspace.json",
+      "sources": [
+        "api/personReplacementWorkspaceApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/presets",
+      "sources": [
+        "api/promptPresetsApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/presets/delete",
+      "sources": [
+        "api/promptPresetsApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/presets/save",
+      "sources": [
+        "api/promptPresetsApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/presets/settings",
+      "sources": [
+        "api/promptPresetsApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/settings.json",
+      "sources": [
+        "api/userSettingsApi.js",
+        "electron/localAssetCleanupRoots.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/story-workspace.json",
+      "sources": [
+        "api/storyWorkspaceApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/workflows.json",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/clip_export",
+      "sources": [
+        "api/localMediaTaskApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/compose",
+      "sources": [
+        "src/modules/VideoComposeController.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/cut",
+      "sources": [
+        "src/services/videoCutService.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/first_frame",
+      "sources": [
+        "api/videoThumbApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/matting/run",
+      "sources": [
+        "api/adapters/runninghubWorkflowResolvers/index.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/meta",
+      "sources": [
+        "api/videoMetaApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/reverse",
+      "sources": [
+        "api/videoReverseApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/separate_audio_video",
+      "sources": [
+        "api/videoAudioSeparationApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/smart_clip",
+      "sources": [
+        "src/services/smartClipJobService.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/smart_clip/status",
+      "sources": [
+        "src/services/smartClipJobService.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/storyboard_frames",
+      "sources": [
+        "api/storyboardVideoFrameApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/workflows",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/workflows/save",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/workflows/thumb/save",
+      "sources": [
+        "api/projectsV2Api.js"
+      ]
+    }
+  ]
+}

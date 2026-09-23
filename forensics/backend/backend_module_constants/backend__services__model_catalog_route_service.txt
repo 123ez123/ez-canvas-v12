@@ -1,0 +1,88 @@
+MODULE: backend.services.model_catalog_route_service
+CHUNK_SIZE: 1614
+
+ROUTES:
+/api/v2/model-catalog
+
+SOURCE_PATHS:
+backend/services/model_catalog_route_service.py
+
+CONSTANT STRINGS:
+_get_subscription_client
+kind
+json_err
+code
+message
+headers
+items
+strip
+_CACHE_REQUEST_HEADERS
+cls
+_header_value
+handler
+naresult
+urllib
+parse
+urlparse
+parse_qs
+query
+keep_blank_values
+max_num_fields
+_parse_query
+provider
+_SUPPORTED_PROVIDERS
+_json_err
+Unsupported model catalog provider
+extract_install_id_from_request
+Missing installId
+extract_device_id_from_request
+fallback_install_id
+fetch_model_catalog
+_cache_request_headers
+device_id
+request_headers
+Model catalog service unavailable
+ETag
+Access-Control-Expose-Headers
+binary
+status
+body
+contentType
+application/json; charset=utf-8
+/api/v2/model-catalog
+_handle_catalog
+origin
+has_location
+urllib.parse
+backend.services.model_catalog_route_service
+ModelCatalogRouteService
+__qualname__
+binghuo
+Cache-Control
+If-Modified-Since
+If-None-Match
+ModelCatalogRouteService.__init__
+ModelCatalogRouteService._json_err
+ModelCatalogRouteService._header_value
+ModelCatalogRouteService._cache_request_headers
+ModelCatalogRouteService._parse_query
+ModelCatalogRouteService._handle_catalog
+handle_get
+ModelCatalogRouteService.handle_get
+backend/services/model_catalog_route_service.py
+<module backend.services.model_catalog_route_service>
+self
+subscription_client_getter
+result
+name
+value
+client
+install_id
+response
+response_headers
+target
+key
+candidate
+raw_path
+parsed
+path

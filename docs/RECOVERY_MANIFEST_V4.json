@@ -1,0 +1,41 @@
+{
+  "version": "V4",
+  "file_count": 2942,
+  "directory_size_bytes": 312414237,
+  "counts": {
+    "js_files": 1789,
+    "backend_disassembly_modules": 89,
+    "signature_stub_modules": 41,
+    "function_evidence_modules": 94
+  },
+  "key_checksums": {
+    "runtime/backend/aicanvas-backend": {
+      "size": 56893856,
+      "sha256": "a9613591ff345d486e2f33c6a6b5ee5a735317508a9d043dc8adf7ac7fb276e3"
+    },
+    "docs/RECOVERY_REPORT_V4.md": {
+      "size": 8556,
+      "sha256": "52849e5aacc71001b821fcf9ddc59a8448a450ca5bb7a2f31fbd8ac38dade88d"
+    },
+    "docs/NATIVE_SYMBOL_RECOVERY_V4.md": {
+      "size": 2531,
+      "sha256": "93952604b6fcdea1a35c2f71f3a7696e6b19a0cc07a1d2d988eab0d9e935254c"
+    },
+    "docs/HIGH_CONFIDENCE_PSEUDOCODE_V4.md": {
+      "size": 5092,
+      "sha256": "e4e34e555bc4a61abc6d444d540d7f4d2eaad955cbe240d482f13f8cf6617de5"
+    },
+    "forensics/backend/native_symbols/backend_native_function_map_v4.json": {
+      "size": 8053548,
+      "sha256": "81b7dee6347883c4981fb72cec550d28f9f3a2daed0e8a163d1f7f72f9f439b6"
+    },
+    "forensics/backend/native_symbols/backend_signature_recovery_v4.json": {
+      "size": 875116,
+      "sha256": "ef221e59f790ff9b58b11bf737a3b2011c122bbe749d73909af428fc6f13178c"
+    },
+    "forensics/backend/native_symbols/backend_function_evidence_v4.json": {
+      "size": 4204949,
+      "sha256": "77aec4dc35f43e646af8e6240913d2627bf8c233ca64ca2d09c23e643359a689"
+    }
+  }
+}

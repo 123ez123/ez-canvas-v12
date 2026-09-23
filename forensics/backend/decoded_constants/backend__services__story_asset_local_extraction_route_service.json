@@ -1,0 +1,301 @@
+{
+  "module": "backend.services.story_asset_local_extraction_route_service",
+  "declared_count": 87,
+  "decoded_count": 87,
+  "decoded_bytes": 1890,
+  "chunk_size": 1891,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "utf-8"
+    ],
+    [
+      "chunks"
+    ],
+    [
+      "id"
+    ],
+    [
+      "text"
+    ],
+    [
+      "sceneRef"
+    ],
+    [
+      "results"
+    ],
+    [
+      "model"
+    ],
+    [
+      "device"
+    ],
+    [
+      "precision"
+    ],
+    [
+      "entities"
+    ],
+    [
+      "StoryAssetLocalWorkerUnavailable"
+    ],
+    [
+      "self",
+      "read_body",
+      "worker_client"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "self",
+      "handler",
+      "body",
+      "payload",
+      "exc",
+      "chunks",
+      "normalized",
+      "total_characters",
+      "index",
+      "chunk",
+      "chunk_id",
+      "text"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "chunks",
+      "error",
+      "response",
+      "exc",
+      "results"
+    ]
+  ],
+  "constants": [
+    "_read_body",
+    "_worker_client",
+    "kind",
+    "json_ok",
+    "data",
+    "json_err",
+    "code",
+    "message",
+    "STORY_ASSET_LOCAL_MAX_REQUEST_BYTES",
+    "json",
+    "loads",
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "JSONDecodeError",
+    "_json_err",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "本地资产抽取请求不是有效 JSON。"
+      ]
+    },
+    413,
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "本地资产抽取请求必须是 JSON 对象。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "chunks"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "本地资产抽取缺少文本块。"
+      ]
+    },
+    "STORY_ASSET_LOCAL_MAX_CHUNKS",
+    400,
+    "单批文本块不能超过 ",
+    " 个。",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "文本块格式无效。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "id"
+      ]
+    },
+    "chunk-",
+    "strip",
+    {
+      "_type": "tuple",
+      "items": [
+        "text"
+      ]
+    },
+    "文本块 ",
+    " 为空。",
+    "STORY_ASSET_LOCAL_MAX_CHUNK_CHARACTERS",
+    " 超过 ",
+    " 字。",
+    "total_characters",
+    "normalized",
+    "id",
+    "sceneRef",
+    {
+      "_type": "tuple",
+      "items": [
+        "sceneRef"
+      ]
+    },
+    "text",
+    "STORY_ASSET_LOCAL_MAX_TOTAL_CHARACTERS",
+    "单批正文不能超过 ",
+    "STORY_ASSET_LOCAL_EXTRACTION_PATH",
+    "_parse_chunks",
+    "extract",
+    "StoryAssetLocalWorkerUnavailable",
+    503,
+    504,
+    500,
+    "本地 PP-UIE 抽取失败：",
+    {
+      "_type": "tuple",
+      "items": [
+        "results"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "本地 PP-UIE 返回的文本块数量不一致。"
+      ]
+    },
+    "_json_ok",
+    "model",
+    {
+      "_type": "tuple",
+      "items": [
+        "model"
+      ]
+    },
+    "device",
+    {
+      "_type": "tuple",
+      "items": [
+        "device"
+      ]
+    },
+    "precision",
+    {
+      "_type": "tuple",
+      "items": [
+        "precision"
+      ]
+    },
+    "chunks",
+    "entities",
+    {
+      "_type": "tuple",
+      "items": [
+        "entities"
+      ]
+    },
+    "origin",
+    "has_location",
+    "backend.services.story_asset_local_extraction_worker_client",
+    {
+      "_type": "tuple",
+      "items": [
+        "StoryAssetLocalWorkerUnavailable"
+      ]
+    },
+    "/api/v2/story-workspace/assets/extract-local",
+    1048576,
+    16,
+    2400,
+    32000,
+    "backend.services.story_asset_local_extraction_route_service",
+    "StoryAssetLocalExtractionRouteService",
+    "__qualname__",
+    "StoryAssetLocalExtractionRouteService.__init__",
+    "StoryAssetLocalExtractionRouteService._json_ok",
+    "StoryAssetLocalExtractionRouteService._json_err",
+    "StoryAssetLocalExtractionRouteService._parse_chunks",
+    "handle_post",
+    "StoryAssetLocalExtractionRouteService.handle_post",
+    "backend/services/story_asset_local_extraction_route_service.py",
+    "<module backend.services.story_asset_local_extraction_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "read_body",
+        "worker_client"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "body",
+        "payload",
+        "exc",
+        "chunks",
+        "normalized",
+        "total_characters",
+        "index",
+        "chunk",
+        "chunk_id",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "chunks",
+        "error",
+        "response",
+        "exc",
+        "results"
+      ]
+    }
+  ]
+}

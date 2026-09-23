@@ -1,0 +1,145 @@
+{
+  "module": "backend.services.canvas_collaboration.document_errors",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/canvas_collaboration/document_errors.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "Shared errors for document validation and property merge, without import cycles.",
+      "%s.__prepare__() must return a mapping, not %s",
+      "backend.services.canvas_collaboration.document_errors",
+      "CollaborationError.__init__",
+      "<module backend.services.canvas_collaboration.document_errors>"
+    ],
+    "diagnostic_strings": [
+      "Shared errors for document validation and property merge, without import cycles.",
+      "CollaborationError",
+      "backend.services.canvas_collaboration.document_errors",
+      "CollaborationError.__init__",
+      "backend/services/canvas_collaboration/document_errors.py",
+      "<module backend.services.canvas_collaboration.document_errors>"
+    ],
+    "string_count": 21
+  },
+  "functions": [
+    {
+      "module": "backend.services.canvas_collaboration.document_errors",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$canvas_collaboration$document_errors$$$function__1___init__",
+      "address": "0x00000001006ad66c",
+      "size_to_next_symbol": 2748,
+      "instruction_lines": 687,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249526c",
+          "cold_index": 1,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024952d8",
+          "cold_index": 2,
+          "size_to_next_symbol": 124
+        },
+        {
+          "address": "0x0000000102495354",
+          "cold_index": 3,
+          "size_to_next_symbol": 120
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CollaborationError.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/document_errors.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 2,
+        "call": 1,
+        "sequence": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_SUPER0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Type_IsSubtype",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document_errors$$$function__1___init__.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document_errors$$$function__1___init__.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document_errors$$$function__1___init__.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document_errors$$$function__1___init__.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document_errors$$$function__1___init__.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document_errors$$$function__1___init__.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "module": "backend.services.streaming_route_response",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/streaming_route_response.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "create_event_stream_response.<locals>.chunks",
+      "Incremental route responses; the sender owns upstream cleanup after handoff.",
+      "<module backend.services.streaming_route_response>"
+    ],
+    "diagnostic_strings": [
+      "BrokenPipeError",
+      "ConnectionResetError",
+      "ConnectionAbortedError",
+      "error"
+    ],
+    "string_count": 52
+  },
+  "functions": [
+    {
+      "module": "backend.services.streaming_route_response",
+      "function_path": "function__1_create_event_stream_response",
+      "simple_name": "create_event_stream_response",
+      "symbol": "_impl_backend$services$streaming_route_response$$$function__1_create_event_stream_response",
+      "address": "0x0000000100e6084c",
+      "size_to_next_symbol": 1788,
+      "instruction_lines": 447,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/streaming_route_response.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Function_New",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.streaming_route_response",
+      "function_path": "function__1_create_event_stream_response$$$function__1_chunks",
+      "simple_name": "chunks",
+      "symbol": "_impl_backend$services$streaming_route_response$$$function__1_create_event_stream_response$$$function__1_chunks",
+      "address": "0x0000000100e61008",
+      "size_to_next_symbol": 148,
+      "instruction_lines": 37,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "create_event_stream_response.<locals>.chunks"
+      ],
+      "module_source_paths": [
+        "backend/services/streaming_route_response.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.streaming_route_response",
+      "function_path": "function__2_send_event_stream_response",
+      "simple_name": "send_event_stream_response",
+      "symbol": "_impl_backend$services$streaming_route_response$$$function__2_send_event_stream_response",
+      "address": "0x0000000100e627a8",
+      "size_to_next_symbol": 7348,
+      "instruction_lines": 1837,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/streaming_route_response.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "exception": 20,
+        "subscript": 6,
+        "call": 17,
+        "iteration": 3,
+        "string": 4,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 7
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$streaming_route_response$json",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

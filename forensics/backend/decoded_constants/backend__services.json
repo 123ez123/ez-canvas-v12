@@ -1,0 +1,44 @@
+{
+  "module": "backend.services",
+  "declared_count": 10,
+  "decoded_count": 10,
+  "decoded_bytes": 225,
+  "chunk_size": 226,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "NUITKA_PACKAGE_backend",
+      "/not_existing"
+    ],
+    [
+      "NUITKA_PACKAGE_backend_services",
+      "/not_existing"
+    ]
+  ],
+  "constants": [
+    "join",
+    "environ",
+    {
+      "_type": "tuple",
+      "items": [
+        "NUITKA_PACKAGE_backend",
+        "/not_existing"
+      ]
+    },
+    "services",
+    {
+      "_type": "tuple",
+      "items": [
+        "NUITKA_PACKAGE_backend_services",
+        "/not_existing"
+      ]
+    },
+    "origin",
+    "has_location",
+    "submodule_search_locations",
+    "backend/services/__init__.py",
+    "<module backend.services>"
+  ]
+}

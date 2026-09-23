@@ -1,0 +1,71 @@
+{
+  "module": "backend.services.custom_provider_model_family",
+  "declared_count": 19,
+  "decoded_count": 19,
+  "decoded_bytes": 670,
+  "chunk_size": 671,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "model_id",
+      "normalized"
+    ],
+    [
+      "model_id"
+    ]
+  ],
+  "constants": [
+    "strip",
+    "casefold",
+    "_SEEDANCE2_EXACT_MODEL_IDS",
+    "SEEDANCE2_CUSTOM_PROVIDER_FAMILY",
+    "_SEEDANCE2_CANONICAL_MODEL_RE",
+    "fullmatch",
+    "classify_custom_provider_model_family",
+    "origin",
+    "has_location",
+    "re",
+    "seedance2",
+    {
+      "_type": "frozenset",
+      "items": [
+        "gz-sd480p",
+        "sd2-福利",
+        "doubaofast",
+        "wanneng1.1",
+        "sdvip720p",
+        "sd2-vip720p-fast",
+        "quanneng2.0",
+        "b-quannengship2.0",
+        "sd-933",
+        "gz-sd4k",
+        "sd2-fast福利",
+        "gz-sd720p",
+        "sdquan-2-miao",
+        "sd2-vip720p",
+        "gz-sd1080p",
+        "sdvip1080p"
+      ]
+    },
+    "^(?:sd2\\.0|seedance-2\\.0)-(?:480p(?:-fast)?|720p(?:-fast|-drama)?|1080p)$",
+    "IGNORECASE",
+    "is_seedance2_custom_provider_model",
+    "backend/services/custom_provider_model_family.py",
+    "<module backend.services.custom_provider_model_family>",
+    {
+      "_type": "tuple",
+      "items": [
+        "model_id",
+        "normalized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "model_id"
+      ]
+    }
+  ]
+}

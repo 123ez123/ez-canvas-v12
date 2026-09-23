@@ -1,0 +1,216 @@
+{
+  "module": "backend.services.image_derivative_cache",
+  "declared_count": 54,
+  "decoded_count": 54,
+  "decoded_bytes": 856,
+  "chunk_size": 857,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "utf-8"
+    ],
+    [
+      "displayLocalPath",
+      "thumbLocalPath"
+    ],
+    [
+      "strict"
+    ],
+    [
+      "OSError",
+      "ValueError",
+      "KeyError",
+      "TypeError"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "ensure_ascii"
+    ],
+    [
+      ".0",
+      "path",
+      "expected"
+    ],
+    [
+      "path",
+      "stat"
+    ],
+    [
+      "source",
+      "root",
+      "recipe",
+      "create",
+      "resolve_output",
+      "key",
+      "cache_path",
+      "stamp",
+      "stream",
+      "cached",
+      "payload",
+      "outputs",
+      "record",
+      "temporary"
+    ]
+  ],
+  "constants": [
+    "st_size",
+    "st_mtime_ns",
+    "hashlib",
+    "sha256",
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "hexdigest",
+    "join",
+    ".image-derivative-cache",
+    ".json",
+    "_LOCKS",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        8,
+        null
+      ]
+    },
+    16,
+    "_stamp",
+    "utf-8",
+    "json",
+    "load",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "cached",
+    "payload",
+    {
+      "_type": "tuple",
+      "items": [
+        "displayLocalPath",
+        "thumbLocalPath"
+      ]
+    },
+    "resolve_output",
+    "recipe",
+    "source",
+    "outputs",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "strict"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "OSError",
+        "ValueError",
+        "KeyError",
+        "TypeError"
+      ]
+    },
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    "secrets",
+    "token_hex",
+    {
+      "_type": "tuple",
+      "items": [
+        6
+      ]
+    },
+    ".tmp",
+    "dump",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii"
+      ]
+    },
+    "replace",
+    "unlink",
+    "<genexpr>",
+    "collect_cached_derivatives.<locals>.<genexpr>",
+    "Versioned derivative metadata; bounded per-source single flight.",
+    "origin",
+    "has_location",
+    "os",
+    "threading",
+    {
+      "_type": "range",
+      "items": [
+        0,
+        64,
+        1
+      ]
+    },
+    "Lock",
+    "collect_cached_derivatives",
+    "backend/services/image_derivative_cache.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "path",
+        "expected"
+      ]
+    },
+    "<module backend.services.image_derivative_cache>",
+    {
+      "_type": "tuple",
+      "items": [
+        "path",
+        "stat"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "source",
+        "root",
+        "recipe",
+        "create",
+        "resolve_output",
+        "key",
+        "cache_path",
+        "stamp",
+        "stream",
+        "cached",
+        "payload",
+        "outputs",
+        "record",
+        "temporary"
+      ]
+    }
+  ]
+}

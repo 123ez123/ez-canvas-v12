@@ -1,0 +1,116 @@
+MODULE: backend.services.subscription_gate_manifest
+CHUNK_SIZE: 2637
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/subscription_gate_manifest.py
+
+CONSTANT STRINGS:
+strip
+runninghub/
+list
+tuple
+out
+start
+subscription gate entry #
+u legacyAlias #
+u must be an object
+value
+deleteWhen
+u missing value or deleteWhen
+_SUBSCRIPTION_GATE_MANIFEST_PATH
+ruutf-8
+encoding
+json
+load
+nnnadata
+subscription gate manifest must be a JSON object
+schemaVersion
+1.0
+unsupported subscription gate manifest schemaVersion
+modelId
+u missing modelId
+key
+workflowId
+additionalWorkflowIds
+_string_tuple
+displayName
+aliases
+legacyAliases
+_legacy_alias_tuple
+providers
+lowercase
+modelPrefixes
+allowAnyActiveSubscription
+_load_subscription_gate_document
+gates
+subscription gate manifest gates must be an array
+subscription gate manifest gates must not be empty
+_normalize_gate_entry
+<genexpr>
+_load_subscription_gate_manifests.<locals>.<genexpr>
+canonicalExcludes
+SUBSCRIPTION_GATE_MANIFESTS
+iter_subscription_gate_manifests.<locals>.<genexpr>
+get_subscription_gate_model_ids.<locals>.<genexpr>
+Missing subscription gate manifest entry: 
+get_subscription_gate_active_only_model_ids.<locals>.<genexpr>
+startswith
+workflow_ids
+add
+update
+_runninghub_model_id
+model_id
+rules
+append
+SUBSCRIPTION_GATE_CANONICAL_EXCLUDES
+_SUBSCRIPTION_GATE_ALIAS_MAP
+_SUBSCRIPTION_GATE_PREFIX_RULES
+origin
+has_location
+os
+pathlib
+Path
+environ
+AIC_APP_ROOT
+aresolve
+parents
+_APPLICATION_ROOT
+src
+manifests
+subscription
+subscriptionGateManifest.json
+a_load_subscription_gate_manifests
+_load_canonical_excludes
+get_subscription_gate_manifest_path
+iter_subscription_gate_manifests
+get_subscription_gate_model_ids
+get_subscription_gate_model_id_by_key
+get_subscription_gate_model_name_map
+get_subscription_gate_active_only_model_ids
+get_runninghub_subscription_workflow_ids
+_build_alias_map
+_build_prefix_rules
+normalize_subscription_gate_model_id
+backend/services/subscription_gate_manifest.py
+.0
+index
+item
+<module backend.services.subscription_gate_manifest>
+workflow_id
+additional_workflow_id
+alias
+alias_text
+prefix
+prefix_text
+alias_index
+alias_value
+delete_when
+data
+file
+raw_gates
+text
+target_key
+mapped
+target_model_id

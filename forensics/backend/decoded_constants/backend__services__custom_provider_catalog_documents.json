@@ -1,0 +1,210 @@
+{
+  "module": "backend.services.custom_provider_catalog_documents",
+  "declared_count": 50,
+  "decoded_count": 50,
+  "decoded_bytes": 1114,
+  "chunk_size": 1115,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "RuntimeError",
+      "ValueError",
+      "OSError"
+    ],
+    [
+      "url"
+    ],
+    [
+      "text"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      ".yaml",
+      ".yml",
+      ".json"
+    ],
+    [
+      "urlsplit"
+    ],
+    [
+      "url",
+      "timeout",
+      "remaining",
+      "cache",
+      "deadline",
+      "fetch"
+    ],
+    [
+      "cache",
+      "deadline",
+      "fetch"
+    ],
+    [
+      "service",
+      "documentation_url",
+      "base_url",
+      "fetch",
+      "deadline",
+      "cache",
+      "bounded_fetch",
+      "warnings",
+      "url",
+      "resolver",
+      "root",
+      "final_url",
+      "origin",
+      "texts",
+      "sources",
+      "total",
+      "child",
+      "parsed",
+      "page",
+      "text"
+    ]
+  ],
+  "constants": [
+    "_fetch_document",
+    "callable",
+    "time",
+    "monotonic",
+    12,
+    "bounded_fetch",
+    "collect_catalog_documents.<locals>.bounded_fetch",
+    "copy",
+    "discover_documentation_url",
+    {
+      "_type": "tuple",
+      "items": [
+        "RuntimeError",
+        "ValueError",
+        "OSError"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        {},
+        [
+          "documentation-unavailable"
+        ]
+      ]
+    },
+    4,
+    "documentation-unavailable",
+    {
+      "_type": "tuple",
+      "items": [
+        "url"
+      ]
+    },
+    "urlsplit",
+    {
+      "_type": "tuple",
+      "items": [
+        "text"
+      ]
+    },
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "_documentation_links_from_homepage",
+    "scheme",
+    "netloc",
+    "origin",
+    "sources",
+    "endswith",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": [
+            ".yaml",
+            ".yml",
+            ".json"
+          ]
+        }
+      ]
+    },
+    "total",
+    "service",
+    "_MAX_DOCUMENT_BYTES",
+    "Catalog documentation size limit exceeded",
+    "texts",
+    "warnings",
+    "documentation-source-unavailable",
+    "url",
+    "text",
+    "\n",
+    "cache",
+    "deadline",
+    "Documentation discovery deadline exceeded",
+    "fetch",
+    "min",
+    "Bounded, credential-free document collection for model discovery.",
+    "has_location",
+    "urllib.parse",
+    {
+      "_type": "tuple",
+      "items": [
+        "urlsplit"
+      ]
+    },
+    "collect_catalog_documents",
+    "backend/services/custom_provider_catalog_documents.py",
+    "<module backend.services.custom_provider_catalog_documents>",
+    {
+      "_type": "tuple",
+      "items": [
+        "url",
+        "timeout",
+        "remaining",
+        "cache",
+        "deadline",
+        "fetch"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cache",
+        "deadline",
+        "fetch"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "service",
+        "documentation_url",
+        "base_url",
+        "fetch",
+        "deadline",
+        "cache",
+        "bounded_fetch",
+        "warnings",
+        "url",
+        "resolver",
+        "root",
+        "final_url",
+        "origin",
+        "texts",
+        "sources",
+        "total",
+        "child",
+        "parsed",
+        "page",
+        "text"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+MODULE: backend.services.canvas_collaboration.media_blocks
+CHUNK_SIZE: 630
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_collaboration/media_blocks.py
+
+CONSTANT STRINGS:
+max_bytes
+OrderedDict
+threading
+Lock
+items
+lock
+move_to_end
+nnnapop
+self
+popitem
+last
+Small per-process LRU for requested media blocks; never prefetches a file.
+origin
+has_location
+collections
+backend.services.canvas_collaboration.media_blocks
+MediaBlocks
+__qualname__
+MediaBlocks.__init__
+MediaBlocks.get
+put
+MediaBlocks.put
+discard
+MediaBlocks.discard
+backend/services/canvas_collaboration/media_blocks.py
+<module backend.services.canvas_collaboration.media_blocks>
+connection
+key
+value
+previous
+_aremoved

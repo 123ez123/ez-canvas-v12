@@ -1,0 +1,2678 @@
+{
+  "module": "backend.services.person_replacement_model_pack_route_service",
+  "declared_count": 659,
+  "decoded_count": 659,
+  "decoded_bytes": 16313,
+  "chunk_size": 16314,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "AIC_PERSON_REPLACEMENT_MODEL_URL",
+      ""
+    ],
+    [
+      "AIC_PERSON_REPLACEMENT_REID_MODEL_URL",
+      ""
+    ],
+    [
+      "AIC_PERSON_REPLACEMENT_ORIENTATION_MODEL_PATH",
+      ""
+    ],
+    [
+      "AIC_APP_ROOT",
+      ""
+    ],
+    [
+      "url"
+    ],
+    [
+      "id"
+    ],
+    [
+      "headers"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "Content-Length"
+    ],
+    [
+      "packId"
+    ],
+    [
+      "version"
+    ],
+    [
+      "license"
+    ],
+    [
+      "model"
+    ],
+    [
+      "reidModel"
+    ],
+    [
+      "filename"
+    ],
+    [
+      "sha256"
+    ],
+    [
+      "path"
+    ],
+    [
+      "bytes"
+    ],
+    [
+      "state",
+      "downloadedBytes",
+      "totalBytes",
+      "percent",
+      "currentSource",
+      "completedSources",
+      "totalSources",
+      "message"
+    ],
+    [
+      "state"
+    ],
+    [
+      "state",
+      "downloadedBytes",
+      "totalBytes",
+      "percent",
+      "message"
+    ],
+    [
+      "downloadedBytes",
+      "percent"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "prefix",
+      "dir"
+    ],
+    [
+      "sources",
+      "expected_sha256",
+      "expected_bytes",
+      "progress_offset",
+      "progress_total",
+      "model_label",
+      "completed_offset"
+    ],
+    [
+      "percent",
+      "message"
+    ],
+    [
+      "ensure_ascii",
+      "indent"
+    ],
+    [
+      "ignore_errors"
+    ],
+    [
+      "max_bytes"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "dtype"
+    ],
+    [
+      "x"
+    ],
+    [
+      "y"
+    ],
+    [
+      "width"
+    ],
+    [
+      "height"
+    ],
+    [
+      "interpolation"
+    ],
+    [
+      "axis"
+    ],
+    [
+      "ij"
+    ],
+    [
+      "indexing"
+    ],
+    [
+      "confidence_threshold",
+      "nms_threshold",
+      "cv2_module"
+    ],
+    [
+      "key",
+      "reverse"
+    ],
+    [
+      "confidence_threshold",
+      "nms_threshold",
+      "max_people",
+      "validate_model"
+    ],
+    [
+      "video_path",
+      "start_sec",
+      "end_sec",
+      "output_path",
+      "output_fps",
+      "cv2_module",
+      "detect_people",
+      "preserve_whole_video",
+      "on_progress"
+    ],
+    [
+      "max_people",
+      "validate_model"
+    ],
+    [
+      "shotId"
+    ],
+    [
+      "imageRef"
+    ],
+    [
+      "keyframeRef"
+    ],
+    [
+      "people"
+    ],
+    [
+      "personId"
+    ],
+    [
+      "bbox"
+    ],
+    [
+      "boundingBox"
+    ],
+    [
+      "sourceId"
+    ],
+    [
+      "detectionConfidence"
+    ],
+    [
+      "confidence"
+    ],
+    [
+      "ValueError",
+      "RuntimeError"
+    ],
+    [
+      "auto_threshold",
+      "review_threshold",
+      "ambiguity_margin",
+      "max_shot_gap"
+    ],
+    [
+      "key"
+    ],
+    [
+      "identityId",
+      ""
+    ],
+    [
+      "shotId",
+      ""
+    ],
+    [
+      "personId",
+      ""
+    ],
+    [
+      "reviewRequired"
+    ],
+    [
+      "src"
+    ],
+    [
+      "nmsThreshold"
+    ],
+    [
+      "maxPeople"
+    ],
+    [
+      "confidence_threshold",
+      "nms_threshold",
+      "max_people"
+    ],
+    [
+      "shots"
+    ],
+    [
+      "autoThreshold"
+    ],
+    [
+      "reviewThreshold"
+    ],
+    [
+      "ambiguityMargin"
+    ],
+    [
+      "maxShotGap"
+    ],
+    [
+      "state",
+      "currentSource",
+      "message"
+    ],
+    [
+      "outbound_http_transport"
+    ],
+    [
+      "associate_person_embeddings"
+    ],
+    [
+      "PersonReplacementKeyframeWorkerClient"
+    ],
+    [
+      "front",
+      "side",
+      "back"
+    ],
+    [
+      ".0",
+      "identity"
+    ],
+    [
+      ".0",
+      "source"
+    ],
+    [
+      "item"
+    ],
+    [
+      "assignment"
+    ],
+    [
+      "entry"
+    ],
+    [
+      "source"
+    ],
+    [
+      "image",
+      "self"
+    ],
+    [
+      "self"
+    ],
+    [
+      "self",
+      "assets_dir_getter",
+      "download_file",
+      "model_sources",
+      "reid_model_sources",
+      "expected_sha256",
+      "expected_reid_sha256",
+      "orientation_model_path",
+      "expected_orientation_sha256",
+      "download_bytes",
+      "reid_download_bytes",
+      "media_file_route_service_getter",
+      "read_body",
+      "cv2_module",
+      "keyframe_worker_client"
+    ],
+    [
+      "self",
+      "image",
+      "bbox",
+      "cv2",
+      "image_height",
+      "image_width",
+      "normalised_bbox",
+      "x",
+      "y",
+      "width",
+      "height",
+      "padding_x",
+      "padding_y",
+      "crop_bounds",
+      "mean",
+      "std",
+      "blobs",
+      "left",
+      "top",
+      "right",
+      "bottom",
+      "crop",
+      "resized",
+      "rgb",
+      "blob",
+      "network",
+      "output",
+      "orientation",
+      "confidence"
+    ],
+    [
+      "custom_url",
+      "sources"
+    ],
+    [
+      "custom_path",
+      "application_root"
+    ],
+    [
+      "output",
+      "confidence_threshold",
+      "nms_threshold",
+      "cv2_module",
+      "predictions",
+      "input_height",
+      "input_width",
+      "grids",
+      "expanded_strides",
+      "stride",
+      "grid_y",
+      "grid_x",
+      "grid",
+      "strides",
+      "centers",
+      "sizes",
+      "scores",
+      "keep",
+      "boxes",
+      "indices",
+      "flat_indices"
+    ],
+    [
+      "self",
+      "image_ref",
+      "confidence_threshold",
+      "nms_threshold",
+      "max_people"
+    ],
+    [
+      "self",
+      "image",
+      "confidence_threshold",
+      "nms_threshold",
+      "max_people",
+      "validate_model",
+      "cv2",
+      "image_height",
+      "image_width",
+      "scale",
+      "resized_width",
+      "resized_height",
+      "resized",
+      "padded",
+      "blob",
+      "network",
+      "output_names",
+      "outputs",
+      "detections",
+      "people",
+      "detection",
+      "x",
+      "y",
+      "width",
+      "height",
+      "bbox",
+      "orientation"
+    ],
+    [
+      "self",
+      "target_path",
+      "sources",
+      "expected_sha256",
+      "expected_bytes",
+      "progress_offset",
+      "progress_total",
+      "model_label",
+      "completed_offset",
+      "failures",
+      "source_index",
+      "source",
+      "source_label",
+      "downloaded_bytes",
+      "on_chunk",
+      "exc"
+    ],
+    [
+      "self",
+      "url",
+      "target_path",
+      "on_chunk",
+      "request",
+      "total",
+      "response",
+      "output",
+      "declared_size",
+      "chunk"
+    ],
+    [
+      "self",
+      "bbox",
+      "normalised_bbox",
+      "x",
+      "y",
+      "width",
+      "height",
+      "padding_x",
+      "padding_y",
+      "left",
+      "top",
+      "right",
+      "bottom"
+    ],
+    [
+      "self",
+      "image",
+      "bbox",
+      "cv2",
+      "image_height",
+      "image_width",
+      "normalised_bbox",
+      "x",
+      "y",
+      "width",
+      "height",
+      "padding_x",
+      "padding_y",
+      "left",
+      "top",
+      "right",
+      "bottom",
+      "crop",
+      "resized",
+      "rgb",
+      "mean",
+      "std",
+      "blob",
+      "network",
+      "embedding",
+      "norm",
+      "area_quality",
+      "pixel_quality",
+      "edge_penalty",
+      "crop_quality"
+    ],
+    [
+      "self",
+      "cv2",
+      "exc"
+    ],
+    [
+      "self",
+      "shots",
+      "auto_threshold",
+      "review_threshold",
+      "ambiguity_margin",
+      "max_shot_gap",
+      "manifest",
+      "samples",
+      "skipped",
+      "image_cache",
+      "person_count",
+      "shot_position",
+      "shot",
+      "shot_id",
+      "image_ref",
+      "people",
+      "person_position",
+      "person",
+      "person_id",
+      "image",
+      "embedding",
+      "crop_quality",
+      "exc",
+      "result",
+      "next_identity_index",
+      "item",
+      "identity_id",
+      "label",
+      "assignment"
+    ],
+    [
+      "self",
+      "existing",
+      "pack_dir",
+      "parent_dir",
+      "staging_dir",
+      "models_dir",
+      "model_path",
+      "reid_model_path",
+      "total_download_bytes",
+      "source_label",
+      "model_bytes",
+      "reid_source_label",
+      "reid_model_bytes",
+      "manifest",
+      "manifest_path",
+      "output",
+      "installed"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "self",
+      "manifest",
+      "model_bytes",
+      "reid_model_bytes",
+      "total_bytes"
+    ],
+    [
+      "self",
+      "overrides",
+      "progress"
+    ],
+    [
+      "bbox",
+      "value",
+      "x",
+      "y",
+      "width",
+      "height"
+    ],
+    [
+      "self",
+      "model_bytes"
+    ],
+    [
+      "self",
+      "handler",
+      "body",
+      "max_bytes",
+      "raw",
+      "payload",
+      "exc"
+    ],
+    [
+      "self",
+      "image_ref",
+      "cv2",
+      "image_path",
+      "image_bytes",
+      "image"
+    ],
+    [
+      "self",
+      "source",
+      "manifest",
+      "model",
+      "reid_model",
+      "model_path",
+      "reid_model_path",
+      "model_bytes",
+      "reid_model_bytes"
+    ],
+    [
+      "self",
+      "image_ref",
+      "service",
+      "image_path"
+    ],
+    [
+      "full_scores",
+      "torso_scores",
+      "full",
+      "torso",
+      "orientation_index",
+      "confidence",
+      "torso_index",
+      "torso_confidence",
+      "competing_confidence",
+      "orientation"
+    ],
+    [
+      "self",
+      "updates"
+    ],
+    [
+      "path",
+      "digest",
+      "source",
+      "chunk"
+    ],
+    [
+      "source",
+      "url"
+    ],
+    [
+      "self",
+      "manifest",
+      "orientation_model",
+      "installed",
+      "progress",
+      "model",
+      "reid_model"
+    ],
+    [
+      "self",
+      "handler",
+      "path"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "body",
+      "payload",
+      "image_ref",
+      "confidence",
+      "nms_threshold",
+      "max_people",
+      "exc",
+      "shots",
+      "auto_threshold",
+      "review_threshold",
+      "ambiguity_margin",
+      "max_shot_gap",
+      "message"
+    ],
+    [
+      "chunk_bytes",
+      "downloaded_bytes",
+      "total_bytes",
+      "progress_total",
+      "self",
+      "progress_offset"
+    ],
+    [
+      "downloaded_bytes",
+      "progress_offset",
+      "progress_total",
+      "self"
+    ],
+    [
+      "self",
+      "video_path",
+      "start_sec",
+      "end_sec",
+      "output_path",
+      "output_fps",
+      "preserve_whole_video",
+      "on_progress"
+    ]
+  ],
+  "constants": [
+    "environ",
+    {
+      "_type": "tuple",
+      "items": [
+        "AIC_PERSON_REPLACEMENT_MODEL_URL",
+        ""
+      ]
+    },
+    "strip",
+    "id",
+    "aicanvas-model-cdn",
+    "url",
+    "DEFAULT_MODEL_SOURCES",
+    "<genexpr>",
+    "_configured_model_sources.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "AIC_PERSON_REPLACEMENT_REID_MODEL_URL",
+        ""
+      ]
+    },
+    "aicanvas-reid-model-cdn",
+    "DEFAULT_REID_MODEL_SOURCES",
+    "_configured_reid_model_sources.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "AIC_PERSON_REPLACEMENT_ORIENTATION_MODEL_PATH",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "AIC_APP_ROOT",
+        ""
+      ]
+    },
+    "join",
+    "..",
+    "assets",
+    "person-replacement-orientation",
+    "ORIENTATION_MODEL_FILENAME",
+    "_get_assets_dir",
+    "_download_file",
+    "_configured_model_sources",
+    "_model_sources",
+    "_configured_reid_model_sources",
+    "_reid_model_sources",
+    "_expected_sha256",
+    "_expected_reid_sha256",
+    "_configured_orientation_model_path",
+    "_orientation_model_path",
+    "_expected_orientation_sha256",
+    "max",
+    "_download_bytes",
+    "_reid_download_bytes",
+    "<lambda>",
+    "PersonReplacementModelPackRouteService.__init__.<locals>.<lambda>",
+    "_get_media_file_route_service",
+    "_read_body",
+    "_cv2",
+    "PersonReplacementKeyframeWorkerClient",
+    "_keyframe_worker_client",
+    "threading",
+    "Lock",
+    "_install_lock",
+    "_inference_lock",
+    "_network",
+    "_reid_network",
+    "_orientation_network",
+    "RLock",
+    "_progress_lock",
+    "_new_progress",
+    "_install_progress",
+    "state",
+    "idle",
+    "downloadedBytes",
+    "totalBytes",
+    "percent",
+    "currentSource",
+    "completedSources",
+    "totalSources",
+    "message",
+    "等待下载人物识别模型",
+    "update",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "kind",
+    "json_ok",
+    "data",
+    "json_err",
+    "code",
+    "PACK_DIRNAME",
+    "v",
+    "PACK_VERSION",
+    "_pack_dir",
+    "manifest.json",
+    "models",
+    "MODEL_FILENAME",
+    "REID_MODEL_FILENAME",
+    "hashlib",
+    "sha256",
+    "PersonReplacementModelPackRouteService._sha256.<locals>.<lambda>",
+    "digest",
+    "hexdigest",
+    "source",
+    {
+      "_type": "tuple",
+      "items": [
+        1048576
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "url"
+      ]
+    },
+    "urllib",
+    "parse",
+    "urlparse",
+    "hostname",
+    {
+      "_type": "tuple",
+      "items": [
+        "id"
+      ]
+    },
+    "模型下载源",
+    "request",
+    "Request",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "User-Agent": "AI-Canvas-Person-Replacement-Model-Pack/1.0"
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "headers"
+      ]
+    },
+    "outbound_http_transport",
+    "urlopen",
+    {
+      "_type": "tuple",
+      "items": [
+        60
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    "wb",
+    "headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Length"
+      ]
+    },
+    "_MAX_MODEL_BYTES",
+    "人物识别模型超过安全大小限制",
+    "response",
+    {
+      "_type": "tuple",
+      "items": [
+        262144
+      ]
+    },
+    "total",
+    "self",
+    "output",
+    "write",
+    "on_chunk",
+    "_manifest_path",
+    "utf-8",
+    "json",
+    "load",
+    "manifest",
+    {
+      "_type": "tuple",
+      "items": [
+        "packId"
+      ]
+    },
+    "PACK_ID",
+    {
+      "_type": "tuple",
+      "items": [
+        "version"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "license"
+      ]
+    },
+    "LICENSE",
+    {
+      "_type": "tuple",
+      "items": [
+        "model"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "reidModel"
+      ]
+    },
+    "MODEL_ID",
+    {
+      "_type": "tuple",
+      "items": [
+        "filename"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "sha256"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path"
+      ]
+    },
+    "models/",
+    "REID_MODEL_ID",
+    "_model_path",
+    "_reid_model_path",
+    "getsize",
+    {
+      "_type": "tuple",
+      "items": [
+        "bytes"
+      ]
+    },
+    "_sha256",
+    "JSONDecodeError",
+    "model",
+    "reidModel",
+    "_set_progress",
+    "complete",
+    100,
+    2,
+    "人物识别模型安装完成",
+    {
+      "_type": "tuple",
+      "items": [
+        "state",
+        "downloadedBytes",
+        "totalBytes",
+        "percent",
+        "currentSource",
+        "completedSources",
+        "totalSources",
+        "message"
+      ]
+    },
+    "ORIENTATION_MODEL_ID",
+    "filename",
+    "assets/person-replacement-orientation/",
+    "onnx",
+    "inputSize",
+    256,
+    192,
+    "labels",
+    "ORIENTATION_LABELS",
+    "license",
+    "Apache-2.0",
+    "bundled",
+    "_read_valid_manifest",
+    "_orientation_model_metadata",
+    "ORIENTATION_DETECTION_ENABLED",
+    "_mark_installed_progress",
+    "_progress_snapshot",
+    {
+      "_type": "tuple",
+      "items": [
+        "state"
+      ]
+    },
+    "success",
+    "installed",
+    "packId",
+    "version",
+    "requiredVersion",
+    "downloadBytes",
+    "orientationModel",
+    "installProgress",
+    "未配置人物识别模型下载源",
+    "_source_label",
+    "downloading",
+    "progress_offset",
+    "progress_total",
+    "min",
+    94,
+    "completed_offset",
+    "正在下载",
+    "：",
+    "PersonReplacementModelPackRouteService._download_from_sources.<locals>.on_chunk",
+    "target_path",
+    "remove",
+    "_download_to_file",
+    "verifying",
+    "downloaded_bytes",
+    96,
+    "正在校验",
+    {
+      "_type": "tuple",
+      "items": [
+        "state",
+        "downloadedBytes",
+        "totalBytes",
+        "percent",
+        "message"
+      ]
+    },
+    "人物识别模型大小异常",
+    "人物识别模型校验失败",
+    "failures",
+    ": ",
+    "下载源均不可用；",
+    "；",
+    {
+      "_type": "tuple",
+      "items": [
+        "downloadedBytes",
+        "percent"
+      ]
+    },
+    "内置人物朝向模型缺失或校验失败",
+    "_status_payload",
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    "tempfile",
+    "mkdtemp",
+    ".v",
+    "-install-",
+    {
+      "_type": "tuple",
+      "items": [
+        "prefix",
+        "dir"
+      ]
+    },
+    "_download_from_sources",
+    "YOLOX 人体检测模型",
+    {
+      "_type": "tuple",
+      "items": [
+        "sources",
+        "expected_sha256",
+        "expected_bytes",
+        "progress_offset",
+        "progress_total",
+        "model_label",
+        "completed_offset"
+      ]
+    },
+    "OSNet 人物身份模型",
+    {
+      "_type": "tuple",
+      "items": [
+        99,
+        "正在写入人物识别模型清单"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "percent",
+        "message"
+      ]
+    },
+    "schemaVersion",
+    "attribution",
+    "OpenCV Zoo YOLOX-S (Apache-2.0); Torchreid OSNet x0.25 MSMT17 (MIT)",
+    "sourceHost",
+    "licenses",
+    "MIT",
+    640,
+    "classSet",
+    "coco-80",
+    128,
+    "outputSize",
+    512,
+    "trainingSet",
+    "MSMT17",
+    "dump",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        2
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii",
+        "indent"
+      ]
+    },
+    "flush",
+    "fsync",
+    "fileno",
+    "shutil",
+    "rmtree",
+    "replace",
+    "人物识别模型安装后校验失败",
+    "staging_dir",
+    {
+      "_type": "tuple",
+      "items": [
+        "ignore_errors"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "max_bytes"
+      ]
+    },
+    "loads",
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "人物检测请求不是有效 JSON",
+    "人物检测请求必须是 JSON 对象",
+    "本地媒体服务未初始化",
+    "resolve_local_virtual_path",
+    "首帧图片不存在或不在允许的媒体目录中",
+    "cv2",
+    "当前 Python 环境缺少 OpenCV",
+    "_get_cv2",
+    "dnn",
+    "readNetFromONNX",
+    "np",
+    "fromfile",
+    "uint8",
+    {
+      "_type": "tuple",
+      "items": [
+        "dtype"
+      ]
+    },
+    "_resolve_image_path",
+    "imdecode",
+    "IMREAD_COLOR",
+    "size",
+    "无法读取首帧图片",
+    {
+      "_type": "tuple",
+      "items": [
+        "x"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "y"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "width"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "height"
+      ]
+    },
+    "人物框尺寸无效",
+    "x",
+    "y",
+    "width",
+    "height",
+    "_normalise_bbox",
+    "DETECTION_BBOX_PADDING_RATIO",
+    "shape",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        2,
+        null
+      ]
+    },
+    0.04,
+    0.025,
+    "ceil",
+    8,
+    16,
+    "人物框过小，无法提取身份特征",
+    "resize",
+    {
+      "_type": "tuple",
+      "items": [
+        128,
+        256
+      ]
+    },
+    "INTER_LINEAR",
+    {
+      "_type": "tuple",
+      "items": [
+        "interpolation"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "slice",
+          "items": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "_type": "slice",
+          "items": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "_type": "slice",
+          "items": [
+            null,
+            null,
+            -1
+          ]
+        }
+      ]
+    },
+    "astype",
+    "float32",
+    255.0,
+    "asarray",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": [
+            0.485,
+            0.456,
+            0.406
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": [
+            0.229,
+            0.224,
+            0.225
+          ]
+        }
+      ]
+    },
+    "transpose",
+    {
+      "_type": "tuple",
+      "items": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        "Ellipsis"
+      ]
+    },
+    "_get_reid_network",
+    "setInput",
+    "forward",
+    "reshape",
+    {
+      "_type": "tuple",
+      "items": [
+        -1
+      ]
+    },
+    "linalg",
+    "norm",
+    "embedding",
+    "isfinite",
+    1e-08,
+    "OSNet 输出特征无效",
+    "sqrt",
+    0.08,
+    96.0,
+    192.0,
+    0.005,
+    0.995,
+    0.82,
+    "all",
+    "PP-LCNet 人物朝向分数无效",
+    "clip",
+    "argmax",
+    "side",
+    "delete",
+    "ORIENTATION_CONFIDENCE_THRESHOLD",
+    "ORIENTATION_TORSO_OVERRIDE_MARGIN",
+    "unknown",
+    "ORIENTATION_TORSO_TOP_RATIO",
+    "ORIENTATION_TORSO_BOTTOM_RATIO",
+    "人物框过小，无法识别人物朝向",
+    {
+      "_type": "tuple",
+      "items": [
+        192,
+        256
+      ]
+    },
+    "blobs",
+    "mean",
+    "std",
+    "concatenate",
+    {
+      "_type": "tuple",
+      "items": [
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "axis"
+      ]
+    },
+    "_get_orientation_network",
+    "ndim",
+    "PP-LCNet 人物朝向输出无效",
+    26,
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "slice",
+          "items": [
+            null,
+            2,
+            null
+          ]
+        },
+        {
+          "_type": "slice",
+          "items": [
+            23,
+            26,
+            null
+          ]
+        }
+      ]
+    },
+    "_resolve_person_orientation",
+    {
+      "_type": "tuple",
+      "items": [
+        0,
+        {
+          "_type": "slice",
+          "items": [
+            23,
+            26,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        1,
+        {
+          "_type": "slice",
+          "items": [
+            23,
+            26,
+            null
+          ]
+        }
+      ]
+    },
+    "orientation",
+    "orientationConfidence",
+    "orientationModelId",
+    "squeeze",
+    6,
+    "YOLOX 输出结构无效",
+    {
+      "_type": "tuple",
+      "items": [
+        8,
+        16,
+        32
+      ]
+    },
+    "meshgrid",
+    "arange",
+    "input_height",
+    "input_width",
+    {
+      "_type": "tuple",
+      "items": [
+        "ij"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "indexing"
+      ]
+    },
+    "stack",
+    {
+      "_type": "tuple",
+      "items": [
+        2
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        -1,
+        2
+      ]
+    },
+    "grids",
+    "expanded_strides",
+    "full",
+    "YOLOX 输出锚点数量无效",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "slice",
+          "items": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "_type": "slice",
+          "items": [
+            null,
+            2,
+            null
+          ]
+        }
+      ]
+    },
+    "exp",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "slice",
+          "items": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "_type": "slice",
+          "items": [
+            2,
+            4,
+            null
+          ]
+        }
+      ]
+    },
+    -20,
+    20,
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "slice",
+          "items": [
+            null,
+            null,
+            null
+          ]
+        },
+        4
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "slice",
+          "items": [
+            null,
+            null,
+            null
+          ]
+        },
+        5
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    "NMSBoxes",
+    "tolist",
+    "box",
+    "confidence",
+    "人物识别模型尚未安装或校验失败",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": [
+            640,
+            640,
+            3
+          ]
+        },
+        114
+      ]
+    },
+    "_get_network",
+    "getUnconnectedOutLayersNames",
+    "_decode_yolox_people",
+    "outputs",
+    {
+      "_type": "tuple",
+      "items": [
+        "confidence_threshold",
+        "nms_threshold",
+        "cv2_module"
+      ]
+    },
+    "sorted",
+    "PersonReplacementModelPackRouteService._detect_people_in_image.<locals>.<lambda>",
+    {
+      "_type": "tuple",
+      "items": [
+        "key",
+        "reverse"
+      ]
+    },
+    "image_width",
+    "scale",
+    "image_height",
+    "_expand_detection_bbox",
+    "_classify_person_orientation",
+    "image",
+    "people",
+    "bbox",
+    {
+      "classId": 0
+    },
+    {
+      "className": "person"
+    },
+    "modelId",
+    "frame",
+    "_detect_people_in_image",
+    "_read_image",
+    {
+      "_type": "tuple",
+      "items": [
+        "confidence_threshold",
+        "nms_threshold",
+        "max_people",
+        "validate_model"
+      ]
+    },
+    "select",
+    "PersonReplacementModelPackRouteService.select_video_keyframe.<locals>.<lambda>",
+    {
+      "_type": "tuple",
+      "items": [
+        "video_path",
+        "start_sec",
+        "end_sec",
+        "output_path",
+        "output_fps",
+        "cv2_module",
+        "detect_people",
+        "preserve_whole_video",
+        "on_progress"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        32,
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "max_people",
+        "validate_model"
+      ]
+    },
+    "人物身份分析缺少镜头",
+    "单次人物身份分析最多支持 256 个镜头",
+    {
+      "_type": "tuple",
+      "items": [
+        "shotId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "imageRef"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "keyframeRef"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "people"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "personId"
+      ]
+    },
+    "skipped",
+    "append",
+    "shotId",
+    "shot_id",
+    "personId",
+    "reason",
+    "镜头缺少首帧图片",
+    "position",
+    "shot_position",
+    "image_cache",
+    "person_count",
+    "单次人物身份分析最多支持 512 个人物框",
+    "_extract_reid_embedding",
+    {
+      "_type": "tuple",
+      "items": [
+        "bbox"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "boundingBox"
+      ]
+    },
+    "samples",
+    "sourceId",
+    "shot",
+    {
+      "_type": "tuple",
+      "items": [
+        "sourceId"
+      ]
+    },
+    "sourceOrder",
+    {
+      "_type": "tuple",
+      "items": [
+        "sourceOrder",
+        0
+      ]
+    },
+    "shotIndex",
+    "shotTimeSec",
+    {
+      "_type": "tuple",
+      "items": [
+        "shotTimeSec",
+        0.0
+      ]
+    },
+    "personIndex",
+    "detectionConfidence",
+    {
+      "_type": "tuple",
+      "items": [
+        "detectionConfidence"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "confidence"
+      ]
+    },
+    "cropQuality",
+    {
+      "_type": "tuple",
+      "items": [
+        "ValueError",
+        "RuntimeError"
+      ]
+    },
+    "associate_person_embeddings",
+    {
+      "_type": "tuple",
+      "items": [
+        "auto_threshold",
+        "review_threshold",
+        "ambiguity_margin",
+        "max_shot_gap"
+      ]
+    },
+    "identities",
+    "PersonReplacementModelPackRouteService._identify_people.<locals>.<lambda>",
+    {
+      "_type": "tuple",
+      "items": [
+        "key"
+      ]
+    },
+    "source-character-",
+    "next_identity_index",
+    "原人物",
+    "reviewRequired",
+    "memberCount",
+    "trackletCount",
+    "exemplarShotId",
+    "exemplarPersonId",
+    "ambiguousIdentityIds",
+    "notes",
+    "assignments",
+    "identityId",
+    "sourceCharacterId",
+    "label",
+    "identityConfidence",
+    "matchSimilarity",
+    "setdefault",
+    {
+      "_type": "tuple",
+      "items": [
+        "identityId",
+        ""
+      ]
+    },
+    "sort",
+    "stats",
+    "skippedCount",
+    "identityCount",
+    "reviewCount",
+    {
+      "success": true
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "shotId",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "personId",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "reviewRequired"
+      ]
+    },
+    "PersonReplacementModelPackRouteService._identify_people.<locals>.<genexpr>",
+    "/api/v2/person-replacement/model-pack/status",
+    "_json_ok",
+    "/api/v2/person-replacement/detect",
+    "_parse_json_body",
+    {
+      "_type": "tuple",
+      "items": [
+        "src"
+      ]
+    },
+    "_json_err",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "人物检测缺少 imageRef"
+      ]
+    },
+    0.95,
+    0.05,
+    0.5,
+    {
+      "_type": "tuple",
+      "items": [
+        "nmsThreshold"
+      ]
+    },
+    64,
+    {
+      "_type": "tuple",
+      "items": [
+        "maxPeople"
+      ]
+    },
+    32,
+    "_detect_people",
+    {
+      "_type": "tuple",
+      "items": [
+        "confidence_threshold",
+        "nms_threshold",
+        "max_people"
+      ]
+    },
+    400,
+    500,
+    "人物检测失败：",
+    "/api/v2/person-replacement/identify",
+    {
+      "_type": "tuple",
+      "items": [
+        524288
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "shots"
+      ]
+    },
+    0.55,
+    {
+      "_type": "tuple",
+      "items": [
+        "autoThreshold"
+      ]
+    },
+    0.78,
+    0.45,
+    {
+      "_type": "tuple",
+      "items": [
+        "reviewThreshold"
+      ]
+    },
+    0.68,
+    0.2,
+    0.01,
+    {
+      "_type": "tuple",
+      "items": [
+        "ambiguityMargin"
+      ]
+    },
+    0.06,
+    {
+      "_type": "tuple",
+      "items": [
+        "maxShotGap"
+      ]
+    },
+    "_identify_people",
+    "人物身份分析失败：",
+    "/api/v2/person-replacement/model-pack/install",
+    "_install",
+    "payload",
+    "人物识别模型安装失败：",
+    "error",
+    {
+      "_type": "tuple",
+      "items": [
+        "state",
+        "currentSource",
+        "message"
+      ]
+    },
+    502,
+    "origin",
+    "has_location",
+    "os",
+    "urllib.parse",
+    "urllib.request",
+    "numpy",
+    "backend.services",
+    {
+      "_type": "tuple",
+      "items": [
+        "outbound_http_transport"
+      ]
+    },
+    "backend.services.person_replacement_identity_service",
+    {
+      "_type": "tuple",
+      "items": [
+        "associate_person_embeddings"
+      ]
+    },
+    "backend.services.person_replacement_keyframe_worker_client",
+    {
+      "_type": "tuple",
+      "items": [
+        "PersonReplacementKeyframeWorkerClient"
+      ]
+    },
+    "person-replacement-opencv-yolox-s",
+    "2",
+    "person-replacement-model-pack",
+    "opencv-yolox-s-coco",
+    "object_detection_yolox_2022nov.onnx",
+    "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+    "MODEL_SHA256",
+    35900000,
+    "DOWNLOAD_BYTES",
+    "torchreid-osnet-x0-25-msmt17",
+    "osnet_x0_25_msmt17.onnx",
+    "e78604f4ccda49b8f41cd0f8f7303800ce75d2361895ebb0729513c1bf53d277",
+    "REID_MODEL_SHA256",
+    907169,
+    "REID_DOWNLOAD_BYTES",
+    "paddleclas-pp-lcnet-x1-0-pedestrian-attribute",
+    "pp_lcnet_x1_0_pedestrian_attribute.aicmodel",
+    "e44972e4dcfe78e124590949b0193a3c84e559b433c6ceffcf54ddabf8208985",
+    "ORIENTATION_MODEL_SHA256",
+    {
+      "_type": "tuple",
+      "items": [
+        "front",
+        "side",
+        "back"
+      ]
+    },
+    0.26,
+    0.15,
+    "PACK_DOWNLOAD_BYTES",
+    "Apache-2.0 + MIT",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "id": "opencv-modelscope",
+          "url": "https://modelscope.cn/models/nndeploy/nndeploy/resolve/ff561fb10006bec9aee83d790f3dae2f40702270/detect/yolox_s.onnx"
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "id": "osnet-modelscope",
+          "url": "https://modelscope.cn/models/q502892879/Shuo-Canvas/resolve/61b7ea70226bfbb4082ec50f04bd79bb0fa0cfbc/osnet_x0_25_msmt17.onnx"
+        }
+      ]
+    },
+    "backend.services.person_replacement_model_pack_route_service",
+    "PersonReplacementModelPackRouteService",
+    "__qualname__",
+    67108864,
+    "download_file",
+    "model_sources",
+    "reid_model_sources",
+    "expected_sha256",
+    "expected_reid_sha256",
+    "orientation_model_path",
+    "expected_orientation_sha256",
+    "download_bytes",
+    "reid_download_bytes",
+    "media_file_route_service_getter",
+    "read_body",
+    "cv2_module",
+    "keyframe_worker_client",
+    "PersonReplacementModelPackRouteService.__init__",
+    "PersonReplacementModelPackRouteService._new_progress",
+    "PersonReplacementModelPackRouteService._set_progress",
+    "PersonReplacementModelPackRouteService._progress_snapshot",
+    "PersonReplacementModelPackRouteService._json_ok",
+    "PersonReplacementModelPackRouteService._json_err",
+    "PersonReplacementModelPackRouteService._pack_dir",
+    "PersonReplacementModelPackRouteService._manifest_path",
+    "PersonReplacementModelPackRouteService._model_path",
+    "PersonReplacementModelPackRouteService._reid_model_path",
+    "PersonReplacementModelPackRouteService._sha256",
+    "PersonReplacementModelPackRouteService._source_label",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "PersonReplacementModelPackRouteService._download_to_file",
+    "PersonReplacementModelPackRouteService._read_valid_manifest",
+    "PersonReplacementModelPackRouteService._mark_installed_progress",
+    "PersonReplacementModelPackRouteService._orientation_model_metadata",
+    "PersonReplacementModelPackRouteService._status_payload",
+    "PersonReplacementModelPackRouteService._download_from_sources",
+    "PersonReplacementModelPackRouteService._install",
+    {
+      "max_bytes": 32768
+    },
+    "PersonReplacementModelPackRouteService._parse_json_body",
+    "PersonReplacementModelPackRouteService._resolve_image_path",
+    "PersonReplacementModelPackRouteService._get_cv2",
+    "PersonReplacementModelPackRouteService._get_network",
+    "PersonReplacementModelPackRouteService._get_reid_network",
+    "PersonReplacementModelPackRouteService._get_orientation_network",
+    "PersonReplacementModelPackRouteService._read_image",
+    "PersonReplacementModelPackRouteService._normalise_bbox",
+    "PersonReplacementModelPackRouteService._expand_detection_bbox",
+    "PersonReplacementModelPackRouteService._extract_reid_embedding",
+    "PersonReplacementModelPackRouteService._resolve_person_orientation",
+    "PersonReplacementModelPackRouteService._classify_person_orientation",
+    "PersonReplacementModelPackRouteService._decode_yolox_people",
+    {
+      "confidence_threshold": 0.5,
+      "nms_threshold": 0.5,
+      "max_people": 32,
+      "validate_model": true
+    },
+    "PersonReplacementModelPackRouteService._detect_people_in_image",
+    {
+      "confidence_threshold": 0.5,
+      "nms_threshold": 0.5,
+      "max_people": 32
+    },
+    "PersonReplacementModelPackRouteService._detect_people",
+    {
+      "output_fps": 24,
+      "preserve_whole_video": false,
+      "on_progress": null
+    },
+    "select_video_keyframe",
+    "PersonReplacementModelPackRouteService.select_video_keyframe",
+    {
+      "auto_threshold": 0.78,
+      "review_threshold": 0.68,
+      "ambiguity_margin": 0.06,
+      "max_shot_gap": 2
+    },
+    "PersonReplacementModelPackRouteService._identify_people",
+    "handle_get",
+    "PersonReplacementModelPackRouteService.handle_get",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "hex": "",
+          "size": 0
+        }
+      ]
+    },
+    "handle_post",
+    "PersonReplacementModelPackRouteService.handle_post",
+    "backend/services/person_replacement_model_pack_route_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "identity"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "source"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "assignment"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "entry"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "source"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "image",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    "<module backend.services.person_replacement_model_pack_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "assets_dir_getter",
+        "download_file",
+        "model_sources",
+        "reid_model_sources",
+        "expected_sha256",
+        "expected_reid_sha256",
+        "orientation_model_path",
+        "expected_orientation_sha256",
+        "download_bytes",
+        "reid_download_bytes",
+        "media_file_route_service_getter",
+        "read_body",
+        "cv2_module",
+        "keyframe_worker_client"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "image",
+        "bbox",
+        "cv2",
+        "image_height",
+        "image_width",
+        "normalised_bbox",
+        "x",
+        "y",
+        "width",
+        "height",
+        "padding_x",
+        "padding_y",
+        "crop_bounds",
+        "mean",
+        "std",
+        "blobs",
+        "left",
+        "top",
+        "right",
+        "bottom",
+        "crop",
+        "resized",
+        "rgb",
+        "blob",
+        "network",
+        "output",
+        "orientation",
+        "confidence"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "custom_url",
+        "sources"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "custom_path",
+        "application_root"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "output",
+        "confidence_threshold",
+        "nms_threshold",
+        "cv2_module",
+        "predictions",
+        "input_height",
+        "input_width",
+        "grids",
+        "expanded_strides",
+        "stride",
+        "grid_y",
+        "grid_x",
+        "grid",
+        "strides",
+        "centers",
+        "sizes",
+        "scores",
+        "keep",
+        "boxes",
+        "indices",
+        "flat_indices"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "image_ref",
+        "confidence_threshold",
+        "nms_threshold",
+        "max_people"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "image",
+        "confidence_threshold",
+        "nms_threshold",
+        "max_people",
+        "validate_model",
+        "cv2",
+        "image_height",
+        "image_width",
+        "scale",
+        "resized_width",
+        "resized_height",
+        "resized",
+        "padded",
+        "blob",
+        "network",
+        "output_names",
+        "outputs",
+        "detections",
+        "people",
+        "detection",
+        "x",
+        "y",
+        "width",
+        "height",
+        "bbox",
+        "orientation"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "target_path",
+        "sources",
+        "expected_sha256",
+        "expected_bytes",
+        "progress_offset",
+        "progress_total",
+        "model_label",
+        "completed_offset",
+        "failures",
+        "source_index",
+        "source",
+        "source_label",
+        "downloaded_bytes",
+        "on_chunk",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "url",
+        "target_path",
+        "on_chunk",
+        "request",
+        "total",
+        "response",
+        "output",
+        "declared_size",
+        "chunk"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "bbox",
+        "normalised_bbox",
+        "x",
+        "y",
+        "width",
+        "height",
+        "padding_x",
+        "padding_y",
+        "left",
+        "top",
+        "right",
+        "bottom"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "image",
+        "bbox",
+        "cv2",
+        "image_height",
+        "image_width",
+        "normalised_bbox",
+        "x",
+        "y",
+        "width",
+        "height",
+        "padding_x",
+        "padding_y",
+        "left",
+        "top",
+        "right",
+        "bottom",
+        "crop",
+        "resized",
+        "rgb",
+        "mean",
+        "std",
+        "blob",
+        "network",
+        "embedding",
+        "norm",
+        "area_quality",
+        "pixel_quality",
+        "edge_penalty",
+        "crop_quality"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "cv2",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "shots",
+        "auto_threshold",
+        "review_threshold",
+        "ambiguity_margin",
+        "max_shot_gap",
+        "manifest",
+        "samples",
+        "skipped",
+        "image_cache",
+        "person_count",
+        "shot_position",
+        "shot",
+        "shot_id",
+        "image_ref",
+        "people",
+        "person_position",
+        "person",
+        "person_id",
+        "image",
+        "embedding",
+        "crop_quality",
+        "exc",
+        "result",
+        "next_identity_index",
+        "item",
+        "identity_id",
+        "label",
+        "assignment"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "existing",
+        "pack_dir",
+        "parent_dir",
+        "staging_dir",
+        "models_dir",
+        "model_path",
+        "reid_model_path",
+        "total_download_bytes",
+        "source_label",
+        "model_bytes",
+        "reid_source_label",
+        "reid_model_bytes",
+        "manifest",
+        "manifest_path",
+        "output",
+        "installed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "manifest",
+        "model_bytes",
+        "reid_model_bytes",
+        "total_bytes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "overrides",
+        "progress"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "bbox",
+        "value",
+        "x",
+        "y",
+        "width",
+        "height"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "model_bytes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "body",
+        "max_bytes",
+        "raw",
+        "payload",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "image_ref",
+        "cv2",
+        "image_path",
+        "image_bytes",
+        "image"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "source",
+        "manifest",
+        "model",
+        "reid_model",
+        "model_path",
+        "reid_model_path",
+        "model_bytes",
+        "reid_model_bytes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "image_ref",
+        "service",
+        "image_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "full_scores",
+        "torso_scores",
+        "full",
+        "torso",
+        "orientation_index",
+        "confidence",
+        "torso_index",
+        "torso_confidence",
+        "competing_confidence",
+        "orientation"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "updates"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path",
+        "digest",
+        "source",
+        "chunk"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "source",
+        "url"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "manifest",
+        "orientation_model",
+        "installed",
+        "progress",
+        "model",
+        "reid_model"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "body",
+        "payload",
+        "image_ref",
+        "confidence",
+        "nms_threshold",
+        "max_people",
+        "exc",
+        "shots",
+        "auto_threshold",
+        "review_threshold",
+        "ambiguity_margin",
+        "max_shot_gap",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "chunk_bytes",
+        "downloaded_bytes",
+        "total_bytes",
+        "progress_total",
+        "self",
+        "progress_offset"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "downloaded_bytes",
+        "progress_offset",
+        "progress_total",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "video_path",
+        "start_sec",
+        "end_sec",
+        "output_path",
+        "output_fps",
+        "preserve_whole_video",
+        "on_progress"
+      ]
+    }
+  ]
+}

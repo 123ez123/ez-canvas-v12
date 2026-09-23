@@ -1,0 +1,13 @@
+{
+  "module": "backend.services.cli_providers",
+  "module_evidence": {
+    "source_paths": [],
+    "routes": [],
+    "qualnames": [
+      "backend.services.cli_providers"
+    ],
+    "diagnostic_strings": [],
+    "string_count": 15
+  },
+  "functions": []
+}

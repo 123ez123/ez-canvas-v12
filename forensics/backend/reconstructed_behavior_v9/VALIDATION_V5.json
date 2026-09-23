@@ -1,0 +1,38 @@
+[
+  {
+    "file": "backend/services/canvas_collaboration/assets.py",
+    "ok": true,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "file": "backend/services/comfyui_route_service_helpers.py",
+    "ok": true,
+    "functions": 8,
+    "classes": 0
+  },
+  {
+    "file": "backend/services/dreamina_route_service.py",
+    "ok": true,
+    "functions": 14,
+    "classes": 1
+  },
+  {
+    "file": "backend/services/person_replacement_identity_service.py",
+    "ok": true,
+    "functions": 13,
+    "classes": 1
+  },
+  {
+    "file": "backend/services/runninghub_definition_service.py",
+    "ok": true,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "file": "backend/services/story_document_route_service.py",
+    "ok": true,
+    "functions": 17,
+    "classes": 2
+  }
+]

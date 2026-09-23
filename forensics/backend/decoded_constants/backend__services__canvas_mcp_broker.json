@@ -1,0 +1,568 @@
+{
+  "module": "backend.services.canvas_mcp_broker",
+  "declared_count": 163,
+  "decoded_count": 163,
+  "decoded_bytes": 3974,
+  "chunk_size": 3975,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "ensure_ascii",
+      "allow_nan"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "ensure_ascii"
+    ],
+    [
+      "name"
+    ],
+    [
+      "canvas_"
+    ],
+    [
+      "type"
+    ],
+    [
+      "id",
+      "token",
+      "binding",
+      "allowGeneration"
+    ],
+    [
+      "requestId",
+      "name",
+      "arguments"
+    ],
+    [
+      "status",
+      "result"
+    ],
+    [
+      "requestId"
+    ],
+    [
+      "sort_keys",
+      "ensure_ascii"
+    ],
+    [
+      "ok"
+    ],
+    [
+      ".0",
+      "r"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "clock",
+      "lease_seconds",
+      "wait_seconds",
+      "reserve_request"
+    ],
+    [
+      "self",
+      "session"
+    ],
+    [
+      "request",
+      "payload"
+    ],
+    [
+      "self",
+      "owner",
+      "session_id",
+      "session"
+    ],
+    [
+      "self",
+      "token",
+      "session"
+    ],
+    [
+      "value"
+    ],
+    [
+      "self",
+      "token",
+      "name",
+      "arguments",
+      "session",
+      "request",
+      "args",
+      "key",
+      "fingerprint",
+      "previous",
+      "deadline",
+      "remaining"
+    ],
+    [
+      "self",
+      "owner",
+      "session_id",
+      "request_id",
+      "result",
+      "session",
+      "request"
+    ],
+    [
+      "self",
+      "owner",
+      "binding",
+      "tools",
+      "allow_generation",
+      "catalog",
+      "tool",
+      "name"
+    ],
+    [
+      "self",
+      "token",
+      "tools"
+    ],
+    [
+      "self",
+      "owner",
+      "session_id",
+      "binding",
+      "wait_seconds",
+      "session",
+      "deadline",
+      "queued",
+      "remaining"
+    ],
+    [
+      "value",
+      "error"
+    ]
+  ],
+  "constants": [
+    "json",
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii",
+        "allow_nan"
+      ]
+    },
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "MAX_BYTES",
+    "MCP payload exceeds 1 MiB; request a smaller selection",
+    "content",
+    "text",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii"
+      ]
+    },
+    "isError",
+    "clock",
+    "lease_seconds",
+    "wait_seconds",
+    "threading",
+    "Condition",
+    "RLock",
+    "condition",
+    "session",
+    "secrets",
+    "token_urlsafe",
+    {
+      "_type": "tuple",
+      "items": [
+        32
+      ]
+    },
+    "token",
+    "retired_keys",
+    "reserve_request",
+    "heartbeat",
+    "Canvas MCP is reconnecting. Keep the canvas app open and retry shortly.",
+    "_active",
+    "hmac",
+    "compare_digest",
+    "Invalid canvas MCP token",
+    "id",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "Invalid renderer identity",
+    "Open a canvas before connecting",
+    "Invalid canvas tool catalog",
+    {
+      "_type": "tuple",
+      "items": [
+        "name"
+      ]
+    },
+    "Invalid tool",
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "canvas_"
+      ]
+    },
+    "catalog",
+    "Invalid or duplicate tool name",
+    "inputSchema",
+    {
+      "_type": "tuple",
+      "items": [
+        "type"
+      ]
+    },
+    "object",
+    "Invalid tool schema",
+    "copy",
+    "deepcopy",
+    "bounded_json",
+    "owner",
+    "Another canvas window is connected; close that window to move the connection here",
+    "update",
+    {
+      "_type": "tuple",
+      "items": [
+        24
+      ]
+    },
+    "binding",
+    "tools",
+    "allowGeneration",
+    "requests",
+    "notify_all",
+    {
+      "_type": "tuple",
+      "items": [
+        "id",
+        "token",
+        "binding",
+        "allowGeneration"
+      ]
+    },
+    "self",
+    "Canvas MCP session changed",
+    {
+      "success": true
+    },
+    "_renderer",
+    "disable",
+    "Canvas changed; waiting for automatic rebinding",
+    "time",
+    "monotonic",
+    "min",
+    15,
+    "max",
+    "session_id",
+    "values",
+    "running",
+    "status",
+    "request",
+    {
+      "_type": "tuple",
+      "items": [
+        "requestId",
+        "name",
+        "arguments"
+      ]
+    },
+    "deadline",
+    {
+      "request": null
+    },
+    "wait",
+    "queued",
+    "<genexpr>",
+    "CanvasMcpBroker.poll.<locals>.<genexpr>",
+    "Canvas command result must be an object",
+    "completed",
+    "result",
+    "Unknown or settled request",
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "result"
+      ]
+    },
+    "authorize",
+    "append",
+    {
+      "name": "canvas_request_status",
+      "description": "Read an earlier request receipt. Pending does not mean failed. Never resubmit an uncertain generation; query its requestId.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "requestId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "requestId"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    "Tool arguments must be an object",
+    "canvas_request_status",
+    {
+      "_type": "tuple",
+      "items": [
+        "requestId"
+      ]
+    },
+    "tool_result",
+    {
+      "errorCode": "UNKNOWN_REQUEST"
+    },
+    "_receipt",
+    "Unknown or unauthorized canvas tool",
+    "pop",
+    {
+      "_type": "tuple",
+      "items": [
+        "requestKey",
+        null
+      ]
+    },
+    "Supply a unique requestKey (8-100 characters); reuse it only for retries of the same operation",
+    "This request belongs to an earlier canvas session. Inspect that canvas; do not replay the operation here.",
+    "Canvas receipt history is full; restart the canvas backend before submitting new work",
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "sort_keys",
+        "ensure_ascii"
+      ]
+    },
+    "fingerprint",
+    "requestKey was already used for different arguments",
+    "Session receipt limit reached; inspect pending work, then reopen the canvas before submitting more work",
+    16,
+    "Too many pending canvas requests; query existing receipts",
+    "This request predates the current session. Inspect the original canvas before issuing a new operation.",
+    "requestId",
+    {
+      "_type": "tuple",
+      "items": [
+        18
+      ]
+    },
+    "arguments",
+    "disconnected",
+    "message",
+    "Session closed; execution may already have started. Inspect the original canvas before retrying.",
+    "CanvasMcpBroker.call.<locals>.<genexpr>",
+    "Call canvas_request_status with requestId; do not submit a new operation.",
+    "nextAction",
+    {
+      "_type": "tuple",
+      "items": [
+        "ok"
+      ]
+    },
+    "Session-scoped canvas command mailbox; never executes canvas business logic.",
+    "origin",
+    "has_location",
+    1048576,
+    "backend.services.canvas_mcp_broker",
+    "CanvasMcpBroker",
+    "__qualname__",
+    45,
+    "CanvasMcpBroker.__init__",
+    "CanvasMcpBroker._active",
+    "CanvasMcpBroker.authorize",
+    "enable",
+    "CanvasMcpBroker.enable",
+    "CanvasMcpBroker._renderer",
+    "CanvasMcpBroker.disable",
+    {
+      "wait_seconds": 15
+    },
+    "poll",
+    "CanvasMcpBroker.poll",
+    "complete",
+    "CanvasMcpBroker.complete",
+    "list_tools",
+    "CanvasMcpBroker.list_tools",
+    "call",
+    "CanvasMcpBroker.call",
+    "CanvasMcpBroker._receipt",
+    "backend/services/canvas_mcp_broker.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "r"
+      ]
+    },
+    "<module backend.services.canvas_mcp_broker>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "clock",
+        "lease_seconds",
+        "wait_seconds",
+        "reserve_request"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "session"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "request",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "owner",
+        "session_id",
+        "session"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "token",
+        "session"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "token",
+        "name",
+        "arguments",
+        "session",
+        "request",
+        "args",
+        "key",
+        "fingerprint",
+        "previous",
+        "deadline",
+        "remaining"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "owner",
+        "session_id",
+        "request_id",
+        "result",
+        "session",
+        "request"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "owner",
+        "binding",
+        "tools",
+        "allow_generation",
+        "catalog",
+        "tool",
+        "name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "token",
+        "tools"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "owner",
+        "session_id",
+        "binding",
+        "wait_seconds",
+        "session",
+        "deadline",
+        "queued",
+        "remaining"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "error"
+      ]
+    }
+  ]
+}

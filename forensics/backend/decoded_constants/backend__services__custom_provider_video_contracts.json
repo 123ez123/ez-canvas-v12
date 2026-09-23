@@ -1,0 +1,702 @@
+{
+  "module": "backend.services.custom_provider_video_contracts",
+  "declared_count": 190,
+  "decoded_count": 190,
+  "decoded_bytes": 3362,
+  "chunk_size": 3363,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "convert_charrefs"
+    ],
+    [
+      "model"
+    ],
+    [
+      "capabilities"
+    ],
+    [
+      "duration",
+      "resolution",
+      "aspect_ratio"
+    ],
+    [
+      "images",
+      "audios",
+      "videos"
+    ],
+    [
+      "example_options"
+    ],
+    [
+      "generate_audio"
+    ],
+    [
+      "text"
+    ],
+    [
+      "RuntimeError",
+      "ValueError",
+      "OSError"
+    ],
+    [
+      "documentation-unavailable"
+    ],
+    [
+      "/"
+    ],
+    [
+      "data"
+    ],
+    [
+      "video-contracts-unavailable"
+    ],
+    [
+      "/videos",
+      "metadata.url",
+      "completed",
+      "failed",
+      "task_id"
+    ],
+    [
+      "/files",
+      "purpose=video",
+      "20 MiB",
+      "multipart/form-data"
+    ],
+    [
+      "video",
+      "audio"
+    ],
+    [
+      "baseUrl",
+      ""
+    ],
+    [
+      "live"
+    ],
+    [
+      "upstreamModelId"
+    ],
+    [
+      "source"
+    ],
+    [
+      "taskPolling"
+    ],
+    [
+      "kind"
+    ],
+    [
+      "HTMLParser"
+    ],
+    [
+      ".0",
+      "model"
+    ],
+    [
+      ".0",
+      "key",
+      "caps"
+    ],
+    [
+      ".0",
+      "value"
+    ],
+    [
+      ".0",
+      "item"
+    ],
+    [
+      ".0",
+      "marker",
+      "text"
+    ],
+    [
+      ".0",
+      "v"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "__class__"
+    ],
+    [
+      "service",
+      "bundle",
+      "text",
+      "url",
+      "catalog",
+      "entries",
+      "profiles",
+      "source",
+      "compiled",
+      "summary",
+      "available",
+      "model",
+      "custom",
+      "capability",
+      "execution",
+      "polling"
+    ],
+    [
+      "payload",
+      "entries",
+      "item",
+      "model",
+      "caps",
+      "enums",
+      "key",
+      "values",
+      "valid"
+    ],
+    [
+      "text",
+      "parser",
+      "entries",
+      "payload"
+    ],
+    [
+      "self",
+      "data"
+    ],
+    [
+      "self",
+      "tag"
+    ],
+    [
+      "self",
+      "tag",
+      "attrs"
+    ],
+    [
+      "service",
+      "documentation_url",
+      "base_url",
+      "api_key",
+      "fetch_models",
+      "document",
+      "result",
+      "fetched",
+      "payload",
+      "live",
+      "documented",
+      "merged",
+      "item"
+    ],
+    [
+      "entries",
+      "text",
+      "base_url",
+      "required",
+      "prefix",
+      "profiles",
+      "entry",
+      "caps",
+      "properties",
+      "key",
+      "values",
+      "profile"
+    ]
+  ],
+  "constants": [
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "convert_charrefs"
+      ]
+    },
+    "active",
+    "parts",
+    "catalogs",
+    "script",
+    "application/json",
+    "append",
+    "json",
+    "loads",
+    "data",
+    "models",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        500,
+        null
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "model"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "capabilities"
+      ]
+    },
+    "strip",
+    {
+      "_type": "tuple",
+      "items": [
+        "duration",
+        "resolution",
+        "aspect_ratio"
+      ]
+    },
+    "caps",
+    "duration",
+    "enums",
+    {
+      "_type": "tuple",
+      "items": [
+        "images",
+        "audios",
+        "videos"
+      ]
+    },
+    "model",
+    "capabilities",
+    "example_options",
+    {
+      "_type": "tuple",
+      "items": [
+        "example_options"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "generate_audio"
+      ]
+    },
+    {
+      "generate_audio": true
+    },
+    "entries",
+    3600,
+    "<genexpr>",
+    "contract_entries.<locals>.<genexpr>",
+    64,
+    "/video-contracts",
+    "_CatalogParser",
+    "feed",
+    "contract_entries",
+    "document_contracts.<locals>.<genexpr>",
+    {
+      "entries": [],
+      "live": false,
+      "warnings": [],
+      "text": ""
+    },
+    "callable",
+    "_fetch_document",
+    "_DEFAULT_TIMEOUT_SECONDS",
+    {
+      "_type": "tuple",
+      "items": [
+        "text"
+      ]
+    },
+    "text",
+    "document_contracts",
+    {
+      "_type": "tuple",
+      "items": [
+        "RuntimeError",
+        "ValueError",
+        "OSError"
+      ]
+    },
+    "warnings",
+    {
+      "_type": "tuple",
+      "items": [
+        "documentation-unavailable"
+      ]
+    },
+    "rstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    15,
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    "Invalid video catalog",
+    "Incomplete video capabilities",
+    "documented",
+    "merged",
+    "live",
+    "available",
+    {
+      "_type": "tuple",
+      "items": [
+        "video-contracts-unavailable"
+      ]
+    },
+    "Credentials are only sent to the configured provider, never the docs host.",
+    {
+      "_type": "tuple",
+      "items": [
+        "/videos",
+        "metadata.url",
+        "completed",
+        "failed",
+        "task_id"
+      ]
+    },
+    "urllib",
+    "parse",
+    "urlsplit",
+    {
+      "prompt": {
+        "type": "string"
+      }
+    },
+    "integer",
+    "string",
+    "enum",
+    "default",
+    "properties",
+    "array",
+    "items",
+    {
+      "type": "string"
+    },
+    "maxItems",
+    "kinds",
+    "video",
+    "modelIds",
+    "endpoint",
+    "prefix",
+    "/videos",
+    "method",
+    "POST",
+    "requestSchema",
+    "object",
+    "required",
+    "prompt",
+    "fixedParams",
+    "responsePaths",
+    "metadata.url",
+    "url",
+    "taskLifecycle",
+    "taskIdPath",
+    "id",
+    "statusEndpoint",
+    "/videos/{taskId}",
+    "statusPath",
+    "status",
+    "resultPaths",
+    "errorPaths",
+    "error.message",
+    "error",
+    "successStatuses",
+    "completed",
+    "succeeded",
+    "failedStatuses",
+    "failed",
+    {
+      "_type": "tuple",
+      "items": [
+        "/files",
+        "purpose=video",
+        "20 MiB",
+        "multipart/form-data"
+      ]
+    },
+    "/files",
+    "multipartField",
+    "responsePath",
+    "inputKinds",
+    "audio",
+    "formFields",
+    "purpose",
+    "constraintsByKind",
+    {
+      "_type": "tuple",
+      "items": [
+        "video",
+        "audio"
+      ]
+    },
+    {
+      "maxBytes": 20971520
+    },
+    "assetUpload",
+    "profiles",
+    "video_profiles.<locals>.<genexpr>",
+    "video_profiles",
+    "provider",
+    {
+      "_type": "tuple",
+      "items": [
+        "baseUrl",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "live"
+      ]
+    },
+    "video-contracts",
+    "video-contracts-documentation",
+    "_compile_profiles",
+    "source",
+    "documentationUrl",
+    "fingerprint",
+    "_fingerprint",
+    "specVersion",
+    "extensions",
+    "customProvider",
+    {
+      "_type": "tuple",
+      "items": [
+        "upstreamModelId"
+      ]
+    },
+    "capability",
+    {
+      "_type": "tuple",
+      "items": [
+        "source"
+      ]
+    },
+    "/content",
+    "Bearer",
+    "executions",
+    {
+      "_type": "tuple",
+      "items": [
+        "taskPolling"
+      ]
+    },
+    "downloadTaskContent",
+    "ok",
+    "needsAgent",
+    "bundle",
+    "analysis",
+    "mode",
+    {
+      "_type": "tuple",
+      "items": [
+        "kind"
+      ]
+    },
+    "compile_video_catalog.<locals>.<genexpr>",
+    "Read declarative video catalogs; never execute documentation scripts.",
+    "origin",
+    "has_location",
+    "urllib.parse",
+    "html.parser",
+    {
+      "_type": "tuple",
+      "items": [
+        "HTMLParser"
+      ]
+    },
+    "HTMLParser",
+    "__prepare__",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.custom_provider_video_contracts",
+    "__qualname__",
+    "_CatalogParser.__init__",
+    "handle_starttag",
+    "_CatalogParser.handle_starttag",
+    "handle_data",
+    "_CatalogParser.handle_data",
+    "handle_endtag",
+    "_CatalogParser.handle_endtag",
+    "__orig_bases__",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "load_video_catalog",
+    "compile_video_catalog",
+    "backend/services/custom_provider_video_contracts.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "model"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "key",
+        "caps"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "marker",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "v"
+      ]
+    },
+    "<module backend.services.custom_provider_video_contracts>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "service",
+        "bundle",
+        "text",
+        "url",
+        "catalog",
+        "entries",
+        "profiles",
+        "source",
+        "compiled",
+        "summary",
+        "available",
+        "model",
+        "custom",
+        "capability",
+        "execution",
+        "polling"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "payload",
+        "entries",
+        "item",
+        "model",
+        "caps",
+        "enums",
+        "key",
+        "values",
+        "valid"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "text",
+        "parser",
+        "entries",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "tag"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "tag",
+        "attrs"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "service",
+        "documentation_url",
+        "base_url",
+        "api_key",
+        "fetch_models",
+        "document",
+        "result",
+        "fetched",
+        "payload",
+        "live",
+        "documented",
+        "merged",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "entries",
+        "text",
+        "base_url",
+        "required",
+        "prefix",
+        "profiles",
+        "entry",
+        "caps",
+        "properties",
+        "key",
+        "values",
+        "profile"
+      ]
+    }
+  ]
+}

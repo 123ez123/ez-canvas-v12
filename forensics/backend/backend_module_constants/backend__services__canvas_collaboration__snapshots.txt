@@ -1,0 +1,64 @@
+MODULE: backend.services.canvas_collaboration.snapshots
+CHUNK_SIZE: 1037
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_collaboration/snapshots.py
+
+CONSTANT STRINGS:
+threading
+Lock
+entries
+lock
+json
+dumps
+ensure_ascii
+separators
+items
+expires
+time
+monotonic
+owner
+require
+SNAPSHOT_BUSY
+values
+secrets
+token_hex
+pages
+nnnaid
+key
+revision
+nodes
+<genexpr>
+RoomSnapshots.create.<locals>.<genexpr>
+snapshotId
+clientId
+roomId
+SNAPSHOT_EXPIRED
+page
+INVALID_REQUEST
+text
+Immutable, expiring document pages. Graph dependencies are never omitted.
+origin
+has_location
+document
+backend.services.canvas_collaboration.snapshots
+RoomSnapshots
+__qualname__
+RoomSnapshots.__init__
+create
+RoomSnapshots.create
+RoomSnapshots.read
+backend/services/canvas_collaboration/snapshots.py
+.0
+value
+<module backend.services.canvas_collaboration.snapshots>
+self
+actor
+client
+room
+graph
+data
+entry
+index

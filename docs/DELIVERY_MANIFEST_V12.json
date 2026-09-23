@@ -1,0 +1,61 @@
+{
+  "version": "V12",
+  "generatedAt": 1790147731,
+  "keyFiles": [
+    {
+      "path": "README.md",
+      "bytes": 2909,
+      "sha256": "093ecfbd3d07a883f20ae94206eddaef684bad78af18ca48f54b281cae6f8db7"
+    },
+    {
+      "path": "CODEX_CONTINUE_DEVELOPMENT_PROMPT.md",
+      "bytes": 5634,
+      "sha256": "3f7639e8ff62d171f0ce38b109aadad72645945d5ab42d24da5c6fce73b5c006"
+    },
+    {
+      "path": "source/server.py",
+      "bytes": 2020,
+      "sha256": "c7c349c3bb5423978946d968524372296f4912083621e275066ab5fba54a4aff"
+    },
+    {
+      "path": "source/package.json",
+      "bytes": 545,
+      "sha256": "49787ea7b499dfc2e7bc46f0b4b19edbf152a5727d4b302d62aedf9d8cbd6401"
+    },
+    {
+      "path": "compat_server_v12/app.py",
+      "bytes": 29299,
+      "sha256": "f631505389c1297af14cc1dcfef2eacc171a6daaa75bf30d59166a6678e844f0"
+    },
+    {
+      "path": "compat_server_v12/launch_v12.py",
+      "bytes": 695,
+      "sha256": "91c1deb98a86b186d0c68235fee5e7edd7a01e9d59d0b943a5141d955023b5bd"
+    },
+    {
+      "path": "START_SHUO_CANVAS_V12_WINDOWS.cmd",
+      "bytes": 1430,
+      "sha256": "ef1ae3c7706895b6efefec1112af4b5f312cc644cb26894326fa777ba5954359"
+    },
+    {
+      "path": "START_SHUO_CANVAS_V12_ELECTRON_WINDOWS.cmd",
+      "bytes": 1669,
+      "sha256": "306fad85f6bb5a7230a92108af53f99d3ae757888777b4187d635641b9c6b4b4"
+    },
+    {
+      "path": "docs/V12_VALIDATION_SUMMARY.json",
+      "bytes": 13662,
+      "sha256": "13eb67565fdafd188b26e35a3b282585a3845a8a2a2269b9e468e1b0b493c559"
+    },
+    {
+      "path": "docs/V12_LAUNCH_VALIDATION.json",
+      "bytes": 991,
+      "sha256": "21b5c826b394ff7a366bc6eae1b03cde7aeac9bffc3ef5ab6e0c0770f1479c1a"
+    },
+    {
+      "path": "docs/V12_INHERITANCE_VALIDATION.json",
+      "bytes": 353,
+      "sha256": "f692c418a3b1cb85e8ff145e63ed22c35f866693b25f0093c168fe87d62133f4"
+    }
+  ]
+}

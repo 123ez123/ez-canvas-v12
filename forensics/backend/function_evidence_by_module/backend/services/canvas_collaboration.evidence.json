@@ -1,0 +1,16 @@
+{
+  "module": "backend.services.canvas_collaboration",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/canvas_collaboration/__init__.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "Host-owned canvas rooms. No desktop capability or provider credentials are shared.",
+      "<module backend.services.canvas_collaboration>"
+    ],
+    "diagnostic_strings": [],
+    "string_count": 15
+  },
+  "functions": []
+}

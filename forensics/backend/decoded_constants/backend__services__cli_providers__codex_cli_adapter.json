@@ -1,0 +1,880 @@
+{
+  "module": "backend.services.cli_providers.codex_cli_adapter",
+  "declared_count": 243,
+  "decoded_count": 243,
+  "decoded_bytes": 6026,
+  "chunk_size": 6027,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "not logged in",
+      "not authenticated",
+      "login required"
+    ],
+    [
+      "data"
+    ],
+    [
+      "id"
+    ],
+    [
+      "model"
+    ],
+    [
+      "isDefault"
+    ],
+    [
+      "supportedReasoningEfforts"
+    ],
+    [
+      "reasoningEffort"
+    ],
+    [
+      "effort"
+    ],
+    [
+      "value"
+    ],
+    [
+      "defaultReasoningEffort"
+    ],
+    [
+      "inputModalities"
+    ],
+    [
+      "displayName"
+    ],
+    [
+      "start"
+    ],
+    [
+      "type"
+    ],
+    [
+      "item"
+    ],
+    [
+      "text"
+    ],
+    [
+      "imagePath"
+    ],
+    [
+      "utf-8",
+      "replace"
+    ],
+    [
+      "errors"
+    ],
+    [
+      "error"
+    ],
+    [
+      "message"
+    ],
+    [
+      "Mapping"
+    ],
+    [
+      "CodexTextStreamProtocol"
+    ],
+    [
+      "codex",
+      "codex.cmd",
+      "codex.exe"
+    ],
+    [
+      "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+    ],
+    [
+      ".0",
+      "candidate",
+      "cls"
+    ],
+    [
+      ".0",
+      "marker",
+      "lowered"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "prefix",
+      "detail",
+      "clean_detail"
+    ],
+    [
+      "cls",
+      "event",
+      "item",
+      "error",
+      "candidates",
+      "detail"
+    ],
+    [
+      "cls",
+      "value",
+      "model_id"
+    ],
+    [
+      "cls",
+      "value",
+      "effort"
+    ],
+    [
+      "self",
+      "model",
+      "reasoning_effort",
+      "output_schema_path",
+      "input_image_paths",
+      "normalized_model",
+      "normalized_effort",
+      "args",
+      "schema_path",
+      "path"
+    ],
+    [
+      "self",
+      "output_schema_path",
+      "schema_path",
+      "args"
+    ],
+    [
+      "self"
+    ],
+    [
+      "request_id"
+    ],
+    [
+      "self",
+      "stdout",
+      "last_agent_message",
+      "last_item_error",
+      "text",
+      "turn_completed",
+      "saw_event",
+      "line_number",
+      "raw_line",
+      "line",
+      "event",
+      "exc",
+      "event_type",
+      "item"
+    ],
+    [
+      "self",
+      "stdout",
+      "text",
+      "last_error",
+      "raw_line",
+      "event",
+      "item"
+    ],
+    [
+      "self",
+      "stdout",
+      "message",
+      "result",
+      "exc",
+      "image_path"
+    ],
+    [
+      "self",
+      "result",
+      "raw_models",
+      "models",
+      "seen",
+      "default_model",
+      "raw_model",
+      "model_id",
+      "is_default",
+      "supported_efforts",
+      "raw_efforts",
+      "raw_effort",
+      "effort",
+      "default_effort",
+      "raw_modalities",
+      "input_modalities"
+    ],
+    [
+      "self",
+      "completed",
+      "stdout",
+      "stderr",
+      "detail",
+      "returncode",
+      "lowered",
+      "auth_mode"
+    ],
+    [
+      "self",
+      "completed",
+      "stdout",
+      "stderr",
+      "match"
+    ],
+    [
+      "self",
+      "env"
+    ],
+    [
+      "self",
+      "kwargs"
+    ]
+  ],
+  "constants": [
+    "--version",
+    "_as_text",
+    "stdout",
+    "stderr",
+    "returncode",
+    "_command_error",
+    "OpenAI CLI version check failed",
+    "_VERSION_PATTERN",
+    "search",
+    "OpenAI CLI returned an unrecognized version string",
+    "group",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    "login",
+    "status",
+    "strip",
+    "chatgpt",
+    "api key",
+    "api-key",
+    "api_key",
+    "access token",
+    "access_token",
+    "unknown",
+    "authenticated",
+    "auth_mode",
+    "detail",
+    {
+      "_type": "tuple",
+      "items": [
+        "not logged in",
+        "not authenticated",
+        "login required"
+      ]
+    },
+    "OpenAI CLI login status check failed",
+    "lowered",
+    "<genexpr>",
+    "CodexCliAdapter.parse_status.<locals>.<genexpr>",
+    "logout",
+    "_normalize_model_id",
+    "_normalize_reasoning_effort",
+    "--ask-for-approval",
+    "never",
+    "exec",
+    "--model",
+    "--config",
+    "model_reasoning_effort=\"",
+    "\"",
+    "--output-schema",
+    "--image",
+    [
+      "--ephemeral",
+      "--ignore-user-config",
+      "--ignore-rules",
+      "--skip-git-repo-check",
+      "--sandbox",
+      "read-only",
+      "--json",
+      "--color",
+      "never",
+      "-"
+    ],
+    "app-server",
+    "--stdio",
+    "CodexTextStreamProtocol",
+    "id",
+    "method",
+    "initialize",
+    "params",
+    {
+      "clientInfo": {
+        "name": "shuo-canvas",
+        "title": "SHUO Canvas",
+        "version": "1.0.0"
+      },
+      "capabilities": {}
+    },
+    {
+      "method": "initialized",
+      "params": {}
+    },
+    "model/list",
+    {
+      "limit": 100
+    },
+    "Mapping",
+    "OpenAI CLI returned an invalid model catalog",
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    "OpenAI CLI model catalog is missing data",
+    "self",
+    {
+      "_type": "tuple",
+      "items": [
+        "id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "model"
+      ]
+    },
+    "seen",
+    "_MODEL_ID_PATTERN",
+    "fullmatch",
+    "add",
+    {
+      "_type": "tuple",
+      "items": [
+        "isDefault"
+      ]
+    },
+    "default_model",
+    {
+      "_type": "tuple",
+      "items": [
+        "supportedReasoningEfforts"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "reasoningEffort"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "effort"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value"
+      ]
+    },
+    "_REASONING_EFFORTS",
+    "supported_efforts",
+    {
+      "_type": "tuple",
+      "items": [
+        "defaultReasoningEffort"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "inputModalities"
+      ]
+    },
+    "models",
+    "model",
+    "displayName",
+    {
+      "_type": "tuple",
+      "items": [
+        "displayName"
+      ]
+    },
+    "isDefault",
+    "defaultReasoningEffort",
+    "supportedReasoningEfforts",
+    "inputModalities",
+    "provider",
+    "provider_id",
+    "defaultModel",
+    "OpenAI CLI image generation requires an output schema path",
+    "--enable",
+    "image_generation",
+    "--ephemeral",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--skip-git-repo-check",
+    "--sandbox",
+    "workspace-write",
+    "--json",
+    "--color",
+    "-",
+    "items",
+    "upper",
+    "_NESTED_ENV_NAMES",
+    "splitlines",
+    {
+      "_type": "tuple",
+      "items": [
+        "start"
+      ]
+    },
+    "json",
+    "loads",
+    "JSONDecodeError",
+    "OpenAI CLI returned invalid JSONL at line ",
+    "OpenAI CLI returned a non-object JSONL event at line ",
+    {
+      "_type": "tuple",
+      "items": [
+        "type"
+      ]
+    },
+    "turn.failed",
+    "_event_error",
+    "error",
+    {
+      "_type": "tuple",
+      "items": [
+        "item"
+      ]
+    },
+    "item.completed",
+    "agent_message",
+    {
+      "_type": "tuple",
+      "items": [
+        "text"
+      ]
+    },
+    "text",
+    "turn.completed",
+    "saw_event",
+    "OpenAI CLI returned no JSONL events",
+    "last_item_error",
+    "turn_completed",
+    "last_agent_message",
+    "OpenAI CLI generation ended before turn.completed",
+    "OpenAI CLI completed without an agent message",
+    {
+      "_type": "frozenset",
+      "items": [
+        "error",
+        "turn.failed"
+      ]
+    },
+    "last_error",
+    "parse_generation",
+    "OpenAI CLI image generation returned invalid final JSON",
+    "OpenAI CLI image generation returned a non-object final JSON",
+    {
+      "_type": "tuple",
+      "items": [
+        "imagePath"
+      ]
+    },
+    "OpenAI CLI image generation completed without imagePath",
+    "auto",
+    "OpenAI CLI 模型参数无效",
+    "OpenAI CLI 推理档位无效",
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8",
+        "replace"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "errors"
+      ]
+    },
+    ": ",
+    {
+      "_type": "tuple",
+      "items": [
+        "error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "message"
+      ]
+    },
+    "unknown error",
+    "OpenAI CLI generation failed: ",
+    "cls",
+    "CodexCliAdapter._event_error.<locals>.<genexpr>",
+    "Pure command and output contract for the OpenAI CLI.",
+    "origin",
+    "has_location",
+    "annotations",
+    "re",
+    "collections.abc",
+    {
+      "_type": "tuple",
+      "items": [
+        "Mapping"
+      ]
+    },
+    "Any",
+    "backend.services.cli_providers.codex_text_stream_protocol",
+    {
+      "_type": "tuple",
+      "items": [
+        "CodexTextStreamProtocol"
+      ]
+    },
+    "backend.services.cli_providers.codex_cli_adapter",
+    "CodexCliAdapter",
+    "__qualname__",
+    "codex",
+    "OpenAI CLI",
+    "display_name",
+    {
+      "_type": "tuple",
+      "items": [
+        "codex",
+        "codex.cmd",
+        "codex.exe"
+      ]
+    },
+    "executable_names",
+    "^codex-cli\\s+(\\S+)\\s*$",
+    "MULTILINE",
+    {
+      "_type": "tuple",
+      "items": [
+        "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        "minimal",
+        "none",
+        "xhigh",
+        "low",
+        "ultra",
+        "max",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        "CODEX_THREAD_ID",
+        "CODEX_SHELL",
+        "CODEX_INTERNAL_ORIGINATOR_OVERRIDE"
+      ]
+    },
+    {
+      "return": "list[str]"
+    },
+    "version_args",
+    "CodexCliAdapter.version_args",
+    {
+      "completed": "Any",
+      "return": "str"
+    },
+    "parse_version",
+    "CodexCliAdapter.parse_version",
+    "status_args",
+    "CodexCliAdapter.status_args",
+    {
+      "completed": "Any",
+      "return": "dict[str, Any]"
+    },
+    "parse_status",
+    "CodexCliAdapter.parse_status",
+    "login_args",
+    "CodexCliAdapter.login_args",
+    "logout_args",
+    "CodexCliAdapter.logout_args",
+    {
+      "model": "",
+      "reasoning_effort": "",
+      "output_schema_path": "",
+      "input_image_paths": {
+        "_type": "tuple",
+        "items": []
+      }
+    },
+    {
+      "model": "str",
+      "reasoning_effort": "str",
+      "output_schema_path": "str",
+      "return": "list[str]"
+    },
+    "generation_args",
+    "CodexCliAdapter.generation_args",
+    "model_catalog_args",
+    "CodexCliAdapter.model_catalog_args",
+    "text_stream_protocol",
+    "CodexCliAdapter.text_stream_protocol",
+    {
+      "_type": "tuple",
+      "items": [
+        0
+      ]
+    },
+    {
+      "return": "dict[str, Any]"
+    },
+    "model_catalog_initialize_request",
+    "CodexCliAdapter.model_catalog_initialize_request",
+    "model_catalog_initialized_notification",
+    "CodexCliAdapter.model_catalog_initialized_notification",
+    "model_catalog_request",
+    "CodexCliAdapter.model_catalog_request",
+    {
+      "result": "Any",
+      "return": "dict[str, Any]"
+    },
+    "parse_model_catalog",
+    "CodexCliAdapter.parse_model_catalog",
+    {
+      "output_schema_path": "str",
+      "return": "list[str]"
+    },
+    "image_generation_args",
+    "CodexCliAdapter.image_generation_args",
+    {
+      "env": "Mapping[str, str]",
+      "return": "dict[str, str]"
+    },
+    "sanitize_env",
+    "CodexCliAdapter.sanitize_env",
+    {
+      "stdout": "str | bytes",
+      "return": "str"
+    },
+    "CodexCliAdapter.parse_generation",
+    "parse_generation_failure",
+    "CodexCliAdapter.parse_generation_failure",
+    "parse_image_generation",
+    "CodexCliAdapter.parse_image_generation",
+    {
+      "value": "Any",
+      "return": "str"
+    },
+    "CodexCliAdapter._normalize_model_id",
+    "CodexCliAdapter._normalize_reasoning_effort",
+    "CodexCliAdapter._as_text",
+    {
+      "prefix": "str",
+      "detail": "str",
+      "return": "str"
+    },
+    "CodexCliAdapter._command_error",
+    {
+      "event": "dict[str, Any]",
+      "return": "str"
+    },
+    "CodexCliAdapter._event_error",
+    "backend/services/cli_providers/codex_cli_adapter.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "candidate",
+        "cls"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "marker",
+        "lowered"
+      ]
+    },
+    "<module backend.services.cli_providers.codex_cli_adapter>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prefix",
+        "detail",
+        "clean_detail"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "event",
+        "item",
+        "error",
+        "candidates",
+        "detail"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "value",
+        "model_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "value",
+        "effort"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "model",
+        "reasoning_effort",
+        "output_schema_path",
+        "input_image_paths",
+        "normalized_model",
+        "normalized_effort",
+        "args",
+        "schema_path",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "output_schema_path",
+        "schema_path",
+        "args"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "request_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "stdout",
+        "last_agent_message",
+        "last_item_error",
+        "text",
+        "turn_completed",
+        "saw_event",
+        "line_number",
+        "raw_line",
+        "line",
+        "event",
+        "exc",
+        "event_type",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "stdout",
+        "text",
+        "last_error",
+        "raw_line",
+        "event",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "stdout",
+        "message",
+        "result",
+        "exc",
+        "image_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "result",
+        "raw_models",
+        "models",
+        "seen",
+        "default_model",
+        "raw_model",
+        "model_id",
+        "is_default",
+        "supported_efforts",
+        "raw_efforts",
+        "raw_effort",
+        "effort",
+        "default_effort",
+        "raw_modalities",
+        "input_modalities"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "completed",
+        "stdout",
+        "stderr",
+        "detail",
+        "returncode",
+        "lowered",
+        "auth_mode"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "completed",
+        "stdout",
+        "stderr",
+        "match"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "env"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "kwargs"
+      ]
+    }
+  ]
+}

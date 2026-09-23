@@ -1,0 +1,3456 @@
+{
+  "module": "backend.services.remote_proxy_route_service",
+  "declared_count": 692,
+  "decoded_count": 692,
+  "decoded_bytes": 18967,
+  "chunk_size": 18968,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "rhProviderProfileId"
+    ],
+    [
+      "providerProfileId"
+    ],
+    [
+      "x-api-"
+    ],
+    [
+      "bytes",
+      "bytearray"
+    ],
+    [
+      "keep_blank_values",
+      "max_num_fields"
+    ],
+    [
+      "bearer "
+    ],
+    [
+      ","
+    ],
+    [
+      "Authorization",
+      ""
+    ],
+    [
+      "24g",
+      "default",
+      "basic"
+    ],
+    [
+      "48g",
+      "plus",
+      "pro"
+    ],
+    [
+      "84g",
+      "ultra"
+    ],
+    [
+      "/"
+    ],
+    [
+      "flags"
+    ],
+    [
+      "TypeError",
+      "ValueError"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "resolve_addresses"
+    ],
+    [
+      "apiUrl",
+      ""
+    ],
+    [
+      "apiKey",
+      ""
+    ],
+    [
+      "apiUrl"
+    ],
+    [
+      "apiKey"
+    ],
+    [
+      "decode_unicode"
+    ],
+    [
+      "utf-8",
+      "replace"
+    ],
+    [
+      "errors"
+    ],
+    [
+      "data:"
+    ],
+    [
+      "choices"
+    ],
+    [
+      "data"
+    ],
+    [
+      "delta"
+    ],
+    [
+      "message"
+    ],
+    [
+      "text"
+    ],
+    [
+      "text",
+      "output",
+      "content"
+    ],
+    [
+      "finish_reason"
+    ],
+    [
+      "role"
+    ],
+    [
+      "id",
+      ""
+    ],
+    [
+      "usage"
+    ],
+    [
+      "ensure_ascii"
+    ],
+    [
+      "\n"
+    ],
+    [
+      "data:",
+      ""
+    ],
+    [
+      "\"task_id\"\\s*:\\s*\"([^\"]+)\"",
+      "\"taskId\"\\s*:\\s*\"([^\"]+)\"",
+      "\\btask[_-]?id\\b\\s*[:=]\\s*[\"\\']?([a-zA-Z0-9._:-]+)[\"\\']?"
+    ],
+    [
+      "success"
+    ],
+    [
+      "ok"
+    ],
+    [
+      "code",
+      ""
+    ],
+    [
+      "error_code",
+      ""
+    ],
+    [
+      "error",
+      "errorMessage",
+      "error_message"
+    ],
+    [
+      "."
+    ],
+    [
+      "agnes-ai.com"
+    ],
+    [
+      "agnes-ai.cn"
+    ],
+    [
+      "allowed"
+    ],
+    [
+      "binghuo/"
+    ],
+    [
+      "model"
+    ],
+    [
+      "required_model_id",
+      "required_provider_model_id"
+    ],
+    [
+      "json",
+      "timeout",
+      "allow_redirects"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "data",
+      "method"
+    ],
+    [
+      "Content-Type",
+      "application/json"
+    ],
+    [
+      "User-Agent",
+      "Mozilla/5.0"
+    ],
+    [
+      "ProxyError",
+      "Unable to connect to proxy",
+      "RemoteDisconnected",
+      "MaxRetryError"
+    ],
+    [
+      "json",
+      "headers",
+      "timeout",
+      "stream",
+      "allow_redirects"
+    ],
+    [
+      "x-task-id",
+      "x-taskid",
+      "task-id",
+      "taskid",
+      "x-job-id",
+      "job-id"
+    ],
+    [
+      "chunk_size"
+    ],
+    [
+      "data",
+      "headers",
+      "method"
+    ],
+    [
+      "consume"
+    ],
+    [
+      "required_model_id"
+    ],
+    [
+      "allow_task_probe"
+    ],
+    [
+      "x-"
+    ],
+    [
+      "content-type",
+      "accept",
+      "content-length"
+    ],
+    [
+      "max_num_fields"
+    ],
+    [
+      "Accept",
+      "application/json"
+    ],
+    [
+      "data",
+      "headers",
+      "timeout",
+      "allow_redirects"
+    ],
+    [
+      "headers",
+      "timeout",
+      "allow_redirects"
+    ],
+    [
+      "Content-Type",
+      "application/json; charset=utf-8"
+    ],
+    [
+      "content_type",
+      "response_headers"
+    ],
+    [
+      "Content-Type",
+      ""
+    ],
+    [
+      "\"",
+      ""
+    ],
+    [
+      "\r",
+      ""
+    ],
+    [
+      "\n",
+      ""
+    ],
+    [
+      "localPath"
+    ],
+    [
+      "mediaKind"
+    ],
+    [
+      "multipartField"
+    ],
+    [
+      "maxBytes"
+    ],
+    [
+      "filename"
+    ],
+    [
+      "\""
+    ],
+    [
+      "utf-8",
+      "ignore"
+    ],
+    [
+      "contentType",
+      "fileExtension",
+      "permanent",
+      "apiKey",
+      "apiUrl"
+    ],
+    [
+      "1",
+      "true",
+      "yes",
+      "on"
+    ],
+    [
+      "multipart/form-data"
+    ],
+    [
+      "headers",
+      "files",
+      "timeout",
+      "allow_redirects"
+    ],
+    [
+      "Content-Type"
+    ],
+    [
+      "content_type"
+    ],
+    [
+      "\"",
+      "_"
+    ],
+    [
+      "json",
+      "headers",
+      "timeout",
+      "allow_redirects"
+    ],
+    [
+      "presignedUrl"
+    ],
+    [
+      "cdnUrl"
+    ],
+    [
+      "image/"
+    ],
+    [
+      "consume",
+      "use_custom_ai_config"
+    ],
+    [
+      "/chat/completions"
+    ],
+    [
+      "/responses"
+    ],
+    [
+      "stream"
+    ],
+    [
+      "data",
+      "headers",
+      "timeout",
+      "stream",
+      "allow_redirects"
+    ],
+    [
+      "urllib_response"
+    ],
+    [
+      "model",
+      ""
+    ],
+    [
+      "prompt",
+      ""
+    ],
+    [
+      "workflowId"
+    ],
+    [
+      "nodeInfoList"
+    ],
+    [
+      "instanceType"
+    ],
+    [
+      "rhInstanceType"
+    ],
+    [
+      "timeout",
+      "error_prefix"
+    ],
+    [
+      "taskId"
+    ],
+    [
+      "GET"
+    ],
+    [
+      "method"
+    ],
+    [
+      "requests_module",
+      "json_ok",
+      "json_err",
+      "base_urls"
+    ],
+    [
+      "POST"
+    ],
+    [
+      "/task/openapi/outputs",
+      "RunningHub query proxy error"
+    ],
+    [
+      "api_path",
+      "error_prefix"
+    ],
+    [
+      "/task/openapi/cancel",
+      "RunningHub cancel proxy error"
+    ],
+    [
+      "outbound_http_transport"
+    ],
+    [
+      "bailian_generation_headers"
+    ],
+    [
+      "create_event_stream_response"
+    ],
+    [
+      "normalize_remote_proxy_url"
+    ],
+    [
+      "fetch_runninghub_definition"
+    ],
+    [
+      "api.7tai.cc",
+      "/v1/images/generations"
+    ],
+    [
+      "api.7tai.cc",
+      "/v1/video/generations"
+    ],
+    [
+      "installId",
+      "install_id",
+      "deviceId",
+      "device_id"
+    ],
+    [
+      "content"
+    ],
+    [
+      ".0",
+      "key",
+      "payload"
+    ],
+    [
+      ".0",
+      "item"
+    ],
+    [
+      ".0",
+      "marker",
+      "msg"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "read_body",
+      "subscription_gate_service_getter",
+      "video_vip_workflow_ids",
+      "custom_ai_config_getter",
+      "resolve_host_addresses",
+      "resolve_local_virtual_path"
+    ],
+    [
+      "cls",
+      "api_url",
+      "explicit_policy"
+    ],
+    [
+      "self",
+      "handler",
+      "api_url",
+      "payload",
+      "catalog_model_id",
+      "required_model_id"
+    ],
+    [
+      "api_url",
+      "normalized_api_url",
+      "parsed",
+      "host",
+      "netloc"
+    ],
+    [
+      "self",
+      "handler",
+      "forwarded",
+      "key",
+      "value"
+    ],
+    [
+      "resp",
+      "result",
+      "headers",
+      "key",
+      "value"
+    ],
+    [
+      "header_value",
+      "auth_value"
+    ],
+    [
+      "payload",
+      "field",
+      "parts",
+      "choices",
+      "data",
+      "choice",
+      "delta",
+      "message",
+      "top_level_fields",
+      "key"
+    ],
+    [
+      "self",
+      "handler",
+      "query",
+      "api_key"
+    ],
+    [
+      "api_url",
+      "match"
+    ],
+    [
+      "raw_text",
+      "text",
+      "patterns",
+      "pattern",
+      "match",
+      "value",
+      "payload",
+      "response_code",
+      "error_code",
+      "data_value",
+      "candidate"
+    ],
+    [
+      "self",
+      "upload",
+      "api_key",
+      "api_url",
+      "upload_url",
+      "filename",
+      "file_bytes",
+      "file_content_type",
+      "requests",
+      "resp",
+      "boundary",
+      "safe_filename",
+      "body_prefix",
+      "body_suffix",
+      "req_body",
+      "req",
+      "content",
+      "status",
+      "content_type",
+      "exc"
+    ],
+    [
+      "self",
+      "upload",
+      "file_content_type",
+      "presign_payload",
+      "presign_url",
+      "requests",
+      "presign_resp",
+      "presign_data",
+      "presigned_url",
+      "cdn_url",
+      "upload_resp",
+      "req_body",
+      "req",
+      "resp",
+      "put_req"
+    ],
+    [
+      "self",
+      "handler",
+      "upload",
+      "error",
+      "api_url",
+      "api_url_error",
+      "exc",
+      "status_code",
+      "match"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "model",
+      "prompt",
+      "api_url",
+      "api_key",
+      "endpoint",
+      "req_body",
+      "req",
+      "resp",
+      "resp_data",
+      "content",
+      "exc",
+      "err_body",
+      "err_msg"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "api_url",
+      "api_key",
+      "request_timeout",
+      "endpoint",
+      "headers",
+      "requests",
+      "req_body",
+      "resp",
+      "exc",
+      "content_type",
+      "resp_text",
+      "req"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "api_url",
+      "api_key",
+      "explicit_task_probe_policy",
+      "local_authorization_payload",
+      "key",
+      "workflow_id",
+      "denial",
+      "exc"
+    ],
+    [
+      "self",
+      "api_url",
+      "api_key",
+      "payload",
+      "allow_task_probe",
+      "headers",
+      "requests",
+      "retry_delays",
+      "proxy_error_markers",
+      "attempt_idx",
+      "delay_sec",
+      "resp",
+      "header_task_id",
+      "key",
+      "value",
+      "chunks",
+      "bytes_read",
+      "max_probe_bytes",
+      "found_task_id",
+      "iter_content",
+      "content_iter",
+      "chunk",
+      "probe_text",
+      "exc",
+      "msg",
+      "is_proxy_chain_error"
+    ],
+    [
+      "self",
+      "api_url",
+      "api_key",
+      "payload",
+      "headers",
+      "req_body",
+      "req",
+      "retry_delays",
+      "proxy_error_markers",
+      "attempt_idx",
+      "delay_sec",
+      "resp",
+      "exc",
+      "msg",
+      "is_proxy_chain_error"
+    ],
+    [
+      "self",
+      "handler",
+      "query",
+      "api_url",
+      "api_key",
+      "error",
+      "content_type",
+      "body",
+      "data",
+      "local_path",
+      "media_kind",
+      "multipart_field",
+      "local_file_path",
+      "file_extension",
+      "raw_max_bytes",
+      "max_bytes",
+      "filename",
+      "file_content_type",
+      "boundary",
+      "prefix",
+      "suffix",
+      "content_length",
+      "request_body",
+      "req",
+      "resp",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "api_path",
+      "error_prefix",
+      "data",
+      "error",
+      "api_key",
+      "task_id"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "api_key",
+      "workflow_id",
+      "node_info_list",
+      "denial",
+      "payload",
+      "runninghub_base_url"
+    ],
+    [
+      "self",
+      "handler",
+      "method",
+      "query",
+      "api_url",
+      "is_post",
+      "body",
+      "headers",
+      "timeout",
+      "api_key",
+      "error",
+      "denial",
+      "requests",
+      "resp",
+      "resp_headers",
+      "req",
+      "resp_data",
+      "urllib_resp_headers",
+      "resp_info",
+      "content_type",
+      "exc",
+      "exc_headers",
+      "exc_content_type"
+    ],
+    [
+      "self",
+      "handler",
+      "query",
+      "api_url",
+      "api_key",
+      "error",
+      "denial",
+      "content_length",
+      "body",
+      "content_type",
+      "req",
+      "resp",
+      "exc"
+    ],
+    [
+      "api_url",
+      "parsed",
+      "host",
+      "path"
+    ],
+    [
+      "api_url",
+      "parsed",
+      "scheme",
+      "host",
+      "port",
+      "path"
+    ],
+    [
+      "api_url"
+    ],
+    [
+      "file_path",
+      "prefix",
+      "suffix",
+      "source_file",
+      "chunk"
+    ],
+    [
+      "response",
+      "iterator",
+      "raw_line",
+      "line"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "value",
+      "raw"
+    ],
+    [
+      "self",
+      "response",
+      "text_parts",
+      "reasoning_parts",
+      "last_payload",
+      "finish_reason",
+      "role",
+      "data_line",
+      "payload",
+      "choices",
+      "data",
+      "delta",
+      "message",
+      "content",
+      "normalized"
+    ],
+    [
+      "resp_text",
+      "lines",
+      "last_line",
+      "valid_lines",
+      "json_text"
+    ],
+    [
+      "value",
+      "instance_type"
+    ],
+    [
+      "body",
+      "data"
+    ],
+    [
+      "body",
+      "content_type_header",
+      "filename",
+      "file_content_type",
+      "file_extension",
+      "api_key",
+      "api_url",
+      "permanent",
+      "file_bytes",
+      "match",
+      "boundary",
+      "boundary_bytes",
+      "part",
+      "header_end",
+      "header_blob",
+      "data_blob",
+      "name_match",
+      "field_name",
+      "filename_match",
+      "type_match",
+      "value"
+    ],
+    [
+      "raw_path",
+      "max_num_fields",
+      "parsed"
+    ],
+    [
+      "data",
+      "default_seconds",
+      "raw_timeout_ms",
+      "fallback_timeout_ms",
+      "timeout_ms",
+      "timeout_seconds"
+    ],
+    [
+      "self",
+      "api_url",
+      "payload",
+      "timeout",
+      "error_prefix",
+      "requests",
+      "resp",
+      "req_body",
+      "req",
+      "resp_data",
+      "exc"
+    ],
+    [
+      "status",
+      "body",
+      "content_type",
+      "response_headers",
+      "payload",
+      "resp"
+    ],
+    [
+      "self",
+      "handler",
+      "content_type_header",
+      "body"
+    ],
+    [
+      "self",
+      "handler"
+    ],
+    [
+      "self",
+      "data",
+      "consume",
+      "use_custom_ai_config",
+      "read_value",
+      "api_url",
+      "api_key",
+      "config",
+      "error"
+    ],
+    [
+      "data",
+      "profile_id"
+    ],
+    [
+      "value",
+      "local_file_path",
+      "requested",
+      "filename"
+    ],
+    [
+      "header_name",
+      "name"
+    ],
+    [
+      "request",
+      "timeout",
+      "opener"
+    ],
+    [
+      "self",
+      "api_url",
+      "normalized_url",
+      "error"
+    ],
+    [
+      "self",
+      "handler",
+      "payload",
+      "required_model_id",
+      "required_provider_model_id",
+      "gate_service",
+      "gate_kwargs",
+      "decision"
+    ],
+    [
+      "self",
+      "handler",
+      "path"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "data",
+      "error"
+    ],
+    [
+      "self",
+      "req",
+      "fp",
+      "code",
+      "msg",
+      "headers",
+      "newurl"
+    ]
+  ],
+  "constants": [
+    "_read_body",
+    "_get_subscription_gate_service",
+    "<lambda>",
+    "RemoteProxyRouteService.__init__.<locals>.<lambda>",
+    "_get_custom_ai_config",
+    "_resolve_host_addresses",
+    "_resolve_local_virtual_path",
+    "strip",
+    "_video_vip_workflow_ids",
+    "kind",
+    "json_ok",
+    "data",
+    "json_err",
+    "code",
+    "message",
+    {
+      "_type": "tuple",
+      "items": [
+        "rhProviderProfileId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "providerProfileId"
+      ]
+    },
+    "RUNNINGHUB_PROFILE_BASE_URLS",
+    "runninghub",
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "x-api-"
+      ]
+    },
+    "判断是否将远端响应头返回给前端（白名单模式）。",
+    "headers",
+    "items",
+    "RemoteProxyRouteService",
+    "_should_return_task_proxy_response_header",
+    "result",
+    "从 requests 响应或 urllib 响应中收集需要返回给前端的 headers。",
+    {
+      "_type": "tuple",
+      "items": [
+        "bytes",
+        "bytearray"
+      ]
+    },
+    "binary",
+    "status",
+    "body",
+    "contentType",
+    "application/json; charset=utf-8",
+    "json",
+    "loads",
+    "JSONDecodeError",
+    "_json_err",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid JSON"
+      ]
+    },
+    "urllib",
+    "parse",
+    "urlparse",
+    "parse_qs",
+    "query",
+    {
+      "_type": "tuple",
+      "items": [
+        "keep_blank_values",
+        "max_num_fields"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "bearer "
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        7,
+        null,
+        null
+      ]
+    },
+    "apiKey",
+    "rstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        ","
+      ]
+    },
+    "_extract_bearer_token",
+    {
+      "_type": "tuple",
+      "items": [
+        "Authorization",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "24g",
+        "default",
+        "basic"
+      ]
+    },
+    "default",
+    {
+      "_type": "tuple",
+      "items": [
+        "48g",
+        "plus",
+        "pro"
+      ]
+    },
+    "plus",
+    {
+      "_type": "tuple",
+      "items": [
+        "84g",
+        "ultra"
+      ]
+    },
+    "ultra",
+    "PUBLIC_UPLOAD_API_URLS",
+    "APIMART_DEFAULT_API_URL",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "re",
+    "sub",
+    "/v1/?$",
+    "IGNORECASE",
+    {
+      "_type": "tuple",
+      "items": [
+        "flags"
+      ]
+    },
+    "_normalize_apimart_base_url",
+    "urlsplit",
+    "scheme",
+    "hostname",
+    "invalid APIMart api url",
+    "^api\\.",
+    "port",
+    ":",
+    "urlunsplit",
+    "/api/upload/presign",
+    "https://apib.ai/api/upload/presign",
+    "outbound_http_transport",
+    "get_requests_client",
+    "pop",
+    {
+      "_type": "tuple",
+      "items": [
+        "disableRequestTimeout",
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "requestTimeoutMs",
+        null
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "timeoutMs",
+        null
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "TypeError",
+        "ValueError"
+      ]
+    },
+    "round",
+    1000,
+    "max",
+    "MODEL_API_PROXY_MIN_TIMEOUT_SECONDS",
+    "min",
+    "MODEL_API_PROXY_MAX_TIMEOUT_SECONDS",
+    "build_opener",
+    "_NoRedirectHandler",
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    "normalize_remote_proxy_url",
+    {
+      "_type": "tuple",
+      "items": [
+        "resolve_addresses"
+      ]
+    },
+    400,
+    "_parse_json_object",
+    {
+      "_type": "tuple",
+      "items": [
+        "apiUrl",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "apiKey",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "apiUrl"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "apiKey"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing apiUrl or apiKey"
+      ]
+    },
+    "_validate_proxy_api_url",
+    "response",
+    "iter_lines",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "decode_unicode"
+      ]
+    },
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8",
+        "replace"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "errors"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data:"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        5,
+        null,
+        null
+      ]
+    },
+    "_iter_sse_data_lines",
+    "RemoteProxyRouteService._iter_sse_data_lines",
+    {
+      "_type": "tuple",
+      "items": [
+        "choices"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "delta"
+      ]
+    },
+    "field",
+    "parts",
+    {
+      "_type": "tuple",
+      "items": [
+        "message"
+      ]
+    },
+    "append",
+    "content",
+    {
+      "_type": "tuple",
+      "items": [
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "text",
+        "output",
+        "content"
+      ]
+    },
+    "payload",
+    "assistant",
+    "[DONE]",
+    {
+      "_type": "tuple",
+      "items": [
+        "finish_reason"
+      ]
+    },
+    "finish_reason",
+    {
+      "_type": "tuple",
+      "items": [
+        "role"
+      ]
+    },
+    "role",
+    "text_parts",
+    "self",
+    "_extract_chat_completion_text_parts",
+    "reasoning_parts",
+    "reasoning_content",
+    "id",
+    "last_payload",
+    {
+      "_type": "tuple",
+      "items": [
+        "id",
+        ""
+      ]
+    },
+    "object",
+    "chat.completion",
+    "choices",
+    "index",
+    "stop",
+    {
+      "_type": "tuple",
+      "items": [
+        "usage"
+      ]
+    },
+    "usage",
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "\n"
+      ]
+    },
+    "replace",
+    {
+      "_type": "tuple",
+      "items": [
+        "data:",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "\"task_id\"\\s*:\\s*\"([^\"]+)\"",
+        "\"taskId\"\\s*:\\s*\"([^\"]+)\"",
+        "\\btask[_-]?id\\b\\s*[:=]\\s*[\"\\']?([a-zA-Z0-9._:-]+)[\"\\']?"
+      ]
+    },
+    "search",
+    "text",
+    "group",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "success"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ok"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        ""
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        "",
+        "success",
+        "201",
+        "0",
+        "202",
+        "ok",
+        "200"
+      ]
+    },
+    "errorCode",
+    {
+      "_type": "tuple",
+      "items": [
+        "error_code",
+        ""
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        "",
+        "null",
+        "none",
+        "0"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "error",
+        "errorMessage",
+        "error_message"
+      ]
+    },
+    "fullmatch",
+    "[A-Za-z0-9][A-Za-z0-9._:-]{7,255}",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        "",
+        false
+      ]
+    },
+    "<genexpr>",
+    "RemoteProxyRouteService._extract_task_id_from_text.<locals>.<genexpr>",
+    "/openapi/v2/query(?:$|[/?])",
+    "/v1/(?:draw/(?:result|query)|api/result)(?:$|[/?])",
+    "/v1/api/generate(?:$|[/?])",
+    {
+      "_type": "tuple",
+      "items": [
+        "."
+      ]
+    },
+    "endswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "agnes-ai.com"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "agnes-ai.cn"
+      ]
+    },
+    "/v1/videos",
+    "/openapi/v2/run/ai-app/(\\d+)$",
+    "unquote",
+    "/{2,}",
+    "https",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        443
+      ]
+    },
+    "BINGHUO_GENERATION_ENDPOINTS",
+    "_is_runninghub_query_endpoint",
+    "_is_grsai_query_endpoint",
+    "_is_grsai_generate_endpoint",
+    "_is_agnes_video_create_endpoint",
+    "required_model_id",
+    "required_provider_model_id",
+    "check_vip_subscription_gate",
+    {
+      "_type": "tuple",
+      "items": [
+        "allowed"
+      ]
+    },
+    "_json_ok",
+    "build_subscription_denial_payload",
+    "_is_binghuo_generation_endpoint",
+    "AIC_MODEL_CATALOG_ID_KEY",
+    {
+      "_type": "tuple",
+      "items": [
+        "binghuo/"
+      ]
+    },
+    "feature/binghuo_model_identity_required",
+    "_vip_gate_denial_response",
+    {
+      "_type": "tuple",
+      "items": [
+        "model"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "required_model_id",
+        "required_provider_model_id"
+      ]
+    },
+    "_requests_module",
+    "post",
+    {
+      "_type": "tuple",
+      "items": [
+        "json",
+        "timeout",
+        "allow_redirects"
+      ]
+    },
+    "_proxy_response",
+    "status_code",
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "request",
+    "Request",
+    "POST",
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "method"
+      ]
+    },
+    "add_header",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        "application/json"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "User-Agent",
+        "Mozilla/5.0"
+      ]
+    },
+    "_urlopen_no_redirect",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "resp_data",
+    "error",
+    "HTTPError",
+    500,
+    ": ",
+    "bailian_generation_headers",
+    "Authorization",
+    "Bearer ",
+    {
+      "Content-Type": "application/json"
+    },
+    {
+      "User-Agent": "Mozilla/5.0"
+    },
+    {
+      "Connection": "close"
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ProxyError",
+        "Unable to connect to proxy",
+        "RemoteDisconnected",
+        "MaxRetryError"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": [
+            0.0
+          ]
+        }
+      ]
+    },
+    "time",
+    "sleep",
+    "requests",
+    "api_url",
+    900,
+    {
+      "_type": "tuple",
+      "items": [
+        "json",
+        "headers",
+        "timeout",
+        "stream",
+        "allow_redirects"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "x-task-id",
+        "x-taskid",
+        "task-id",
+        "taskid",
+        "x-job-id",
+        "job-id"
+      ]
+    },
+    "resp",
+    "task_id",
+    "submitted",
+    "source",
+    "header",
+    262144,
+    "iter_content",
+    "callable",
+    {
+      "_type": "tuple",
+      "items": [
+        4096
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "chunk_size"
+      ]
+    },
+    "chunks",
+    "bytes_read",
+    "found_task_id",
+    "utf-8",
+    "ignore",
+    "_extract_task_id_from_text",
+    "body-probe",
+    "exceptions",
+    "ProxyError",
+    "ConnectionError",
+    "proxy_error_markers",
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "Proxy error: retry loop exhausted"
+      ]
+    },
+    "msg",
+    "RemoteProxyRouteService._handle_image_proxy_requests.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "headers",
+        "method"
+      ]
+    },
+    "req",
+    {
+      "_type": "tuple",
+      "items": [
+        900
+      ]
+    },
+    "URLError",
+    "RemoteProxyRouteService._handle_image_proxy_urllib.<locals>.<genexpr>",
+    "_read_json_request",
+    "_resolve_legacy_proxy_credentials",
+    {
+      "_type": "tuple",
+      "items": [
+        "consume"
+      ]
+    },
+    "AIC_IMAGE_TASK_PROBE_CONTROL_KEY",
+    "SUBSCRIPTION_AUTHORIZATION_ID_KEYS",
+    "_extract_runninghub_workflow_id",
+    "runninghub/",
+    {
+      "_type": "tuple",
+      "items": [
+        "required_model_id"
+      ]
+    },
+    "_binghuo_gate_denial_response",
+    "_handle_image_proxy_requests",
+    "_allow_image_task_probe_short_circuit",
+    {
+      "_type": "tuple",
+      "items": [
+        "allow_task_probe"
+      ]
+    },
+    "_handle_image_proxy_urllib",
+    "Proxy error: ",
+    {
+      "_type": "tuple",
+      "items": [
+        "x-"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "content-type",
+        "accept",
+        "content-length"
+      ]
+    },
+    "authorization",
+    "判断是否转发请求头到远端（白名单模式）。",
+    "_should_forward_task_proxy_header",
+    "handler",
+    "forwarded",
+    "从入站请求中收集需要转发到远端的 headers。",
+    "_parse_query",
+    {
+      "_type": "tuple",
+      "items": [
+        10
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "max_num_fields"
+      ]
+    },
+    "apiUrl",
+    "command",
+    "GET",
+    "upper",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing apiUrl"
+      ]
+    },
+    "_collect_forwarded_task_headers",
+    "setdefault",
+    {
+      "_type": "tuple",
+      "items": [
+        "Accept",
+        "application/json"
+      ]
+    },
+    "Content-Length",
+    "MODEL_API_TASK_PROXY_POST_TIMEOUT_SECONDS",
+    "_extract_proxy_api_key",
+    "Accept",
+    "application/json",
+    "User-Agent",
+    "Mozilla/5.0",
+    30,
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "headers",
+        "timeout",
+        "allow_redirects"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "headers",
+        "timeout",
+        "allow_redirects"
+      ]
+    },
+    "_collect_response_headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        "application/json; charset=utf-8"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "content_type",
+        "response_headers"
+      ]
+    },
+    "info",
+    "RemoteProxyRouteService._handle_task_proxy.<locals>.<lambda>",
+    "Content-Type",
+    200,
+    "content_type",
+    "urllib_resp_headers",
+    "Urllib proxy error: ",
+    "Task proxy global error: ",
+    "_is_public_upload_api_url",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Length",
+        0
+      ]
+    },
+    "rfile",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        ""
+      ]
+    },
+    "MODEL_API_UPLOAD_PROXY_TIMEOUT_SECONDS",
+    "Upload proxy error: ",
+    "video.mp4",
+    {
+      "_type": "tuple",
+      "items": [
+        "\"",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "\r",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "\n",
+        ""
+      ]
+    },
+    "prefix",
+    "file_path",
+    "source_file",
+    "LOCAL_MEDIA_UPLOAD_CHUNK_BYTES",
+    "suffix",
+    "_iter_local_media_multipart",
+    "RemoteProxyRouteService._iter_local_media_multipart",
+    {
+      "_type": "tuple",
+      "items": [
+        ";",
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        415,
+        "Content-Type must be application/json"
+      ]
+    },
+    "LOCAL_MEDIA_UPLOAD_REQUEST_MAX_BYTES",
+    {
+      "_type": "tuple",
+      "items": [
+        "localPath"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "mediaKind"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "multipartField"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing localPath"
+      ]
+    },
+    "video",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Unsupported local media kind"
+      ]
+    },
+    "[A-Za-z_][A-Za-z0-9_-]{0,63}",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid multipart field"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "Local media resolver unavailable"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        404,
+        "Local media file not found"
+      ]
+    },
+    "splitext",
+    "LOCAL_VIDEO_EXTENSIONS",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Unsupported local video format"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "maxBytes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid maxBytes"
+      ]
+    },
+    "getsize",
+    {
+      "_type": "tuple",
+      "items": [
+        413,
+        "Local video file exceeds maxBytes"
+      ]
+    },
+    "_sanitize_multipart_filename",
+    {
+      "_type": "tuple",
+      "items": [
+        "filename"
+      ]
+    },
+    "mimetypes",
+    "guess_type",
+    "video/mp4",
+    "----AICanvasLocalMedia",
+    "x",
+    "random",
+    "getrandbits",
+    {
+      "_type": "tuple",
+      "items": [
+        48
+      ]
+    },
+    "012x",
+    "--",
+    "\r\nContent-Disposition: form-data; name=\"",
+    "\"; filename=\"",
+    "\"\r\nContent-Type: ",
+    "\r\n\r\n",
+    "\r\n--",
+    "--\r\n",
+    "multipart/form-data; boundary=",
+    "REQUEST_BODY_TOO_LARGE",
+    {
+      "_type": "tuple",
+      "items": [
+        413,
+        "Request body too large"
+      ]
+    },
+    "Local media upload request error: ",
+    "Local media upload proxy error: ",
+    "upload.bin",
+    "application/octet-stream",
+    "boundary=([^;]+)",
+    {
+      "_type": "tuple",
+      "items": [
+        "\""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing multipart boundary"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8",
+        "ignore"
+      ]
+    },
+    {
+      "_type": "bytes",
+      "text": "Content-Disposition:",
+      "hex": "436f6e74656e742d446973706f736974696f6e3a",
+      "size": 20
+    },
+    "find",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "hex": "0d0a0d0a",
+          "size": 4
+        }
+      ]
+    },
+    4,
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "hex": "0d0a",
+          "size": 2
+        }
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        -2,
+        null
+      ]
+    },
+    "data_blob",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "text": "--",
+          "hex": "2d2d",
+          "size": 2
+        }
+      ]
+    },
+    "name=\"([^\"]+)\"",
+    "filename=\"([^\"]*)\"",
+    "Content-Type:\\s*([^\\r\\n;]+)",
+    {
+      "_type": "tuple",
+      "items": [
+        "contentType",
+        "fileExtension",
+        "permanent",
+        "apiKey",
+        "apiUrl"
+      ]
+    },
+    "fileExtension",
+    "lstrip",
+    "permanent",
+    {
+      "_type": "tuple",
+      "items": [
+        "1",
+        "true",
+        "yes",
+        "on"
+      ]
+    },
+    "^Bearer\\s+",
+    "api_key",
+    "fileBytes",
+    "file_bytes",
+    "filename",
+    "file_content_type",
+    "file_extension",
+    {
+      "_type": "tuple",
+      "items": [
+        "multipart/form-data"
+      ]
+    },
+    "_parse_multipart_upload",
+    "/v1/uploads/images",
+    300,
+    {
+      "_type": "tuple",
+      "items": [
+        "headers",
+        "files",
+        "timeout",
+        "allow_redirects"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "content_type"
+      ]
+    },
+    "----AICanvasAPIMartUpload",
+    "randint",
+    {
+      "_type": "tuple",
+      "items": [
+        100000,
+        999999
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "\"",
+        "_"
+      ]
+    },
+    "\r\nContent-Disposition: form-data; name=\"file\"; filename=\"",
+    {
+      "_type": "tuple",
+      "items": [
+        300
+      ]
+    },
+    "_build_apimart_presign_url",
+    60,
+    {
+      "_type": "tuple",
+      "items": [
+        "json",
+        "headers",
+        "timeout",
+        "allow_redirects"
+      ]
+    },
+    "raise_for_status",
+    {
+      "_type": "tuple",
+      "items": [
+        "presignedUrl"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cdnUrl"
+      ]
+    },
+    "invalid presign response",
+    "put",
+    {
+      "_type": "tuple",
+      "items": [
+        60
+      ]
+    },
+    "presign_data",
+    "PUT",
+    "url",
+    "cdnUrl",
+    "_read_apimart_upload_request",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing upload file"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "APIMART API Key 未配置，无法上传素材"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "image/"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "APIMART 仅提供图片上传；视频和音频请使用 RunningHub 上传"
+      ]
+    },
+    "guess_extension",
+    ".bin",
+    "_handle_apimart_official_image_upload",
+    "\\bHTTP\\s+(\\d{3})\\b|(\\d{3})\\s+Client Error",
+    "groups",
+    401,
+    {
+      "_type": "tuple",
+      "items": [
+        401,
+        "APIMART 上传鉴权失败，请检查 APIMART API Key 或线路配置"
+      ]
+    },
+    "APIMART upload proxy error: ",
+    "RemoteProxyRouteService._handle_apimart_upload_proxy.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "consume",
+        "use_custom_ai_config"
+      ]
+    },
+    "_pop_request_timeout_seconds",
+    ":generateContent",
+    "/v1beta/models",
+    {
+      "_type": "tuple",
+      "items": [
+        "/chat/completions"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "/responses"
+      ]
+    },
+    "/chat/completions",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    {
+      "_type": "tuple",
+      "items": [
+        "stream"
+      ]
+    },
+    "text/event-stream",
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "headers",
+        "timeout",
+        "stream",
+        "allow_redirects"
+      ]
+    },
+    502,
+    "连接 AI 服务失败: ",
+    "Timeout",
+    504,
+    "AI 服务请求超时: ",
+    "RequestException",
+    "AI 服务请求失败: ",
+    "create_event_stream_response",
+    "_normalize_chat_completion_sse_response",
+    "_normalize_data_prefixed_json_text",
+    "{}",
+    {
+      "_type": "tuple",
+      "items": [
+        "urllib_response"
+      ]
+    },
+    "resp_text",
+    {
+      "_type": "tuple",
+      "items": [
+        "model",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prompt",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        true
+      ]
+    },
+    "Missing apiUrl or apiKey",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing required fields: apiUrl, apiKey, model, prompt"
+      ]
+    },
+    "model",
+    "messages",
+    "user",
+    {
+      "_type": "tuple",
+      "items": [
+        120
+      ]
+    },
+    "AI service connection failed: ",
+    "reason",
+    {
+      "_type": "tuple",
+      "items": [
+        "workflowId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "nodeInfoList"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing apiKey or workflowId or nodeInfoList"
+      ]
+    },
+    "_resolve_runninghub_base_url",
+    "providerProfileId",
+    "rhProviderProfileId",
+    "_normalize_runninghub_instance_type",
+    {
+      "_type": "tuple",
+      "items": [
+        "instanceType"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "rhInstanceType"
+      ]
+    },
+    "instanceType",
+    "_post_json_to_remote",
+    "/task/openapi/create",
+    {
+      "_type": "tuple",
+      "items": [
+        900,
+        "RunningHub workflow proxy error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout",
+        "error_prefix"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "taskId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing apiKey or taskId"
+      ]
+    },
+    "taskId",
+    "/api/v2/proxy/task",
+    "_handle_task_proxy",
+    {
+      "_type": "tuple",
+      "items": [
+        "GET"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "method"
+      ]
+    },
+    "/api/v2/runninghubwf/definition",
+    "fetch_runninghub_definition",
+    {
+      "_type": "tuple",
+      "items": [
+        "requests_module",
+        "json_ok",
+        "json_err",
+        "base_urls"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "POST"
+      ]
+    },
+    "/api/v2/proxy/image",
+    "_handle_image_proxy",
+    "/api/v2/proxy/apimart-upload",
+    "_handle_apimart_upload_proxy",
+    "/api/v2/proxy/upload",
+    "_handle_upload_proxy",
+    "/api/v2/proxy/upload-local-media",
+    "_handle_local_media_upload_proxy",
+    "/api/v2/proxy/completions",
+    "_handle_completion_proxy",
+    "/api/v2/chat",
+    "_handle_chat_proxy",
+    "/api/v2/runninghubwf/run",
+    "_handle_runninghub_workflow_run",
+    "/api/v2/runninghubwf/query",
+    "_handle_runninghub_task_action",
+    {
+      "_type": "tuple",
+      "items": [
+        "/task/openapi/outputs",
+        "RunningHub query proxy error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "api_path",
+        "error_prefix"
+      ]
+    },
+    "/api/v2/runninghubwf/cancel",
+    {
+      "_type": "tuple",
+      "items": [
+        "/task/openapi/cancel",
+        "RunningHub cancel proxy error"
+      ]
+    },
+    "origin",
+    "has_location",
+    "os",
+    "posixpath",
+    "urllib.error",
+    "urllib.parse",
+    "urllib.request",
+    "backend.services",
+    {
+      "_type": "tuple",
+      "items": [
+        "outbound_http_transport"
+      ]
+    },
+    "backend.services.bailian_proxy_headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "bailian_generation_headers"
+      ]
+    },
+    "backend.services.streaming_route_response",
+    {
+      "_type": "tuple",
+      "items": [
+        "create_event_stream_response"
+      ]
+    },
+    "backend.services.remote_url_guard",
+    {
+      "_type": "tuple",
+      "items": [
+        "normalize_remote_proxy_url"
+      ]
+    },
+    "backend.services.runninghub_definition_service",
+    {
+      "_type": "tuple",
+      "items": [
+        "fetch_runninghub_definition"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "https://uguu.se/upload",
+        "https://telegra.ph/upload"
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": [
+            "api.7tai.cc",
+            "/v1/images/generations"
+          ]
+        },
+        {
+          "_type": "tuple",
+          "items": [
+            "api.7tai.cc",
+            "/v1/video/generations"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "installId",
+        "install_id",
+        "deviceId",
+        "device_id"
+      ]
+    },
+    "__aicAllowTaskProbe",
+    "__aicModelCatalogId",
+    "https://api.apib.ai",
+    "MODEL_API_PROXY_DEFAULT_TIMEOUT_SECONDS",
+    65536,
+    1048576,
+    {
+      "_type": "set",
+      "items": [
+        ".mov",
+        ".m4v",
+        ".avi",
+        ".mkv",
+        ".webm",
+        ".mpeg",
+        ".flv",
+        ".mp4",
+        ".mpg",
+        ".wmv",
+        ".m2ts",
+        ".ts",
+        ".mts"
+      ]
+    },
+    {
+      "runninghub": "https://www.runninghub.cn",
+      "runninghub-international": "https://www.runninghub.ai"
+    },
+    "HTTPRedirectHandler",
+    "__prepare__",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.remote_proxy_route_service",
+    "__qualname__",
+    "redirect_request",
+    "_NoRedirectHandler.redirect_request",
+    "__orig_bases__",
+    {
+      "custom_ai_config_getter": null,
+      "resolve_host_addresses": null,
+      "resolve_local_virtual_path": null
+    },
+    "RemoteProxyRouteService.__init__",
+    "RemoteProxyRouteService._json_ok",
+    "RemoteProxyRouteService._json_err",
+    "RemoteProxyRouteService._resolve_runninghub_base_url",
+    "RemoteProxyRouteService._should_return_task_proxy_response_header",
+    "RemoteProxyRouteService._collect_response_headers",
+    {
+      "content_type": "application/json; charset=utf-8",
+      "response_headers": null
+    },
+    "RemoteProxyRouteService._proxy_response",
+    "RemoteProxyRouteService._parse_json_object",
+    {
+      "max_num_fields": 20
+    },
+    "RemoteProxyRouteService._parse_query",
+    "RemoteProxyRouteService._extract_bearer_token",
+    "RemoteProxyRouteService._extract_proxy_api_key",
+    "RemoteProxyRouteService._normalize_runninghub_instance_type",
+    "RemoteProxyRouteService._is_public_upload_api_url",
+    "RemoteProxyRouteService._normalize_apimart_base_url",
+    "RemoteProxyRouteService._build_apimart_presign_url",
+    "RemoteProxyRouteService._requests_module",
+    "default_seconds",
+    "RemoteProxyRouteService._pop_request_timeout_seconds",
+    "RemoteProxyRouteService._urlopen_no_redirect",
+    "RemoteProxyRouteService._validate_proxy_api_url",
+    "RemoteProxyRouteService._read_json_request",
+    {
+      "consume": true,
+      "use_custom_ai_config": false
+    },
+    "RemoteProxyRouteService._resolve_legacy_proxy_credentials",
+    {
+      "_type": "tuple",
+      "items": [
+        "content"
+      ]
+    },
+    "RemoteProxyRouteService._extract_chat_completion_text_parts",
+    "RemoteProxyRouteService._normalize_chat_completion_sse_response",
+    "RemoteProxyRouteService._normalize_data_prefixed_json_text",
+    "RemoteProxyRouteService._extract_task_id_from_text",
+    "RemoteProxyRouteService._is_runninghub_query_endpoint",
+    "RemoteProxyRouteService._is_grsai_query_endpoint",
+    "RemoteProxyRouteService._is_grsai_generate_endpoint",
+    "RemoteProxyRouteService._is_agnes_video_create_endpoint",
+    "RemoteProxyRouteService._extract_runninghub_workflow_id",
+    "RemoteProxyRouteService._is_binghuo_generation_endpoint",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "RemoteProxyRouteService._allow_image_task_probe_short_circuit",
+    {
+      "required_provider_model_id": ""
+    },
+    "RemoteProxyRouteService._vip_gate_denial_response",
+    "RemoteProxyRouteService._binghuo_gate_denial_response",
+    "RemoteProxyRouteService._post_json_to_remote",
+    "RemoteProxyRouteService._handle_image_proxy_requests",
+    "RemoteProxyRouteService._handle_image_proxy_urllib",
+    "RemoteProxyRouteService._handle_image_proxy",
+    "RemoteProxyRouteService._should_forward_task_proxy_header",
+    "RemoteProxyRouteService._collect_forwarded_task_headers",
+    "RemoteProxyRouteService._handle_task_proxy",
+    "RemoteProxyRouteService._handle_upload_proxy",
+    "RemoteProxyRouteService._sanitize_multipart_filename",
+    "RemoteProxyRouteService._handle_local_media_upload_proxy",
+    "RemoteProxyRouteService._parse_multipart_upload",
+    "RemoteProxyRouteService._read_apimart_upload_request",
+    "RemoteProxyRouteService._handle_apimart_official_image_upload",
+    "_handle_apimart_presigned_upload",
+    "RemoteProxyRouteService._handle_apimart_presigned_upload",
+    "RemoteProxyRouteService._handle_apimart_upload_proxy",
+    "RemoteProxyRouteService._handle_completion_proxy",
+    "RemoteProxyRouteService._handle_chat_proxy",
+    "RemoteProxyRouteService._handle_runninghub_workflow_run",
+    "RemoteProxyRouteService._handle_runninghub_task_action",
+    "handle_get",
+    "RemoteProxyRouteService.handle_get",
+    "handle_post",
+    "RemoteProxyRouteService.handle_post",
+    "backend/services/remote_proxy_route_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "key",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "marker",
+        "msg"
+      ]
+    },
+    "<module backend.services.remote_proxy_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "read_body",
+        "subscription_gate_service_getter",
+        "video_vip_workflow_ids",
+        "custom_ai_config_getter",
+        "resolve_host_addresses",
+        "resolve_local_virtual_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "api_url",
+        "explicit_policy"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "api_url",
+        "payload",
+        "catalog_model_id",
+        "required_model_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "api_url",
+        "normalized_api_url",
+        "parsed",
+        "host",
+        "netloc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "forwarded",
+        "key",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "resp",
+        "result",
+        "headers",
+        "key",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "header_value",
+        "auth_value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "payload",
+        "field",
+        "parts",
+        "choices",
+        "data",
+        "choice",
+        "delta",
+        "message",
+        "top_level_fields",
+        "key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "query",
+        "api_key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "api_url",
+        "match"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "raw_text",
+        "text",
+        "patterns",
+        "pattern",
+        "match",
+        "value",
+        "payload",
+        "response_code",
+        "error_code",
+        "data_value",
+        "candidate"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "upload",
+        "api_key",
+        "api_url",
+        "upload_url",
+        "filename",
+        "file_bytes",
+        "file_content_type",
+        "requests",
+        "resp",
+        "boundary",
+        "safe_filename",
+        "body_prefix",
+        "body_suffix",
+        "req_body",
+        "req",
+        "content",
+        "status",
+        "content_type",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "upload",
+        "file_content_type",
+        "presign_payload",
+        "presign_url",
+        "requests",
+        "presign_resp",
+        "presign_data",
+        "presigned_url",
+        "cdn_url",
+        "upload_resp",
+        "req_body",
+        "req",
+        "resp",
+        "put_req"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "upload",
+        "error",
+        "api_url",
+        "api_url_error",
+        "exc",
+        "status_code",
+        "match"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "model",
+        "prompt",
+        "api_url",
+        "api_key",
+        "endpoint",
+        "req_body",
+        "req",
+        "resp",
+        "resp_data",
+        "content",
+        "exc",
+        "err_body",
+        "err_msg"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "api_url",
+        "api_key",
+        "request_timeout",
+        "endpoint",
+        "headers",
+        "requests",
+        "req_body",
+        "resp",
+        "exc",
+        "content_type",
+        "resp_text",
+        "req"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "api_url",
+        "api_key",
+        "explicit_task_probe_policy",
+        "local_authorization_payload",
+        "key",
+        "workflow_id",
+        "denial",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "api_url",
+        "api_key",
+        "payload",
+        "allow_task_probe",
+        "headers",
+        "requests",
+        "retry_delays",
+        "proxy_error_markers",
+        "attempt_idx",
+        "delay_sec",
+        "resp",
+        "header_task_id",
+        "key",
+        "value",
+        "chunks",
+        "bytes_read",
+        "max_probe_bytes",
+        "found_task_id",
+        "iter_content",
+        "content_iter",
+        "chunk",
+        "probe_text",
+        "exc",
+        "msg",
+        "is_proxy_chain_error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "api_url",
+        "api_key",
+        "payload",
+        "headers",
+        "req_body",
+        "req",
+        "retry_delays",
+        "proxy_error_markers",
+        "attempt_idx",
+        "delay_sec",
+        "resp",
+        "exc",
+        "msg",
+        "is_proxy_chain_error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "query",
+        "api_url",
+        "api_key",
+        "error",
+        "content_type",
+        "body",
+        "data",
+        "local_path",
+        "media_kind",
+        "multipart_field",
+        "local_file_path",
+        "file_extension",
+        "raw_max_bytes",
+        "max_bytes",
+        "filename",
+        "file_content_type",
+        "boundary",
+        "prefix",
+        "suffix",
+        "content_length",
+        "request_body",
+        "req",
+        "resp",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "api_path",
+        "error_prefix",
+        "data",
+        "error",
+        "api_key",
+        "task_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "api_key",
+        "workflow_id",
+        "node_info_list",
+        "denial",
+        "payload",
+        "runninghub_base_url"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "method",
+        "query",
+        "api_url",
+        "is_post",
+        "body",
+        "headers",
+        "timeout",
+        "api_key",
+        "error",
+        "denial",
+        "requests",
+        "resp",
+        "resp_headers",
+        "req",
+        "resp_data",
+        "urllib_resp_headers",
+        "resp_info",
+        "content_type",
+        "exc",
+        "exc_headers",
+        "exc_content_type"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "query",
+        "api_url",
+        "api_key",
+        "error",
+        "denial",
+        "content_length",
+        "body",
+        "content_type",
+        "req",
+        "resp",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "api_url",
+        "parsed",
+        "host",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "api_url",
+        "parsed",
+        "scheme",
+        "host",
+        "port",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "api_url"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "file_path",
+        "prefix",
+        "suffix",
+        "source_file",
+        "chunk"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "response",
+        "iterator",
+        "raw_line",
+        "line"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "raw"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "response",
+        "text_parts",
+        "reasoning_parts",
+        "last_payload",
+        "finish_reason",
+        "role",
+        "data_line",
+        "payload",
+        "choices",
+        "data",
+        "delta",
+        "message",
+        "content",
+        "normalized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "resp_text",
+        "lines",
+        "last_line",
+        "valid_lines",
+        "json_text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "instance_type"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "body",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "body",
+        "content_type_header",
+        "filename",
+        "file_content_type",
+        "file_extension",
+        "api_key",
+        "api_url",
+        "permanent",
+        "file_bytes",
+        "match",
+        "boundary",
+        "boundary_bytes",
+        "part",
+        "header_end",
+        "header_blob",
+        "data_blob",
+        "name_match",
+        "field_name",
+        "filename_match",
+        "type_match",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "raw_path",
+        "max_num_fields",
+        "parsed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "default_seconds",
+        "raw_timeout_ms",
+        "fallback_timeout_ms",
+        "timeout_ms",
+        "timeout_seconds"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "api_url",
+        "payload",
+        "timeout",
+        "error_prefix",
+        "requests",
+        "resp",
+        "req_body",
+        "req",
+        "resp_data",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "body",
+        "content_type",
+        "response_headers",
+        "payload",
+        "resp"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "content_type_header",
+        "body"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "consume",
+        "use_custom_ai_config",
+        "read_value",
+        "api_url",
+        "api_key",
+        "config",
+        "error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "profile_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "local_file_path",
+        "requested",
+        "filename"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "header_name",
+        "name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "request",
+        "timeout",
+        "opener"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "api_url",
+        "normalized_url",
+        "error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "payload",
+        "required_model_id",
+        "required_provider_model_id",
+        "gate_service",
+        "gate_kwargs",
+        "decision"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "data",
+        "error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "req",
+        "fp",
+        "code",
+        "msg",
+        "headers",
+        "newurl"
+      ]
+    }
+  ]
+}

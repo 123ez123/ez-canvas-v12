@@ -1,0 +1,438 @@
+{
+  "module": "backend.services.app_activity_route_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/app_activity_route_service.py"
+    ],
+    "routes": [
+      "/api/v2/app-activity/startup"
+    ],
+    "qualnames": [
+      "^[0-9A-Za-z][0-9A-Za-z._+\\-]*$",
+      "backend.services.app_activity_route_service",
+      "AppActivityRouteService.__init__",
+      "AppActivityRouteService._json_ok",
+      "AppActivityRouteService._json_err",
+      "AppActivityRouteService._normalize_app_version",
+      "AppActivityRouteService._normalize_os_name",
+      "AppActivityRouteService.handle_post",
+      "<module backend.services.app_activity_route_service>"
+    ],
+    "diagnostic_strings": [
+      "TypeError",
+      "ValueError",
+      "Missing JSON body",
+      "Activity payload is too large",
+      "JSONDecodeError",
+      "Invalid JSON",
+      "Invalid deviceId",
+      "service_unavailable"
+    ],
+    "string_count": 80
+  },
+  "functions": [
+    {
+      "module": "backend.services.app_activity_route_service",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$app_activity_route_service$$$function__1___init__",
+      "address": "0x0000000100653e58",
+      "size_to_next_symbol": 1208,
+      "instruction_lines": 302,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "AppActivityRouteService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/app_activity_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.app_activity_route_service",
+      "function_path": "function__2__json_ok",
+      "simple_name": "_json_ok",
+      "symbol": "_impl_backend$services$app_activity_route_service$$$function__2__json_ok",
+      "address": "0x0000000100654310",
+      "size_to_next_symbol": 156,
+      "instruction_lines": 39,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "AppActivityRouteService._json_ok"
+      ],
+      "module_source_paths": [
+        "backend/services/app_activity_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/app-activity/startup"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.app_activity_route_service",
+      "function_path": "function__3__json_err",
+      "simple_name": "_json_err",
+      "symbol": "_impl_backend$services$app_activity_route_service$$$function__3__json_err",
+      "address": "0x00000001006543ac",
+      "size_to_next_symbol": 1464,
+      "instruction_lines": 366,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "AppActivityRouteService._json_err"
+      ],
+      "module_source_paths": [
+        "backend/services/app_activity_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.app_activity_route_service",
+      "function_path": "function__4__normalize_app_version",
+      "simple_name": "_normalize_app_version",
+      "symbol": "_impl_backend$services$app_activity_route_service$$$function__4__normalize_app_version",
+      "address": "0x0000000100654a24",
+      "size_to_next_symbol": 2380,
+      "instruction_lines": 595,
+      "cold_blocks": [
+        {
+          "address": "0x0000000102491cb0",
+          "cold_index": 1,
+          "size_to_next_symbol": 212
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "AppActivityRouteService._normalize_app_version"
+      ],
+      "module_source_paths": [
+        "backend/services/app_activity_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1,
+        "attribute": 1,
+        "call": 2,
+        "comparison": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_CBOOL_LONG_DIGIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$app_activity_route_service$$$function__4__normalize_app_version.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$app_activity_route_service$$$function__4__normalize_app_version.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.app_activity_route_service",
+      "function_path": "function__5__normalize_os_name",
+      "simple_name": "_normalize_os_name",
+      "symbol": "_impl_backend$services$app_activity_route_service$$$function__5__normalize_os_name",
+      "address": "0x0000000100655370",
+      "size_to_next_symbol": 1784,
+      "instruction_lines": 446,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "AppActivityRouteService._normalize_os_name"
+      ],
+      "module_source_paths": [
+        "backend/services/app_activity_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 2,
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.app_activity_route_service",
+      "function_path": "function__6_handle_post",
+      "simple_name": "handle_post",
+      "symbol": "_impl_backend$services$app_activity_route_service$$$function__6_handle_post",
+      "address": "0x0000000100655a68",
+      "size_to_next_symbol": 7080,
+      "instruction_lines": 1770,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "AppActivityRouteService.handle_post"
+      ],
+      "module_source_paths": [
+        "backend/services/app_activity_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "attribute": 14,
+        "exception": 16,
+        "call": 19,
+        "comparison": 3,
+        "sequence": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 14
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$app_activity_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$app_activity_route_service$json",
+          "count": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1143 @@
+{
+  "module": "backend.services.director_camera_route_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/director_camera_route_service.py"
+    ],
+    "routes": [
+      "/api/directorMobileClientApi.js",
+      "/api/v2/storyboard3d/director-camera"
+    ],
+    "qualnames": [
+      "DirectorCameraRouteService.publish.<locals>.<genexpr>",
+      "src/modules/storyboard3d/mobileCamera.html",
+      "src/modules/storyboard3d/mobileCameraClient.js",
+      "api/directorMobileClientApi.js",
+      "styles/storyboard-3d/mobile-camera.css",
+      "styles/variables.css",
+      "styles/themes/dark.css",
+      "%s.__prepare__() must return a mapping, not %s",
+      "backend.services.director_camera_route_service",
+      "DirectorCameraRouteService.create.<locals>.Handler",
+      "DirectorCameraRouteService.create.<locals>.Handler.log_message",
+      "DirectorCameraRouteService.create.<locals>.Handler.send_body",
+      "DirectorCameraRouteService.create.<locals>.Handler.do_GET",
+      "DirectorCameraRouteService.create.<locals>.Handler.do_POST",
+      "127.0.0.1",
+      "DirectorCameraRouteService.create.<locals>.<genexpr>",
+      "Opt-in, short-lived camera relay. LAN clients can only publish bounded camera poses.",
+      "http.server",
+      "0.0.0.0",
+      "DirectorCameraRouteService.__init__",
+      "DirectorCameraRouteService._error",
+      "DirectorCameraRouteService.publish",
+      "DirectorCameraRouteService.create",
+      "DirectorCameraRouteService.read",
+      "DirectorCameraRouteService.close",
+      "DirectorCameraRouteService.handle_post",
+      ".0",
+      "<module backend.services.director_camera_route_service>"
+    ],
+    "diagnostic_strings": [
+      "invalid size",
+      "{\"error\":\"Pairing expired\"}",
+      "ValueError",
+      "TypeError",
+      "{\"error\":\"Invalid camera pose\"}",
+      "_error",
+      "OSError",
+      "DirectorCameraRouteService._error",
+      "error"
+    ],
+    "string_count": 212
+  },
+  "functions": [
+    {
+      "module": "backend.services.director_camera_route_service",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$director_camera_route_service$$$function__1___init__",
+      "address": "0x0000000100a63bc8",
+      "size_to_next_symbol": 1540,
+      "instruction_lines": 385,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "DirectorCameraRouteService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/director_camera_route_service.py"
+      ],
+      "module_routes": [
+        "/api/directorMobileClientApi.js",
+        "/api/v2/storyboard3d/director-camera"
+      ],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "exception": 3,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$threading",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$threading",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.director_camera_route_service",
+      "function_path": "function__2__error",
+      "simple_name": "_error",
+      "symbol": "_impl_backend$services$director_camera_route_service$$$function__2__error",
+      "address": "0x0000000100a642f0",
+      "size_to_next_symbol": 220,
+      "instruction_lines": 55,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "DirectorCameraRouteService._error"
+      ],
+      "module_source_paths": [
+        "backend/services/director_camera_route_service.py"
+      ],
+      "module_routes": [
+        "/api/directorMobileClientApi.js",
+        "/api/v2/storyboard3d/director-camera"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.director_camera_route_service",
+      "function_path": "function__3_publish",
+      "simple_name": "publish",
+      "symbol": "_impl_backend$services$director_camera_route_service$$$function__3_publish",
+      "address": "0x0000000100a643cc",
+      "size_to_next_symbol": 8108,
+      "instruction_lines": 2027,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "DirectorCameraRouteService.publish"
+      ],
+      "module_source_paths": [
+        "backend/services/director_camera_route_service.py"
+      ],
+      "module_routes": [
+        "/api/directorMobileClientApi.js",
+        "/api/v2/storyboard3d/director-camera"
+      ],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "call": 14,
+        "string": 5,
+        "exception": 17,
+        "subscript": 3,
+        "sequence": 2,
+        "iteration": 7,
+        "comparison": 3,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$time",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$time",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$hmac",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$math",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$director_camera_route_service$$$function__3_publish$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.director_camera_route_service",
+      "function_path": "function__4_create",
+      "simple_name": "create",
+      "symbol": "_impl_backend$services$director_camera_route_service$$$function__4_create",
+      "address": "0x0000000100a680a8",
+      "size_to_next_symbol": 19016,
+      "instruction_lines": 4754,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b1c1c",
+          "cold_index": 1,
+          "size_to_next_symbol": 132
+        },
+        {
+          "address": "0x00000001024b1ca0",
+          "cold_index": 2,
+          "size_to_next_symbol": 92
+        },
+        {
+          "address": "0x00000001024b1cfc",
+          "cold_index": 3,
+          "size_to_next_symbol": 56
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "DirectorCameraRouteService.create"
+      ],
+      "module_source_paths": [
+        "backend/services/director_camera_route_service.py"
+      ],
+      "module_routes": [
+        "/api/directorMobileClientApi.js",
+        "/api/v2/storyboard3d/director-camera"
+      ],
+      "operation_fingerprint": {
+        "attribute": 37,
+        "sequence": 16,
+        "exception": 34,
+        "call": 32,
+        "subscript": 7,
+        "filesystem": 3,
+        "dict": 6,
+        "iteration": 9,
+        "string": 6,
+        "comparison": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 31
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 16
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 12
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 11
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d3c",
+          "count": 7
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_OBJECT",
+          "count": 6
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 4
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 4
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$director_camera_route_service$$$function__4_create.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$director_camera_route_service$$$function__4_create.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$director_camera_route_service$$$function__4_create.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$socket",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$Path",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$ThreadingHTTPServer",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$secrets",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$threading",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$ssl",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$director_camera_route_service$$$function__4_create$$$function__1_log_message",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$director_camera_route_service$$$function__4_create$$$function__2_send_body",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$director_camera_route_service$$$function__4_create$$$function__3_do_GET",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$director_camera_route_service$$$function__4_create$$$function__4_do_POST",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$time",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.director_camera_route_service",
+      "function_path": "function__4_create$$$function__2_send_body",
+      "simple_name": "send_body",
+      "symbol": "_impl_backend$services$director_camera_route_service$$$function__4_create$$$function__2_send_body",
+      "address": "0x0000000100a6df38",
+      "size_to_next_symbol": 2304,
+      "instruction_lines": 576,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "DirectorCameraRouteService.create.<locals>.Handler.send_body"
+      ],
+      "module_source_paths": [
+        "backend/services/director_camera_route_service.py"
+      ],
+      "module_routes": [
+        "/api/directorMobileClientApi.js",
+        "/api/v2/storyboard3d/director-camera"
+      ],
+      "operation_fingerprint": {
+        "call": 8,
+        "attribute": 3,
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.director_camera_route_service",
+      "function_path": "function__4_create$$$function__3_do_GET",
+      "simple_name": "do_GET",
+      "symbol": "_impl_backend$services$director_camera_route_service$$$function__4_create$$$function__3_do_GET",
+      "address": "0x0000000100a6e838",
+      "size_to_next_symbol": 2544,
+      "instruction_lines": 636,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "DirectorCameraRouteService.create.<locals>.Handler.do_GET"
+      ],
+      "module_source_paths": [
+        "backend/services/director_camera_route_service.py"
+      ],
+      "module_routes": [
+        "/api/directorMobileClientApi.js",
+        "/api/v2/storyboard3d/director-camera"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 2,
+        "subscript": 2,
+        "call": 4,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.director_camera_route_service",
+      "function_path": "function__4_create$$$function__4_do_POST",
+      "simple_name": "do_POST",
+      "symbol": "_impl_backend$services$director_camera_route_service$$$function__4_create$$$function__4_do_POST",
+      "address": "0x0000000100a6f228",
+      "size_to_next_symbol": 3996,
+      "instruction_lines": 999,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "DirectorCameraRouteService.create.<locals>.Handler.do_POST"
+      ],
+      "module_source_paths": [
+        "backend/services/director_camera_route_service.py"
+      ],
+      "module_routes": [
+        "/api/directorMobileClientApi.js",
+        "/api/v2/storyboard3d/director-camera"
+      ],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "call": 10,
+        "exception": 10,
+        "comparison": 3,
+        "string": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_LT_OBJECT_LONG_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_OBJECT_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.director_camera_route_service",
+      "function_path": "function__5_read",
+      "simple_name": "read",
+      "symbol": "_impl_backend$services$director_camera_route_service$$$function__5_read",
+      "address": "0x0000000100a702e8",
+      "size_to_next_symbol": 5388,
+      "instruction_lines": 1347,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "DirectorCameraRouteService.read"
+      ],
+      "module_source_paths": [
+        "backend/services/director_camera_route_service.py"
+      ],
+      "module_routes": [
+        "/api/directorMobileClientApi.js",
+        "/api/v2/storyboard3d/director-camera"
+      ],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "exception": 10,
+        "subscript": 3,
+        "call": 7,
+        "comparison": 1,
+        "string": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$time",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$hmac",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$time",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$hmac",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.director_camera_route_service",
+      "function_path": "function__6_close",
+      "simple_name": "close",
+      "symbol": "_impl_backend$services$director_camera_route_service$$$function__6_close",
+      "address": "0x0000000100a717f4",
+      "size_to_next_symbol": 4076,
+      "instruction_lines": 1019,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b1e30",
+          "cold_index": 1,
+          "size_to_next_symbol": 120
+        },
+        {
+          "address": "0x00000001024b1ea8",
+          "cold_index": 2,
+          "size_to_next_symbol": 116
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "DirectorCameraRouteService.close"
+      ],
+      "module_source_paths": [
+        "backend/services/director_camera_route_service.py"
+      ],
+      "module_routes": [
+        "/api/directorMobileClientApi.js",
+        "/api/v2/storyboard3d/director-camera"
+      ],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "call": 7,
+        "exception": 7,
+        "sequence": 1,
+        "iteration": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$director_camera_route_service$$$function__6_close.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$director_camera_route_service$$$function__6_close.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$director_camera_route_service$$$function__6_close.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$director_camera_route_service$$$function__6_close.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.director_camera_route_service",
+      "function_path": "function__7_handle_post",
+      "simple_name": "handle_post",
+      "symbol": "_impl_backend$services$director_camera_route_service$$$function__7_handle_post",
+      "address": "0x0000000100a727e0",
+      "size_to_next_symbol": 6196,
+      "instruction_lines": 1549,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b1f1c",
+          "cold_index": 1,
+          "size_to_next_symbol": 212
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "DirectorCameraRouteService.handle_post"
+      ],
+      "module_source_paths": [
+        "backend/services/director_camera_route_service.py"
+      ],
+      "module_routes": [
+        "/api/directorMobileClientApi.js",
+        "/api/v2/storyboard3d/director-camera"
+      ],
+      "operation_fingerprint": {
+        "attribute": 12,
+        "call": 16,
+        "exception": 10,
+        "comparison": 5,
+        "string": 5,
+        "subscript": 1,
+        "dict": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 12
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_CBOOL_LONG_DIGIT",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$json",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$director_camera_route_service$$$function__7_handle_post.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$director_camera_route_service$json",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

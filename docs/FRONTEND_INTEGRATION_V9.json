@@ -1,0 +1,93 @@
+{
+  "passed": 10,
+  "total": 10,
+  "results": [
+    {
+      "name": "frontend:dreamina-status",
+      "passed": true,
+      "value": {
+        "loggedIn": false,
+        "hasRuntime": true
+      }
+    },
+    {
+      "name": "frontend:dreamina-submit-query",
+      "passed": true,
+      "value": {
+        "submitId": "recovery-e73e96e6eb7fdad4",
+        "genStatus": "success"
+      }
+    },
+    {
+      "name": "frontend:person-model-status",
+      "passed": true,
+      "value": {
+        "packId": "person-replacement-model-pack",
+        "installed": false
+      }
+    },
+    {
+      "name": "frontend:user-settings-roundtrip",
+      "passed": true,
+      "value": {
+        "theme": "dark",
+        "marker": 1790140902821
+      }
+    },
+    {
+      "name": "frontend:project-save-load-list",
+      "passed": true,
+      "value": {
+        "filename": "V9 Frontend 1790140902821.aicanvas",
+        "count": 1
+      }
+    },
+    {
+      "name": "frontend:project-rename-delete",
+      "passed": true,
+      "value": {
+        "renamed": "V9 Frontend 1790140902821 Renamed.aicanvas",
+        "deleted": true
+      }
+    },
+    {
+      "name": "frontend:asset-save-list-delete",
+      "passed": true,
+      "value": {
+        "listed": 1,
+        "deleted": true
+      }
+    },
+    {
+      "name": "frontend:output-save-list-delete",
+      "passed": true,
+      "value": {
+        "localPath": "output/output_1790140903012_366c63c2.txt",
+        "sizeBytes": 8,
+        "deleted": 1
+      }
+    },
+    {
+      "name": "frontend:smart-clip-job",
+      "passed": true,
+      "value": {
+        "jobId": "smartclip_0695f69497a04ee09fff837a36860c6d",
+        "count": 4,
+        "outputMode": "analysis"
+      }
+    },
+    {
+      "name": "frontend:person-replacement-smart-clip",
+      "passed": true,
+      "value": {
+        "status": "ready",
+        "count": 2,
+        "refs": [
+          "output/smartclip/smartclip_d2954e0864cb45ec9841ee96e55924a8/smartclip_001.jpg",
+          "output/smartclip/smartclip_d2954e0864cb45ec9841ee96e55924a8/smartclip_002.jpg"
+        ]
+      }
+    }
+  ],
+  "returncode": 0
+}

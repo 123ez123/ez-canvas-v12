@@ -1,0 +1,528 @@
+{
+  "module": "backend.services.outbound_http_transport",
+  "declared_count": 187,
+  "decoded_count": 187,
+  "decoded_bytes": 3544,
+  "chunk_size": 3545,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "SSL_CERT_FILE",
+      "REQUESTS_CA_BUNDLE"
+    ],
+    [
+      "cafile"
+    ],
+    [
+      "no outbound HTTPS trust store could be loaded"
+    ],
+    [
+      "ensure_ascii",
+      "sort_keys"
+    ],
+    [
+      "flush"
+    ],
+    [
+      "TypeError",
+      "ValueError"
+    ],
+    [
+      "context"
+    ],
+    [
+      "ssl_context"
+    ],
+    [
+      "HTTPAdapter"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "ssl_context",
+      "options",
+      "__class__"
+    ],
+    [
+      "context",
+      "bundle_path",
+      "environment_ca_bundles",
+      "status",
+      "error",
+      "certifi_version",
+      "environment_ca_errors",
+      "environment_bundle",
+      "store_stats"
+    ],
+    [
+      "method",
+      "url",
+      "options"
+    ],
+    [
+      "bundle_path"
+    ],
+    [
+      "bundles",
+      "key",
+      "candidate"
+    ],
+    [
+      "handlers",
+      "https_handler"
+    ],
+    [
+      "self",
+      "conn",
+      "url",
+      "verify",
+      "cert"
+    ],
+    [
+      "self",
+      "url",
+      "options"
+    ],
+    [
+      "self"
+    ],
+    [
+      "session"
+    ],
+    [
+      "self",
+      "connections",
+      "maxsize",
+      "block",
+      "pool_kwargs",
+      "__class__"
+    ],
+    [
+      "url",
+      "raw_url",
+      "parsed",
+      "hostname"
+    ],
+    [
+      "self",
+      "proxy",
+      "proxy_kwargs",
+      "__class__"
+    ],
+    [
+      "self",
+      "method",
+      "url",
+      "options"
+    ],
+    [
+      "url",
+      "data",
+      "timeout",
+      "options",
+      "no_proxy_handler"
+    ]
+  ],
+  "constants": [
+    "certifi",
+    "where",
+    "strip",
+    {
+      "_type": "tuple",
+      "items": [
+        "SSL_CERT_FILE",
+        "REQUESTS_CA_BUNDLE"
+      ]
+    },
+    "environ",
+    "bundles",
+    "ssl",
+    "SSLContext",
+    "PROTOCOL_TLS_CLIENT",
+    "CERT_REQUIRED",
+    "verify_mode",
+    "check_hostname",
+    "_resolve_certifi_ca_bundle",
+    "_resolve_environment_ca_bundles",
+    "policyVersion",
+    "_TLS_POLICY_VERSION",
+    "systemTrustLoaded",
+    "certifiAvailable",
+    "certifiBundleLoaded",
+    "environmentCaOverridePresent",
+    "environmentCaOverrideMerged",
+    "environmentCaOverrideIgnored",
+    "pythonVersion",
+    "platform",
+    "python_version",
+    "opensslVersion",
+    "OPENSSL_VERSION",
+    "compiledRuntime",
+    "frozen",
+    "requestsAvailable",
+    "requests",
+    "load_default_certs",
+    "Purpose",
+    "SERVER_AUTH",
+    "systemTrustErrorType",
+    "load_verify_locations",
+    {
+      "_type": "tuple",
+      "items": [
+        "cafile"
+      ]
+    },
+    "__version__",
+    "certifiVersion",
+    "caBundleErrorType",
+    "getsize",
+    "certifiBundleBytes",
+    "caBundleStatErrorType",
+    "environment_ca_errors",
+    "FileNotFoundError",
+    "context",
+    "status",
+    "sorted",
+    "environmentCaOverrideErrorTypes",
+    "SSLError",
+    {
+      "_type": "tuple",
+      "items": [
+        "no outbound HTTPS trust store could be loaded"
+      ]
+    },
+    "cert_store_stats",
+    {
+      "_type": "tuple",
+      "items": [
+        "x509_ca",
+        0
+      ]
+    },
+    "caCertificateCount",
+    "storeStatsErrorType",
+    "合并系统、certifi 和有效的企业 CA，环境值不能替换基础信任根。",
+    "_OUTBOUND_SSL_CONTEXT",
+    "_TLS_STATE_LOCK",
+    "_build_outbound_ssl_context",
+    "_OUTBOUND_TLS_STATUS",
+    "[outbound-http][tls] ",
+    "json",
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii",
+        "sort_keys"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "flush"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "get_outbound_ssl_context",
+    "full_url",
+    "urllib",
+    "parse",
+    "urlsplit",
+    "hostname",
+    "port",
+    {
+      "_type": "tuple",
+      "items": [
+        "TypeError",
+        "ValueError"
+      ]
+    },
+    "scheme",
+    {
+      "_type": "frozenset",
+      "items": [
+        "https",
+        "http"
+      ]
+    },
+    "username",
+    "password",
+    "ipaddress",
+    "ip_address",
+    "is_loopback",
+    "outbound HTTP TLS context is managed centrally",
+    "data",
+    "timeout",
+    "is_loopback_http_url",
+    "request",
+    "ProxyHandler",
+    "build_opener",
+    "urlopen",
+    "HTTPSHandler",
+    {
+      "_type": "tuple",
+      "items": [
+        "context"
+      ]
+    },
+    "ssl_context",
+    "init_poolmanager",
+    "proxy_manager_for",
+    "cert_reqs",
+    "ca_certs",
+    "ca_cert_dir",
+    "cert_file",
+    "key_file",
+    "requests is not installed",
+    "_REQUESTS_SESSION",
+    "Session",
+    "mount",
+    "https://",
+    "_SharedTlsHttpAdapter",
+    {
+      "_type": "tuple",
+      "items": [
+        "ssl_context"
+      ]
+    },
+    "verify",
+    "outbound HTTP TLS verification is managed centrally",
+    "get_requests_session",
+    "_request",
+    "GET",
+    "POST",
+    "PUT",
+    "PATCH",
+    "DELETE",
+    "HEAD",
+    "OPTIONS",
+    "upper",
+    "exceptions",
+    "_REQUESTS_CLIENT",
+    "统一管理后端所有 HTTP 客户端的 TLS 信任链。",
+    "origin",
+    "has_location",
+    "os",
+    "sys",
+    "threading",
+    "urllib.parse",
+    "urllib.request",
+    "requests.adapters",
+    {
+      "_type": "tuple",
+      "items": [
+        "HTTPAdapter"
+      ]
+    },
+    "HTTPAdapter",
+    "RLock",
+    "system-plus-bundled-certifi-v1",
+    "get_outbound_tls_status",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null
+      ]
+    },
+    "__prepare__",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.outbound_http_transport",
+    "__qualname__",
+    "_SharedTlsHttpAdapter.__init__",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    "_SharedTlsHttpAdapter.init_poolmanager",
+    "_SharedTlsHttpAdapter.proxy_manager_for",
+    "cert_verify",
+    "_SharedTlsHttpAdapter.cert_verify",
+    "__orig_bases__",
+    "_RequestsClient",
+    "_RequestsClient._request",
+    "_RequestsClient.get",
+    "post",
+    "_RequestsClient.post",
+    "put",
+    "_RequestsClient.put",
+    "patch",
+    "_RequestsClient.patch",
+    "delete",
+    "_RequestsClient.delete",
+    "head",
+    "_RequestsClient.head",
+    "options",
+    "_RequestsClient.options",
+    "_RequestsClient.request",
+    "_RequestsClient.exceptions",
+    "get_requests_client",
+    "_reset_outbound_tls_state_for_tests",
+    "backend/services/outbound_http_transport.py",
+    "<module backend.services.outbound_http_transport>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "ssl_context",
+        "options",
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "context",
+        "bundle_path",
+        "environment_ca_bundles",
+        "status",
+        "error",
+        "certifi_version",
+        "environment_ca_errors",
+        "environment_bundle",
+        "store_stats"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "method",
+        "url",
+        "options"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "bundle_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "bundles",
+        "key",
+        "candidate"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "handlers",
+        "https_handler"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "conn",
+        "url",
+        "verify",
+        "cert"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "url",
+        "options"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "session"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "connections",
+        "maxsize",
+        "block",
+        "pool_kwargs",
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "url",
+        "raw_url",
+        "parsed",
+        "hostname"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "proxy",
+        "proxy_kwargs",
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "method",
+        "url",
+        "options"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "url",
+        "data",
+        "timeout",
+        "options",
+        "no_proxy_handler"
+      ]
+    }
+  ]
+}

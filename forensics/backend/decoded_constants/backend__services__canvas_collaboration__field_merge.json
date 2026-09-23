@@ -1,0 +1,79 @@
+{
+  "module": "backend.services.canvas_collaboration.field_merge",
+  "declared_count": 22,
+  "decoded_count": 22,
+  "decoded_bytes": 535,
+  "chunk_size": 536,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "CollaborationError"
+    ],
+    [
+      ".0",
+      "value"
+    ],
+    [
+      "before",
+      "after",
+      "current",
+      "result",
+      "key",
+      "value"
+    ]
+  ],
+  "constants": [
+    "MISSING",
+    "copy",
+    "deepcopy",
+    "merge_fields",
+    "before",
+    "after",
+    "current",
+    "result",
+    "pop",
+    "CollaborationError",
+    {
+      "_type": "tuple",
+      "items": [
+        "EDIT_CONFLICT",
+        "同一字段已被其他成员修改，本次操作未写入",
+        409
+      ]
+    },
+    "<genexpr>",
+    "merge_fields.<locals>.<genexpr>",
+    "Three-way property merge. Lists and create/delete operations remain atomic.",
+    "origin",
+    "has_location",
+    "document_errors",
+    {
+      "_type": "tuple",
+      "items": [
+        "CollaborationError"
+      ]
+    },
+    "backend/services/canvas_collaboration/field_merge.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "value"
+      ]
+    },
+    "<module backend.services.canvas_collaboration.field_merge>",
+    {
+      "_type": "tuple",
+      "items": [
+        "before",
+        "after",
+        "current",
+        "result",
+        "key",
+        "value"
+      ]
+    }
+  ]
+}

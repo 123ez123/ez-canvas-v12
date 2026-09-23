@@ -1,0 +1,571 @@
+{
+  "module": "backend.services.file_save_migration_runner",
+  "declared_count": 136,
+  "decoded_count": 136,
+  "decoded_bytes": 2767,
+  "chunk_size": 2768,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "topdown"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "label"
+    ],
+    [
+      "\\",
+      "/"
+    ],
+    [
+      "key"
+    ],
+    [
+      "skippedCount"
+    ],
+    [
+      "processedFiles"
+    ],
+    [
+      "totalFiles"
+    ],
+    [
+      "copiedCount"
+    ],
+    [
+      "conflictCount"
+    ],
+    [
+      "copiedBytes"
+    ],
+    [
+      "failedCount"
+    ],
+    [
+      "errors"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "jobs",
+      "lock",
+      "same_path",
+      "nested_path",
+      "time_fn"
+    ],
+    [
+      "self",
+      "src_file",
+      "dst_file",
+      "temp_file"
+    ],
+    [
+      "file_path",
+      "digest",
+      "handle",
+      "chunk"
+    ],
+    [
+      "cls",
+      "src_file",
+      "dst_file"
+    ],
+    [
+      "self",
+      "src_file",
+      "dst_file",
+      "move_error"
+    ],
+    [
+      "cls",
+      "src_file",
+      "dst_file",
+      "stem",
+      "extension",
+      "digest",
+      "candidate",
+      "index"
+    ],
+    [
+      "src",
+      "total",
+      "_",
+      "files"
+    ],
+    [
+      "self",
+      "src",
+      "dst",
+      "preserve_source",
+      "failures",
+      "root",
+      "dirs",
+      "files",
+      "rel_root",
+      "target_root",
+      "dirname",
+      "filename",
+      "src_file",
+      "dst_file",
+      "migration_target",
+      "_",
+      "exc",
+      "first_path",
+      "first_error"
+    ],
+    [
+      "self",
+      "src",
+      "dst",
+      "failures",
+      "root",
+      "dirs",
+      "files",
+      "rel_root",
+      "target_root",
+      "dirname",
+      "filename",
+      "src_file",
+      "dst_file",
+      "migration_target",
+      "_",
+      "exc",
+      "first_path",
+      "first_error"
+    ],
+    [
+      "self",
+      "job_id",
+      "step",
+      "src",
+      "dst",
+      "label",
+      "root",
+      "dirs",
+      "files",
+      "rel_root",
+      "target_root",
+      "dirname",
+      "filename",
+      "src_file",
+      "dst_file",
+      "rel_file",
+      "current_file",
+      "job",
+      "migration_target",
+      "recovered_conflict",
+      "exc",
+      "target_error",
+      "total_files",
+      "errors"
+    ],
+    [
+      "self",
+      "root_dir",
+      "current_root",
+      "_",
+      "files"
+    ]
+  ],
+  "constants": [
+    "_jobs",
+    "_lock",
+    "_same_path",
+    "_nested_path",
+    "_time",
+    "walk",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "topdown"
+      ]
+    },
+    "rmdir",
+    "hashlib",
+    "sha256",
+    "handle",
+    {
+      "_type": "tuple",
+      "items": [
+        1048576
+      ]
+    },
+    "digest",
+    "update",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "hexdigest",
+    "getsize",
+    "_file_digest",
+    "_files_match",
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        false
+      ]
+    },
+    "splitext",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        10,
+        null
+      ]
+    },
+    "（旧版本恢复-",
+    "）",
+    2,
+    "candidate",
+    "cls",
+    "src_file",
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        true
+      ]
+    },
+    "-",
+    "index",
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    ".tmp-",
+    "getpid",
+    "time",
+    "time_ns",
+    "shutil",
+    "copy2",
+    "Copied file verification failed",
+    "replace",
+    "remove",
+    "move",
+    "relpath",
+    "src",
+    "dst",
+    "join",
+    "target_root",
+    "root",
+    "self",
+    "_resolve_migration_target",
+    "failures",
+    "append",
+    "_move_file_with_copy_fallback",
+    "remove_empty_dirs",
+    "Failed to migrate ",
+    " file(s); first failure: ",
+    ": ",
+    "_copy_file_verified",
+    "Failed to preserve ",
+    " legacy file(s); first failure: ",
+    "total",
+    {
+      "_type": "tuple",
+      "items": [
+        "label"
+      ]
+    },
+    "rel_root",
+    {
+      "_type": "tuple",
+      "items": [
+        "\\",
+        "/"
+      ]
+    },
+    "job_id",
+    "正在迁移",
+    "stage",
+    "step",
+    {
+      "_type": "tuple",
+      "items": [
+        "key"
+      ]
+    },
+    "currentBucket",
+    "currentFile",
+    "updatedAt",
+    "target_error",
+    {
+      "_type": "tuple",
+      "items": [
+        "skippedCount"
+      ]
+    },
+    "skippedCount",
+    {
+      "_type": "tuple",
+      "items": [
+        "processedFiles"
+      ]
+    },
+    "processedFiles",
+    "max",
+    {
+      "_type": "tuple",
+      "items": [
+        "totalFiles"
+      ]
+    },
+    "min",
+    94,
+    6,
+    88,
+    "progress",
+    {
+      "_type": "tuple",
+      "items": [
+        "copiedCount"
+      ]
+    },
+    "copiedCount",
+    {
+      "_type": "tuple",
+      "items": [
+        "conflictCount"
+      ]
+    },
+    "conflictCount",
+    {
+      "_type": "tuple",
+      "items": [
+        "copiedBytes"
+      ]
+    },
+    "copiedBytes",
+    {
+      "_type": "tuple",
+      "items": [
+        "failedCount"
+      ]
+    },
+    "failedCount",
+    {
+      "_type": "tuple",
+      "items": [
+        "errors"
+      ]
+    },
+    "errors",
+    "bucket",
+    "error",
+    "origin",
+    "has_location",
+    "os",
+    "backend.services.file_save_migration_runner",
+    "FileSaveMigrationRunner",
+    "__qualname__",
+    "time_fn",
+    "FileSaveMigrationRunner.__init__",
+    "FileSaveMigrationRunner.remove_empty_dirs",
+    "FileSaveMigrationRunner._file_digest",
+    "FileSaveMigrationRunner._files_match",
+    "FileSaveMigrationRunner._resolve_migration_target",
+    "FileSaveMigrationRunner._copy_file_verified",
+    "FileSaveMigrationRunner._move_file_with_copy_fallback",
+    "move_missing_tree",
+    "FileSaveMigrationRunner.move_missing_tree",
+    {
+      "preserve_source": false
+    },
+    "move_legacy_default_tree",
+    "FileSaveMigrationRunner.move_legacy_default_tree",
+    "count_files",
+    "FileSaveMigrationRunner.count_files",
+    "move_missing_tree_with_progress",
+    "FileSaveMigrationRunner.move_missing_tree_with_progress",
+    "backend/services/file_save_migration_runner.py",
+    "<module backend.services.file_save_migration_runner>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "jobs",
+        "lock",
+        "same_path",
+        "nested_path",
+        "time_fn"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "src_file",
+        "dst_file",
+        "temp_file"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "file_path",
+        "digest",
+        "handle",
+        "chunk"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "src_file",
+        "dst_file"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "src_file",
+        "dst_file",
+        "move_error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "src_file",
+        "dst_file",
+        "stem",
+        "extension",
+        "digest",
+        "candidate",
+        "index"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "src",
+        "total",
+        "_",
+        "files"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "src",
+        "dst",
+        "preserve_source",
+        "failures",
+        "root",
+        "dirs",
+        "files",
+        "rel_root",
+        "target_root",
+        "dirname",
+        "filename",
+        "src_file",
+        "dst_file",
+        "migration_target",
+        "_",
+        "exc",
+        "first_path",
+        "first_error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "src",
+        "dst",
+        "failures",
+        "root",
+        "dirs",
+        "files",
+        "rel_root",
+        "target_root",
+        "dirname",
+        "filename",
+        "src_file",
+        "dst_file",
+        "migration_target",
+        "_",
+        "exc",
+        "first_path",
+        "first_error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "job_id",
+        "step",
+        "src",
+        "dst",
+        "label",
+        "root",
+        "dirs",
+        "files",
+        "rel_root",
+        "target_root",
+        "dirname",
+        "filename",
+        "src_file",
+        "dst_file",
+        "rel_file",
+        "current_file",
+        "job",
+        "migration_target",
+        "recovered_conflict",
+        "exc",
+        "target_error",
+        "total_files",
+        "errors"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "root_dir",
+        "current_root",
+        "_",
+        "files"
+      ]
+    }
+  ]
+}

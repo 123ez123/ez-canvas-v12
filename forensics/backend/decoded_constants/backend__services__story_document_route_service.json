@@ -1,0 +1,997 @@
+{
+  "module": "backend.services.story_document_route_service",
+  "declared_count": 251,
+  "decoded_count": 251,
+  "decoded_bytes": 5828,
+  "chunk_size": 5829,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "Content-Type",
+      ""
+    ],
+    [
+      "\\",
+      "/"
+    ],
+    [
+      "."
+    ],
+    [
+      "\r\n",
+      "\n"
+    ],
+    [
+      "\r",
+      "\n"
+    ],
+    [
+      "\u0000",
+      ""
+    ],
+    [
+      "policy"
+    ],
+    [
+      "name",
+      "content-disposition"
+    ],
+    [
+      "header"
+    ],
+    [
+      "decode"
+    ],
+    [
+      "utf-8-sig",
+      "utf-8",
+      "gb18030"
+    ],
+    [
+      "word/document.xml"
+    ],
+    [
+      "PdfReader"
+    ],
+    [
+      "strict"
+    ],
+    [
+      ""
+    ],
+    [
+      "文档未提取到可用文本。"
+    ],
+    [
+      "empty_message"
+    ],
+    [
+      "BytesParser"
+    ],
+    [
+      "ElementTree"
+    ],
+    [
+      "Exception"
+    ],
+    [
+      ".0",
+      "value"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "status",
+      "message",
+      "__class__"
+    ],
+    [
+      "self",
+      "read_body",
+      "max_file_bytes",
+      "max_text_characters",
+      "max_pdf_pages",
+      "max_docx_entries",
+      "max_docx_uncompressed_bytes",
+      "max_docx_compression_ratio",
+      "pdf_reader_factory"
+    ],
+    [
+      "handler",
+      "headers"
+    ],
+    [
+      "self",
+      "filename",
+      "data",
+      "extension",
+      "page_count",
+      "text",
+      "warnings",
+      "result"
+    ],
+    [
+      "self",
+      "data",
+      "archive",
+      "document_xml",
+      "exc",
+      "root",
+      "paragraph_tag",
+      "text_tag",
+      "tab_tag",
+      "break_tags",
+      "paragraphs",
+      "paragraph",
+      "chunks",
+      "element",
+      "paragraph_text"
+    ],
+    [
+      "self",
+      "data",
+      "header",
+      "reader",
+      "decrypt_result",
+      "page_count",
+      "page_texts",
+      "empty_page_count",
+      "extracted_character_count",
+      "page",
+      "page_text",
+      "exc",
+      "text",
+      "warnings"
+    ],
+    [
+      "self",
+      "data",
+      "header",
+      "encodings",
+      "encoding"
+    ],
+    [
+      "self",
+      "text",
+      "empty_message",
+      "normalized"
+    ],
+    [
+      "self",
+      "PdfReader",
+      "exc"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "data",
+      "sample",
+      "control_count"
+    ],
+    [
+      "value"
+    ],
+    [
+      "self",
+      "body",
+      "content_type",
+      "message",
+      "exc",
+      "part",
+      "filename",
+      "payload",
+      "file_bytes"
+    ],
+    [
+      "value",
+      "raw",
+      "name"
+    ],
+    [
+      "self",
+      "archive",
+      "entries",
+      "total_size",
+      "entry",
+      "ratio",
+      "names"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "body",
+      "filename",
+      "file_bytes",
+      "exc"
+    ]
+  ],
+  "constants": [
+    "status",
+    "message",
+    "_read_body",
+    "max_file_bytes",
+    "max_text_characters",
+    "max_pdf_pages",
+    "max_docx_entries",
+    "max_docx_uncompressed_bytes",
+    "max_docx_compression_ratio",
+    "_pdf_reader_factory",
+    "kind",
+    "json_ok",
+    "data",
+    "json_err",
+    "code",
+    "headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        ""
+      ]
+    },
+    "replace",
+    {
+      "_type": "tuple",
+      "items": [
+        "\\",
+        "/"
+      ]
+    },
+    "strip",
+    {
+      "_type": "tuple",
+      "items": [
+        "."
+      ]
+    },
+    "StoryDocumentError",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "缺少文档文件名。"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        255,
+        null
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "\r\n",
+        "\n"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "\r",
+        "\n"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "\u0000",
+        ""
+      ]
+    },
+    "_normalize_text",
+    422,
+    413,
+    "文档正文超过 ",
+    " 字，请拆分后再导入。",
+    "re",
+    "match",
+    "^multipart/form-data(?:;|$)",
+    "IGNORECASE",
+    {
+      "_type": "tuple",
+      "items": [
+        415,
+        "文档提取接口仅接受 multipart/form-data。"
+      ]
+    },
+    "BytesParser",
+    "policy",
+    "default",
+    {
+      "_type": "tuple",
+      "items": [
+        "policy"
+      ]
+    },
+    "parsebytes",
+    "Content-Type: ",
+    "\r\nMIME-Version: 1.0\r\n\r\n",
+    "utf-8",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "无法解析上传请求。"
+      ]
+    },
+    "is_multipart",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "上传请求缺少有效的 multipart boundary。"
+      ]
+    },
+    "iter_parts",
+    "get_content_disposition",
+    "form-data",
+    "get_param",
+    {
+      "_type": "tuple",
+      "items": [
+        "name",
+        "content-disposition"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "header"
+      ]
+    },
+    "_safe_file_name",
+    "get_filename",
+    "get_payload",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "decode"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "剧本文件为空。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        413,
+        "剧本文件不能超过 20 MB。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "上传请求缺少 file 字段。"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        4096,
+        null
+      ]
+    },
+    {
+      "_type": "bytes",
+      "hex": "00",
+      "size": 1
+    },
+    0.02,
+    32,
+    {
+      "_type": "tuple",
+      "items": [
+        9,
+        10,
+        12,
+        13
+      ]
+    },
+    "<genexpr>",
+    "StoryDocumentRouteService._looks_binary_text.<locals>.<genexpr>",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        1024,
+        null
+      ]
+    },
+    "lstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "hex": "efbbbf00090d0a20",
+          "size": 8
+        }
+      ]
+    },
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "text": "%PDF-",
+          "hex": "255044462d",
+          "size": 5
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "text": "PK",
+          "hex": "504b",
+          "size": 2
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        415,
+        "文件内容与 TXT 扩展名不匹配。"
+      ]
+    },
+    "_looks_binary_text",
+    {
+      "_type": "tuple",
+      "items": [
+        415,
+        "TXT 文件包含二进制内容，无法作为剧本读取。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8-sig",
+        "utf-8",
+        "gb18030"
+      ]
+    },
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        422,
+        "TXT 编码无法识别，请转换为 UTF-8 或 GB18030。"
+      ]
+    },
+    "infolist",
+    {
+      "_type": "tuple",
+      "items": [
+        413,
+        "DOCX 内部文件数量异常，已拒绝解析。"
+      ]
+    },
+    "flag_bits",
+    {
+      "_type": "tuple",
+      "items": [
+        422,
+        "不支持加密的 DOCX 文件。"
+      ]
+    },
+    "is_dir",
+    "total_size",
+    "file_size",
+    "self",
+    {
+      "_type": "tuple",
+      "items": [
+        413,
+        "DOCX 解压后内容过大，已拒绝解析。"
+      ]
+    },
+    "max",
+    "compress_size",
+    {
+      "_type": "tuple",
+      "items": [
+        413,
+        "DOCX 压缩比例异常，已拒绝解析。"
+      ]
+    },
+    "namelist",
+    "[Content_Types].xml",
+    "word/document.xml",
+    {
+      "_type": "tuple",
+      "items": [
+        415,
+        "文件不是有效的 DOCX 文档。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        415,
+        "DOCX 文件签名无效。"
+      ]
+    },
+    "zipfile",
+    "ZipFile",
+    "BytesIO",
+    "_validate_docx_archive",
+    {
+      "_type": "tuple",
+      "items": [
+        "word/document.xml"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "BadZipFile",
+    "ElementTree",
+    "fromstring",
+    "document_xml",
+    "ParseError",
+    {
+      "_type": "tuple",
+      "items": [
+        422,
+        "DOCX 正文结构损坏，无法读取。"
+      ]
+    },
+    "{",
+    "_WORD_NAMESPACE",
+    "}p",
+    "}t",
+    "}tab",
+    "}br",
+    "}cr",
+    "tag",
+    "text",
+    "chunks",
+    "\t",
+    "\n",
+    "paragraphs",
+    "pypdf",
+    {
+      "_type": "tuple",
+      "items": [
+        "PdfReader"
+      ]
+    },
+    "PdfReader",
+    {
+      "_type": "tuple",
+      "items": [
+        503,
+        "本地 PDF 解析组件未安装，请安装 pypdf 后重试。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        415,
+        "PDF 文件签名无效。"
+      ]
+    },
+    "_get_pdf_reader_factory",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "strict"
+      ]
+    },
+    "is_encrypted",
+    "decrypt",
+    {
+      "_type": "tuple",
+      "items": [
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        422,
+        "不支持需要密码的 PDF 文件。"
+      ]
+    },
+    "pages",
+    "PDF 超过 ",
+    " 页，请拆分后再导入。",
+    "extract_text",
+    "empty_page_count",
+    "extracted_character_count",
+    "page_texts",
+    {
+      "_type": "tuple",
+      "items": [
+        422,
+        "PDF 结构损坏或无法读取。"
+      ]
+    },
+    "\n\n",
+    {
+      "_type": "tuple",
+      "items": [
+        422,
+        "PDF 未提取到文本；扫描件暂不支持 OCR，请先转换为可复制文本的 PDF。"
+      ]
+    },
+    "有 ",
+    " 页未提取到文本，可能包含扫描图片。",
+    "StoryDocumentRouteService._extract_pdf.<locals>.<genexpr>",
+    "splitext",
+    ".doc",
+    {
+      "_type": "tuple",
+      "items": [
+        415,
+        "暂不支持旧版 DOC 文件，请先另存为 DOCX、PDF 或 TXT。"
+      ]
+    },
+    "_SUPPORTED_EXTENSIONS",
+    {
+      "_type": "tuple",
+      "items": [
+        415,
+        "仅支持 TXT、DOCX 和文本型 PDF 文件。"
+      ]
+    },
+    ".txt",
+    "_extract_txt",
+    ".docx",
+    "_extract_docx",
+    "_extract_pdf",
+    "_finalize_text",
+    {
+      "_type": "tuple",
+      "items": [
+        "文档未提取到可用文本。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "empty_message"
+      ]
+    },
+    "success",
+    "fileName",
+    "extension",
+    "characterCount",
+    "warnings",
+    "pageCount",
+    "STORY_DOCUMENT_EXTRACT_PATH",
+    "STORY_DOCUMENT_REQUEST_OVERHEAD_BYTES",
+    "_parse_multipart_file",
+    "_content_type",
+    "_json_ok",
+    "_extract_document",
+    "_json_err",
+    "REQUEST_BODY_TOO_LARGE",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "无法读取上传请求。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "文档解析失败，请稍后重试。"
+      ]
+    },
+    "origin",
+    "has_location",
+    "io",
+    "os",
+    "email",
+    "email.parser",
+    {
+      "_type": "tuple",
+      "items": [
+        "BytesParser"
+      ]
+    },
+    "xml.etree",
+    {
+      "_type": "tuple",
+      "items": [
+        "ElementTree"
+      ]
+    },
+    "/api/v2/story-workspace/document/extract",
+    20971520,
+    "STORY_DOCUMENT_MAX_FILE_BYTES",
+    100000,
+    "STORY_DOCUMENT_MAX_TEXT_CHARACTERS",
+    300,
+    "STORY_DOCUMENT_MAX_PDF_PAGES",
+    2048,
+    "STORY_DOCUMENT_MAX_DOCX_ENTRIES",
+    33554432,
+    "STORY_DOCUMENT_MAX_DOCX_UNCOMPRESSED_BYTES",
+    200,
+    "STORY_DOCUMENT_MAX_DOCX_COMPRESSION_RATIO",
+    1048576,
+    {
+      "_type": "tuple",
+      "items": [
+        "Exception"
+      ]
+    },
+    "__prepare__",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.story_document_route_service",
+    "__qualname__",
+    "StoryDocumentError.__init__",
+    "__orig_bases__",
+    "StoryDocumentRouteService",
+    {
+      "_type": "frozenset",
+      "items": [
+        ".txt",
+        ".docx",
+        ".pdf"
+      ]
+    },
+    "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
+    "pdf_reader_factory",
+    "StoryDocumentRouteService.__init__",
+    "StoryDocumentRouteService._json_ok",
+    "StoryDocumentRouteService._json_err",
+    "StoryDocumentRouteService._content_type",
+    "StoryDocumentRouteService._safe_file_name",
+    "StoryDocumentRouteService._normalize_text",
+    "StoryDocumentRouteService._finalize_text",
+    "StoryDocumentRouteService._parse_multipart_file",
+    "StoryDocumentRouteService._looks_binary_text",
+    "StoryDocumentRouteService._extract_txt",
+    "StoryDocumentRouteService._validate_docx_archive",
+    "StoryDocumentRouteService._extract_docx",
+    "StoryDocumentRouteService._get_pdf_reader_factory",
+    "StoryDocumentRouteService._extract_pdf",
+    "StoryDocumentRouteService._extract_document",
+    "handle_post",
+    "StoryDocumentRouteService.handle_post",
+    "backend/services/story_document_route_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "value"
+      ]
+    },
+    "<module backend.services.story_document_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "status",
+        "message",
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "read_body",
+        "max_file_bytes",
+        "max_text_characters",
+        "max_pdf_pages",
+        "max_docx_entries",
+        "max_docx_uncompressed_bytes",
+        "max_docx_compression_ratio",
+        "pdf_reader_factory"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "handler",
+        "headers"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "filename",
+        "data",
+        "extension",
+        "page_count",
+        "text",
+        "warnings",
+        "result"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "archive",
+        "document_xml",
+        "exc",
+        "root",
+        "paragraph_tag",
+        "text_tag",
+        "tab_tag",
+        "break_tags",
+        "paragraphs",
+        "paragraph",
+        "chunks",
+        "element",
+        "paragraph_text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "header",
+        "reader",
+        "decrypt_result",
+        "page_count",
+        "page_texts",
+        "empty_page_count",
+        "extracted_character_count",
+        "page",
+        "page_text",
+        "exc",
+        "text",
+        "warnings"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "header",
+        "encodings",
+        "encoding"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "text",
+        "empty_message",
+        "normalized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "PdfReader",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "sample",
+        "control_count"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "body",
+        "content_type",
+        "message",
+        "exc",
+        "part",
+        "filename",
+        "payload",
+        "file_bytes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "raw",
+        "name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "archive",
+        "entries",
+        "total_size",
+        "entry",
+        "ratio",
+        "names"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "body",
+        "filename",
+        "file_bytes",
+        "exc"
+      ]
+    }
+  ]
+}

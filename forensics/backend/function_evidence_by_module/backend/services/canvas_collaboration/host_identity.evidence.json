@@ -1,0 +1,198 @@
+{
+  "module": "backend.services.canvas_collaboration.host_identity",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/canvas_collaboration/host_identity.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "cryptography.hazmat.primitives",
+      "cryptography.hazmat.primitives.asymmetric",
+      "cryptography.x509.oid",
+      "host-identity.db",
+      "Local persistent transport identity, separate from room documents and membership.",
+      "<module backend.services.canvas_collaboration.host_identity>"
+    ],
+    "diagnostic_strings": [
+      "timeout",
+      "HOST_IDENTITY_INVALID"
+    ],
+    "string_count": 92
+  },
+  "functions": [
+    {
+      "module": "backend.services.canvas_collaboration.host_identity",
+      "function_path": "function__1_new_identity",
+      "simple_name": "new_identity",
+      "symbol": "_impl_backend$services$canvas_collaboration$host_identity$$$function__1_new_identity",
+      "address": "0x00000001006c3e24",
+      "size_to_next_symbol": 8060,
+      "instruction_lines": 2015,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "x509",
+        "hashes",
+        "serialization",
+        "ec",
+        "NameOID",
+        "key",
+        "subject",
+        "now",
+        "cert"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/host_identity.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 21,
+        "call": 24,
+        "exception": 7,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 21
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 6
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592e14",
+          "count": 5
+        },
+        {
+          "symbol": "_IMPORT_NAME_OR_MODULE",
+          "count": 5
+        },
+        {
+          "symbol": "_IMPORT_NAME_FROM_MODULE",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 5
+        },
+        {
+          "symbol": "_IMPORT_MODULE5",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$host_identity$timedelta",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$host_identity$datetime",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$host_identity$timezone",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$host_identity$timedelta",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$host_identity$datetime",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$host_identity$timezone",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$host_identity$secrets",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_collaboration.host_identity",
+      "function_path": "function__2_persistent_host_identity",
+      "simple_name": "persistent_host_identity",
+      "symbol": "_impl_backend$services$canvas_collaboration$host_identity$$$function__2_persistent_host_identity",
+      "address": "0x00000001006c6230",
+      "size_to_next_symbol": 200,
+      "instruction_lines": 50,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "data_dir",
+        "directory",
+        "path",
+        "descriptor",
+        "db",
+        "row",
+        "value"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/host_identity.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

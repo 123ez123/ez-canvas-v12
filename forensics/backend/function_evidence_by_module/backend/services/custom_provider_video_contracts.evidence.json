@@ -1,0 +1,969 @@
+{
+  "module": "backend.services.custom_provider_video_contracts",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/custom_provider_video_contracts.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "contract_entries.<locals>.<genexpr>",
+      "document_contracts.<locals>.<genexpr>",
+      "Credentials are only sent to the configured provider, never the docs host.",
+      "metadata.url",
+      "error.message",
+      "video_profiles.<locals>.<genexpr>",
+      "compile_video_catalog.<locals>.<genexpr>",
+      "Read declarative video catalogs; never execute documentation scripts.",
+      "urllib.parse",
+      "html.parser",
+      "%s.__prepare__() must return a mapping, not %s",
+      "backend.services.custom_provider_video_contracts",
+      "_CatalogParser.__init__",
+      "_CatalogParser.handle_starttag",
+      "_CatalogParser.handle_data",
+      "_CatalogParser.handle_endtag",
+      ".0",
+      "<module backend.services.custom_provider_video_contracts>"
+    ],
+    "diagnostic_strings": [
+      "_DEFAULT_TIMEOUT_SECONDS",
+      "RuntimeError",
+      "ValueError",
+      "OSError",
+      "documentation-unavailable",
+      "Invalid video catalog",
+      "video-contracts-unavailable",
+      "failed",
+      "required",
+      "errorPaths",
+      "error.message",
+      "error",
+      "failedStatuses"
+    ],
+    "string_count": 194
+  },
+  "functions": [
+    {
+      "module": "backend.services.custom_provider_video_contracts",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$custom_provider_video_contracts$$$function__1___init__",
+      "address": "0x0000000100a3b6a4",
+      "size_to_next_symbol": 1724,
+      "instruction_lines": 431,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_CatalogParser.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_video_contracts.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "sequence": 2,
+        "exception": 2,
+        "string": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_SUPER0",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_video_contracts",
+      "function_path": "function__2_handle_starttag",
+      "simple_name": "handle_starttag",
+      "symbol": "_impl_backend$services$custom_provider_video_contracts$$$function__2_handle_starttag",
+      "address": "0x0000000100a3be30",
+      "size_to_next_symbol": 1764,
+      "instruction_lines": 441,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_CatalogParser.handle_starttag"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_video_contracts.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 3,
+        "comparison": 2,
+        "string": 2,
+        "dict": 1,
+        "call": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_GET_ITEM1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_OBJECT_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_video_contracts",
+      "function_path": "function__3_handle_data",
+      "simple_name": "handle_data",
+      "symbol": "_impl_backend$services$custom_provider_video_contracts$$$function__3_handle_data",
+      "address": "0x0000000100a3c514",
+      "size_to_next_symbol": 1556,
+      "instruction_lines": 389,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_CatalogParser.handle_data"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_video_contracts.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_video_contracts",
+      "function_path": "function__4_handle_endtag",
+      "simple_name": "handle_endtag",
+      "symbol": "_impl_backend$services$custom_provider_video_contracts$$$function__4_handle_endtag",
+      "address": "0x0000000100a3cb28",
+      "size_to_next_symbol": 2752,
+      "instruction_lines": 688,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b0a58",
+          "cold_index": 1,
+          "size_to_next_symbol": 136
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_CatalogParser.handle_endtag"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_video_contracts.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "exception": 6,
+        "call": 2,
+        "comparison": 1,
+        "string": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_UNICODE_JOIN",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_video_contracts$$$function__4_handle_endtag.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_video_contracts$$$function__4_handle_endtag.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_video_contracts",
+      "function_path": "function__5_contract_entries",
+      "simple_name": "contract_entries",
+      "symbol": "_impl_backend$services$custom_provider_video_contracts$$$function__5_contract_entries",
+      "address": "0x0000000100a3d85c",
+      "size_to_next_symbol": 9720,
+      "instruction_lines": 2430,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/custom_provider_video_contracts.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 10,
+        "string": 7,
+        "exception": 9,
+        "dict": 6,
+        "call": 11,
+        "subscript": 3,
+        "iteration": 7,
+        "sequence": 5,
+        "comparison": 5
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 10
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 6
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 6
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_CBOOL_LONG_DIGIT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$custom_provider_video_contracts$$$function__5_contract_entries$$$genexpr__2_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$custom_provider_video_contracts$$$function__5_contract_entries$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$custom_provider_video_contracts$$$function__5_contract_entries$$$genexpr__3_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_video_contracts",
+      "function_path": "function__6_document_contracts",
+      "simple_name": "document_contracts",
+      "symbol": "_impl_backend$services$custom_provider_video_contracts$$$function__6_document_contracts",
+      "address": "0x0000000100a424c4",
+      "size_to_next_symbol": 3232,
+      "instruction_lines": 808,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b0b10",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/custom_provider_video_contracts.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 6,
+        "iteration": 2,
+        "string": 2,
+        "sequence": 2,
+        "call": 3,
+        "dict": 3,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_video_contracts$contract_entries",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "_HAS_ATTR_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025928e0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_video_contracts$$$function__6_document_contracts.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_video_contracts$contract_entries",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_video_contracts",
+      "function_path": "function__7_load_video_catalog",
+      "simple_name": "load_video_catalog",
+      "symbol": "_impl_backend$services$custom_provider_video_contracts$$$function__7_load_video_catalog",
+      "address": "0x0000000100a43910",
+      "size_to_next_symbol": 9932,
+      "instruction_lines": 2483,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b0bb0",
+          "cold_index": 1,
+          "size_to_next_symbol": 24
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/custom_provider_video_contracts.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 9,
+        "call": 14,
+        "dict": 9,
+        "subscript": 6,
+        "exception": 17,
+        "iteration": 6,
+        "string": 2,
+        "comparison": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 9
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 5
+        },
+        {
+          "symbol": "_DICT_GET_ITEM_WITH_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_video_contracts$$$function__7_load_video_catalog.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_video_contracts$document_contracts",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_video_contracts$contract_entries",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_video_contracts",
+      "function_path": "function__8_video_profiles",
+      "simple_name": "video_profiles",
+      "symbol": "_impl_backend$services$custom_provider_video_contracts$$$function__8_video_profiles",
+      "address": "0x0000000100a46224",
+      "size_to_next_symbol": 11052,
+      "instruction_lines": 2763,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b0bc8",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/custom_provider_video_contracts.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 8,
+        "sequence": 11,
+        "string": 9,
+        "exception": 9,
+        "attribute": 3,
+        "iteration": 7,
+        "dict": 4,
+        "call": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 37
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 7
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_LIST2",
+          "count": 5
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 5
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_ITERATOR_INFALLIBLE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 3
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_UNICODE",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_ALL",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_video_contracts$$$function__8_video_profiles.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$custom_provider_video_contracts$$$function__8_video_profiles$$$genexpr__3_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_video_contracts",
+      "function_path": "function__9_compile_video_catalog",
+      "simple_name": "compile_video_catalog",
+      "symbol": "_impl_backend$services$custom_provider_video_contracts$$$function__9_compile_video_catalog",
+      "address": "0x0000000100a4a204",
+      "size_to_next_symbol": 12728,
+      "instruction_lines": 3182,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b0c68",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/custom_provider_video_contracts.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 20,
+        "call": 24,
+        "sequence": 8,
+        "dict": 6,
+        "iteration": 11,
+        "exception": 7,
+        "subscript": 3,
+        "comparison": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 20
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 12
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 11
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592da8",
+          "count": 3
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_video_contracts$document_contracts",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_video_contracts$$$function__9_compile_video_catalog.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_video_contracts$document_contracts",
+          "count": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+MODULE: backend.services.canvas_collaboration.geometry_presence
+CHUNK_SIZE: 580
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_collaboration/geometry_presence.py
+
+CONSTANT STRINGS:
+items
+service
+leases
+room
+actorId
+clientId
+expiresAt
+clock
+editId
+xwyawidth
+height
+result
+int
+float
+math
+isfinite
+width
+<genexpr>
+read_geometry_preview.<locals>.<genexpr>
+Bounded transient geometry; only the current editing lease may publish it.
+origin
+has_location
+read_geometry_preview
+backend/services/canvas_collaboration/geometry_presence.py
+.0
+key
+value
+<module backend.services.canvas_collaboration.geometry_presence>
+actor
+client
+geometry
+node_id
+patch
+lease
+values

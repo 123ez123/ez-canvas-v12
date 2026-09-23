@@ -1,0 +1,164 @@
+{
+  "module": "backend.services.runninghub_definition_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/runninghub_definition_service.py"
+    ],
+    "routes": [
+      "/api/webapp/apiCallDemo",
+      "/api/openapi/getJsonApiFormat"
+    ],
+    "qualnames": [
+      "Read RunningHub publication definitions without exposing credentials in local URLs.",
+      "<module backend.services.runninghub_definition_service>"
+    ],
+    "diagnostic_strings": [
+      "timeout"
+    ],
+    "string_count": 66
+  },
+  "functions": [
+    {
+      "module": "backend.services.runninghub_definition_service",
+      "function_path": "function__1_fetch_runninghub_definition",
+      "simple_name": "fetch_runninghub_definition",
+      "symbol": "_impl_backend$services$runninghub_definition_service$$$function__1_fetch_runninghub_definition",
+      "address": "0x0000000100dcee00",
+      "size_to_next_symbol": 11700,
+      "instruction_lines": 2925,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c0034",
+          "cold_index": 1,
+          "size_to_next_symbol": 212
+        }
+      ],
+      "co_varnames_candidate": [
+        "data",
+        "requests_module",
+        "json_ok",
+        "json_err",
+        "base_urls",
+        "resource_id",
+        "source_type",
+        "profile_id",
+        "api_key",
+        "base_url",
+        "response",
+        "headers",
+        "payload",
+        "message",
+        "definition",
+        "fields"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/runninghub_definition_service.py"
+      ],
+      "module_routes": [
+        "/api/webapp/apiCallDemo",
+        "/api/openapi/getJsonApiFormat"
+      ],
+      "operation_fingerprint": {
+        "attribute": 15,
+        "call": 26,
+        "exception": 10,
+        "sequence": 5,
+        "string": 12,
+        "subscript": 2,
+        "comparison": 4,
+        "dict": 2,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 15
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 8
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$runninghub_definition_service$$$function__1_fetch_runninghub_definition.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    }
+  ]
+}

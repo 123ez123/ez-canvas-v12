@@ -1,0 +1,53 @@
+{
+  "selectedNativeRoutes": 33,
+  "contractSurfaceCovered": 33,
+  "contractSurfaceCoveragePercent": 100.0,
+  "locallyExecutableRoutes": 29,
+  "locallyExecutablePercent": 87.9,
+  "limitedOrDeferred": {
+    "/api/upload/presign": "local recovery mode intentionally does not fabricate cloud presigned URLs",
+    "/api/v2/user/file-save-paths/migration/start": "desktop filesystem migration is not needed by the Web-compatible store",
+    "/api/v2/user/file-save-paths/migration/status": "desktop filesystem migration is not needed by the Web-compatible store",
+    "/api/v2/video/matting/run": "validation/contract recovered; live RunningHub execution remains gated pending native A/B"
+  },
+  "selectedRoutes": [
+    "/api/projects",
+    "/api/upload",
+    "/api/upload/presign",
+    "/api/v2/assets",
+    "/api/v2/assets/",
+    "/api/v2/assets/resolve-files",
+    "/api/v2/assets/save",
+    "/api/v2/assets/stage",
+    "/api/v2/assets/stage/discard",
+    "/api/v2/assets/thumb/save",
+    "/api/v2/output-files",
+    "/api/v2/output-files/delete",
+    "/api/v2/output-files/video-thumbnail",
+    "/api/v2/projects",
+    "/api/v2/projects/",
+    "/api/v2/projects/save",
+    "/api/v2/save_output",
+    "/api/v2/save_output_from_url",
+    "/api/v2/user",
+    "/api/v2/user/",
+    "/api/v2/user/file-save-paths/migration/start",
+    "/api/v2/user/file-save-paths/migration/status",
+    "/api/v2/user/presets",
+    "/api/v2/user/presets/delete",
+    "/api/v2/user/presets/save",
+    "/api/v2/user/presets/settings",
+    "/api/v2/video/matting/run",
+    "/api/v2/video/smart_clip",
+    "/api/v2/video/smart_clip/status",
+    "/api/v2/workflows",
+    "/api/v2/workflows/",
+    "/api/v2/workflows/save",
+    "/api/v2/workflows/thumb/save"
+  ],
+  "notes": [
+    "Route-surface coverage is not the same as byte-identical behavior recovery.",
+    "Dynamic literals such as /api/v2/projects/ and /api/v2/user/ are served by parameterized handlers.",
+    "Smart Clip is executable with FFprobe/FFmpeg; scene-boundary detection currently uses deterministic segmentation fallback."
+  ]
+}

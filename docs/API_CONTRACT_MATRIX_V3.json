@@ -1,0 +1,1816 @@
+{
+  "frontend_route_count": 207,
+  "native_route_count": 155,
+  "counts": {
+    "exact": 111,
+    "prefix": 91,
+    "frontend_only": 5
+  },
+  "native_only_count": 13,
+  "routes": [
+    {
+      "route": "/api/*",
+      "status": "frontend_only",
+      "native_match": null,
+      "frontend_sources": [
+        "electron/main.js"
+      ]
+    },
+    {
+      "route": "/api/collaboration/v1",
+      "status": "prefix",
+      "native_match": "/api/collaboration/v1/asset",
+      "frontend_sources": [
+        "api/canvasCollaborationApi.js"
+      ]
+    },
+    {
+      "route": "/api/config",
+      "status": "exact",
+      "native_match": "/api/config",
+      "frontend_sources": [
+        "api/configApi.js"
+      ]
+    },
+    {
+      "route": "/api/projects",
+      "status": "exact",
+      "native_match": "/api/projects",
+      "frontend_sources": [
+        "api/legacyProjectsApi.js"
+      ]
+    },
+    {
+      "route": "/api/upload",
+      "status": "exact",
+      "native_match": "/api/upload",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v1/services/aigc/multimodal-generation/generation",
+      "status": "frontend_only",
+      "native_match": null,
+      "frontend_sources": [
+        "src/manifests/image/modelApi/bailianImageModelApiManifests.js"
+      ]
+    },
+    {
+      "route": "/api/v1/services/aigc/video-generation/video-synthesis",
+      "status": "exact",
+      "native_match": "/api/v1/services/aigc/video-generation/video-synthesis",
+      "frontend_sources": [
+        "src/manifests/video/modelApi/bailianVideoModelApiManifests.js"
+      ]
+    },
+    {
+      "route": "/api/v1/services/audio/asr/transcription",
+      "status": "frontend_only",
+      "native_match": null,
+      "frontend_sources": [
+        "api/bailianAsrApi.js"
+      ]
+    },
+    {
+      "route": "/api/v1/tasks/",
+      "status": "frontend_only",
+      "native_match": null,
+      "frontend_sources": [
+        "api/bailianAsrApi.js"
+      ]
+    },
+    {
+      "route": "/api/v1/uploads",
+      "status": "frontend_only",
+      "native_match": null,
+      "frontend_sources": [
+        "api/bailianAsrApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/app-activity/startup",
+      "status": "exact",
+      "native_match": "/api/v2/app-activity/startup",
+      "frontend_sources": [
+        "api/appActivityApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/assets",
+      "status": "exact",
+      "native_match": "/api/v2/assets",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/assets/",
+      "status": "exact",
+      "native_match": "/api/v2/assets/",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/assets/resolve-files",
+      "status": "exact",
+      "native_match": "/api/v2/assets/resolve-files",
+      "frontend_sources": [
+        "api/deferredMediaApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/assets/save",
+      "status": "exact",
+      "native_match": "/api/v2/assets/save",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/assets/stage",
+      "status": "exact",
+      "native_match": "/api/v2/assets/stage",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/assets/stage/discard",
+      "status": "exact",
+      "native_match": "/api/v2/assets/stage/discard",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/assets/thumb/save",
+      "status": "exact",
+      "native_match": "/api/v2/assets/thumb/save",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/audio/compose",
+      "status": "exact",
+      "native_match": "/api/v2/audio/compose",
+      "frontend_sources": [
+        "src/modules/VideoComposeController.js"
+      ]
+    },
+    {
+      "route": "/api/v2/audio/cut",
+      "status": "exact",
+      "native_match": "/api/v2/audio/cut",
+      "frontend_sources": [
+        "api/localMediaTaskApi.js",
+        "src/modules/AudioClipController.js"
+      ]
+    },
+    {
+      "route": "/api/v2/canvas-mcp/control",
+      "status": "exact",
+      "native_match": "/api/v2/canvas-mcp/control",
+      "frontend_sources": [
+        "api/canvasMcpApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/canvas-shortcuts",
+      "status": "exact",
+      "native_match": "/api/v2/canvas-shortcuts",
+      "frontend_sources": [
+        "api/canvasShortcutsApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/cli-providers/",
+      "status": "exact",
+      "native_match": "/api/v2/cli-providers/",
+      "frontend_sources": [
+        "api/cliProviderApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/cli-providers/generate-image",
+      "status": "prefix",
+      "native_match": "/api/v2/cli-providers/",
+      "frontend_sources": [
+        "api/cliProviderApi.js",
+        "api/openAiCliImageGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/cli-providers/generate-text",
+      "status": "prefix",
+      "native_match": "/api/v2/cli-providers/",
+      "frontend_sources": [
+        "api/cliProviderApi.js",
+        "api/cliTextStream.js"
+      ]
+    },
+    {
+      "route": "/api/v2/cli-providers/status",
+      "status": "prefix",
+      "native_match": "/api/v2/cli-providers/",
+      "frontend_sources": [
+        "api/cliProviderApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/collaboration/config",
+      "status": "exact",
+      "native_match": "/api/v2/collaboration/config",
+      "frontend_sources": [
+        "api/canvasCollaborationApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/collaboration/control",
+      "status": "exact",
+      "native_match": "/api/v2/collaboration/control",
+      "frontend_sources": [
+        "api/canvasCollaborationApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/comfyui/history",
+      "status": "exact",
+      "native_match": "/api/v2/comfyui/history",
+      "frontend_sources": [
+        "api/aiAudioApi.js",
+        "api/aiImageApi.js",
+        "api/aiVideoApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/comfyui/prompt",
+      "status": "exact",
+      "native_match": "/api/v2/comfyui/prompt",
+      "frontend_sources": [
+        "api/adapters/ComfyUiAdapter.js"
+      ]
+    },
+    {
+      "route": "/api/v2/comfyui/system-stats",
+      "status": "exact",
+      "native_match": "/api/v2/comfyui/system-stats",
+      "frontend_sources": [
+        "api/providerConnectionTestApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/comfyui/upload",
+      "status": "exact",
+      "native_match": "/api/v2/comfyui/upload",
+      "frontend_sources": [
+        "api/comfyUiUploadApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/comfyui/view",
+      "status": "exact",
+      "native_match": "/api/v2/comfyui/view",
+      "frontend_sources": [
+        "api/adapters/ComfyUiAdapter.js"
+      ]
+    },
+    {
+      "route": "/api/v2/custom-providers",
+      "status": "exact",
+      "native_match": "/api/v2/custom-providers",
+      "frontend_sources": [
+        "api/customProviderDiscoveryApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-information/read-url",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-skills/delete-installed",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-skills/install-folder",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-skills/list",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-skills/open-root",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-skills/save-managed",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/cancel-update-download",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/check-for-updates",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/download-update",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/get-device-id",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/get-version",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/install-downloaded-update",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/update-state",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/asset/consume-updates",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/asset/import",
+      "status": "exact",
+      "native_match": "/api/v2/desktop/asset/import",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/asset/import-remote",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/asset/import",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/clipboard/read-file-references",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/clipboard/read-image",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/clipboard/read-text",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/clipboard/write-file-references",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/clipboard/write-text",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/custom-ai-apps/read",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/custom-ai-apps/write",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/diagnostics/create-package",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/diagnostics/log-event",
+      "status": "exact",
+      "native_match": "/api/v2/desktop/diagnostics/log-event",
+      "frontend_sources": [
+        "api/rendererStartupApi.js",
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/diagnostics/open-logs-folder",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/dialog/select-directory",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/file/import-local",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/local-asset-cleanup/scan",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/local-asset-cleanup/trash",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/local-preview",
+      "status": "exact",
+      "native_match": "/api/v2/desktop/local-preview",
+      "frontend_sources": [
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/media-task/cancel",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/media-task/enqueue",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/media-task/list",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/export-selected",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/open-jianying",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/save-media",
+      "status": "exact",
+      "native_match": "/api/v2/desktop/node-export/save-media",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/save-media-files",
+      "status": "exact",
+      "native_match": "/api/v2/desktop/node-export/save-media-files",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/save-text",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/save-timeline",
+      "status": "exact",
+      "native_match": "/api/v2/desktop/node-export/save-timeline",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification-sound/list-mp3-files",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification-sound/list-system-sounds",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification-sound/open-system-sound-folder",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification-sound/play",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification/consume-generation-complete-clicks",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification/show-generation-complete",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/clear-recovery-snapshot",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/consume-external-open-requests",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/consume-package-progress-events",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/discard-staged-package",
+      "status": "exact",
+      "native_match": "/api/v2/desktop/project/discard-staged-package",
+      "frontend_sources": [
+        "api/projectPackageApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/export-package",
+      "status": "exact",
+      "native_match": "/api/v2/desktop/project/export-package",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/get-recovery-snapshot-info",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/import-package",
+      "status": "exact",
+      "native_match": "/api/v2/desktop/project/import-package",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/list-recent",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/open",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/read-recovery-snapshot",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/remove-recent",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/save",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/set-unsaved-state",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/stage-package",
+      "status": "exact",
+      "native_match": "/api/v2/desktop/project/stage-package",
+      "frontend_sources": [
+        "api/projectPackageApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/write-recovery-snapshot",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/screenshot/capture-display",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/screenshot/consume-global-capture-events",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/screenshot/get-global-shortcut-status",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/screenshot/update-global-shortcut",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/secure-settings/delete",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/secure-settings/get",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/secure-settings/set",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/shell/open-external",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/shell/open-known-folder",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/shell/show-item-in-folder",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/storage-migration/complete",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/storage-migration/read",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/text-preset/acknowledge-event",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/text-preset/claim-event",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/text-preset/consume-events",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/text-preset/get-global-shortcut-status",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/text-preset/update-global-shortcut",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/web-preview/consume-events",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/web-preview/control-view",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/web-preview/dispose-views",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/web-preview/sync-views",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/web-preview/wait-events",
+      "status": "prefix",
+      "native_match": "/api/v2/desktop/",
+      "frontend_sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/frames2video",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/frames2video",
+      "frontend_sources": [
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/image2image",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/image2image",
+      "frontend_sources": [
+        "api/aiImageApi.js",
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/image2video",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/image2video",
+      "frontend_sources": [
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/image_upscale",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/image_upscale",
+      "frontend_sources": [
+        "api/aiImageApi.js",
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/login",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/login",
+      "frontend_sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/login/import",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/login/import",
+      "frontend_sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/login/qr",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/login/qr",
+      "frontend_sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/login/runtime",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/login/runtime",
+      "frontend_sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/login/web",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/login/web",
+      "frontend_sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/logout",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/logout",
+      "frontend_sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/multiframe2video",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/multiframe2video",
+      "frontend_sources": [
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/multimodal2video",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/multimodal2video",
+      "frontend_sources": [
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/query_result",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/query_result",
+      "frontend_sources": [
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/relogin",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/relogin",
+      "frontend_sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/status",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/status",
+      "frontend_sources": [
+        "api/dreaminaCliApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/text2image",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/text2image",
+      "frontend_sources": [
+        "api/aiImageApi.js",
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/text2video",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/text2video",
+      "frontend_sources": [
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/video_queue/cancel",
+      "status": "exact",
+      "native_match": "/api/v2/dreamina/video_queue/cancel",
+      "frontend_sources": [
+        "api/dreaminaGenApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/grid_tiles/crop",
+      "status": "exact",
+      "native_match": "/api/v2/grid_tiles/crop",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/heartbeat_stream",
+      "status": "exact",
+      "native_match": "/api/v2/heartbeat_stream",
+      "frontend_sources": [
+        "api/connectionMonitorApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/images",
+      "status": "prefix",
+      "native_match": "/api/v2/images/derivatives/ensure",
+      "frontend_sources": [
+        "src/utils/constants.js"
+      ]
+    },
+    {
+      "route": "/api/v2/images/derivatives/ensure",
+      "status": "exact",
+      "native_match": "/api/v2/images/derivatives/ensure",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/matting/sam3/info",
+      "status": "prefix",
+      "native_match": "/api/v2/matting",
+      "frontend_sources": [
+        "api/mattingApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/matting/sam3/prepare",
+      "status": "prefix",
+      "native_match": "/api/v2/matting",
+      "frontend_sources": [
+        "api/mattingApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/matting/sam3/segment",
+      "status": "prefix",
+      "native_match": "/api/v2/matting",
+      "frontend_sources": [
+        "api/mattingApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/matting/sam3/segment_raw",
+      "status": "prefix",
+      "native_match": "/api/v2/matting",
+      "frontend_sources": [
+        "api/mattingApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/model-catalog",
+      "status": "exact",
+      "native_match": "/api/v2/model-catalog",
+      "frontend_sources": [
+        "api/modelCatalogApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/object-storage/test",
+      "status": "exact",
+      "native_match": "/api/v2/object-storage/test",
+      "frontend_sources": [
+        "api/objectStorageApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/object-storage/upload",
+      "status": "exact",
+      "native_match": "/api/v2/object-storage/upload",
+      "frontend_sources": [
+        "api/objectStorageApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/output-files",
+      "status": "exact",
+      "native_match": "/api/v2/output-files",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/output-files/delete",
+      "status": "exact",
+      "native_match": "/api/v2/output-files/delete",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/output-files/video-thumbnail",
+      "status": "exact",
+      "native_match": "/api/v2/output-files/video-thumbnail",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/person-replacement/detect",
+      "status": "exact",
+      "native_match": "/api/v2/person-replacement/detect",
+      "frontend_sources": [
+        "api/personReplacementModelPackApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/person-replacement/identify",
+      "status": "exact",
+      "native_match": "/api/v2/person-replacement/identify",
+      "frontend_sources": [
+        "api/personReplacementModelPackApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/person-replacement/model-pack",
+      "status": "prefix",
+      "native_match": "/api/v2/person-replacement/model-pack/install",
+      "frontend_sources": [
+        "api/personReplacementModelPackApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/projects",
+      "status": "exact",
+      "native_match": "/api/v2/projects",
+      "frontend_sources": [
+        "api/projectsV2Api.js",
+        "src/utils/constants.js"
+      ]
+    },
+    {
+      "route": "/api/v2/projects/",
+      "status": "exact",
+      "native_match": "/api/v2/projects/",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/projects/save",
+      "status": "exact",
+      "native_match": "/api/v2/projects/save",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/",
+      "status": "prefix",
+      "native_match": "/api/v2/proxy/upload-local-media",
+      "frontend_sources": [
+        "src/utils/debugRequestPreview.js"
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/apimart-upload",
+      "status": "exact",
+      "native_match": "/api/v2/proxy/apimart-upload",
+      "frontend_sources": [
+        "api/apimartUploadApi.js",
+        "api/providerConnectionTestApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/completions",
+      "status": "exact",
+      "native_match": "/api/v2/proxy/completions",
+      "frontend_sources": [
+        "api/adapters/ModelApiManifestNormalizer.js",
+        "api/aiTextApi.js",
+        "api/providerConnectionTestApi.js",
+        "api/textEventStream.js"
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/image",
+      "status": "exact",
+      "native_match": "/api/v2/proxy/image",
+      "frontend_sources": [
+        "api/adapters/ApimartAdapter.js",
+        "api/adapters/ModelApiManifestNormalizer.js",
+        "api/adapters/PpioAdapter.js",
+        "api/adapters/RunningHubAdapter.js",
+        "api/adapters/RunningHubAudioModelApiAdapter.js",
+        "api/aiAudioApi.js",
+        "api/aiImageApi.js",
+        "api/aiTextApi.js",
+        "api/aiVideoApi.js",
+        "api/apimartPrivateAvatarApi.js",
+        "api/providerConnectionTestApi.js",
+        "api/runninghubWorkflowApi.js",
+        "api/sceneDetectionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/task",
+      "status": "exact",
+      "native_match": "/api/v2/proxy/task",
+      "frontend_sources": [
+        "api/adapters/ModelApiManifestNormalizer.js",
+        "api/aiAudioApi.js",
+        "api/aiImageApi.js",
+        "api/aiVideoApi.js",
+        "api/apimartPrivateAvatarApi.js",
+        "api/modelApiVideoContent.js",
+        "api/providerConnectionTestApi.js",
+        "api/runningHubQueueStatusApi.js",
+        "api/volcengineFileApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/upload",
+      "status": "exact",
+      "native_match": "/api/v2/proxy/upload",
+      "frontend_sources": [
+        "api/adapters/ModelApiManifestNormalizer.js",
+        "api/audioUploadApi.js",
+        "api/customProviderAssetUploadApi.js",
+        "api/freeImageHostApi.js",
+        "api/imageUploadApi.js",
+        "api/providerConnectionTestApi.js",
+        "api/videoUploadApi.js",
+        "api/volcengineFileApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/upload-local-media",
+      "status": "exact",
+      "native_match": "/api/v2/proxy/upload-local-media",
+      "frontend_sources": [
+        "api/videoUploadApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/runninghubwf/cancel",
+      "status": "exact",
+      "native_match": "/api/v2/runninghubwf/cancel",
+      "frontend_sources": [
+        "api/runninghubTaskApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/runninghubwf/definition",
+      "status": "exact",
+      "native_match": "/api/v2/runninghubwf/definition",
+      "frontend_sources": [
+        "api/runningHubDefinitionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/runninghubwf/query",
+      "status": "exact",
+      "native_match": "/api/v2/runninghubwf/query",
+      "frontend_sources": [
+        "api/aiAudioApi.js",
+        "api/aiImageApi.js",
+        "api/aiVideoApi.js",
+        "api/runninghubWorkflowApi.js",
+        "api/sceneDetectionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/runninghubwf/run",
+      "status": "exact",
+      "native_match": "/api/v2/runninghubwf/run",
+      "frontend_sources": [
+        "api/adapters/RunningHubAdapter.js",
+        "api/runninghubWorkflowApi.js",
+        "src/utils/debugRequestPreview.js"
+      ]
+    },
+    {
+      "route": "/api/v2/runninghubwf/scene-detection",
+      "status": "prefix",
+      "native_match": "/api/v2/runninghubwf",
+      "frontend_sources": [
+        "api/sceneDetectionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/runtime/info",
+      "status": "exact",
+      "native_match": "/api/v2/runtime/info",
+      "frontend_sources": [
+        "api/runtimeApi.js",
+        "electron/localRuntimeKeepAlive.js",
+        "electron/main.js"
+      ]
+    },
+    {
+      "route": "/api/v2/save_output",
+      "status": "exact",
+      "native_match": "/api/v2/save_output",
+      "frontend_sources": [
+        "api/aiAudioApi.js",
+        "api/aiVideoApi.js",
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/save_output_from_url",
+      "status": "exact",
+      "native_match": "/api/v2/save_output_from_url",
+      "frontend_sources": [
+        "api/aiVideoApi.js",
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/story-workspace/assets/extract-local",
+      "status": "exact",
+      "native_match": "/api/v2/story-workspace/assets/extract-local",
+      "frontend_sources": [
+        "api/storyAssetLocalExtractionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/story-workspace/document/extract",
+      "status": "exact",
+      "native_match": "/api/v2/story-workspace/document/extract",
+      "frontend_sources": [
+        "api/storyDocumentApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/storyboard3d/director-camera",
+      "status": "exact",
+      "native_match": "/api/v2/storyboard3d/director-camera",
+      "frontend_sources": [
+        "api/directorCameraApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/storyboard3d/model-pack",
+      "status": "prefix",
+      "native_match": "/api/v2/storyboard3d/model-pack/install",
+      "frontend_sources": [
+        "api/storyboard3dModelPackApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/subscription/activate",
+      "status": "exact",
+      "native_match": "/api/v2/subscription/activate",
+      "frontend_sources": [
+        "api/subscriptionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/subscription/authorization/clear",
+      "status": "exact",
+      "native_match": "/api/v2/subscription/authorization/clear",
+      "frontend_sources": [
+        "api/subscriptionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/subscription/status",
+      "status": "exact",
+      "native_match": "/api/v2/subscription/status",
+      "frontend_sources": [
+        "api/subscriptionApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/update/apply",
+      "status": "exact",
+      "native_match": "/api/v2/update/apply",
+      "frontend_sources": [
+        "api/updateApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/update/check",
+      "status": "exact",
+      "native_match": "/api/v2/update/check",
+      "frontend_sources": [
+        "api/updateApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/update/local-preview",
+      "status": "exact",
+      "native_match": "/api/v2/update/local-preview",
+      "frontend_sources": [
+        "api/updateApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/",
+      "status": "exact",
+      "native_match": "/api/v2/user/",
+      "frontend_sources": [
+        "api/shortcutsApi.js",
+        "src/utils/constants.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/asset-categories.json",
+      "status": "prefix",
+      "native_match": "/api/v2/user/",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/file-save-paths/migration/start",
+      "status": "exact",
+      "native_match": "/api/v2/user/file-save-paths/migration/start",
+      "frontend_sources": [
+        "api/userSettingsApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/file-save-paths/migration/status",
+      "status": "exact",
+      "native_match": "/api/v2/user/file-save-paths/migration/status",
+      "frontend_sources": [
+        "api/userSettingsApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/person-replacement-workspace.json",
+      "status": "prefix",
+      "native_match": "/api/v2/user/",
+      "frontend_sources": [
+        "api/personReplacementWorkspaceApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/presets",
+      "status": "exact",
+      "native_match": "/api/v2/user/presets",
+      "frontend_sources": [
+        "api/promptPresetsApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/presets/delete",
+      "status": "exact",
+      "native_match": "/api/v2/user/presets/delete",
+      "frontend_sources": [
+        "api/promptPresetsApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/presets/save",
+      "status": "exact",
+      "native_match": "/api/v2/user/presets/save",
+      "frontend_sources": [
+        "api/promptPresetsApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/presets/settings",
+      "status": "exact",
+      "native_match": "/api/v2/user/presets/settings",
+      "frontend_sources": [
+        "api/promptPresetsApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/settings.json",
+      "status": "prefix",
+      "native_match": "/api/v2/user/",
+      "frontend_sources": [
+        "api/userSettingsApi.js",
+        "electron/localAssetCleanupRoots.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/story-workspace.json",
+      "status": "prefix",
+      "native_match": "/api/v2/user/",
+      "frontend_sources": [
+        "api/storyWorkspaceApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/user/workflows.json",
+      "status": "prefix",
+      "native_match": "/api/v2/user/",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/clip_export",
+      "status": "exact",
+      "native_match": "/api/v2/video/clip_export",
+      "frontend_sources": [
+        "api/localMediaTaskApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/compose",
+      "status": "exact",
+      "native_match": "/api/v2/video/compose",
+      "frontend_sources": [
+        "src/modules/VideoComposeController.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/cut",
+      "status": "exact",
+      "native_match": "/api/v2/video/cut",
+      "frontend_sources": [
+        "src/services/videoCutService.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/first_frame",
+      "status": "exact",
+      "native_match": "/api/v2/video/first_frame",
+      "frontend_sources": [
+        "api/videoThumbApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/matting/run",
+      "status": "exact",
+      "native_match": "/api/v2/video/matting/run",
+      "frontend_sources": [
+        "api/adapters/runninghubWorkflowResolvers/index.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/meta",
+      "status": "exact",
+      "native_match": "/api/v2/video/meta",
+      "frontend_sources": [
+        "api/videoMetaApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/reverse",
+      "status": "exact",
+      "native_match": "/api/v2/video/reverse",
+      "frontend_sources": [
+        "api/videoReverseApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/separate_audio_video",
+      "status": "exact",
+      "native_match": "/api/v2/video/separate_audio_video",
+      "frontend_sources": [
+        "api/videoAudioSeparationApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/smart_clip",
+      "status": "exact",
+      "native_match": "/api/v2/video/smart_clip",
+      "frontend_sources": [
+        "src/services/smartClipJobService.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/smart_clip/status",
+      "status": "exact",
+      "native_match": "/api/v2/video/smart_clip/status",
+      "frontend_sources": [
+        "src/services/smartClipJobService.js"
+      ]
+    },
+    {
+      "route": "/api/v2/video/storyboard_frames",
+      "status": "exact",
+      "native_match": "/api/v2/video/storyboard_frames",
+      "frontend_sources": [
+        "api/storyboardVideoFrameApi.js"
+      ]
+    },
+    {
+      "route": "/api/v2/workflows",
+      "status": "exact",
+      "native_match": "/api/v2/workflows",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/workflows/",
+      "status": "exact",
+      "native_match": "/api/v2/workflows/",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/workflows/save",
+      "status": "exact",
+      "native_match": "/api/v2/workflows/save",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    },
+    {
+      "route": "/api/v2/workflows/thumb/save",
+      "status": "exact",
+      "native_match": "/api/v2/workflows/thumb/save",
+      "frontend_sources": [
+        "api/projectsV2Api.js"
+      ]
+    }
+  ],
+  "native_only": [
+    "/api/app-activity/startup",
+    "/api/directorMobileClientApi.js",
+    "/api/openapi/getJsonApiFormat",
+    "/api/subscription/activate",
+    "/api/subscription/model-catalog",
+    "/api/subscription/status",
+    "/api/v1/published-projects/",
+    "/api/v1/published-projects/domains/",
+    "/api/v2/chat",
+    "/api/v2/comfyui/queue",
+    "/api/v2/config",
+    "/api/v2/config/custom-ai",
+    "/api/webapp/apiCallDemo"
+  ]
+}

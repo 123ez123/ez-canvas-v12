@@ -1,0 +1,305 @@
+{
+  "module": "backend.services.model_catalog_route_service",
+  "declared_count": 73,
+  "decoded_count": 73,
+  "decoded_bytes": 1613,
+  "chunk_size": 1614,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "keep_blank_values",
+      "max_num_fields"
+    ],
+    [
+      "provider"
+    ],
+    [
+      "fallback_install_id"
+    ],
+    [
+      "device_id",
+      "request_headers"
+    ],
+    [
+      "headers"
+    ],
+    [
+      "status"
+    ],
+    [
+      "body"
+    ],
+    [
+      "contentType"
+    ],
+    [
+      "Cache-Control",
+      "If-Modified-Since",
+      "If-None-Match"
+    ],
+    [
+      "self",
+      "subscription_client_getter"
+    ],
+    [
+      "cls",
+      "handler",
+      "result",
+      "name",
+      "value"
+    ],
+    [
+      "self",
+      "handler",
+      "query",
+      "provider",
+      "client",
+      "install_id",
+      "device_id",
+      "response",
+      "response_headers"
+    ],
+    [
+      "handler",
+      "name",
+      "headers",
+      "value",
+      "target",
+      "key",
+      "candidate"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "raw_path",
+      "parsed"
+    ],
+    [
+      "self",
+      "handler",
+      "path"
+    ]
+  ],
+  "constants": [
+    "_get_subscription_client",
+    "kind",
+    "json_err",
+    "code",
+    "message",
+    "headers",
+    "items",
+    "strip",
+    "_CACHE_REQUEST_HEADERS",
+    "cls",
+    "_header_value",
+    "handler",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        1024,
+        null
+      ]
+    },
+    "result",
+    "urllib",
+    "parse",
+    "urlparse",
+    "parse_qs",
+    "query",
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        20
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "keep_blank_values",
+        "max_num_fields"
+      ]
+    },
+    "_parse_query",
+    {
+      "_type": "tuple",
+      "items": [
+        "provider"
+      ]
+    },
+    "_SUPPORTED_PROVIDERS",
+    "_json_err",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Unsupported model catalog provider"
+      ]
+    },
+    "extract_install_id_from_request",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing installId"
+      ]
+    },
+    "extract_device_id_from_request",
+    {
+      "_type": "tuple",
+      "items": [
+        "fallback_install_id"
+      ]
+    },
+    "fetch_model_catalog",
+    "_cache_request_headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "device_id",
+        "request_headers"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        502,
+        "Model catalog service unavailable"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "headers"
+      ]
+    },
+    "ETag",
+    "Access-Control-Expose-Headers",
+    "binary",
+    "status",
+    {
+      "_type": "tuple",
+      "items": [
+        "status"
+      ]
+    },
+    200,
+    "body",
+    {
+      "_type": "tuple",
+      "items": [
+        "body"
+      ]
+    },
+    "contentType",
+    {
+      "_type": "tuple",
+      "items": [
+        "contentType"
+      ]
+    },
+    "application/json; charset=utf-8",
+    "/api/v2/model-catalog",
+    "_handle_catalog",
+    "origin",
+    "has_location",
+    "urllib.parse",
+    "backend.services.model_catalog_route_service",
+    "ModelCatalogRouteService",
+    "__qualname__",
+    {
+      "_type": "frozenset",
+      "items": [
+        "binghuo"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Cache-Control",
+        "If-Modified-Since",
+        "If-None-Match"
+      ]
+    },
+    "ModelCatalogRouteService.__init__",
+    "ModelCatalogRouteService._json_err",
+    "ModelCatalogRouteService._header_value",
+    "ModelCatalogRouteService._cache_request_headers",
+    "ModelCatalogRouteService._parse_query",
+    "ModelCatalogRouteService._handle_catalog",
+    "handle_get",
+    "ModelCatalogRouteService.handle_get",
+    "backend/services/model_catalog_route_service.py",
+    "<module backend.services.model_catalog_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "subscription_client_getter"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "handler",
+        "result",
+        "name",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "query",
+        "provider",
+        "client",
+        "install_id",
+        "device_id",
+        "response",
+        "response_headers"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "handler",
+        "name",
+        "headers",
+        "value",
+        "target",
+        "key",
+        "candidate"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "raw_path",
+        "parsed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path"
+      ]
+    }
+  ]
+}

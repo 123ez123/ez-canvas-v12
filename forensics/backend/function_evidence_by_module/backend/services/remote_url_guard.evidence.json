@@ -1,0 +1,690 @@
+{
+  "module": "backend.services.remote_url_guard",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/remote_url_guard.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      ".",
+      "is_proxy_fake_ip_address.<locals>.<genexpr>",
+      "_is_numeric_ipv4_literal_variant.<locals>.<genexpr>",
+      ".localhost",
+      "urllib.parse",
+      "198.18.0.0/15",
+      ".0",
+      "<module backend.services.remote_url_guard>"
+    ],
+    "diagnostic_strings": [
+      "Missing apiUrl",
+      "Invalid apiUrl"
+    ],
+    "string_count": 72
+  },
+  "functions": [
+    {
+      "module": "backend.services.remote_url_guard",
+      "function_path": "function__1__normalize_host",
+      "simple_name": "_normalize_host",
+      "symbol": "_impl_backend$services$remote_url_guard$$$function__1__normalize_host",
+      "address": "0x0000000100dbefb4",
+      "size_to_next_symbol": 1664,
+      "instruction_lines": 416,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/remote_url_guard.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "call": 4,
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_url_guard",
+      "function_path": "function__2__parse_ip_address",
+      "simple_name": "_parse_ip_address",
+      "symbol": "_impl_backend$services$remote_url_guard$$$function__2__parse_ip_address",
+      "address": "0x0000000100dbf6f4",
+      "size_to_next_symbol": 2012,
+      "instruction_lines": 503,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/remote_url_guard.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 7,
+        "attribute": 2,
+        "string": 1,
+        "call": 2,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_url_guard$ipaddress",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_url_guard$ipaddress",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_url_guard",
+      "function_path": "function__3__is_blocked_ip_address",
+      "simple_name": "_is_blocked_ip_address",
+      "symbol": "_impl_backend$services$remote_url_guard$$$function__3__is_blocked_ip_address",
+      "address": "0x0000000100dc04a8",
+      "size_to_next_symbol": 1488,
+      "instruction_lines": 372,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/remote_url_guard.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 1,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_url_guard$_parse_ip_address",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_url_guard$_parse_ip_address",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_url_guard",
+      "function_path": "function__4_is_proxy_fake_ip_address",
+      "simple_name": "is_proxy_fake_ip_address",
+      "symbol": "_impl_backend$services$remote_url_guard$$$function__4_is_proxy_fake_ip_address",
+      "address": "0x0000000100dc0b9c",
+      "size_to_next_symbol": 1680,
+      "instruction_lines": 420,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bf90c",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/remote_url_guard.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 1,
+        "iteration": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_url_guard$_parse_ip_address",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ANY",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_url_guard$$$function__4_is_proxy_fake_ip_address.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$remote_url_guard$$$function__4_is_proxy_fake_ip_address.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_url_guard$_parse_ip_address",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_url_guard",
+      "function_path": "function__5__is_numeric_ipv4_literal_variant",
+      "simple_name": "_is_numeric_ipv4_literal_variant",
+      "symbol": "_impl_backend$services$remote_url_guard$$$function__5__is_numeric_ipv4_literal_variant",
+      "address": "0x0000000100dc2158",
+      "size_to_next_symbol": 2452,
+      "instruction_lines": 613,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/remote_url_guard.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 3,
+        "exception": 2,
+        "iteration": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$remote_url_guard$$$function__5__is_numeric_ipv4_literal_variant$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ANY",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$remote_url_guard$$$function__5__is_numeric_ipv4_literal_variant$$$genexpr__2_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ALL",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$remote_url_guard$$$function__5__is_numeric_ipv4_literal_variant$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$remote_url_guard$$$function__5__is_numeric_ipv4_literal_variant$$$genexpr__2_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_url_guard",
+      "function_path": "function__6_resolve_host_addresses",
+      "simple_name": "resolve_host_addresses",
+      "symbol": "_impl_backend$services$remote_url_guard$$$function__6_resolve_host_addresses",
+      "address": "0x0000000100dc3838",
+      "size_to_next_symbol": 3860,
+      "instruction_lines": 965,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bf9ac",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/remote_url_guard.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 9,
+        "subscript": 2,
+        "string": 2,
+        "call": 1,
+        "sequence": 1,
+        "iteration": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$remote_url_guard$$$function__6_resolve_host_addresses.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_url_guard",
+      "function_path": "function__7_normalize_remote_proxy_url",
+      "simple_name": "normalize_remote_proxy_url",
+      "symbol": "_impl_backend$services$remote_url_guard$$$function__7_normalize_remote_proxy_url",
+      "address": "0x0000000100dc474c",
+      "size_to_next_symbol": 8572,
+      "instruction_lines": 2143,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bfa4c",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/remote_url_guard.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "exception": 21,
+        "call": 11,
+        "string": 3,
+        "dict": 1,
+        "comparison": 1,
+        "sequence": 2,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 11
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_url_guard$_normalize_host",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_url_guard$$$function__7_normalize_remote_proxy_url.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$remote_url_guard$$$function__7_normalize_remote_proxy_url.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_url_guard$_normalize_host",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_url_guard$_parse_ip_address",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_url_guard$_is_numeric_ipv4_literal_variant",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_url_guard$resolve_host_addresses",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_url_guard$is_proxy_fake_ip_address",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_url_guard$_is_blocked_ip_address",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

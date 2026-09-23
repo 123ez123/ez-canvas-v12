@@ -1,0 +1,457 @@
+{
+  "module": "backend.services.subscription_route_service",
+  "declared_count": 123,
+  "decoded_count": 123,
+  "decoded_bytes": 3396,
+  "chunk_size": 3397,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "subscription_client_getter"
+    ],
+    [
+      "keep_blank_values",
+      "max_num_fields"
+    ],
+    [
+      "fallback_install_id"
+    ],
+    [
+      "deviceId"
+    ],
+    [
+      "device_id"
+    ],
+    [
+      "installId"
+    ],
+    [
+      "Missing installId"
+    ],
+    [
+      "message"
+    ],
+    [
+      "payload",
+      "fallback_install_id"
+    ],
+    [
+      "cdkey"
+    ],
+    [
+      "ModelCatalogRouteService"
+    ],
+    [
+      "self",
+      "subscription_client_getter",
+      "subscription_gate_service_getter",
+      "clear_subscription_authorization",
+      "is_dev_build",
+      "read_body",
+      "sub_status_none",
+      "sub_error_invalid_arguments",
+      "default_sub_contact_text",
+      "default_sub_contact_url",
+      "default_sub_contact_wechat"
+    ],
+    [
+      "self"
+    ],
+    [
+      "client",
+      "handler",
+      "payload",
+      "fallback_install_id",
+      "extractor",
+      "value"
+    ],
+    [
+      "self",
+      "handler",
+      "body",
+      "data",
+      "client",
+      "gate_service",
+      "install_id",
+      "device_id",
+      "cdkey",
+      "payload"
+    ],
+    [
+      "self",
+      "result",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "client",
+      "gate_service",
+      "query",
+      "install_id_qs",
+      "install_id",
+      "device_id",
+      "payload"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "raw_path",
+      "parsed"
+    ],
+    [
+      "self",
+      "message"
+    ],
+    [
+      "self",
+      "payload",
+      "result",
+      "target",
+      "nested",
+      "has_contact_text",
+      "has_contact_url",
+      "has_contact_wechat"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "model_catalog_response"
+    ],
+    [
+      "self",
+      "handler",
+      "path"
+    ]
+  ],
+  "constants": [
+    "_get_subscription_client",
+    "ModelCatalogRouteService",
+    {
+      "_type": "tuple",
+      "items": [
+        "subscription_client_getter"
+      ]
+    },
+    "_model_catalog_route_service",
+    "_get_subscription_gate_service",
+    "_clear_subscription_authorization",
+    "_is_dev_build",
+    "_read_body",
+    "_sub_status_none",
+    "_sub_error_invalid_arguments",
+    "_default_sub_contact_text",
+    "_default_sub_contact_url",
+    "_default_sub_contact_wechat",
+    "kind",
+    "json_ok",
+    "data",
+    "json_err",
+    "code",
+    "message",
+    "urllib",
+    "parse",
+    "urlparse",
+    "parse_qs",
+    "query",
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        20
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "keep_blank_values",
+        "max_num_fields"
+      ]
+    },
+    "contactText",
+    "contact_text",
+    "strip",
+    "contactUrl",
+    "contact_url",
+    "contactWechat",
+    "contact_wechat",
+    "wechat",
+    "wechatId",
+    "wechat_id",
+    "success",
+    "status",
+    "errorCode",
+    "SUBSCRIPTION_SERVICE_UNAVAILABLE",
+    "SUBSCRIPTION_NETWORK_HELP_MESSAGE",
+    "Missing installId or cdkey",
+    "extract_device_id_from_request",
+    "callable",
+    {
+      "_type": "tuple",
+      "items": [
+        "fallback_install_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "deviceId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "device_id"
+      ]
+    },
+    "_parse_query",
+    {
+      "_type": "tuple",
+      "items": [
+        "installId"
+      ]
+    },
+    "normalize_install_id",
+    "extract_install_id_from_request",
+    "_json_ok",
+    "_subscription_missing_payload",
+    {
+      "_type": "tuple",
+      "items": [
+        "Missing installId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "message"
+      ]
+    },
+    "_extract_device_id",
+    "fetch_subscription_status",
+    "_with_contact_defaults",
+    "_subscription_unavailable_payload",
+    "_json_err",
+    {
+      "_type": "tuple",
+      "items": [
+        403,
+        "清空授权仅在开发模式可用"
+      ]
+    },
+    403,
+    500,
+    {
+      "success": true
+    },
+    "json",
+    "loads",
+    "JSONDecodeError",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid JSON"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "payload",
+        "fallback_install_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cdkey"
+      ]
+    },
+    "_activation_missing_payload",
+    "activate_cdkey",
+    "clear_vip_allow_cache",
+    "/api/v2/collaboration/config",
+    "serverUrl",
+    "api_base_url",
+    "handle_get",
+    "/api/v2/subscription/status",
+    "_handle_status",
+    "/api/v2/subscription/authorization/clear",
+    "_handle_authorization_clear",
+    "/api/v2/subscription/activate",
+    "_handle_activate",
+    "origin",
+    "has_location",
+    "urllib.parse",
+    "backend.services.model_catalog_route_service",
+    {
+      "_type": "tuple",
+      "items": [
+        "ModelCatalogRouteService"
+      ]
+    },
+    "授权服务不可用，请检查网络；如果当前网络无法连接授权服务器，请打开科学上网/代理后重试，或查看飞书文档《关于网络》。",
+    "backend.services.subscription_route_service",
+    "SubscriptionRouteService",
+    "__qualname__",
+    "SubscriptionRouteService.__init__",
+    "SubscriptionRouteService._json_ok",
+    "SubscriptionRouteService._json_err",
+    "SubscriptionRouteService._parse_query",
+    "SubscriptionRouteService._with_contact_defaults",
+    "SubscriptionRouteService._subscription_missing_payload",
+    "SubscriptionRouteService._subscription_unavailable_payload",
+    "SubscriptionRouteService._activation_missing_payload",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        ""
+      ]
+    },
+    "SubscriptionRouteService._extract_device_id",
+    "SubscriptionRouteService._handle_status",
+    "SubscriptionRouteService._handle_authorization_clear",
+    "SubscriptionRouteService._handle_activate",
+    "SubscriptionRouteService.handle_get",
+    "handle_post",
+    "SubscriptionRouteService.handle_post",
+    "backend/services/subscription_route_service.py",
+    "<module backend.services.subscription_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "subscription_client_getter",
+        "subscription_gate_service_getter",
+        "clear_subscription_authorization",
+        "is_dev_build",
+        "read_body",
+        "sub_status_none",
+        "sub_error_invalid_arguments",
+        "default_sub_contact_text",
+        "default_sub_contact_url",
+        "default_sub_contact_wechat"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "client",
+        "handler",
+        "payload",
+        "fallback_install_id",
+        "extractor",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "body",
+        "data",
+        "client",
+        "gate_service",
+        "install_id",
+        "device_id",
+        "cdkey",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "result",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "client",
+        "gate_service",
+        "query",
+        "install_id_qs",
+        "install_id",
+        "device_id",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "raw_path",
+        "parsed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "payload",
+        "result",
+        "target",
+        "nested",
+        "has_contact_text",
+        "has_contact_url",
+        "has_contact_wechat"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "model_catalog_response"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path"
+      ]
+    }
+  ]
+}

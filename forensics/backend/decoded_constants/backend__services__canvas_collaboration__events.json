@@ -1,0 +1,141 @@
+{
+  "module": "backend.services.canvas_collaboration.events",
+  "declared_count": 40,
+  "decoded_count": 40,
+  "decoded_bytes": 802,
+  "chunk_size": 803,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "self"
+    ],
+    [
+      "self",
+      "cursor"
+    ],
+    [
+      "cursor",
+      "self"
+    ],
+    [
+      "self",
+      "action",
+      "client",
+      "payload"
+    ],
+    [
+      "self",
+      "cursor",
+      "timeout"
+    ]
+  ],
+  "constants": [
+    "threading",
+    "Condition",
+    "condition",
+    "graph",
+    "presence",
+    "closed",
+    "positions",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        "endEdit",
+        "beginEdit"
+      ]
+    },
+    "pop",
+    "copy",
+    {
+      "_type": "frozenset",
+      "items": [
+        "reviewRead",
+        "assetInfo",
+        "assetGet",
+        "open",
+        "commentRead",
+        "snapshotPart",
+        "events",
+        "sync",
+        "assetPut",
+        "assetStatus",
+        "observe"
+      ]
+    },
+    "notify_all",
+    "wait_for",
+    "<lambda>",
+    "RoomEvents.wait.<locals>.<lambda>",
+    0.03333333333333333,
+    "self",
+    "cursor",
+    "Bounded room notification state; waiting never holds the room transaction lock.",
+    "origin",
+    "has_location",
+    "backend.services.canvas_collaboration.events",
+    "RoomEvents",
+    "__qualname__",
+    "RoomEvents.__init__",
+    "RoomEvents.read",
+    "publish",
+    "RoomEvents.publish",
+    {
+      "_type": "tuple",
+      "items": [
+        15
+      ]
+    },
+    "wait",
+    "RoomEvents.wait",
+    "RoomEvents.close",
+    "backend/services/canvas_collaboration/events.py",
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "cursor"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cursor",
+        "self"
+      ]
+    },
+    "<module backend.services.canvas_collaboration.events>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "action",
+        "client",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "cursor",
+        "timeout"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "module": "backend.services.canvas_collaboration.edit_leases",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/canvas_collaboration/edit_leases.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "update_edit_lease.<locals>.<lambda>",
+      "update_edit_lease.<locals>.<genexpr>",
+      "Short-lived, atomic editing reservations; selection never grants ownership.",
+      ".0",
+      "<module backend.services.canvas_collaboration.edit_leases>"
+    ],
+    "diagnostic_strings": [
+      "INVALID_REQUEST",
+      "INVALID_DOCUMENT",
+      "NODE_BUSY",
+      "TASK_BUSY"
+    ],
+    "string_count": 68
+  },
+  "functions": [
+    {
+      "module": "backend.services.canvas_collaboration.edit_leases",
+      "function_path": "function__1_update_edit_lease",
+      "simple_name": "update_edit_lease",
+      "symbol": "_impl_backend$services$canvas_collaboration$edit_leases$$$function__1_update_edit_lease",
+      "address": "0x00000001006aefc0",
+      "size_to_next_symbol": 13152,
+      "instruction_lines": 3288,
+      "cold_blocks": [
+        {
+          "address": "0x0000000102495654",
+          "cold_index": 1,
+          "size_to_next_symbol": 116
+        },
+        {
+          "address": "0x00000001024956c8",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [
+        "service",
+        "db",
+        "room",
+        "actor",
+        "client",
+        "member",
+        "entry",
+        "data",
+        "ids",
+        "edit_id",
+        "locks",
+        "owned",
+        "person",
+        "key",
+        "nodes",
+        "now",
+        "lease",
+        "job"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/edit_leases.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 14,
+        "subscript": 11,
+        "exception": 19,
+        "string": 9,
+        "call": 23,
+        "dict": 4,
+        "iteration": 8,
+        "sequence": 3,
+        "comparison": 8
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 14
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 9
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 9
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 7
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 6
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$edit_leases$require",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS4",
+          "count": 3
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$edit_leases$$$function__1_update_edit_lease.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$edit_leases$$$function__1_update_edit_lease.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$edit_leases$require",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$canvas_collaboration$edit_leases$$$function__1_update_edit_lease$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$canvas_collaboration$edit_leases$$$function__1_update_edit_lease$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$edit_leases$valid_id",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$edit_leases$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_collaboration.edit_leases",
+      "function_path": "function__1_update_edit_lease$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$canvas_collaboration$edit_leases$$$function__1_update_edit_lease$$$function__1_lambda",
+      "address": "0x00000001006b37f0",
+      "size_to_next_symbol": 2224,
+      "instruction_lines": 556,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/edit_leases.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 3,
+        "comparison": 3,
+        "string": 2,
+        "exception": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_OBJECT_OBJECT_OBJECT",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.canvas_collaboration.edit_leases",
+      "function_path": "function__2_renew_edit_leases",
+      "simple_name": "renew_edit_leases",
+      "symbol": "_impl_backend$services$canvas_collaboration$edit_leases$$$function__2_renew_edit_leases",
+      "address": "0x00000001006b4150",
+      "size_to_next_symbol": 5344,
+      "instruction_lines": 1336,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024957a4",
+          "cold_index": 1,
+          "size_to_next_symbol": 80
+        },
+        {
+          "address": "0x00000001024957f4",
+          "cold_index": 2,
+          "size_to_next_symbol": 120
+        },
+        {
+          "address": "0x000000010249586c",
+          "cold_index": 3,
+          "size_to_next_symbol": 116
+        },
+        {
+          "address": "0x00000001024958e0",
+          "cold_index": 4,
+          "size_to_next_symbol": 64
+        }
+      ],
+      "co_varnames_candidate": [
+        "service",
+        "room",
+        "actor",
+        "client",
+        "editing",
+        "role",
+        "now",
+        "locks",
+        "key",
+        "lease"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/edit_leases.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "call": 7,
+        "subscript": 4,
+        "comparison": 5,
+        "exception": 4,
+        "dict": 1,
+        "sequence": 1,
+        "iteration": 1,
+        "string": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_OBJECT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d54",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$edit_leases$$$function__2_renew_edit_leases.cold.4",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$edit_leases$$$function__2_renew_edit_leases.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$edit_leases$$$function__2_renew_edit_leases.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$edit_leases$$$function__2_renew_edit_leases.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    }
+  ]
+}

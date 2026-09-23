@@ -1,0 +1,1073 @@
+{
+  "module": "backend.services.video_matting_route_service",
+  "declared_count": 252,
+  "decoded_count": 252,
+  "decoded_bytes": 5603,
+  "chunk_size": 5604,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "timeout"
+    ],
+    [
+      "bytes",
+      "bytearray"
+    ],
+    [
+      "24g",
+      "default",
+      "basic"
+    ],
+    [
+      "48g",
+      "plus",
+      "pro"
+    ],
+    [
+      "84g",
+      "ultra"
+    ],
+    [
+      "TypeError",
+      "ValueError"
+    ],
+    [
+      "www."
+    ],
+    [
+      "timeout",
+      "allow_redirects"
+    ],
+    [
+      "files",
+      "headers",
+      "timeout",
+      "allow_redirects"
+    ],
+    [
+      "code"
+    ],
+    [
+      "message"
+    ],
+    [
+      "msg"
+    ],
+    [
+      "data"
+    ],
+    [
+      "download_url"
+    ],
+    [
+      "data",
+      "method"
+    ],
+    [
+      "utf-8",
+      "replace"
+    ],
+    [
+      "errors"
+    ],
+    [
+      "base_url"
+    ],
+    [
+      "data:"
+    ],
+    [
+      "http://"
+    ],
+    [
+      "https://"
+    ],
+    [
+      "nodeId"
+    ],
+    [
+      "fieldName"
+    ],
+    [
+      "json",
+      "headers",
+      "timeout",
+      "allow_redirects"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "Content-Type",
+      "application/json"
+    ],
+    [
+      "User-Agent",
+      "Mozilla/5.0"
+    ],
+    [
+      "apiKey"
+    ],
+    [
+      "nodeInfoList"
+    ],
+    [
+      "appId"
+    ],
+    [
+      "instanceType"
+    ],
+    [
+      "rhInstanceType"
+    ],
+    [
+      "apiUrl"
+    ],
+    [
+      "runningHubApiUrl"
+    ],
+    [
+      "fieldValue"
+    ],
+    [
+      "api_key",
+      "base_url",
+      "fallback_name",
+      "fallback_content_type"
+    ],
+    [
+      "app_id",
+      "api_key",
+      "base_url",
+      "payload"
+    ],
+    [
+      "outbound_http_transport"
+    ],
+    [
+      "normalize_remote_proxy_url"
+    ],
+    [
+      "application/octet-stream"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "read_body",
+      "resolve_local_virtual_path",
+      "urlopen_no_redirect",
+      "requests_module"
+    ],
+    [
+      "self",
+      "url",
+      "safe_url",
+      "safe_url_error",
+      "requests",
+      "response"
+    ],
+    [
+      "node_info_list",
+      "source_video_item",
+      "mask_item",
+      "item",
+      "node_id",
+      "field_name"
+    ],
+    [
+      "raw",
+      "fallback_name",
+      "path_name",
+      "candidate",
+      "fallback_ext"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "api_key",
+      "node_info_list",
+      "app_id",
+      "instance_type",
+      "base_url",
+      "exc",
+      "source_video_item",
+      "mask_item",
+      "payload"
+    ],
+    [
+      "raw_url",
+      "base_url",
+      "source_hostname",
+      "target_hostname",
+      "target_domain"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "self",
+      "raw_value",
+      "api_key",
+      "base_url",
+      "fallback_name",
+      "fallback_content_type",
+      "raw",
+      "local_file",
+      "file",
+      "file_bytes",
+      "filename",
+      "content_type",
+      "match",
+      "mime_type",
+      "ext",
+      "filename_root",
+      "exc"
+    ],
+    [
+      "value",
+      "instance_type"
+    ],
+    [
+      "value",
+      "raw",
+      "parsed",
+      "hostname",
+      "port",
+      "exc"
+    ],
+    [
+      "body",
+      "data"
+    ],
+    [
+      "self",
+      "app_id",
+      "api_key",
+      "base_url",
+      "payload",
+      "api_url",
+      "headers",
+      "requests",
+      "response",
+      "request_body",
+      "request",
+      "response_body",
+      "exc"
+    ],
+    [
+      "status",
+      "body",
+      "content_type",
+      "payload"
+    ],
+    [
+      "self"
+    ],
+    [
+      "self",
+      "value",
+      "file_path"
+    ],
+    [
+      "self",
+      "file_bytes",
+      "filename",
+      "api_key",
+      "content_type",
+      "base_url",
+      "upload_url",
+      "requests",
+      "files",
+      "response",
+      "payload",
+      "download_url",
+      "uuid",
+      "boundary",
+      "head",
+      "tail",
+      "request",
+      "raw_body",
+      "parsed"
+    ],
+    [
+      "request",
+      "timeout",
+      "opener"
+    ],
+    [
+      "self",
+      "handler",
+      "path"
+    ],
+    [
+      "self",
+      "req",
+      "fp",
+      "code",
+      "msg",
+      "headers",
+      "newurl"
+    ]
+  ],
+  "constants": [
+    "outbound_http_transport",
+    "build_opener",
+    "_NoRedirectHandler",
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    "_read_body",
+    "_resolve_local_virtual_path",
+    "_urlopen_no_redirect",
+    "_requests_module",
+    "kind",
+    "json_err",
+    "code",
+    "message",
+    {
+      "_type": "tuple",
+      "items": [
+        "bytes",
+        "bytearray"
+      ]
+    },
+    "binary",
+    "status",
+    "body",
+    "contentType",
+    "application/json; charset=utf-8",
+    "json",
+    "loads",
+    "JSONDecodeError",
+    "VideoMattingRouteService",
+    "_json_err",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid JSON"
+      ]
+    },
+    "strip",
+    {
+      "_type": "tuple",
+      "items": [
+        "24g",
+        "default",
+        "basic"
+      ]
+    },
+    "default",
+    {
+      "_type": "tuple",
+      "items": [
+        "48g",
+        "plus",
+        "pro"
+      ]
+    },
+    "plus",
+    {
+      "_type": "tuple",
+      "items": [
+        "84g",
+        "ultra"
+      ]
+    },
+    "ultra",
+    "RUNNINGHUB_DOMESTIC_BASE_URL",
+    "urllib",
+    "parse",
+    "urlsplit",
+    "hostname",
+    "port",
+    {
+      "_type": "tuple",
+      "items": [
+        "TypeError",
+        "ValueError"
+      ]
+    },
+    "Invalid RunningHUB apiUrl",
+    "scheme",
+    "https",
+    "RUNNINGHUB_ALLOWED_API_HOSTS",
+    "username",
+    "password",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        443
+      ]
+    },
+    "https://",
+    "removeprefix",
+    {
+      "_type": "tuple",
+      "items": [
+        "www."
+      ]
+    },
+    "endswith",
+    "urlparse",
+    "splitext",
+    ".bin",
+    "get_requests_client",
+    "normalize_remote_proxy_url",
+    "_requests",
+    {
+      "_type": "tuple",
+      "items": [
+        120,
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout",
+        "allow_redirects"
+      ]
+    },
+    "raise_for_status",
+    "content",
+    {
+      "_type": "tuple",
+      "items": [
+        120
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "application/octet-stream",
+    "/openapi/v2/media/upload/binary",
+    "post",
+    "Authorization",
+    "Bearer ",
+    120,
+    {
+      "_type": "tuple",
+      "items": [
+        "files",
+        "headers",
+        "timeout",
+        "allow_redirects"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "msg"
+      ]
+    },
+    "upload failed",
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "download_url"
+      ]
+    },
+    "upload missing download_url",
+    "uuid",
+    "----WebKitFormBoundary",
+    "uuid4",
+    "hex",
+    "--",
+    "\r\nContent-Disposition: form-data; name=\"file\"; filename=\"",
+    "\"\r\nContent-Type: ",
+    "\r\n\r\n",
+    "utf-8",
+    "\r\n--",
+    "--\r\n",
+    "request",
+    "Request",
+    "POST",
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "method"
+      ]
+    },
+    "add_header",
+    "Content-Type",
+    "multipart/form-data; boundary=",
+    "Content-Length",
+    "raw_body",
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8",
+        "replace"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "errors"
+      ]
+    },
+    "missing media fieldValue",
+    "_is_runninghub_url_for_base",
+    "_resolve_local_file",
+    "mimetypes",
+    "guess_type",
+    "_upload_to_runninghub",
+    "file_bytes",
+    {
+      "_type": "tuple",
+      "items": [
+        "base_url"
+      ]
+    },
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "data:"
+      ]
+    },
+    "re",
+    "match",
+    "^data:([^;,]+)?;base64,(.*)$",
+    "DOTALL",
+    "invalid data url",
+    "group",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    "guess_extension",
+    "upload",
+    "base64",
+    "b64decode",
+    {
+      "_type": "tuple",
+      "items": [
+        2
+      ]
+    },
+    "invalid base64 media payload",
+    {
+      "_type": "tuple",
+      "items": [
+        "http://"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "https://"
+      ]
+    },
+    "_download_remote_bytes",
+    "_guess_filename",
+    "unsupported media url",
+    {
+      "_type": "tuple",
+      "items": [
+        "nodeId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "fieldName"
+      ]
+    },
+    "117",
+    "video",
+    "63",
+    "image",
+    "source_video_item",
+    "mask_item",
+    "/openapi/v2/run/ai-app/",
+    "application/json",
+    900,
+    {
+      "_type": "tuple",
+      "items": [
+        "json",
+        "headers",
+        "timeout",
+        "allow_redirects"
+      ]
+    },
+    "_proxy_response",
+    "status_code",
+    "dumps",
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        "application/json"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "User-Agent",
+        "Mozilla/5.0"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        900
+      ]
+    },
+    "response_body",
+    "error",
+    "HTTPError",
+    "_parse_json_object",
+    {
+      "_type": "tuple",
+      "items": [
+        "apiKey"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "nodeInfoList"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing apiKey or nodeInfoList"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "appId"
+      ]
+    },
+    "DEFAULT_VIDEO_MATTING_APP_ID",
+    "_normalize_instance_type",
+    {
+      "_type": "tuple",
+      "items": [
+        "instanceType"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "rhInstanceType"
+      ]
+    },
+    "_normalize_runninghub_base_url",
+    {
+      "_type": "tuple",
+      "items": [
+        "apiUrl"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "runningHubApiUrl"
+      ]
+    },
+    400,
+    "_find_required_items",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing source video node 117/video"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing erase mask node 63/image"
+      ]
+    },
+    "_materialize_media_url",
+    {
+      "_type": "tuple",
+      "items": [
+        "fieldValue"
+      ]
+    },
+    "input.mp4",
+    "video/mp4",
+    {
+      "_type": "tuple",
+      "items": [
+        "api_key",
+        "base_url",
+        "fallback_name",
+        "fallback_content_type"
+      ]
+    },
+    "fieldValue",
+    "erase-mask.png",
+    "image/png",
+    "nodeInfoList",
+    "instanceType",
+    "usePersonalQueue",
+    "false",
+    "_post_runninghub_app",
+    {
+      "_type": "tuple",
+      "items": [
+        "app_id",
+        "api_key",
+        "base_url",
+        "payload"
+      ]
+    },
+    500,
+    "Video matting proxy error: ",
+    "/api/v2/video/matting/run",
+    "_handle_run",
+    "origin",
+    "has_location",
+    "os",
+    "urllib.error",
+    "urllib.parse",
+    "urllib.request",
+    "backend.services",
+    {
+      "_type": "tuple",
+      "items": [
+        "outbound_http_transport"
+      ]
+    },
+    "backend.services.remote_url_guard",
+    {
+      "_type": "tuple",
+      "items": [
+        "normalize_remote_proxy_url"
+      ]
+    },
+    "2042569732972355585",
+    "https://www.runninghub.cn",
+    "RUNNINGHUB_BINARY_UPLOAD_URL",
+    {
+      "_type": "frozenset",
+      "items": [
+        "runninghub.ai",
+        "www.runninghub.cn",
+        "runninghub.cn",
+        "www.runninghub.ai"
+      ]
+    },
+    "HTTPRedirectHandler",
+    "__prepare__",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.video_matting_route_service",
+    "__qualname__",
+    "redirect_request",
+    "_NoRedirectHandler.redirect_request",
+    "__orig_bases__",
+    "urlopen_no_redirect",
+    "requests_module",
+    "VideoMattingRouteService.__init__",
+    "VideoMattingRouteService._json_err",
+    {
+      "content_type": "application/json; charset=utf-8"
+    },
+    "VideoMattingRouteService._proxy_response",
+    "VideoMattingRouteService._parse_json_object",
+    "VideoMattingRouteService._normalize_instance_type",
+    "VideoMattingRouteService._normalize_runninghub_base_url",
+    "VideoMattingRouteService._is_runninghub_url_for_base",
+    "VideoMattingRouteService._guess_filename",
+    "VideoMattingRouteService._requests",
+    "VideoMattingRouteService._resolve_local_file",
+    "VideoMattingRouteService._download_remote_bytes",
+    {
+      "_type": "tuple",
+      "items": [
+        "application/octet-stream"
+      ]
+    },
+    "base_url",
+    "VideoMattingRouteService._upload_to_runninghub",
+    "VideoMattingRouteService._materialize_media_url",
+    "VideoMattingRouteService._find_required_items",
+    "VideoMattingRouteService._post_runninghub_app",
+    "VideoMattingRouteService._handle_run",
+    "handle_post",
+    "VideoMattingRouteService.handle_post",
+    "backend/services/video_matting_route_service.py",
+    "<module backend.services.video_matting_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "read_body",
+        "resolve_local_virtual_path",
+        "urlopen_no_redirect",
+        "requests_module"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "url",
+        "safe_url",
+        "safe_url_error",
+        "requests",
+        "response"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "node_info_list",
+        "source_video_item",
+        "mask_item",
+        "item",
+        "node_id",
+        "field_name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "raw",
+        "fallback_name",
+        "path_name",
+        "candidate",
+        "fallback_ext"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "api_key",
+        "node_info_list",
+        "app_id",
+        "instance_type",
+        "base_url",
+        "exc",
+        "source_video_item",
+        "mask_item",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "raw_url",
+        "base_url",
+        "source_hostname",
+        "target_hostname",
+        "target_domain"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "raw_value",
+        "api_key",
+        "base_url",
+        "fallback_name",
+        "fallback_content_type",
+        "raw",
+        "local_file",
+        "file",
+        "file_bytes",
+        "filename",
+        "content_type",
+        "match",
+        "mime_type",
+        "ext",
+        "filename_root",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "instance_type"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "raw",
+        "parsed",
+        "hostname",
+        "port",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "body",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "app_id",
+        "api_key",
+        "base_url",
+        "payload",
+        "api_url",
+        "headers",
+        "requests",
+        "response",
+        "request_body",
+        "request",
+        "response_body",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "body",
+        "content_type",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "value",
+        "file_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "file_bytes",
+        "filename",
+        "api_key",
+        "content_type",
+        "base_url",
+        "upload_url",
+        "requests",
+        "files",
+        "response",
+        "payload",
+        "download_url",
+        "uuid",
+        "boundary",
+        "head",
+        "tail",
+        "request",
+        "raw_body",
+        "parsed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "request",
+        "timeout",
+        "opener"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "req",
+        "fp",
+        "code",
+        "msg",
+        "headers",
+        "newurl"
+      ]
+    }
+  ]
+}

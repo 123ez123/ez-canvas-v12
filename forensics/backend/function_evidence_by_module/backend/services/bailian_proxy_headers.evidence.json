@@ -1,0 +1,134 @@
+{
+  "module": "backend.services.bailian_proxy_headers",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/bailian_proxy_headers.py"
+    ],
+    "routes": [
+      "/api/v1/services/aigc/video-generation/video-synthesis"
+    ],
+    "qualnames": [
+      "dashscope.aliyuncs.com",
+      ".cn-beijing.maas.aliyuncs.com",
+      "Headers required by the official DashScope asynchronous generation protocol.",
+      "urllib.parse",
+      "<module backend.services.bailian_proxy_headers>"
+    ],
+    "diagnostic_strings": [
+      "Headers required by the official DashScope asynchronous generation protocol."
+    ],
+    "string_count": 23
+  },
+  "functions": [
+    {
+      "module": "backend.services.bailian_proxy_headers",
+      "function_path": "function__1_bailian_generation_headers",
+      "simple_name": "bailian_generation_headers",
+      "symbol": "_impl_backend$services$bailian_proxy_headers$$$function__1_bailian_generation_headers",
+      "address": "0x00000001006585a4",
+      "size_to_next_symbol": 3288,
+      "instruction_lines": 822,
+      "cold_blocks": [
+        {
+          "address": "0x0000000102491eb0",
+          "cold_index": 1,
+          "size_to_next_symbol": 212
+        }
+      ],
+      "co_varnames_candidate": [
+        "api_url",
+        "parsed",
+        "host",
+        "official"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/bailian_proxy_headers.py"
+      ],
+      "module_routes": [
+        "/api/v1/services/aigc/video-generation/video-synthesis"
+      ],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "exception": 2,
+        "comparison": 3,
+        "string": 4,
+        "call": 3,
+        "dict": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_OBJECT_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$bailian_proxy_headers$$$function__1_bailian_generation_headers.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$bailian_proxy_headers$$$function__1_bailian_generation_headers.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "module": "backend.services.story_asset_local_extraction_route_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/story_asset_local_extraction_route_service.py"
+    ],
+    "routes": [
+      "/api/v2/story-workspace/assets/extract-local"
+    ],
+    "qualnames": [
+      "backend.services.story_asset_local_extraction_worker_client",
+      "backend.services.story_asset_local_extraction_route_service",
+      "StoryAssetLocalExtractionRouteService.__init__",
+      "StoryAssetLocalExtractionRouteService._json_ok",
+      "StoryAssetLocalExtractionRouteService._json_err",
+      "StoryAssetLocalExtractionRouteService._parse_chunks",
+      "StoryAssetLocalExtractionRouteService.handle_post",
+      "<module backend.services.story_asset_local_extraction_route_service>"
+    ],
+    "diagnostic_strings": [
+      "JSONDecodeError",
+      "StoryAssetLocalWorkerUnavailable",
+      "error"
+    ],
+    "string_count": 78
+  },
+  "functions": [
+    {
+      "module": "backend.services.story_asset_local_extraction_route_service",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$story_asset_local_extraction_route_service$$$function__1___init__",
+      "address": "0x0000000100e0ed68",
+      "size_to_next_symbol": 1208,
+      "instruction_lines": 302,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "read_body",
+        "worker_client"
+      ],
+      "qualname_candidates": [
+        "StoryAssetLocalExtractionRouteService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/story_asset_local_extraction_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/assets/extract-local"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.story_asset_local_extraction_route_service",
+      "function_path": "function__2__json_ok",
+      "simple_name": "_json_ok",
+      "symbol": "_impl_backend$services$story_asset_local_extraction_route_service$$$function__2__json_ok",
+      "address": "0x0000000100e0f220",
+      "size_to_next_symbol": 156,
+      "instruction_lines": 39,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "data"
+      ],
+      "qualname_candidates": [
+        "StoryAssetLocalExtractionRouteService._json_ok"
+      ],
+      "module_source_paths": [
+        "backend/services/story_asset_local_extraction_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/assets/extract-local"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.story_asset_local_extraction_route_service",
+      "function_path": "function__3__json_err",
+      "simple_name": "_json_err",
+      "symbol": "_impl_backend$services$story_asset_local_extraction_route_service$$$function__3__json_err",
+      "address": "0x0000000100e0f2bc",
+      "size_to_next_symbol": 1476,
+      "instruction_lines": 369,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "code",
+        "message"
+      ],
+      "qualname_candidates": [
+        "StoryAssetLocalExtractionRouteService._json_err"
+      ],
+      "module_source_paths": [
+        "backend/services/story_asset_local_extraction_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/assets/extract-local"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.story_asset_local_extraction_route_service",
+      "function_path": "function__4__parse_chunks",
+      "simple_name": "_parse_chunks",
+      "symbol": "_impl_backend$services$story_asset_local_extraction_route_service$$$function__4__parse_chunks",
+      "address": "0x0000000100e0f940",
+      "size_to_next_symbol": 12208,
+      "instruction_lines": 3052,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "handler",
+        "body",
+        "payload",
+        "exc",
+        "chunks",
+        "normalized",
+        "total_characters",
+        "index",
+        "chunk",
+        "chunk_id",
+        "text"
+      ],
+      "qualname_candidates": [
+        "StoryAssetLocalExtractionRouteService._parse_chunks"
+      ],
+      "module_source_paths": [
+        "backend/services/story_asset_local_extraction_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/assets/extract-local"
+      ],
+      "operation_fingerprint": {
+        "attribute": 16,
+        "sequence": 17,
+        "exception": 21,
+        "call": 20,
+        "string": 14,
+        "comparison": 3,
+        "iteration": 6,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 16
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 16
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 9
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 6
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_asset_local_extraction_route_service$json",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$story_asset_local_extraction_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_asset_local_extraction_route_service$STORY_ASSET_LOCAL_MAX_CHUNKS",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_asset_local_extraction_route_service$STORY_ASSET_LOCAL_MAX_CHUNK_CHARACTERS",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_asset_local_extraction_route_service$STORY_ASSET_LOCAL_MAX_TOTAL_CHARACTERS",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.story_asset_local_extraction_route_service",
+      "function_path": "function__5_handle_post",
+      "simple_name": "handle_post",
+      "symbol": "_impl_backend$services$story_asset_local_extraction_route_service$$$function__5_handle_post",
+      "address": "0x0000000100e136c0",
+      "size_to_next_symbol": 9828,
+      "instruction_lines": 2457,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c1e38",
+          "cold_index": 1,
+          "size_to_next_symbol": 212
+        },
+        {
+          "address": "0x00000001024c1f0c",
+          "cold_index": 2,
+          "size_to_next_symbol": 128
+        },
+        {
+          "address": "0x00000001024c1f8c",
+          "cold_index": 3,
+          "size_to_next_symbol": 124
+        }
+      ],
+      "co_varnames_candidate": [
+        "self",
+        "handler",
+        "path",
+        "chunks",
+        "error",
+        "response",
+        "exc",
+        "results"
+      ],
+      "qualname_candidates": [
+        "StoryAssetLocalExtractionRouteService.handle_post"
+      ],
+      "module_source_paths": [
+        "backend/services/story_asset_local_extraction_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/assets/extract-local"
+      ],
+      "operation_fingerprint": {
+        "attribute": 13,
+        "string": 7,
+        "call": 14,
+        "exception": 11,
+        "sequence": 4,
+        "subscript": 3,
+        "iteration": 10,
+        "comparison": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 13
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 7
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 2
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$story_asset_local_extraction_route_service$$$function__5_handle_post.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$story_asset_local_extraction_route_service$$$function__5_handle_post.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$story_asset_local_extraction_route_service$$$function__5_handle_post.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$story_asset_local_extraction_route_service$StoryAssetLocalWorkerUnavailable",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

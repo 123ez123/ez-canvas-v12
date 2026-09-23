@@ -1,0 +1,936 @@
+{
+  "module": "backend.services.custom_provider_agent_review",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/custom_provider_agent_review.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "CustomProviderAgentReview._agent_profile_has_direct_result.<locals>.<genexpr>",
+      "CustomProviderAgentReview._review_agent_analysis.<locals>.add_issue",
+      "The selected model is missing its required modelResults entry.",
+      "The prepared documentation contains a matched operation for this model, but the Agent reported that it was unavailable.",
+      "The Agent reported a usable model but returned no matching API profile.",
+      ", but the Agent did not return a matching profile.",
+      "A matching profile is missing a documented POST endpoint.",
+      "A matching profile has no usable requestSchema properties.",
+      "A profile marked as found has no documented direct result path or base64 result path.",
+      "An async profile is missing its task ID, status endpoint, or final result path.",
+      "CustomProviderAgentReview._review_agent_analysis.<locals>.<genexpr>",
+      "backend.services.custom_provider_agent_review",
+      "CustomProviderAgentReview._agent_profile_has_direct_result",
+      "CustomProviderAgentReview._agent_profile_has_async_result",
+      "CustomProviderAgentReview._agent_operation_signature",
+      "CustomProviderAgentReview._agent_documented_operations",
+      "CustomProviderAgentReview._agent_documented_dimensions",
+      "CustomProviderAgentReview._agent_profile_dimension_values",
+      "CustomProviderAgentReview._review_agent_analysis",
+      ".0",
+      "<module backend.services.custom_provider_agent_review>"
+    ],
+    "diagnostic_strings": [
+      "JSONDecodeError",
+      "missing_model_result",
+      "The selected model is missing its required modelResults entry.",
+      "The prepared documentation contains a matched operation for this model, but the Agent reported that it was unavailable.",
+      "missing_profile",
+      "missing_documented_operation",
+      "invalid_profile_operation",
+      "A matching profile is missing a documented POST endpoint.",
+      "missing_request_schema",
+      "missing_direct_response",
+      "missing_async_lifecycle",
+      "An async profile is missing its task ID, status endpoint, or final result path.",
+      "missing_dimensions"
+    ],
+    "string_count": 147
+  },
+  "functions": [
+    {
+      "module": "backend.services.custom_provider_agent_review",
+      "function_path": "function__1__agent_profile_has_direct_result",
+      "simple_name": "_agent_profile_has_direct_result",
+      "symbol": "_impl_backend$services$custom_provider_agent_review$$$function__1__agent_profile_has_direct_result",
+      "address": "0x000000010083ec54",
+      "size_to_next_symbol": 2672,
+      "instruction_lines": 668,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CustomProviderAgentReview._agent_profile_has_direct_result"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_agent_review.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 2,
+        "call": 5,
+        "string": 2,
+        "comparison": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ANY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_agent_review",
+      "function_path": "function__2__agent_profile_has_async_result",
+      "simple_name": "_agent_profile_has_async_result",
+      "symbol": "_impl_backend$services$custom_provider_agent_review$$$function__2__agent_profile_has_async_result",
+      "address": "0x0000000100840308",
+      "size_to_next_symbol": 1468,
+      "instruction_lines": 367,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CustomProviderAgentReview._agent_profile_has_async_result"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_agent_review.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_agent_review",
+      "function_path": "function__3__agent_operation_signature",
+      "simple_name": "_agent_operation_signature",
+      "symbol": "_impl_backend$services$custom_provider_agent_review$$$function__3__agent_operation_signature",
+      "address": "0x00000001008408c4",
+      "size_to_next_symbol": 5052,
+      "instruction_lines": 1263,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a1308",
+          "cold_index": 1,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024a1374",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CustomProviderAgentReview._agent_operation_signature"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_agent_review.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 10,
+        "call": 9,
+        "exception": 6,
+        "string": 2,
+        "iteration": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592a90",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f64",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ea4",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0_FORMAT1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_agent_review$$$function__3__agent_operation_signature.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_agent_review$$$function__3__agent_operation_signature.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_agent_review",
+      "function_path": "function__4__agent_documented_operations",
+      "simple_name": "_agent_documented_operations",
+      "symbol": "_impl_backend$services$custom_provider_agent_review$$$function__4__agent_documented_operations",
+      "address": "0x00000001008420b4",
+      "size_to_next_symbol": 10688,
+      "instruction_lines": 2672,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a14d8",
+          "cold_index": 1,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024a1544",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CustomProviderAgentReview._agent_documented_operations"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_agent_review.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 20,
+        "call": 20,
+        "dict": 6,
+        "string": 9,
+        "exception": 14,
+        "sequence": 4,
+        "comparison": 2,
+        "iteration": 5,
+        "subscript": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 20
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 9
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_agent_review$json",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_UNICODE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_agent_review$$$function__4__agent_documented_operations.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_agent_review$$$function__4__agent_documented_operations.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_agent_review$json",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_agent_review",
+      "function_path": "function__5__agent_documented_dimensions",
+      "simple_name": "_agent_documented_dimensions",
+      "symbol": "_impl_backend$services$custom_provider_agent_review$$$function__5__agent_documented_dimensions",
+      "address": "0x0000000100845074",
+      "size_to_next_symbol": 12768,
+      "instruction_lines": 3192,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a15e4",
+          "cold_index": 1,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024a1650",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CustomProviderAgentReview._agent_documented_dimensions"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_agent_review.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 22,
+        "call": 23,
+        "string": 12,
+        "dict": 6,
+        "exception": 16,
+        "comparison": 3,
+        "iteration": 7,
+        "sequence": 5
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 22
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 13
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 8
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_UNICODE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_agent_review$json",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_agent_review$$$function__5__agent_documented_dimensions.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_agent_review$$$function__5__agent_documented_dimensions.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_agent_review$json",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_agent_review",
+      "function_path": "function__6__agent_profile_dimension_values",
+      "simple_name": "_agent_profile_dimension_values",
+      "symbol": "_impl_backend$services$custom_provider_agent_review$$$function__6__agent_profile_dimension_values",
+      "address": "0x0000000100848254",
+      "size_to_next_symbol": 5352,
+      "instruction_lines": 1338,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CustomProviderAgentReview._agent_profile_dimension_values"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_agent_review.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 9,
+        "call": 9,
+        "exception": 6,
+        "dict": 2,
+        "sequence": 2,
+        "iteration": 3,
+        "string": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 6
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_agent_review",
+      "function_path": "function__7__review_agent_analysis",
+      "simple_name": "_review_agent_analysis",
+      "symbol": "_impl_backend$services$custom_provider_agent_review$$$function__7__review_agent_analysis",
+      "address": "0x000000010084973c",
+      "size_to_next_symbol": 28408,
+      "instruction_lines": 7102,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a16c0",
+          "cold_index": 1,
+          "size_to_next_symbol": 40
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CustomProviderAgentReview._review_agent_analysis"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_agent_review.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 44,
+        "string": 45,
+        "exception": 37,
+        "call": 53,
+        "iteration": 23,
+        "sequence": 16,
+        "dict": 9,
+        "comparison": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 44
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 28
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 26
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 26
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 21
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 17
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 14
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 10
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 10
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 9
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 8
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 8
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 6
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS5",
+          "count": 6
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 4
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_agent_review$$$function__7__review_agent_analysis.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$custom_provider_agent_review$$$function__7__review_agent_analysis$$$function__1_add_issue",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$custom_provider_agent_review$$$function__7__review_agent_analysis$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_agent_review",
+      "function_path": "function__7__review_agent_analysis$$$function__1_add_issue",
+      "simple_name": "add_issue",
+      "symbol": "_impl_backend$services$custom_provider_agent_review$$$function__7__review_agent_analysis$$$function__1_add_issue",
+      "address": "0x00000001008506c4",
+      "size_to_next_symbol": 3928,
+      "instruction_lines": 982,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CustomProviderAgentReview._review_agent_analysis.<locals>.add_issue"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_agent_review.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "string": 5,
+        "sequence": 2,
+        "exception": 2,
+        "attribute": 2,
+        "comparison": 1,
+        "call": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GE_NBOOL_LONG_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function__unpack_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

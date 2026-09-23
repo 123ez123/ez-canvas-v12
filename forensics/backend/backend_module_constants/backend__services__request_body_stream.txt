@@ -1,0 +1,49 @@
+MODULE: backend.services.request_body_stream
+CHUNK_SIZE: 662
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/request_body_stream.py
+
+CONSTANT STRINGS:
+REQUEST_BODY
+strip
+max
+DEFAULT_STREAM_CHUNK_BYTES
+headers
+Transfer-Encoding
+achunked
+handler
+rfile
+readline
+_stream_error
+INCOMPLETE
+INVALID_CHUNK
+total
+TOO_LARGE
+remaining
+min
+chunk_limit
+output_file
+write
+Content-Length
+INVALID_LENGTH
+origin
+has_location
+error_prefix
+chunk_bytes
+copy_request_body_to_file
+backend/services/request_body_stream.py
+<module backend.services.request_body_stream>
+prefix
+suffix
+max_bytes
+limit
+transfer_encoding
+size_line
+chunk_size
+error
+trailer
+chunk
+content_length

@@ -1,0 +1,14 @@
+digraph CFG {
+  rankdir=TB;
+  node [shape=box,fontname="Menlo",fontsize=9];
+  B0 [label="B0\n0x1006aa6d4–0x1006aa750\n32 ins"];
+  B1 [label="B1\n0x1006aa754–0x1006aa76c\n7 ins"];
+  B2 [label="B2\n0x1006aa770–0x1006aa784\n6 ins"];
+  B3 [label="B3\n0x1006aa788–0x1006aa794\n4 ins"];
+  B4 [label="B4\n0x1006aa798–0x1006aa798\n1 ins"];
+  B0 -> B2 [label="b.ne"];
+  B0 -> B1 [label="not b.ne"];
+  B1 -> B2 [label="fallthrough"];
+  B2 -> B4 [label="b.ne"];
+  B2 -> B3 [label="not b.ne"];
+}

@@ -1,0 +1,483 @@
+{
+  "module": "backend.services.canvas_collaboration.media_blocks",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/canvas_collaboration/media_blocks.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "Small per-process LRU for requested media blocks; never prefetches a file.",
+      "backend.services.canvas_collaboration.media_blocks",
+      "MediaBlocks.__init__",
+      "MediaBlocks.get",
+      "MediaBlocks.put",
+      "MediaBlocks.discard",
+      "<module backend.services.canvas_collaboration.media_blocks>"
+    ],
+    "diagnostic_strings": [],
+    "string_count": 32
+  },
+  "functions": [
+    {
+      "module": "backend.services.canvas_collaboration.media_blocks",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$canvas_collaboration$media_blocks$$$function__1___init__",
+      "address": "0x00000001006ea038",
+      "size_to_next_symbol": 2840,
+      "instruction_lines": 710,
+      "cold_blocks": [
+        {
+          "address": "0x0000000102497a60",
+          "cold_index": 1,
+          "size_to_next_symbol": 128
+        },
+        {
+          "address": "0x0000000102497ae0",
+          "cold_index": 2,
+          "size_to_next_symbol": 124
+        }
+      ],
+      "co_varnames_candidate": [
+        "self",
+        "max_bytes"
+      ],
+      "qualname_candidates": [
+        "MediaBlocks.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/media_blocks.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "sequence": 2,
+        "iteration": 5,
+        "exception": 4,
+        "dict": 2,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$media_blocks$$$function__1___init__.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$media_blocks$$$function__1___init__.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$media_blocks$threading",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR_INFALLIBLE",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$media_blocks$$$function__1___init__.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$media_blocks$$$function__1___init__.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$media_blocks$threading",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_collaboration.media_blocks",
+      "function_path": "function__2_get",
+      "simple_name": "get",
+      "symbol": "_impl_backend$services$canvas_collaboration$media_blocks$$$function__2_get",
+      "address": "0x00000001006eb030",
+      "size_to_next_symbol": 3052,
+      "instruction_lines": 763,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "key",
+        "value"
+      ],
+      "qualname_candidates": [
+        "MediaBlocks.get"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/media_blocks.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 7,
+        "call": 6
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.canvas_collaboration.media_blocks",
+      "function_path": "function__3_put",
+      "simple_name": "put",
+      "symbol": "_impl_backend$services$canvas_collaboration$media_blocks$$$function__3_put",
+      "address": "0x00000001006ec0b4",
+      "size_to_next_symbol": 5428,
+      "instruction_lines": 1357,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "key",
+        "value",
+        "previous",
+        "_",
+        "removed"
+      ],
+      "qualname_candidates": [
+        "MediaBlocks.put"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/media_blocks.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 13,
+        "exception": 7,
+        "iteration": 5,
+        "call": 6,
+        "subscript": 1,
+        "comparison": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_LONG_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_INPLACE_OPERATION_ADD_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_INPLACE_OPERATION_SUB_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.canvas_collaboration.media_blocks",
+      "function_path": "function__4_discard",
+      "simple_name": "discard",
+      "symbol": "_impl_backend$services$canvas_collaboration$media_blocks$$$function__4_discard",
+      "address": "0x00000001006ed928",
+      "size_to_next_symbol": 5340,
+      "instruction_lines": 1335,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "connection",
+        "key"
+      ],
+      "qualname_candidates": [
+        "MediaBlocks.discard"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/media_blocks.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "exception": 10,
+        "call": 6,
+        "sequence": 1,
+        "comparison": 1,
+        "string": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592a90",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f64",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_INPLACE_OPERATION_SUB_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Type_IsSubtype",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

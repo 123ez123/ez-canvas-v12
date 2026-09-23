@@ -1,0 +1,480 @@
+{
+  "module": "backend.services.canvas_collaboration.assets",
+  "declared_count": 141,
+  "decoded_count": 141,
+  "decoded_bytes": 3537,
+  "chunk_size": 3538,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "roomId"
+    ],
+    [
+      "hash"
+    ],
+    [
+      "action"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "ascii"
+    ],
+    [
+      "size"
+    ],
+    [
+      "mime"
+    ],
+    [
+      "binary"
+    ],
+    [
+      "data",
+      ""
+    ],
+    [
+      "validate"
+    ],
+    [
+      "ValueError",
+      "TypeError"
+    ],
+    [
+      "require"
+    ],
+    [
+      ".0",
+      "entry"
+    ],
+    [
+      "source"
+    ],
+    [
+      "db",
+      "directory",
+      "room",
+      "key",
+      "record",
+      "stat"
+    ],
+    [
+      "path",
+      "stat",
+      "mime"
+    ],
+    [
+      "path",
+      "hasher",
+      "source",
+      "block"
+    ],
+    [
+      "db",
+      "room",
+      "path",
+      "prepared",
+      "stat",
+      "mime",
+      "previous",
+      "key",
+      "after",
+      "occupied"
+    ],
+    [
+      "path"
+    ],
+    [
+      "db",
+      "directory",
+      "data",
+      "room",
+      "key",
+      "action",
+      "target",
+      "partial",
+      "record",
+      "offset",
+      "source",
+      "length",
+      "chunk",
+      "size",
+      "mime",
+      "current",
+      "occupied",
+      "output"
+    ],
+    [
+      "size",
+      "mime"
+    ]
+  ],
+  "constants": [
+    "LOCAL_MIMES",
+    "splitext",
+    "mimetypes",
+    "guess_type",
+    "require",
+    "ASSET_EMPTY",
+    "素材文件为空或大小无效，请等待文件写入完成后重试",
+    "MAX_ASSET_BYTES",
+    "ASSET_LIMIT",
+    "协作素材单文件不能超过 2 GiB",
+    "MIMES",
+    "ASSET_TYPE",
+    "无法识别协作素材类型，请使用支持的图片、视频或音频",
+    "hashlib",
+    "sha256",
+    "<lambda>",
+    "file_hash.<locals>.<lambda>",
+    "hasher",
+    "update",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "hexdigest",
+    "source",
+    "CHUNK_BYTES",
+    "execute",
+    "SELECT * FROM asset_sources WHERE room=? AND hash=?",
+    "fetchone",
+    "st_size",
+    "size",
+    "st_mtime_ns",
+    "mtime",
+    "ASSET_CHANGED",
+    "房主原文件已修改，请重新共享",
+    409,
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        "ASSET_MISSING",
+        "房主原文件已移动或删除",
+        404
+      ]
+    },
+    "join",
+    "ASSET_MISSING",
+    "本机素材不存在",
+    404,
+    "source_mime",
+    "validate_media",
+    "hash",
+    "file_hash",
+    "mime",
+    "SELECT hash FROM asset_sources WHERE room=? AND path=? AND size=? AND mtime=?",
+    "文件正在写入，请稍后共享",
+    "SELECT COALESCE(SUM(size),0) FROM assets WHERE room=? AND hash!=?",
+    "MAX_ROOM_BYTES",
+    "ROOM_STORAGE_FULL",
+    "协作素材容量已达到 5 GiB",
+    "INSERT OR REPLACE INTO assets VALUES(?,?,?,?)",
+    "INSERT OR REPLACE INTO asset_sources VALUES(?,?,?,?,?)",
+    "Only the local room owner may call this with a resolved, trusted path.",
+    {
+      "_type": "tuple",
+      "items": [
+        "roomId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "hash"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "action"
+      ]
+    },
+    "re",
+    "fullmatch",
+    "[a-f0-9]{64}",
+    "INVALID_ASSET",
+    "素材身份无效",
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    "asset_source",
+    ".part",
+    "SELECT * FROM assets WHERE room=? AND hash=?",
+    "assetGet",
+    "共享素材不存在",
+    {
+      "_type": "tuple",
+      "items": [
+        "offset",
+        0
+      ]
+    },
+    "INVALID_OFFSET",
+    "素材偏移无效",
+    "seek",
+    "length",
+    "INVALID_CHUNK",
+    "素材读取范围无效",
+    "min",
+    "data",
+    "binary",
+    "chunk",
+    "base64",
+    "b64encode",
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "ascii"
+      ]
+    },
+    "offset",
+    "assetStatus",
+    "complete",
+    "getsize",
+    "assetPut",
+    "UNKNOWN_ACTION",
+    "不支持的素材操作",
+    "DELETE FROM assets WHERE room=? AND hash=?",
+    {
+      "_type": "tuple",
+      "items": [
+        "size"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "mime"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "binary"
+      ]
+    },
+    "b64decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "validate"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ValueError",
+        "TypeError"
+      ]
+    },
+    "素材分片无效",
+    "INSERT INTO assets VALUES(?,?,?,?)",
+    "remove",
+    "素材分片内容冲突",
+    "素材分片顺序不正确",
+    "scandir",
+    "SELECT COALESCE(SUM(size),0) FROM asset_sources WHERE room=?",
+    "ab",
+    "write",
+    "needsFinalize",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        "ASSET_HASH_MISMATCH",
+        "素材校验失败，请重新上传"
+      ]
+    },
+    "replace",
+    "Internal room implementation; caller owns authorization and the transaction.",
+    "is_file",
+    "<genexpr>",
+    "transfer_asset.<locals>.<genexpr>",
+    "Bounded, resumable room media transfers. Never fetch a client supplied URL.",
+    "origin",
+    "has_location",
+    "os",
+    "document",
+    {
+      "_type": "tuple",
+      "items": [
+        "require"
+      ]
+    },
+    262144,
+    2147483648,
+    5368709120,
+    {
+      "image/png": "png",
+      "image/jpeg": "jpg",
+      "image/webp": "webp",
+      "image/gif": "gif",
+      "image/avif": "avif",
+      "video/mp4": "mp4",
+      "video/webm": "webm",
+      "video/quicktime": "mov",
+      "audio/mpeg": "mp3",
+      "audio/wav": "wav",
+      "audio/x-wav": "wav",
+      "audio/vnd.wave": "wav",
+      "audio/x-pn-wav": "wav",
+      "audio/ogg": "ogg",
+      "audio/mp4": "m4a",
+      "audio/x-m4a": "m4a",
+      "audio/webm": "webm",
+      "audio/aac": "aac",
+      "audio/vnd.dlna.adts": "aac",
+      "audio/flac": "flac",
+      "audio/x-flac": "flac",
+      "image/bmp": "bmp",
+      "image/x-ms-bmp": "bmp",
+      "image/svg+xml": "svg",
+      "video/x-msvideo": "avi",
+      "video/avi": "avi",
+      "video/x-matroska": "mkv",
+      "video/x-m4v": "m4v"
+    },
+    "EXTENSIONS",
+    {
+      ".jpeg": "image/jpeg",
+      ".bmp": "image/bmp",
+      ".avi": "video/x-msvideo",
+      ".m4v": "video/mp4",
+      ".wav": "audio/wav",
+      ".m4a": "audio/mp4",
+      ".aac": "audio/aac",
+      ".flac": "audio/flac",
+      ".webm": "video/webm"
+    },
+    "describe_source",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "register_source",
+    "transfer_asset",
+    "backend/services/canvas_collaboration/assets.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "entry"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "source"
+      ]
+    },
+    "<module backend.services.canvas_collaboration.assets>",
+    {
+      "_type": "tuple",
+      "items": [
+        "db",
+        "directory",
+        "room",
+        "key",
+        "record",
+        "stat"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path",
+        "stat",
+        "mime"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path",
+        "hasher",
+        "source",
+        "block"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "db",
+        "room",
+        "path",
+        "prepared",
+        "stat",
+        "mime",
+        "previous",
+        "key",
+        "after",
+        "occupied"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "db",
+        "directory",
+        "data",
+        "room",
+        "key",
+        "action",
+        "target",
+        "partial",
+        "record",
+        "offset",
+        "source",
+        "length",
+        "chunk",
+        "size",
+        "mime",
+        "current",
+        "occupied",
+        "output"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "size",
+        "mime"
+      ]
+    }
+  ]
+}

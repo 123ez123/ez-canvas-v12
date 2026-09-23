@@ -1,0 +1,64 @@
+{
+  "module": "backend.services.resolved_media_files",
+  "declared_count": 20,
+  "decoded_count": 20,
+  "decoded_bytes": 343,
+  "chunk_size": 344,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "exist_ok"
+    ],
+    [
+      "source",
+      "target",
+      "partial"
+    ]
+  ],
+  "constants": [
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    "secrets",
+    "token_hex",
+    {
+      "_type": "tuple",
+      "items": [
+        8
+      ]
+    },
+    ".part",
+    "link",
+    "shutil",
+    "copyfile",
+    "replace",
+    "remove",
+    "Prepare a resolved file at the native consumer's trusted virtual path.",
+    "origin",
+    "has_location",
+    "os",
+    "prepare_resolved_media_file",
+    "backend/services/resolved_media_files.py",
+    "<module backend.services.resolved_media_files>",
+    {
+      "_type": "tuple",
+      "items": [
+        "source",
+        "target",
+        "partial"
+      ]
+    }
+  ]
+}

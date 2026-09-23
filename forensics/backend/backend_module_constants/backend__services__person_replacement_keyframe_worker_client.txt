@@ -1,0 +1,33 @@
+MODULE: backend.services.person_replacement_keyframe_worker_client
+CHUNK_SIZE: 862
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/person_replacement_keyframe_worker_client.py
+
+CONSTANT STRINGS:
+select_person_keyframe
+PERSON_KEYFRAME_MAX_SAMPLES_WHOLE_VIDEO
+PERSON_KEYFRAME_MAX_SAMPLES_PER_SHOT
+video_path
+start_sec
+end_sec
+output_path
+output_fps
+cv2_module
+detect_people
+max_samples
+on_progress
+origin
+has_location
+backend.workers.person_replacement_keyframe_worker
+backend.services.person_replacement_keyframe_worker_client
+PersonReplacementKeyframeWorkerClient
+__qualname__
+preserve_whole_video
+naselect
+PersonReplacementKeyframeWorkerClient.select
+backend/services/person_replacement_keyframe_worker_client.py
+<module backend.services.person_replacement_keyframe_worker_client>
+self

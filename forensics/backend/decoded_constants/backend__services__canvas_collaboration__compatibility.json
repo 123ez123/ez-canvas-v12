@@ -1,0 +1,26 @@
+{
+  "module": "backend.services.canvas_collaboration.compatibility",
+  "declared_count": 13,
+  "decoded_count": 13,
+  "decoded_bytes": 302,
+  "chunk_size": 303,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [],
+  "constants": [
+    "Application releases, room wire protocol and deployed identity API are separate.",
+    "origin",
+    "has_location",
+    5,
+    "PROTOCOL",
+    "1",
+    "DOCUMENT_SCHEMA",
+    2,
+    "IDENTITY_PROTOCOL",
+    "0.7.13",
+    "IDENTITY_VERSION",
+    "backend/services/canvas_collaboration/compatibility.py",
+    "<module backend.services.canvas_collaboration.compatibility>"
+  ]
+}

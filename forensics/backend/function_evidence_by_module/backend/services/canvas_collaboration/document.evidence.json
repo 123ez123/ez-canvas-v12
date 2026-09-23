@@ -1,0 +1,707 @@
+{
+  "module": "backend.services.canvas_collaboration.document",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/canvas_collaboration/document.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "^(?:file:|blob:|[A-Za-z]:[\\\\/]|\\\\\\\\|https?://(?:localhost|127\\.0\\.0\\.1)(?::|/))",
+      "validate_graph.<locals>.<genexpr>",
+      "Validated, conditional graph transactions. No provider credentials or local paths.",
+      "^[A-Za-z0-9_.:-]{1,128}$",
+      ".0",
+      "<module backend.services.canvas_collaboration.document>"
+    ],
+    "diagnostic_strings": [
+      "CollaborationError",
+      "INVALID_DOCUMENT",
+      "INVALID_OPERATION",
+      "document_errors"
+    ],
+    "string_count": 129
+  },
+  "functions": [
+    {
+      "module": "backend.services.canvas_collaboration.document",
+      "function_path": "function__1_require",
+      "simple_name": "require",
+      "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__1_require",
+      "address": "0x00000001006a1400",
+      "size_to_next_symbol": 1852,
+      "instruction_lines": 463,
+      "cold_blocks": [
+        {
+          "address": "0x0000000102494c14",
+          "cold_index": 1,
+          "size_to_next_symbol": 172
+        }
+      ],
+      "co_varnames_candidate": [
+        "condition",
+        "code",
+        "message",
+        "status"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/document.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__1_require.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__1_require.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.canvas_collaboration.document",
+      "function_path": "function__2_valid_id",
+      "simple_name": "valid_id",
+      "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__2_valid_id",
+      "address": "0x00000001006a1bfc",
+      "size_to_next_symbol": 1664,
+      "instruction_lines": 416,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "value"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/document.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "dict": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d9c",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.canvas_collaboration.document",
+      "function_path": "function__3_validate_value",
+      "simple_name": "validate_value",
+      "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__3_validate_value",
+      "address": "0x00000001006a227c",
+      "size_to_next_symbol": 7832,
+      "instruction_lines": 1958,
+      "cold_blocks": [
+        {
+          "address": "0x0000000102494cc0",
+          "cold_index": 1,
+          "size_to_next_symbol": 172
+        },
+        {
+          "address": "0x0000000102494d6c",
+          "cold_index": 2,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x0000000102494dd8",
+          "cold_index": 3,
+          "size_to_next_symbol": 108
+        }
+      ],
+      "co_varnames_candidate": [
+        "value",
+        "depth",
+        "key",
+        "item",
+        "normalized"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/document.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 18,
+        "call": 18,
+        "attribute": 7,
+        "iteration": 4,
+        "string": 2,
+        "comparison": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 12
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 9
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$require",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 7
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$re",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$validate_value",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$PRIVATE_FIELDS",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__3_validate_value.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__3_validate_value.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__3_validate_value.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$require",
+          "count": 7
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$re",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$validate_value",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$PRIVATE_FIELDS",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$math",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_collaboration.document",
+      "function_path": "function__4_validate_graph",
+      "simple_name": "validate_graph",
+      "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__4_validate_graph",
+      "address": "0x00000001006a4b48",
+      "size_to_next_symbol": 10636,
+      "instruction_lines": 2659,
+      "cold_blocks": [
+        {
+          "address": "0x0000000102494eb8",
+          "cold_index": 1,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x0000000102494f24",
+          "cold_index": 2,
+          "size_to_next_symbol": 108
+        }
+      ],
+      "co_varnames_candidate": [
+        "graph",
+        "kind",
+        "key",
+        "entity",
+        "field",
+        "parent",
+        "seen"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/document.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 11,
+        "exception": 22,
+        "attribute": 10,
+        "call": 21,
+        "string": 8,
+        "iteration": 9,
+        "comparison": 7,
+        "dict": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 11
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 11
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 10
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$require",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 9
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 7
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 7
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 4
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592da8",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_CBOOL_LONG_DIGIT",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__4_validate_graph.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__4_validate_graph.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$require",
+          "count": 9
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$validate_value",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$MAX_DOCUMENT_BYTES",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$valid_id",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_collaboration.document",
+      "function_path": "function__5_apply_changes",
+      "simple_name": "apply_changes",
+      "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__5_apply_changes",
+      "address": "0x00000001006a83c8",
+      "size_to_next_symbol": 8096,
+      "instruction_lines": 2024,
+      "cold_blocks": [
+        {
+          "address": "0x0000000102494f90",
+          "cold_index": 1,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x0000000102494ffc",
+          "cold_index": 2,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x0000000102495068",
+          "cold_index": 3,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024950d4",
+          "cold_index": 4,
+          "size_to_next_symbol": 108
+        }
+      ],
+      "co_varnames_candidate": [
+        "graph",
+        "changes",
+        "result",
+        "touched",
+        "change",
+        "kind",
+        "key",
+        "before",
+        "after",
+        "current"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/document.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 14,
+        "call": 15,
+        "subscript": 6,
+        "attribute": 4,
+        "sequence": 4,
+        "iteration": 5,
+        "dict": 2,
+        "comparison": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 6
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$require",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$copy",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR_INFALLIBLE",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d9c",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__5_apply_changes.cold.4",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__5_apply_changes.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__5_apply_changes.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__5_apply_changes.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$require",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$copy",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$valid_id",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$document$validate_graph",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_collaboration.document",
+      "function_path": "function__6_asset_ids",
+      "simple_name": "asset_ids",
+      "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__6_asset_ids",
+      "address": "0x00000001006aa6d4",
+      "size_to_next_symbol": 200,
+      "instruction_lines": 50,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "value",
+        "child"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/document.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

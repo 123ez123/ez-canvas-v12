@@ -1,0 +1,1422 @@
+{
+  "module": "backend.services.file_save_path_service",
+  "declared_count": 339,
+  "decoded_count": 339,
+  "decoded_bytes": 9106,
+  "chunk_size": 9107,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "jobs",
+      "lock",
+      "same_path",
+      "nested_path",
+      "time_fn"
+    ],
+    [
+      "dataDir"
+    ],
+    [
+      "tempDir"
+    ],
+    [
+      "userDir"
+    ],
+    [
+      "canvasDir"
+    ],
+    [
+      "outputDir"
+    ],
+    [
+      "userDir",
+      "canvasDir",
+      "dataDir",
+      "tempDir",
+      "assetsDir",
+      "assetThumbsDir",
+      "workflowsDir",
+      "workflowThumbsDir",
+      "customAiAppsDir",
+      "outputDir"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "\\",
+      "/"
+    ],
+    [
+      "/aicanvas-path-policy-test"
+    ],
+    [
+      "fileSavePaths"
+    ],
+    [
+      "fileSavePathsMeta"
+    ],
+    [
+      "source"
+    ],
+    [
+      "migrate_legacy_defaults"
+    ],
+    [
+      "canvasDir",
+      "outputDir",
+      "dataDir",
+      "tempDir"
+    ],
+    [
+      "preserve_source"
+    ],
+    [
+      "status",
+      "stage",
+      "progress"
+    ],
+    [
+      "status",
+      "stage",
+      "progress",
+      "totalFiles",
+      "steps"
+    ],
+    [
+      "failedCount"
+    ],
+    [
+      "status",
+      "stage",
+      "progress",
+      "currentFile",
+      "currentBucket"
+    ],
+    [
+      "migrate"
+    ],
+    [
+      "status",
+      "stage",
+      "progress",
+      "settings",
+      "targetPaths",
+      "completedAt"
+    ],
+    [
+      "status",
+      "stage",
+      "error",
+      "progress",
+      "completedAt"
+    ],
+    [
+      "status"
+    ],
+    [
+      "pending",
+      "planning",
+      "moving",
+      "copying",
+      "applying"
+    ],
+    [
+      "target",
+      "args",
+      "daemon",
+      "name"
+    ],
+    [
+      "FileSaveMigrationRunner"
+    ],
+    [
+      ".0",
+      "key",
+      "paths"
+    ],
+    [
+      ".0",
+      "value",
+      "self"
+    ],
+    [
+      ".0",
+      "existing",
+      "path_value"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "read_json_file",
+      "write_json_file",
+      "write_user_settings",
+      "read_user_settings",
+      "jobs",
+      "lock",
+      "config"
+    ],
+    [
+      "self",
+      "path_value",
+      "candidate",
+      "temp_root"
+    ],
+    [
+      "self",
+      "path_value",
+      "normalized"
+    ],
+    [
+      "self",
+      "primary",
+      "additional"
+    ],
+    [
+      "ts"
+    ],
+    [
+      "self",
+      "paths",
+      "source",
+      "data_dir",
+      "temp_dir"
+    ],
+    [
+      "paths",
+      "index"
+    ],
+    [
+      "self",
+      "settings"
+    ],
+    [
+      "self",
+      "raw",
+      "legacy_defaults",
+      "next_default",
+      "legacy_default"
+    ],
+    [
+      "self",
+      "paths",
+      "migrate",
+      "migrate_legacy_defaults",
+      "refresh_storage",
+      "ensure_storage_dirs",
+      "normalized",
+      "previous",
+      "path_value",
+      "step"
+    ],
+    [
+      "self",
+      "previous",
+      "normalized"
+    ],
+    [
+      "self",
+      "system_settings",
+      "next_system_settings"
+    ],
+    [
+      "self",
+      "config"
+    ],
+    [
+      "src"
+    ],
+    [
+      "self"
+    ],
+    [
+      "self",
+      "paths",
+      "normalized",
+      "data_dir",
+      "assets_dir"
+    ],
+    [
+      "self",
+      "runtime_paths",
+      "paths",
+      "key"
+    ],
+    [
+      "job",
+      "public",
+      "errors"
+    ],
+    [
+      "self",
+      "settings",
+      "migrate_legacy_defaults",
+      "src",
+      "raw_data_dir",
+      "raw_temp_dir",
+      "has_data_dir",
+      "data_dir",
+      "temp_dir"
+    ],
+    [
+      "self",
+      "job_id",
+      "job"
+    ],
+    [
+      "self",
+      "temp_dir",
+      "raw",
+      "normalized"
+    ],
+    [
+      "candidate",
+      "root",
+      "candidate_abs",
+      "root_abs"
+    ],
+    [
+      "a",
+      "b",
+      "aa",
+      "bb"
+    ],
+    [
+      "self",
+      "settings",
+      "meta"
+    ],
+    [
+      "self",
+      "paths"
+    ],
+    [
+      "self",
+      "canvas_dirs",
+      "output_dirs",
+      "data_dirs",
+      "uploads_dirs",
+      "total",
+      "legacy_sets",
+      "index",
+      "data_dir",
+      "uploads_dir",
+      "paths"
+    ],
+    [
+      "self",
+      "paths",
+      "migrated",
+      "replacements",
+      "changed",
+      "key",
+      "legacy_default",
+      "next_default",
+      "raw",
+      "next_value"
+    ],
+    [
+      "self",
+      "paths",
+      "current",
+      "moved",
+      "legacy_paths",
+      "moved_data"
+    ],
+    [
+      "self",
+      "local_settings",
+      "paths",
+      "next_settings"
+    ],
+    [
+      "self",
+      "src",
+      "dst",
+      "preserve_source"
+    ],
+    [
+      "self",
+      "src",
+      "dst"
+    ],
+    [
+      "self",
+      "job_id",
+      "step"
+    ],
+    [
+      "self",
+      "paths",
+      "migrate_legacy_defaults",
+      "normalized"
+    ],
+    [
+      "raw",
+      "fallback",
+      "value"
+    ],
+    [
+      "self",
+      "system_settings",
+      "paths"
+    ],
+    [
+      "self",
+      "root_dir"
+    ],
+    [
+      "self",
+      "job_id",
+      "settings_payload",
+      "normalized",
+      "previous",
+      "steps",
+      "path_value",
+      "total_files",
+      "step_summaries",
+      "step",
+      "count",
+      "job_snapshot",
+      "failed_count",
+      "payload",
+      "applied_paths",
+      "exc"
+    ],
+    [
+      "a",
+      "b"
+    ],
+    [
+      "self",
+      "paths",
+      "values"
+    ],
+    [
+      "self",
+      "data",
+      "payload",
+      "settings_payload",
+      "path_payload",
+      "normalized",
+      "previous",
+      "job_id",
+      "job",
+      "active_job",
+      "thread"
+    ],
+    [
+      "paths",
+      "values",
+      "path_value"
+    ],
+    [
+      "self",
+      "job_id",
+      "kwargs",
+      "job"
+    ],
+    [
+      "self",
+      "paths",
+      "migrate_legacy_defaults",
+      "normalized",
+      "label",
+      "p",
+      "pairs",
+      "left_label",
+      "left",
+      "right_label",
+      "right"
+    ]
+  ],
+  "constants": [
+    "strip",
+    "expandvars",
+    "expanduser",
+    "normcase",
+    "values",
+    "append",
+    "same_storage_path",
+    "path_value",
+    "<genexpr>",
+    "unique_storage_paths.<locals>.<genexpr>",
+    "commonpath",
+    "is_path_inside",
+    "_read_json_file",
+    "_write_json_file",
+    "_write_user_settings",
+    "_read_user_settings_callback",
+    "_jobs",
+    "threading",
+    "Lock",
+    "_lock",
+    "FileSaveMigrationRunner",
+    "is_same_or_nested_path",
+    "time",
+    {
+      "_type": "tuple",
+      "items": [
+        "jobs",
+        "lock",
+        "same_path",
+        "nested_path",
+        "time_fn"
+      ]
+    },
+    "_migration_runner",
+    "configure",
+    "directory",
+    "default_user_dir",
+    "default_canvas_dir",
+    "default_output_dir",
+    "default_data_dir",
+    "default_uploads_dir",
+    "system_file_save_paths_enabled",
+    "system_settings_file",
+    "settings_file",
+    "_normalize_current_paths",
+    "current_paths",
+    "legacy_default_canvas_dir",
+    "legacy_default_output_dir",
+    "legacy_default_data_dir",
+    "legacy_default_uploads_dir",
+    "legacy_default_canvas_dirs",
+    "legacy_default_output_dirs",
+    "legacy_default_data_dirs",
+    "legacy_default_uploads_dirs",
+    {
+      "_type": "tuple",
+      "items": [
+        "dataDir"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "tempDir"
+      ]
+    },
+    "join",
+    "uploads",
+    "userDir",
+    {
+      "_type": "tuple",
+      "items": [
+        "userDir"
+      ]
+    },
+    "canvasDir",
+    {
+      "_type": "tuple",
+      "items": [
+        "canvasDir"
+      ]
+    },
+    "outputDir",
+    {
+      "_type": "tuple",
+      "items": [
+        "outputDir"
+      ]
+    },
+    "dataDir",
+    "tempDir",
+    "assets",
+    "assetsDir",
+    "assetThumbsDir",
+    "thumbs",
+    "workflowsDir",
+    "workflows",
+    "workflowThumbsDir",
+    "customAiAppsDir",
+    "custom-ai-apps",
+    "configFile",
+    "config.json",
+    "settingsFile",
+    "settings.json",
+    "genSeqStateFile",
+    ".gen_seq_state.json",
+    "derive_runtime_paths",
+    {
+      "_type": "tuple",
+      "items": [
+        "userDir",
+        "canvasDir",
+        "dataDir",
+        "tempDir",
+        "assetsDir",
+        "assetThumbsDir",
+        "workflowsDir",
+        "workflowThumbsDir",
+        "customAiAppsDir",
+        "outputDir"
+      ]
+    },
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    "unique_storage_paths",
+    "raw",
+    "_legacy_default_candidates",
+    "migrated",
+    "self",
+    "_replace_legacy_default_path",
+    "changed",
+    "tempfile",
+    "gettempdir",
+    "_is_path_inside_system_temp",
+    "replace",
+    {
+      "_type": "tuple",
+      "items": [
+        "\\",
+        "/"
+      ]
+    },
+    "/aicanvas-path-policy-test/",
+    "endswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "/aicanvas-path-policy-test"
+      ]
+    },
+    "_is_path_policy_test_residue",
+    "FileSavePathService.should_ignore_system_file_save_paths.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "fileSavePaths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "fileSavePathsMeta"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "source"
+      ]
+    },
+    "user",
+    "should_ignore_system_file_save_paths",
+    "fileSavePaths",
+    "has_file_save_paths",
+    "normalize_file_save_paths_for_policy",
+    "clear_system_file_save_paths",
+    "is_user_managed_file_save_paths",
+    {
+      "_type": "tuple",
+      "items": [
+        "migrate_legacy_defaults"
+      ]
+    },
+    "migrate_legacy_default_file_save_paths",
+    "normalize_storage_dir",
+    "infer_data_dir_from_temp_dir",
+    "file_save_paths_from_settings",
+    "用户设置保存路径",
+    "画布项目保存路径",
+    "输出文件保存路径",
+    "数据文件保存路径",
+    "必须是绝对路径",
+    "不能指向文件",
+    "和",
+    "不能相同或互相包含",
+    "remove_empty_dirs",
+    "move_missing_tree",
+    "max",
+    "_path_at",
+    "data_dirs",
+    "uploads_dirs",
+    "canvas_dirs",
+    "output_dirs",
+    {
+      "_type": "tuple",
+      "items": [
+        "canvasDir",
+        "outputDir",
+        "dataDir",
+        "tempDir"
+      ]
+    },
+    "legacy_sets",
+    "paths",
+    "FileSavePathService.legacy_default_file_save_path_sets.<locals>.<genexpr>",
+    "move_legacy_default_tree",
+    {
+      "_type": "tuple",
+      "items": [
+        "preserve_source"
+      ]
+    },
+    "current_file_save_paths",
+    "is_using_default_file_save_paths",
+    "legacy_default_file_save_path_sets",
+    "current",
+    "moved",
+    "key",
+    "label",
+    "src",
+    "dst",
+    "上传文件保存路径",
+    "素材库保存路径",
+    "工作流保存路径",
+    "自定义 AI 应用保存路径",
+    1000,
+    "file-save-migration-",
+    "-",
+    "random",
+    "randint",
+    {
+      "_type": "tuple",
+      "items": [
+        1000,
+        9999
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "update",
+    "updatedAt",
+    "errors",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        20,
+        null
+      ]
+    },
+    "count_files",
+    "move_missing_tree_with_progress",
+    "build_file_save_migration_steps",
+    "update_file_save_migration_job",
+    {
+      "_type": "tuple",
+      "items": [
+        "planning",
+        "正在检查旧目录",
+        2
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "stage",
+        "progress"
+      ]
+    },
+    "count_file_save_migration_files",
+    "total_files",
+    "step_summaries",
+    "source",
+    "target",
+    "fileCount",
+    "moving",
+    "正在迁移文件",
+    6,
+    88,
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "stage",
+        "progress",
+        "totalFiles",
+        "steps"
+      ]
+    },
+    "move_missing_tree_with_file_save_progress",
+    "job_id",
+    "snapshot_file_save_migration_job",
+    {
+      "_type": "tuple",
+      "items": [
+        "failedCount"
+      ]
+    },
+    " 个文件迁移失败，已保留原保存位置",
+    {
+      "_type": "tuple",
+      "items": [
+        "applying",
+        "正在应用新的保存位置",
+        96,
+        "",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "stage",
+        "progress",
+        "currentFile",
+        "currentBucket"
+      ]
+    },
+    "callable",
+    "File save settings writer is unavailable",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "migrate"
+      ]
+    },
+    "done",
+    "迁移完成",
+    100,
+    "_read_user_settings",
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "stage",
+        "progress",
+        "settings",
+        "targetPaths",
+        "completedAt"
+      ]
+    },
+    "error",
+    "迁移失败",
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "stage",
+        "error",
+        "progress",
+        "completedAt"
+      ]
+    },
+    "settings",
+    "Missing fileSavePaths",
+    "validate_file_save_paths",
+    "_new_file_save_migration_job_id",
+    "success",
+    "jobId",
+    "status",
+    "pending",
+    "stage",
+    "准备迁移文件",
+    "progress",
+    "previousPaths",
+    "targetPaths",
+    "totalFiles",
+    "processedFiles",
+    "copiedCount",
+    "skippedCount",
+    "failedCount",
+    "copiedBytes",
+    "currentBucket",
+    "currentFile",
+    "startedAt",
+    {
+      "_type": "tuple",
+      "items": [
+        "status"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "pending",
+        "planning",
+        "moving",
+        "copying",
+        "applying"
+      ]
+    },
+    "文件迁移正在进行中，请等待当前迁移完成",
+    "Thread",
+    "run_file_save_migration_job",
+    "FileSaveMigration-",
+    {
+      "_type": "tuple",
+      "items": [
+        "target",
+        "args",
+        "daemon",
+        "name"
+      ]
+    },
+    "start",
+    "file_save_migration_public_job",
+    "Missing jobId",
+    "Migration job not found",
+    "ensure_storage_dirs",
+    "origin",
+    "has_location",
+    "os",
+    "file_save_migration_runner",
+    {
+      "_type": "tuple",
+      "items": [
+        "FileSaveMigrationRunner"
+      ]
+    },
+    "backend.services.file_save_path_service",
+    "FileSavePathService",
+    "__qualname__",
+    {
+      "write_user_settings": null,
+      "read_user_settings": null,
+      "jobs": null,
+      "lock": null
+    },
+    "FileSavePathService.__init__",
+    "jobs",
+    "FileSavePathService.jobs",
+    "lock",
+    "FileSavePathService.lock",
+    "FileSavePathService.configure",
+    "FileSavePathService._normalize_current_paths",
+    "FileSavePathService.derive_runtime_paths",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "FileSavePathService.ensure_storage_dirs",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": []
+        }
+      ]
+    },
+    "FileSavePathService._legacy_default_candidates",
+    "FileSavePathService._replace_legacy_default_path",
+    "FileSavePathService.migrate_legacy_default_file_save_paths",
+    "FileSavePathService._is_path_inside_system_temp",
+    "FileSavePathService._is_path_policy_test_residue",
+    "FileSavePathService.should_ignore_system_file_save_paths",
+    "FileSavePathService.has_file_save_paths",
+    "FileSavePathService.is_user_managed_file_save_paths",
+    "read_system_file_save_paths",
+    "FileSavePathService.read_system_file_save_paths",
+    "FileSavePathService.clear_system_file_save_paths",
+    "migrate_system_file_save_paths_to_user_settings",
+    "FileSavePathService.migrate_system_file_save_paths_to_user_settings",
+    "persist_local_file_save_paths_if_needed",
+    "FileSavePathService.persist_local_file_save_paths_if_needed",
+    "FileSavePathService.infer_data_dir_from_temp_dir",
+    "FileSavePathService.file_save_paths_from_settings",
+    "FileSavePathService.normalize_file_save_paths_for_policy",
+    "FileSavePathService.current_file_save_paths",
+    "FileSavePathService.validate_file_save_paths",
+    "FileSavePathService.remove_empty_dirs",
+    "FileSavePathService.move_missing_tree",
+    "FileSavePathService.is_using_default_file_save_paths",
+    "FileSavePathService._path_at",
+    "FileSavePathService.legacy_default_file_save_path_sets",
+    {
+      "preserve_source": false
+    },
+    "FileSavePathService.move_legacy_default_tree",
+    "migrate_legacy_default_files_to_current",
+    "FileSavePathService.migrate_legacy_default_files_to_current",
+    "FileSavePathService.build_file_save_migration_steps",
+    "FileSavePathService._new_file_save_migration_job_id",
+    "FileSavePathService.snapshot_file_save_migration_job",
+    "FileSavePathService.update_file_save_migration_job",
+    "FileSavePathService.file_save_migration_public_job",
+    "FileSavePathService.count_file_save_migration_files",
+    "FileSavePathService.move_missing_tree_with_file_save_progress",
+    "FileSavePathService.run_file_save_migration_job",
+    "FileSavePathService._read_user_settings",
+    "start_file_save_migration",
+    "FileSavePathService.start_file_save_migration",
+    "get_file_save_migration_status",
+    "FileSavePathService.get_file_save_migration_status",
+    {
+      "migrate": false,
+      "migrate_legacy_defaults": true,
+      "refresh_storage": null,
+      "ensure_storage_dirs": null
+    },
+    "apply_file_save_paths",
+    "FileSavePathService.apply_file_save_paths",
+    "backend/services/file_save_path_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "key",
+        "paths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "value",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "existing",
+        "path_value"
+      ]
+    },
+    "<module backend.services.file_save_path_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "read_json_file",
+        "write_json_file",
+        "write_user_settings",
+        "read_user_settings",
+        "jobs",
+        "lock",
+        "config"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path_value",
+        "candidate",
+        "temp_root"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path_value",
+        "normalized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "primary",
+        "additional"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ts"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "paths",
+        "source",
+        "data_dir",
+        "temp_dir"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "paths",
+        "index"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "settings"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "raw",
+        "legacy_defaults",
+        "next_default",
+        "legacy_default"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "paths",
+        "migrate",
+        "migrate_legacy_defaults",
+        "refresh_storage",
+        "ensure_storage_dirs",
+        "normalized",
+        "previous",
+        "path_value",
+        "step"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "previous",
+        "normalized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "system_settings",
+        "next_system_settings"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "config"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "src"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "paths",
+        "normalized",
+        "data_dir",
+        "assets_dir"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "runtime_paths",
+        "paths",
+        "key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "job",
+        "public",
+        "errors"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "settings",
+        "migrate_legacy_defaults",
+        "src",
+        "raw_data_dir",
+        "raw_temp_dir",
+        "has_data_dir",
+        "data_dir",
+        "temp_dir"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "job_id",
+        "job"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "temp_dir",
+        "raw",
+        "normalized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "candidate",
+        "root",
+        "candidate_abs",
+        "root_abs"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "a",
+        "b",
+        "aa",
+        "bb"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "settings",
+        "meta"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "paths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "canvas_dirs",
+        "output_dirs",
+        "data_dirs",
+        "uploads_dirs",
+        "total",
+        "legacy_sets",
+        "index",
+        "data_dir",
+        "uploads_dir",
+        "paths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "paths",
+        "migrated",
+        "replacements",
+        "changed",
+        "key",
+        "legacy_default",
+        "next_default",
+        "raw",
+        "next_value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "paths",
+        "current",
+        "moved",
+        "legacy_paths",
+        "moved_data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "local_settings",
+        "paths",
+        "next_settings"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "src",
+        "dst",
+        "preserve_source"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "src",
+        "dst"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "job_id",
+        "step"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "paths",
+        "migrate_legacy_defaults",
+        "normalized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "raw",
+        "fallback",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "system_settings",
+        "paths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "root_dir"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "job_id",
+        "settings_payload",
+        "normalized",
+        "previous",
+        "steps",
+        "path_value",
+        "total_files",
+        "step_summaries",
+        "step",
+        "count",
+        "job_snapshot",
+        "failed_count",
+        "payload",
+        "applied_paths",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "paths",
+        "values"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "payload",
+        "settings_payload",
+        "path_payload",
+        "normalized",
+        "previous",
+        "job_id",
+        "job",
+        "active_job",
+        "thread"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "paths",
+        "values",
+        "path_value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "job_id",
+        "kwargs",
+        "job"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "paths",
+        "migrate_legacy_defaults",
+        "normalized",
+        "label",
+        "p",
+        "pairs",
+        "left_label",
+        "left",
+        "right_label",
+        "right"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local JavaScript dependencies
+node_modules/
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+!.env.*.example
+.npmrc
+.pypirc
+.netrc
+
+# Local logs and operating-system metadata
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

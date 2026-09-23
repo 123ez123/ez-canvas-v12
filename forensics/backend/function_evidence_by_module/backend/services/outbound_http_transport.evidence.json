@@ -1,0 +1,2131 @@
+{
+  "module": "backend.services.outbound_http_transport",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/outbound_http_transport.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "urllib.parse",
+      "urllib.request",
+      "requests.adapters",
+      "%s.__prepare__() must return a mapping, not %s",
+      "backend.services.outbound_http_transport",
+      "_SharedTlsHttpAdapter.__init__",
+      "_SharedTlsHttpAdapter.init_poolmanager",
+      "_SharedTlsHttpAdapter.proxy_manager_for",
+      "_SharedTlsHttpAdapter.cert_verify",
+      "_RequestsClient._request",
+      "_RequestsClient.get",
+      "_RequestsClient.post",
+      "_RequestsClient.put",
+      "_RequestsClient.patch",
+      "_RequestsClient.delete",
+      "_RequestsClient.head",
+      "_RequestsClient.options",
+      "_RequestsClient.request",
+      "_RequestsClient.exceptions",
+      "<module backend.services.outbound_http_transport>"
+    ],
+    "diagnostic_strings": [
+      "CERT_REQUIRED",
+      "systemTrustErrorType",
+      "caBundleErrorType",
+      "caBundleStatErrorType",
+      "environment_ca_errors",
+      "FileNotFoundError",
+      "environmentCaOverrideErrorTypes",
+      "SSLError",
+      "storeStatsErrorType",
+      "TypeError",
+      "ValueError",
+      "timeout",
+      "error"
+    ],
+    "string_count": 194
+  },
+  "functions": [
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__1__resolve_certifi_ca_bundle",
+      "simple_name": "_resolve_certifi_ca_bundle",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__1__resolve_certifi_ca_bundle",
+      "address": "0x0000000100ceeae8",
+      "size_to_next_symbol": 2404,
+      "instruction_lines": 601,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 8,
+        "call": 2,
+        "string": 1,
+        "attribute": 1,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$certifi",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_FILE_ISFILE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$certifi",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__2__resolve_environment_ca_bundles",
+      "simple_name": "_resolve_environment_ca_bundles",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__2__resolve_environment_ca_bundles",
+      "address": "0x0000000100cef570",
+      "size_to_next_symbol": 3416,
+      "instruction_lines": 854,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 3,
+        "string": 3,
+        "sequence": 1,
+        "filesystem": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__3__build_outbound_ssl_context",
+      "simple_name": "_build_outbound_ssl_context",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__3__build_outbound_ssl_context",
+      "address": "0x0000000100cf063c",
+      "size_to_next_symbol": 11804,
+      "instruction_lines": 2951,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bcae4",
+          "cold_index": 1,
+          "size_to_next_symbol": 140
+        },
+        {
+          "address": "0x00000001024bcb70",
+          "cold_index": 2,
+          "size_to_next_symbol": 140
+        },
+        {
+          "address": "0x00000001024bcbfc",
+          "cold_index": 3,
+          "size_to_next_symbol": 56
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 18,
+        "exception": 41,
+        "string": 8,
+        "dict": 4,
+        "call": 13,
+        "subscript": 6,
+        "sequence": 2,
+        "iteration": 2,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 20
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 16
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 14
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 10
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 7
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 7
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 7
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$ssl",
+          "count": 6
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 6
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 5
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_TYPE1",
+          "count": 5
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 5
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$outbound_http_transport$$$function__3__build_outbound_ssl_context.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$outbound_http_transport$$$function__3__build_outbound_ssl_context.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$outbound_http_transport$$$function__3__build_outbound_ssl_context.cold.3",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$ssl",
+          "count": 6
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$certifi",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$platform",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$requests",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__4_get_outbound_ssl_context",
+      "simple_name": "get_outbound_ssl_context",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__4_get_outbound_ssl_context",
+      "address": "0x0000000100cf3bec",
+      "size_to_next_symbol": 3316,
+      "instruction_lines": 829,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bcc4c",
+          "cold_index": 1,
+          "size_to_next_symbol": 40
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 13,
+        "call": 7,
+        "iteration": 4,
+        "attribute": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_OUTBOUND_SSL_CONTEXT",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_UPDATE_STRING_DICT0",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_TLS_STATE_LOCK",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_build_outbound_ssl_context",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$outbound_http_transport$$$function__4_get_outbound_ssl_context.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_OUTBOUND_SSL_CONTEXT",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_TLS_STATE_LOCK",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_build_outbound_ssl_context",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$json",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_OUTBOUND_TLS_STATUS",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__5_get_outbound_tls_status",
+      "simple_name": "get_outbound_tls_status",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__5_get_outbound_tls_status",
+      "address": "0x0000000100cf51c4",
+      "size_to_next_symbol": 1336,
+      "instruction_lines": 334,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 4,
+        "call": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$get_outbound_ssl_context",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_OUTBOUND_TLS_STATUS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$get_outbound_ssl_context",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_OUTBOUND_TLS_STATUS",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__6_is_loopback_http_url",
+      "simple_name": "is_loopback_http_url",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__6_is_loopback_http_url",
+      "address": "0x0000000100cf5820",
+      "size_to_next_symbol": 3576,
+      "instruction_lines": 894,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 10,
+        "exception": 12,
+        "call": 4,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 10
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$urllib",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d9c",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$ipaddress",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$urllib",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$ipaddress",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__7_urlopen",
+      "simple_name": "urlopen",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__7_urlopen",
+      "address": "0x0000000100cf6860",
+      "size_to_next_symbol": 3152,
+      "instruction_lines": 788,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bcd70",
+          "cold_index": 1,
+          "size_to_next_symbol": 140
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 7,
+        "call": 5,
+        "dict": 5,
+        "sequence": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_dict",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_HAS_ITEM",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$get_outbound_ssl_context",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$outbound_http_transport$$$function__7_urlopen.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$outbound_http_transport$$$function__7_urlopen.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$get_outbound_ssl_context",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__8_build_opener",
+      "simple_name": "build_opener",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__8_build_opener",
+      "address": "0x0000000100cf74b0",
+      "size_to_next_symbol": 1716,
+      "instruction_lines": 429,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 5,
+        "call": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$get_outbound_ssl_context",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_list",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$get_outbound_ssl_context",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__9___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__9___init__",
+      "address": "0x0000000100cf7b64",
+      "size_to_next_symbol": 1656,
+      "instruction_lines": 414,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_SharedTlsHttpAdapter.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_SUPER0",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__10_init_poolmanager",
+      "simple_name": "init_poolmanager",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__10_init_poolmanager",
+      "address": "0x0000000100cf81dc",
+      "size_to_next_symbol": 1940,
+      "instruction_lines": 485,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_SharedTlsHttpAdapter.init_poolmanager"
+      ],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2,
+        "string": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_SUPER0",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__11_proxy_manager_for",
+      "simple_name": "proxy_manager_for",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__11_proxy_manager_for",
+      "address": "0x0000000100cf8970",
+      "size_to_next_symbol": 1732,
+      "instruction_lines": 433,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_SharedTlsHttpAdapter.proxy_manager_for"
+      ],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2,
+        "string": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_SUPER0",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__12_cert_verify",
+      "simple_name": "cert_verify",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__12_cert_verify",
+      "address": "0x0000000100cf9034",
+      "size_to_next_symbol": 1924,
+      "instruction_lines": 481,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_SharedTlsHttpAdapter.cert_verify"
+      ],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "exception": 2,
+        "subscript": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__13_get_requests_session",
+      "simple_name": "get_requests_session",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__13_get_requests_session",
+      "address": "0x0000000100cf97b8",
+      "size_to_next_symbol": 3124,
+      "instruction_lines": 781,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bcdfc",
+          "cold_index": 1,
+          "size_to_next_symbol": 40
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 14,
+        "call": 9,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_REQUESTS_SESSION",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$requests",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_TLS_STATE_LOCK",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_SharedTlsHttpAdapter",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$get_outbound_ssl_context",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_UPDATE_STRING_DICT0",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$outbound_http_transport$$$function__13_get_requests_session.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_REQUESTS_SESSION",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$requests",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_TLS_STATE_LOCK",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_SharedTlsHttpAdapter",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$get_outbound_ssl_context",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__14__request",
+      "simple_name": "_request",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__14__request",
+      "address": "0x0000000100cfa634",
+      "size_to_next_symbol": 1736,
+      "instruction_lines": 434,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bce24",
+          "cold_index": 1,
+          "size_to_next_symbol": 140
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_RequestsClient._request"
+      ],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "dict": 2,
+        "call": 2,
+        "attribute": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_HAS_ITEM",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$outbound_http_transport$$$function__14__request.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$outbound_http_transport$$$function__14__request.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__15_get",
+      "simple_name": "get",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__15_get",
+      "address": "0x0000000100cfacfc",
+      "size_to_next_symbol": 1276,
+      "instruction_lines": 319,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_RequestsClient.get"
+      ],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__16_post",
+      "simple_name": "post",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__16_post",
+      "address": "0x0000000100cfb1f8",
+      "size_to_next_symbol": 1276,
+      "instruction_lines": 319,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_RequestsClient.post"
+      ],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__17_put",
+      "simple_name": "put",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__17_put",
+      "address": "0x0000000100cfb6f4",
+      "size_to_next_symbol": 1276,
+      "instruction_lines": 319,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_RequestsClient.put"
+      ],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__18_patch",
+      "simple_name": "patch",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__18_patch",
+      "address": "0x0000000100cfbbf0",
+      "size_to_next_symbol": 1276,
+      "instruction_lines": 319,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_RequestsClient.patch"
+      ],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__19_delete",
+      "simple_name": "delete",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__19_delete",
+      "address": "0x0000000100cfc0ec",
+      "size_to_next_symbol": 1276,
+      "instruction_lines": 319,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_RequestsClient.delete"
+      ],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__20_head",
+      "simple_name": "head",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__20_head",
+      "address": "0x0000000100cfc5e8",
+      "size_to_next_symbol": 1276,
+      "instruction_lines": 319,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_RequestsClient.head"
+      ],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__21_options",
+      "simple_name": "options",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__21_options",
+      "address": "0x0000000100cfcae4",
+      "size_to_next_symbol": 1276,
+      "instruction_lines": 319,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_RequestsClient.options"
+      ],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__22_request",
+      "simple_name": "request",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__22_request",
+      "address": "0x0000000100cfcfe0",
+      "size_to_next_symbol": 1780,
+      "instruction_lines": 445,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "urllib.request",
+        "_RequestsClient.request"
+      ],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2,
+        "string": 1,
+        "call": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__23_exceptions",
+      "simple_name": "exceptions",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__23_exceptions",
+      "address": "0x0000000100cfd6d4",
+      "size_to_next_symbol": 1240,
+      "instruction_lines": 310,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "_RequestsClient.exceptions"
+      ],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 5,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$requests",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$requests",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__24_get_requests_client",
+      "simple_name": "get_requests_client",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__24_get_requests_client",
+      "address": "0x0000000100cfdbac",
+      "size_to_next_symbol": 1256,
+      "instruction_lines": 314,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bceb0",
+          "cold_index": 1,
+          "size_to_next_symbol": 140
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 4,
+        "call": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$requests",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$outbound_http_transport$$$function__24_get_requests_client.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$outbound_http_transport$$$function__24_get_requests_client.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$requests",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.outbound_http_transport",
+      "function_path": "function__25__reset_outbound_tls_state_for_tests",
+      "simple_name": "_reset_outbound_tls_state_for_tests",
+      "symbol": "_impl_backend$services$outbound_http_transport$$$function__25__reset_outbound_tls_state_for_tests",
+      "address": "0x0000000100cfe094",
+      "size_to_next_symbol": 2712,
+      "instruction_lines": 678,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bcf3c",
+          "cold_index": 1,
+          "size_to_next_symbol": 40
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/outbound_http_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 13,
+        "call": 5
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_UPDATE_STRING_DICT0",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_REQUESTS_SESSION",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_TLS_STATE_LOCK",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$outbound_http_transport$$$function__25__reset_outbound_tls_state_for_tests.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$outbound_http_transport$$$function__25__reset_outbound_tls_state_for_tests.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_REQUESTS_SESSION",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$outbound_http_transport$_TLS_STATE_LOCK",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

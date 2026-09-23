@@ -1,0 +1,10 @@
+{
+  "function_labels_total": 1924,
+  "primary_functions": 1453,
+  "cold_blocks_as_symbols": 471,
+  "modules": 89,
+  "primary_basic_blocks": 358206,
+  "primary_edges": 574599,
+  "primary_calls": 152804,
+  "selected_dot": 111
+}

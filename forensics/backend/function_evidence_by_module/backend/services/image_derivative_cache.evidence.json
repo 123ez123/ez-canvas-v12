@@ -1,0 +1,247 @@
+{
+  "module": "backend.services.image_derivative_cache",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/image_derivative_cache.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      ".image-derivative-cache",
+      ".json",
+      ".tmp",
+      "collect_cached_derivatives.<locals>.<genexpr>",
+      "Versioned derivative metadata; bounded per-source single flight.",
+      ".0",
+      "<module backend.services.image_derivative_cache>"
+    ],
+    "diagnostic_strings": [
+      "OSError",
+      "ValueError",
+      "KeyError",
+      "TypeError"
+    ],
+    "string_count": 60
+  },
+  "functions": [
+    {
+      "module": "backend.services.image_derivative_cache",
+      "function_path": "function__1__stamp",
+      "simple_name": "_stamp",
+      "symbol": "_impl_backend$services$image_derivative_cache$$$function__1__stamp",
+      "address": "0x0000000100bb4b64",
+      "size_to_next_symbol": 1160,
+      "instruction_lines": 290,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "path",
+        "stat"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/image_derivative_cache.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_STAT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.image_derivative_cache",
+      "function_path": "function__2_collect_cached_derivatives",
+      "simple_name": "collect_cached_derivatives",
+      "symbol": "_impl_backend$services$image_derivative_cache$$$function__2_collect_cached_derivatives",
+      "address": "0x0000000100bb4fec",
+      "size_to_next_symbol": 15496,
+      "instruction_lines": 3874,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b5a18",
+          "cold_index": 1,
+          "size_to_next_symbol": 172
+        },
+        {
+          "address": "0x00000001024b5ac4",
+          "cold_index": 2,
+          "size_to_next_symbol": 64
+        }
+      ],
+      "co_varnames_candidate": [
+        "source",
+        "root",
+        "recipe",
+        "create",
+        "resolve_output",
+        "key",
+        "cache_path",
+        "stamp",
+        "stream",
+        "cached",
+        "payload",
+        "outputs",
+        "record",
+        "temporary"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/image_derivative_cache.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 36,
+        "subscript": 8,
+        "attribute": 6,
+        "call": 30,
+        "filesystem": 8,
+        "string": 6,
+        "sequence": 3,
+        "iteration": 7,
+        "comparison": 3,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 10
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 8
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 8
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 6
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 6
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 4
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 4
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_UNICODE",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$image_derivative_cache$_stamp",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$image_derivative_cache$$$function__2_collect_cached_derivatives.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$image_derivative_cache$$$function__2_collect_cached_derivatives.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$image_derivative_cache$_stamp",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$image_derivative_cache$_LOCKS",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$image_derivative_cache$json",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$image_derivative_cache$$$function__2_collect_cached_derivatives$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$image_derivative_cache$secrets",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

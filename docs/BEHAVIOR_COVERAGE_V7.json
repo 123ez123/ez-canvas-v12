@@ -1,0 +1,78 @@
+{
+  "behavior_files": 16,
+  "behavior_function_defs": 402,
+  "behavior_class_defs": 14,
+  "behavior_unique_function_names": 321,
+  "modules": {
+    "dreamina_cli_service": {
+      "native_unique_named": 132,
+      "behavior_name_matches": 114,
+      "coverage_percent": 86.4,
+      "missing": [
+        "_cleanup_stale_login_processes",
+        "_ensure_command_path",
+        "_ensure_managed_cli",
+        "_finalize_login_runtime",
+        "_get_active_login_proc",
+        "_is_login_command",
+        "_list_windows_dreamina_processes",
+        "_lookup_flattened_output",
+        "_mark_login_timeout",
+        "_mark_qr_ready",
+        "_monitor_login_process",
+        "_remember_flattened_output",
+        "_resolve_managed_cli_binary",
+        "_resolve_stored_output_path",
+        "_start_login_subprocess",
+        "_start_oauth_checklogin",
+        "_terminate_login_process",
+        "on_timeout"
+      ]
+    },
+    "local_media_processing_route_service": {
+      "native_unique_named": 37,
+      "behavior_name_matches": 37,
+      "coverage_percent": 100.0,
+      "missing": []
+    },
+    "person_replacement_model_pack_route_service": {
+      "native_unique_named": 41,
+      "behavior_name_matches": 33,
+      "coverage_percent": 80.5,
+      "missing": [
+        "_configured_model_sources",
+        "_configured_orientation_model_path",
+        "_configured_reid_model_sources",
+        "_download_from_sources",
+        "_download_to_file",
+        "_install",
+        "_mark_installed_progress",
+        "select_video_keyframe"
+      ]
+    },
+    "comfyui_route_service": {
+      "native_unique_named": 26,
+      "behavior_name_matches": 26,
+      "coverage_percent": 100.0,
+      "missing": []
+    },
+    "canvas_collaboration/room_service": {
+      "native_unique_named": 14,
+      "behavior_name_matches": 14,
+      "coverage_percent": 100.0,
+      "missing": []
+    },
+    "canvas_collaboration/document": {
+      "native_unique_named": 6,
+      "behavior_name_matches": 6,
+      "coverage_percent": 100.0,
+      "missing": []
+    },
+    "canvas_collaboration/assets": {
+      "native_unique_named": 7,
+      "behavior_name_matches": 7,
+      "coverage_percent": 100.0,
+      "missing": []
+    }
+  }
+}

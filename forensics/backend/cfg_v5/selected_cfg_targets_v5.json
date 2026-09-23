@@ -1,0 +1,1112 @@
+[
+  {
+    "module": "backend.services.story_document_route_service",
+    "symbol": "_impl_backend$services$story_document_route_service$$$function__13__extract_docx",
+    "address": 4309842080,
+    "instruction_count": 2813,
+    "branch_count": 388,
+    "cyclomatic_proxy": 300,
+    "basic_block_count": 522,
+    "edge_count": 820
+  },
+  {
+    "module": "backend.services.story_document_route_service",
+    "symbol": "_impl_backend$services$story_document_route_service$$$function__15__extract_pdf",
+    "address": 4309856140,
+    "instruction_count": 2416,
+    "branch_count": 339,
+    "cyclomatic_proxy": 248,
+    "basic_block_count": 449,
+    "edge_count": 695
+  },
+  {
+    "module": "backend.services.story_document_route_service",
+    "symbol": "_impl_backend$services$story_document_route_service$$$function__9__parse_multipart_file",
+    "address": 4309820452,
+    "instruction_count": 1876,
+    "branch_count": 302,
+    "cyclomatic_proxy": 222,
+    "basic_block_count": 380,
+    "edge_count": 600
+  },
+  {
+    "module": "backend.services.story_document_route_service",
+    "symbol": "_impl_backend$services$story_document_route_service$$$function__12__validate_docx_archive",
+    "address": 4309836860,
+    "instruction_count": 1305,
+    "branch_count": 220,
+    "cyclomatic_proxy": 166,
+    "basic_block_count": 287,
+    "edge_count": 451
+  },
+  {
+    "module": "backend.services.story_document_route_service",
+    "symbol": "_impl_backend$services$story_document_route_service$$$function__17_handle_post",
+    "address": 4309872964,
+    "instruction_count": 1337,
+    "branch_count": 209,
+    "cyclomatic_proxy": 157,
+    "basic_block_count": 257,
+    "edge_count": 412
+  },
+  {
+    "module": "backend.services.story_document_route_service",
+    "symbol": "_impl_backend$services$story_document_route_service$$$function__16__extract_document",
+    "address": 4309867508,
+    "instruction_count": 1191,
+    "branch_count": 172,
+    "cyclomatic_proxy": 136,
+    "basic_block_count": 221,
+    "edge_count": 355
+  },
+  {
+    "module": "backend.services.story_document_route_service",
+    "symbol": "_impl_backend$services$story_document_route_service$$$function__11__extract_txt",
+    "address": 4309832736,
+    "instruction_count": 1031,
+    "branch_count": 174,
+    "cyclomatic_proxy": 134,
+    "basic_block_count": 223,
+    "edge_count": 355
+  },
+  {
+    "module": "backend.services.story_document_route_service",
+    "symbol": "_impl_backend$services$story_document_route_service$$$function__1___init__",
+    "address": 4309804100,
+    "instruction_count": 586,
+    "branch_count": 107,
+    "cyclomatic_proxy": 91,
+    "basic_block_count": 132,
+    "edge_count": 221
+  },
+  {
+    "module": "backend.services.story_document_route_service",
+    "symbol": "_impl_backend$services$story_document_route_service$$$function__2___init__",
+    "address": 4309806652,
+    "instruction_count": 611,
+    "branch_count": 100,
+    "cyclomatic_proxy": 88,
+    "basic_block_count": 114,
+    "edge_count": 200
+  },
+  {
+    "module": "backend.services.story_document_route_service",
+    "symbol": "_impl_backend$services$story_document_route_service$$$function__6__safe_file_name",
+    "address": 4309813276,
+    "instruction_count": 550,
+    "branch_count": 102,
+    "cyclomatic_proxy": 84,
+    "basic_block_count": 127,
+    "edge_count": 209
+  },
+  {
+    "module": "backend.services.story_document_route_service",
+    "symbol": "_impl_backend$services$story_document_route_service$$$function__8__finalize_text",
+    "address": 4309817928,
+    "instruction_count": 631,
+    "branch_count": 104,
+    "cyclomatic_proxy": 82,
+    "basic_block_count": 126,
+    "edge_count": 206
+  },
+  {
+    "module": "backend.services.story_document_route_service",
+    "symbol": "_impl_backend$services$story_document_route_service$$$function__5__content_type",
+    "address": 4309810728,
+    "instruction_count": 480,
+    "branch_count": 84,
+    "cyclomatic_proxy": 70,
+    "basic_block_count": 106,
+    "edge_count": 174
+  },
+  {
+    "module": "backend.services.canvas_collaboration.assets",
+    "symbol": "_impl_backend$services$canvas_collaboration$assets$$$function__7_transfer_asset",
+    "address": 4301662744,
+    "instruction_count": 6238,
+    "branch_count": 814,
+    "cyclomatic_proxy": 631,
+    "basic_block_count": 1103,
+    "edge_count": 1732
+  },
+  {
+    "module": "backend.services.canvas_collaboration.assets",
+    "symbol": "_impl_backend$services$canvas_collaboration$assets$$$function__6_register_source",
+    "address": 4301655592,
+    "instruction_count": 1715,
+    "branch_count": 245,
+    "cyclomatic_proxy": 197,
+    "basic_block_count": 307,
+    "edge_count": 502
+  },
+  {
+    "module": "backend.services.canvas_collaboration.assets",
+    "symbol": "_impl_backend$services$canvas_collaboration$assets$$$function__4_asset_source",
+    "address": 4301648248,
+    "instruction_count": 876,
+    "branch_count": 143,
+    "cyclomatic_proxy": 116,
+    "basic_block_count": 175,
+    "edge_count": 289
+  },
+  {
+    "module": "backend.services.canvas_collaboration.assets",
+    "symbol": "_impl_backend$services$canvas_collaboration$assets$$$function__3_file_hash",
+    "address": 4301641732,
+    "instruction_count": 976,
+    "branch_count": 154,
+    "cyclomatic_proxy": 115,
+    "basic_block_count": 197,
+    "edge_count": 310
+  },
+  {
+    "module": "backend.services.canvas_collaboration.assets",
+    "symbol": "_impl_backend$services$canvas_collaboration$assets$$$function__5_describe_source",
+    "address": 4301652368,
+    "instruction_count": 587,
+    "branch_count": 92,
+    "cyclomatic_proxy": 74,
+    "basic_block_count": 118,
+    "edge_count": 190
+  },
+  {
+    "module": "backend.services.canvas_collaboration.assets",
+    "symbol": "_impl_backend$services$canvas_collaboration$assets$$$function__1_source_mime",
+    "address": 4301635896,
+    "instruction_count": 468,
+    "branch_count": 84,
+    "cyclomatic_proxy": 71,
+    "basic_block_count": 103,
+    "edge_count": 172
+  },
+  {
+    "module": "backend.services.canvas_collaboration.assets",
+    "symbol": "_impl_backend$services$canvas_collaboration$assets$$$function__2_validate_media",
+    "address": 4301639188,
+    "instruction_count": 563,
+    "branch_count": 92,
+    "cyclomatic_proxy": 70,
+    "basic_block_count": 115,
+    "edge_count": 183
+  },
+  {
+    "module": "backend.services.canvas_collaboration.assets",
+    "symbol": "_impl_backend$services$canvas_collaboration$assets$$$function__3_file_hash$$$function__1_lambda",
+    "address": 4301646708,
+    "instruction_count": 312,
+    "branch_count": 53,
+    "cyclomatic_proxy": 48,
+    "basic_block_count": 71,
+    "edge_count": 117
+  },
+  {
+    "module": "backend.services.canvas_collaboration.document",
+    "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__4_validate_graph",
+    "address": 4301933384,
+    "instruction_count": 2659,
+    "branch_count": 389,
+    "cyclomatic_proxy": 299,
+    "basic_block_count": 534,
+    "edge_count": 831
+  },
+  {
+    "module": "backend.services.canvas_collaboration.document",
+    "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__3_validate_value",
+    "address": 4301922940,
+    "instruction_count": 1958,
+    "branch_count": 316,
+    "cyclomatic_proxy": 237,
+    "basic_block_count": 420,
+    "edge_count": 655
+  },
+  {
+    "module": "backend.services.canvas_collaboration.document",
+    "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__5_apply_changes",
+    "address": 4301947848,
+    "instruction_count": 2024,
+    "branch_count": 268,
+    "cyclomatic_proxy": 203,
+    "basic_block_count": 382,
+    "edge_count": 583
+  },
+  {
+    "module": "backend.services.canvas_collaboration.document",
+    "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__1_require",
+    "address": 4301919232,
+    "instruction_count": 463,
+    "branch_count": 84,
+    "cyclomatic_proxy": 67,
+    "basic_block_count": 99,
+    "edge_count": 164
+  },
+  {
+    "module": "backend.services.canvas_collaboration.document",
+    "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__2_valid_id",
+    "address": 4301921276,
+    "instruction_count": 416,
+    "branch_count": 76,
+    "cyclomatic_proxy": 63,
+    "basic_block_count": 92,
+    "edge_count": 153
+  },
+  {
+    "module": "backend.services.canvas_collaboration.document",
+    "symbol": "_impl_backend$services$canvas_collaboration$document$$$function__6_asset_ids",
+    "address": 4301956820,
+    "instruction_count": 50,
+    "branch_count": 3,
+    "cyclomatic_proxy": 2,
+    "basic_block_count": 5,
+    "edge_count": 5
+  },
+  {
+    "module": "backend.services.canvas_collaboration.room_service",
+    "symbol": "_impl_backend$services$canvas_collaboration$room_service$$$function__12_rpc",
+    "address": 4302472640,
+    "instruction_count": 31218,
+    "branch_count": 2755,
+    "cyclomatic_proxy": 2133,
+    "basic_block_count": 3518,
+    "edge_count": 5649
+  },
+  {
+    "module": "backend.services.canvas_collaboration.room_service",
+    "symbol": "_impl_backend$services$canvas_collaboration$room_service$$$function__8_host_rpc",
+    "address": 4302436480,
+    "instruction_count": 3094,
+    "branch_count": 450,
+    "cyclomatic_proxy": 353,
+    "basic_block_count": 561,
+    "edge_count": 912
+  },
+  {
+    "module": "backend.services.canvas_collaboration.room_service",
+    "symbol": "_impl_backend$services$canvas_collaboration$room_service$$$function__7_metadata",
+    "address": 4302422988,
+    "instruction_count": 2688,
+    "branch_count": 386,
+    "cyclomatic_proxy": 296,
+    "basic_block_count": 502,
+    "edge_count": 796
+  },
+  {
+    "module": "backend.services.canvas_collaboration.room_service",
+    "symbol": "_impl_backend$services$canvas_collaboration$room_service$$$function__10_register_local_asset",
+    "address": 4302452444,
+    "instruction_count": 2366,
+    "branch_count": 361,
+    "cyclomatic_proxy": 276,
+    "basic_block_count": 454,
+    "edge_count": 728
+  },
+  {
+    "module": "backend.services.canvas_collaboration.room_service",
+    "symbol": "_impl_backend$services$canvas_collaboration$room_service$$$function__11_finalize_upload",
+    "address": 4302462492,
+    "instruction_count": 2391,
+    "branch_count": 346,
+    "cyclomatic_proxy": 272,
+    "basic_block_count": 451,
+    "edge_count": 721
+  },
+  {
+    "module": "backend.services.canvas_collaboration.room_service",
+    "symbol": "_impl_backend$services$canvas_collaboration$room_service$$$function__14_clear_presence",
+    "address": 4302610992,
+    "instruction_count": 1443,
+    "branch_count": 214,
+    "cyclomatic_proxy": 173,
+    "basic_block_count": 296,
+    "edge_count": 467
+  },
+  {
+    "module": "backend.services.canvas_collaboration.room_service",
+    "symbol": "_impl_backend$services$canvas_collaboration$room_service$$$function__2_local_asset",
+    "address": 4302391592,
+    "instruction_count": 1360,
+    "branch_count": 196,
+    "cyclomatic_proxy": 156,
+    "basic_block_count": 251,
+    "edge_count": 405
+  },
+  {
+    "module": "backend.services.canvas_collaboration.room_service",
+    "symbol": "_impl_backend$services$canvas_collaboration$room_service$$$function__3___init__",
+    "address": 4302402136,
+    "instruction_count": 1507,
+    "branch_count": 205,
+    "cyclomatic_proxy": 151,
+    "basic_block_count": 261,
+    "edge_count": 410
+  },
+  {
+    "module": "backend.services.canvas_collaboration.room_service",
+    "symbol": "_impl_backend$services$canvas_collaboration$room_service$$$function__6_live_presence",
+    "address": 4302418932,
+    "instruction_count": 1014,
+    "branch_count": 175,
+    "cyclomatic_proxy": 132,
+    "basic_block_count": 220,
+    "edge_count": 350
+  },
+  {
+    "module": "backend.services.canvas_collaboration.room_service",
+    "symbol": "_impl_backend$services$canvas_collaboration$room_service$$$function__5_member",
+    "address": 4302415640,
+    "instruction_count": 823,
+    "branch_count": 121,
+    "cyclomatic_proxy": 103,
+    "basic_block_count": 149,
+    "edge_count": 250
+  },
+  {
+    "module": "backend.services.canvas_collaboration.room_service",
+    "symbol": "_impl_backend$services$canvas_collaboration$room_service$$$function__9_stop_hosting",
+    "address": 4302449440,
+    "instruction_count": 751,
+    "branch_count": 127,
+    "cyclomatic_proxy": 99,
+    "basic_block_count": 161,
+    "edge_count": 258
+  },
+  {
+    "module": "backend.services.canvas_collaboration.room_service",
+    "symbol": "_impl_backend$services$canvas_collaboration$room_service$$$function__13_name",
+    "address": 4302609420,
+    "instruction_count": 393,
+    "branch_count": 73,
+    "cyclomatic_proxy": 59,
+    "basic_block_count": 89,
+    "edge_count": 146
+  },
+  {
+    "module": "backend.services.media_file_route_service",
+    "symbol": "_impl_backend$services$media_file_route_service$$$function__49__handle_save_output_from_url",
+    "address": 4308118360,
+    "instruction_count": 7986,
+    "branch_count": 989,
+    "cyclomatic_proxy": 773,
+    "basic_block_count": 1337,
+    "edge_count": 2108
+  },
+  {
+    "module": "backend.services.media_file_route_service",
+    "symbol": "_impl_backend$services$media_file_route_service$$$function__58__handle_output_files_list",
+    "address": 4308194736,
+    "instruction_count": 7714,
+    "branch_count": 925,
+    "cyclomatic_proxy": 726,
+    "basic_block_count": 1254,
+    "edge_count": 1978
+  },
+  {
+    "module": "backend.services.media_file_route_service",
+    "symbol": "_impl_backend$services$media_file_route_service$$$function__56__handle_grid_tiles_crop",
+    "address": 4308166776,
+    "instruction_count": 5875,
+    "branch_count": 693,
+    "cyclomatic_proxy": 563,
+    "basic_block_count": 940,
+    "edge_count": 1501
+  },
+  {
+    "module": "backend.services.media_file_route_service",
+    "symbol": "_impl_backend$services$media_file_route_service$$$function__63__handle_output_files_delete",
+    "address": 4308251912,
+    "instruction_count": 4412,
+    "branch_count": 575,
+    "cyclomatic_proxy": 448,
+    "basic_block_count": 787,
+    "edge_count": 1233
+  },
+  {
+    "module": "backend.services.media_file_route_service",
+    "symbol": "_impl_backend$services$media_file_route_service$$$function__41__handle_save_output",
+    "address": 4308077116,
+    "instruction_count": 3756,
+    "branch_count": 532,
+    "cyclomatic_proxy": 417,
+    "basic_block_count": 698,
+    "edge_count": 1113
+  },
+  {
+    "module": "backend.services.media_file_route_service",
+    "symbol": "_impl_backend$services$media_file_route_service$$$function__37__handle_upload",
+    "address": 4308033504,
+    "instruction_count": 3750,
+    "branch_count": 520,
+    "cyclomatic_proxy": 411,
+    "basic_block_count": 708,
+    "edge_count": 1117
+  },
+  {
+    "module": "backend.services.media_file_route_service",
+    "symbol": "_impl_backend$services$media_file_route_service$$$function__38__handle_stage_asset_upload",
+    "address": 4308048504,
+    "instruction_count": 2914,
+    "branch_count": 408,
+    "cyclomatic_proxy": 325,
+    "basic_block_count": 536,
+    "edge_count": 859
+  },
+  {
+    "module": "backend.services.media_file_route_service",
+    "symbol": "_impl_backend$services$media_file_route_service$$$function__35__generate_image_derivative_payload",
+    "address": 4308016912,
+    "instruction_count": 2743,
+    "branch_count": 396,
+    "cyclomatic_proxy": 318,
+    "basic_block_count": 507,
+    "edge_count": 823
+  },
+  {
+    "module": "backend.services.media_file_route_service",
+    "symbol": "_impl_backend$services$media_file_route_service$$$function__72__read_output_media_dimensions",
+    "address": 4308301528,
+    "instruction_count": 2635,
+    "branch_count": 376,
+    "cyclomatic_proxy": 294,
+    "basic_block_count": 515,
+    "edge_count": 807
+  },
+  {
+    "module": "backend.services.media_file_route_service",
+    "symbol": "_impl_backend$services$media_file_route_service$$$function__61__collect_output_derivative_delete_targets",
+    "address": 4308235024,
+    "instruction_count": 2253,
+    "branch_count": 337,
+    "cyclomatic_proxy": 273,
+    "basic_block_count": 463,
+    "edge_count": 734
+  },
+  {
+    "module": "backend.services.media_file_route_service",
+    "symbol": "_impl_backend$services$media_file_route_service$$$function__45__quote_download_url_for_request",
+    "address": 4308101336,
+    "instruction_count": 2240,
+    "branch_count": 340,
+    "cyclomatic_proxy": 268,
+    "basic_block_count": 437,
+    "edge_count": 703
+  },
+  {
+    "module": "backend.services.media_file_route_service",
+    "symbol": "_impl_backend$services$media_file_route_service$$$function__62__remove_output_index_references",
+    "address": 4308244036,
+    "instruction_count": 1969,
+    "branch_count": 332,
+    "cyclomatic_proxy": 263,
+    "basic_block_count": 433,
+    "edge_count": 694
+  },
+  {
+    "module": "backend.services.local_media_processing_route_service",
+    "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__37__handle_video_compose",
+    "address": 4307822400,
+    "instruction_count": 6277,
+    "branch_count": 767,
+    "cyclomatic_proxy": 603,
+    "basic_block_count": 1029,
+    "edge_count": 1630
+  },
+  {
+    "module": "backend.services.local_media_processing_route_service",
+    "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__30__handle_video_storyboard_frames",
+    "address": 4307713904,
+    "instruction_count": 6078,
+    "branch_count": 681,
+    "cyclomatic_proxy": 557,
+    "basic_block_count": 960,
+    "edge_count": 1515
+  },
+  {
+    "module": "backend.services.local_media_processing_route_service",
+    "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__38__handle_video_meta",
+    "address": 4307847508,
+    "instruction_count": 4027,
+    "branch_count": 556,
+    "cyclomatic_proxy": 462,
+    "basic_block_count": 764,
+    "edge_count": 1224
+  },
+  {
+    "module": "backend.services.local_media_processing_route_service",
+    "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__34__handle_audio_compose",
+    "address": 4307779368,
+    "instruction_count": 4457,
+    "branch_count": 565,
+    "cyclomatic_proxy": 438,
+    "basic_block_count": 766,
+    "edge_count": 1202
+  },
+  {
+    "module": "backend.services.local_media_processing_route_service",
+    "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__33__handle_video_clip_export",
+    "address": 4307761380,
+    "instruction_count": 4497,
+    "branch_count": 542,
+    "cyclomatic_proxy": 430,
+    "basic_block_count": 729,
+    "edge_count": 1157
+  },
+  {
+    "module": "backend.services.local_media_processing_route_service",
+    "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__26__merge_storyboard_segments_to_limit",
+    "address": 4307684120,
+    "instruction_count": 2823,
+    "branch_count": 472,
+    "cyclomatic_proxy": 366,
+    "basic_block_count": 606,
+    "edge_count": 970
+  },
+  {
+    "module": "backend.services.local_media_processing_route_service",
+    "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__36__handle_video_separate_audio_video",
+    "address": 4307808676,
+    "instruction_count": 3431,
+    "branch_count": 412,
+    "cyclomatic_proxy": 342,
+    "basic_block_count": 555,
+    "edge_count": 895
+  },
+  {
+    "module": "backend.services.local_media_processing_route_service",
+    "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__31__handle_video_cut",
+    "address": 4307738216,
+    "instruction_count": 3097,
+    "branch_count": 373,
+    "cyclomatic_proxy": 300,
+    "basic_block_count": 507,
+    "edge_count": 805
+  },
+  {
+    "module": "backend.services.local_media_processing_route_service",
+    "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__35__handle_video_reverse",
+    "address": 4307797196,
+    "instruction_count": 2870,
+    "branch_count": 360,
+    "cyclomatic_proxy": 286,
+    "basic_block_count": 479,
+    "edge_count": 763
+  },
+  {
+    "module": "backend.services.local_media_processing_route_service",
+    "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__32__handle_audio_cut",
+    "address": 4307750604,
+    "instruction_count": 2694,
+    "branch_count": 336,
+    "cyclomatic_proxy": 272,
+    "basic_block_count": 447,
+    "edge_count": 717
+  },
+  {
+    "module": "backend.services.local_media_processing_route_service",
+    "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__22__extract_video_poster_fields",
+    "address": 4307664592,
+    "instruction_count": 2518,
+    "branch_count": 308,
+    "cyclomatic_proxy": 258,
+    "basic_block_count": 411,
+    "edge_count": 667
+  },
+  {
+    "module": "backend.services.local_media_processing_route_service",
+    "symbol": "_impl_backend$services$local_media_processing_route_service$$$function__28__detect_storyboard_scene_segments",
+    "address": 4307702300,
+    "instruction_count": 2198,
+    "branch_count": 316,
+    "cyclomatic_proxy": 255,
+    "basic_block_count": 436,
+    "edge_count": 689
+  },
+  {
+    "module": "backend.services.comfyui_route_service",
+    "symbol": "_impl_backend$services$comfyui_route_service$$$function__14__normalize_base_url",
+    "address": 4303485600,
+    "instruction_count": 3325,
+    "branch_count": 454,
+    "cyclomatic_proxy": 346,
+    "basic_block_count": 597,
+    "edge_count": 941
+  },
+  {
+    "module": "backend.services.comfyui_route_service",
+    "symbol": "_impl_backend$services$comfyui_route_service$$$function__17__post_json",
+    "address": 4303505708,
+    "instruction_count": 2306,
+    "branch_count": 337,
+    "cyclomatic_proxy": 266,
+    "basic_block_count": 423,
+    "edge_count": 687
+  },
+  {
+    "module": "backend.services.comfyui_route_service",
+    "symbol": "_impl_backend$services$comfyui_route_service$$$function__18__get_remote",
+    "address": 4303515084,
+    "instruction_count": 2276,
+    "branch_count": 320,
+    "cyclomatic_proxy": 254,
+    "basic_block_count": 401,
+    "edge_count": 653
+  },
+  {
+    "module": "backend.services.comfyui_route_service",
+    "symbol": "_impl_backend$services$comfyui_route_service$$$function__20__handle_history",
+    "address": 4303530408,
+    "instruction_count": 2034,
+    "branch_count": 308,
+    "cyclomatic_proxy": 250,
+    "basic_block_count": 403,
+    "edge_count": 651
+  },
+  {
+    "module": "backend.services.comfyui_route_service",
+    "symbol": "_impl_backend$services$comfyui_route_service$$$function__22__handle_upload",
+    "address": 4303545644,
+    "instruction_count": 1838,
+    "branch_count": 267,
+    "cyclomatic_proxy": 214,
+    "basic_block_count": 344,
+    "edge_count": 556
+  },
+  {
+    "module": "backend.services.comfyui_route_service",
+    "symbol": "_impl_backend$services$comfyui_route_service$$$function__21__handle_view",
+    "address": 4303538544,
+    "instruction_count": 1775,
+    "branch_count": 265,
+    "cyclomatic_proxy": 212,
+    "basic_block_count": 357,
+    "edge_count": 567
+  },
+  {
+    "module": "backend.services.comfyui_route_service",
+    "symbol": "_impl_backend$services$comfyui_route_service$$$function__19__handle_prompt",
+    "address": 4303524188,
+    "instruction_count": 1316,
+    "branch_count": 189,
+    "cyclomatic_proxy": 149,
+    "basic_block_count": 251,
+    "edge_count": 398
+  },
+  {
+    "module": "backend.services.comfyui_route_service",
+    "symbol": "_impl_backend$services$comfyui_route_service$$$function__13__resolve_host_addresses_default",
+    "address": 4303481512,
+    "instruction_count": 970,
+    "branch_count": 167,
+    "cyclomatic_proxy": 134,
+    "basic_block_count": 216,
+    "edge_count": 348
+  },
+  {
+    "module": "backend.services.comfyui_route_service",
+    "symbol": "_impl_backend$services$comfyui_route_service$$$function__23__handle_system_stats",
+    "address": 4303552996,
+    "instruction_count": 923,
+    "branch_count": 157,
+    "cyclomatic_proxy": 125,
+    "basic_block_count": 200,
+    "edge_count": 323
+  },
+  {
+    "module": "backend.services.comfyui_route_service",
+    "symbol": "_impl_backend$services$comfyui_route_service$$$function__24__handle_queue",
+    "address": 4303556688,
+    "instruction_count": 923,
+    "branch_count": 157,
+    "cyclomatic_proxy": 125,
+    "basic_block_count": 200,
+    "edge_count": 323
+  },
+  {
+    "module": "backend.services.comfyui_route_service",
+    "symbol": "_impl_backend$services$comfyui_route_service$$$function__16__join_url",
+    "address": 4303502296,
+    "instruction_count": 853,
+    "branch_count": 143,
+    "cyclomatic_proxy": 117,
+    "basic_block_count": 177,
+    "edge_count": 292
+  },
+  {
+    "module": "backend.services.comfyui_route_service",
+    "symbol": "_impl_backend$services$comfyui_route_service$$$function__5__is_numeric_ipv4_literal_variant",
+    "address": 4303462596,
+    "instruction_count": 613,
+    "branch_count": 126,
+    "cyclomatic_proxy": 102,
+    "basic_block_count": 153,
+    "edge_count": 253
+  },
+  {
+    "module": "backend.services.runninghub_definition_service",
+    "symbol": "_impl_backend$services$runninghub_definition_service$$$function__1_fetch_runninghub_definition",
+    "address": 4309446144,
+    "instruction_count": 2925,
+    "branch_count": 411,
+    "cyclomatic_proxy": 318,
+    "basic_block_count": 532,
+    "edge_count": 848
+  },
+  {
+    "module": "backend.services.person_replacement_model_pack_route_service",
+    "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__39__identify_people",
+    "address": 4308967016,
+    "instruction_count": 6483,
+    "branch_count": 841,
+    "cyclomatic_proxy": 671,
+    "basic_block_count": 1164,
+    "edge_count": 1833
+  },
+  {
+    "module": "backend.services.person_replacement_model_pack_route_service",
+    "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__21__download_from_sources",
+    "address": 4308817648,
+    "instruction_count": 4135,
+    "branch_count": 648,
+    "cyclomatic_proxy": 523,
+    "basic_block_count": 839,
+    "edge_count": 1360
+  },
+  {
+    "module": "backend.services.person_replacement_model_pack_route_service",
+    "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__34__classify_person_orientation",
+    "address": 4308905896,
+    "instruction_count": 4858,
+    "branch_count": 634,
+    "cyclomatic_proxy": 509,
+    "basic_block_count": 835,
+    "edge_count": 1342
+  },
+  {
+    "module": "backend.services.person_replacement_model_pack_route_service",
+    "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__35__decode_yolox_people",
+    "address": 4308926620,
+    "instruction_count": 4056,
+    "branch_count": 581,
+    "cyclomatic_proxy": 452,
+    "basic_block_count": 748,
+    "edge_count": 1198
+  },
+  {
+    "module": "backend.services.person_replacement_model_pack_route_service",
+    "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__36__detect_people_in_image",
+    "address": 4308942844,
+    "instruction_count": 4298,
+    "branch_count": 557,
+    "cyclomatic_proxy": 444,
+    "basic_block_count": 726,
+    "edge_count": 1168
+  },
+  {
+    "module": "backend.services.person_replacement_model_pack_route_service",
+    "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__32__extract_reid_embedding",
+    "address": 4308881748,
+    "instruction_count": 4069,
+    "branch_count": 504,
+    "cyclomatic_proxy": 408,
+    "basic_block_count": 646,
+    "edge_count": 1052
+  },
+  {
+    "module": "backend.services.person_replacement_model_pack_route_service",
+    "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__41_handle_post",
+    "address": 4308998944,
+    "instruction_count": 3686,
+    "branch_count": 496,
+    "cyclomatic_proxy": 393,
+    "basic_block_count": 672,
+    "edge_count": 1063
+  },
+  {
+    "module": "backend.services.person_replacement_model_pack_route_service",
+    "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__22__install",
+    "address": 4308839172,
+    "instruction_count": 3730,
+    "branch_count": 480,
+    "cyclomatic_proxy": 378,
+    "basic_block_count": 624,
+    "edge_count": 1000
+  },
+  {
+    "module": "backend.services.person_replacement_model_pack_route_service",
+    "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__17__read_valid_manifest",
+    "address": 4308790876,
+    "instruction_count": 2929,
+    "branch_count": 444,
+    "cyclomatic_proxy": 353,
+    "basic_block_count": 579,
+    "edge_count": 930
+  },
+  {
+    "module": "backend.services.person_replacement_model_pack_route_service",
+    "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__4___init__",
+    "address": 4308749800,
+    "instruction_count": 1917,
+    "branch_count": 306,
+    "cyclomatic_proxy": 221,
+    "basic_block_count": 366,
+    "edge_count": 585
+  },
+  {
+    "module": "backend.services.person_replacement_model_pack_route_service",
+    "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__16__download_to_file",
+    "address": 4308783464,
+    "instruction_count": 1853,
+    "branch_count": 269,
+    "cyclomatic_proxy": 208,
+    "basic_block_count": 349,
+    "edge_count": 555
+  },
+  {
+    "module": "backend.services.person_replacement_model_pack_route_service",
+    "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__30__normalise_bbox",
+    "address": 4308871924,
+    "instruction_count": 1410,
+    "branch_count": 224,
+    "cyclomatic_proxy": 189,
+    "basic_block_count": 300,
+    "edge_count": 487
+  },
+  {
+    "module": "backend.services.dreamina_route_service",
+    "symbol": "_impl_backend$services$dreamina_route_service$$$function__15_handle_post",
+    "address": 4306730988,
+    "instruction_count": 3094,
+    "branch_count": 430,
+    "cyclomatic_proxy": 339,
+    "basic_block_count": 541,
+    "edge_count": 878
+  },
+  {
+    "module": "backend.services.dreamina_route_service",
+    "symbol": "_impl_backend$services$dreamina_route_service$$$function__14_handle_get",
+    "address": 4306723740,
+    "instruction_count": 1812,
+    "branch_count": 245,
+    "cyclomatic_proxy": 194,
+    "basic_block_count": 322,
+    "edge_count": 514
+  },
+  {
+    "module": "backend.services.dreamina_route_service",
+    "symbol": "_impl_backend$services$dreamina_route_service$$$function__9__start_login_response",
+    "address": 4306707580,
+    "instruction_count": 1002,
+    "branch_count": 159,
+    "cyclomatic_proxy": 128,
+    "basic_block_count": 202,
+    "edge_count": 328
+  },
+  {
+    "module": "backend.services.dreamina_route_service",
+    "symbol": "_impl_backend$services$dreamina_route_service$$$function__10__import_login_response",
+    "address": 4306711588,
+    "instruction_count": 1109,
+    "branch_count": 152,
+    "cyclomatic_proxy": 120,
+    "basic_block_count": 202,
+    "edge_count": 320
+  },
+  {
+    "module": "backend.services.dreamina_route_service",
+    "symbol": "_impl_backend$services$dreamina_route_service$$$function__6__parse_query_flag",
+    "address": 4306698648,
+    "instruction_count": 671,
+    "branch_count": 125,
+    "cyclomatic_proxy": 106,
+    "basic_block_count": 149,
+    "edge_count": 253
+  },
+  {
+    "module": "backend.services.dreamina_route_service",
+    "symbol": "_impl_backend$services$dreamina_route_service$$$function__4__binary",
+    "address": 4306693736,
+    "instruction_count": 604,
+    "branch_count": 119,
+    "cyclomatic_proxy": 97,
+    "basic_block_count": 142,
+    "edge_count": 237
+  },
+  {
+    "module": "backend.services.dreamina_route_service",
+    "symbol": "_impl_backend$services$dreamina_route_service$$$function__12__submit_response",
+    "address": 4306718532,
+    "instruction_count": 726,
+    "branch_count": 107,
+    "cyclomatic_proxy": 88,
+    "basic_block_count": 132,
+    "edge_count": 218
+  },
+  {
+    "module": "backend.services.dreamina_route_service",
+    "symbol": "_impl_backend$services$dreamina_route_service$$$function__8__parse_json_object",
+    "address": 4306703932,
+    "instruction_count": 609,
+    "branch_count": 103,
+    "cyclomatic_proxy": 85,
+    "basic_block_count": 130,
+    "edge_count": 213
+  },
+  {
+    "module": "backend.services.dreamina_route_service",
+    "symbol": "_impl_backend$services$dreamina_route_service$$$function__13__video_gate_denial_response",
+    "address": 4306721436,
+    "instruction_count": 576,
+    "branch_count": 99,
+    "cyclomatic_proxy": 82,
+    "basic_block_count": 121,
+    "edge_count": 201
+  },
+  {
+    "module": "backend.services.dreamina_route_service",
+    "symbol": "_impl_backend$services$dreamina_route_service$$$function__11__logout_response",
+    "address": 4306716024,
+    "instruction_count": 627,
+    "branch_count": 93,
+    "cyclomatic_proxy": 78,
+    "basic_block_count": 117,
+    "edge_count": 193
+  },
+  {
+    "module": "backend.services.dreamina_route_service",
+    "symbol": "_impl_backend$services$dreamina_route_service$$$function__5__parse_query",
+    "address": 4306696152,
+    "instruction_count": 551,
+    "branch_count": 92,
+    "cyclomatic_proxy": 78,
+    "basic_block_count": 113,
+    "edge_count": 189
+  },
+  {
+    "module": "backend.services.dreamina_route_service",
+    "symbol": "_impl_backend$services$dreamina_route_service$$$function__1___init__",
+    "address": 4306690116,
+    "instruction_count": 449,
+    "branch_count": 80,
+    "cyclomatic_proxy": 69,
+    "basic_block_count": 95,
+    "edge_count": 162
+  },
+  {
+    "module": "backend.services.dreamina_cli_service",
+    "symbol": "_impl_backend$services$dreamina_cli_service$$$function__103__run_video_queue_worker",
+    "address": 4306436484,
+    "instruction_count": 5174,
+    "branch_count": 848,
+    "cyclomatic_proxy": 651,
+    "basic_block_count": 1084,
+    "edge_count": 1733
+  },
+  {
+    "module": "backend.services.dreamina_cli_service",
+    "symbol": "_impl_backend$services$dreamina_cli_service$$$function__26__monitor_login_process",
+    "address": 4306078100,
+    "instruction_count": 4392,
+    "branch_count": 742,
+    "cyclomatic_proxy": 571,
+    "basic_block_count": 943,
+    "edge_count": 1512
+  },
+  {
+    "module": "backend.services.dreamina_cli_service",
+    "symbol": "_impl_backend$services$dreamina_cli_service$$$function__120_query_result",
+    "address": 4306569232,
+    "instruction_count": 4982,
+    "branch_count": 608,
+    "cyclomatic_proxy": 471,
+    "basic_block_count": 840,
+    "edge_count": 1309
+  },
+  {
+    "module": "backend.services.dreamina_cli_service",
+    "symbol": "_impl_backend$services$dreamina_cli_service$$$function__133_import_login_response",
+    "address": 4306665560,
+    "instruction_count": 4388,
+    "branch_count": 603,
+    "cyclomatic_proxy": 461,
+    "basic_block_count": 811,
+    "edge_count": 1270
+  },
+  {
+    "module": "backend.services.dreamina_cli_service",
+    "symbol": "_impl_backend$services$dreamina_cli_service$$$function__125__run_login_sequence",
+    "address": 4306603068,
+    "instruction_count": 3713,
+    "branch_count": 553,
+    "cyclomatic_proxy": 418,
+    "basic_block_count": 728,
+    "edge_count": 1144
+  },
+  {
+    "module": "backend.services.dreamina_cli_service",
+    "symbol": "_impl_backend$services$dreamina_cli_service$$$function__39__parse_json_value_from_output",
+    "address": 4306146408,
+    "instruction_count": 3564,
+    "branch_count": 506,
+    "cyclomatic_proxy": 406,
+    "basic_block_count": 712,
+    "edge_count": 1116
+  },
+  {
+    "module": "backend.services.dreamina_cli_service",
+    "symbol": "_impl_backend$services$dreamina_cli_service$$$function__37__extract_json_candidates",
+    "address": 4306127988,
+    "instruction_count": 3357,
+    "branch_count": 477,
+    "cyclomatic_proxy": 381,
+    "basic_block_count": 671,
+    "edge_count": 1050
+  },
+  {
+    "module": "backend.services.dreamina_cli_service",
+    "symbol": "_impl_backend$services$dreamina_cli_service$$$function__129_get_status",
+    "address": 4306640584,
+    "instruction_count": 3522,
+    "branch_count": 486,
+    "cyclomatic_proxy": 369,
+    "basic_block_count": 657,
+    "edge_count": 1024
+  },
+  {
+    "module": "backend.services.dreamina_cli_service",
+    "symbol": "_impl_backend$services$dreamina_cli_service$$$function__108__query_video_queue_item",
+    "address": 4306489232,
+    "instruction_count": 3565,
+    "branch_count": 455,
+    "cyclomatic_proxy": 365,
+    "basic_block_count": 622,
+    "edge_count": 985
+  },
+  {
+    "module": "backend.services.dreamina_cli_service",
+    "symbol": "_impl_backend$services$dreamina_cli_service$$$function__106__query_video_queue_index_item",
+    "address": 4306468848,
+    "instruction_count": 3437,
+    "branch_count": 459,
+    "cyclomatic_proxy": 360,
+    "basic_block_count": 644,
+    "edge_count": 1002
+  },
+  {
+    "module": "backend.services.dreamina_cli_service",
+    "symbol": "_impl_backend$services$dreamina_cli_service$$$function__56__normalize_media_inputs",
+    "address": 4306219144,
+    "instruction_count": 2028,
+    "branch_count": 348,
+    "cyclomatic_proxy": 282,
+    "basic_block_count": 445,
+    "edge_count": 725
+  },
+  {
+    "module": "backend.services.dreamina_cli_service",
+    "symbol": "_impl_backend$services$dreamina_cli_service$$$function__52__materialize_inline_image_data_url",
+    "address": 4306187732,
+    "instruction_count": 2383,
+    "branch_count": 330,
+    "cyclomatic_proxy": 270,
+    "basic_block_count": 424,
+    "edge_count": 692
+  }
+]

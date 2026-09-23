@@ -1,0 +1,1620 @@
+{
+  "module": "backend.services.dreamina_route_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/dreamina_route_service.py"
+    ],
+    "routes": [
+      "/api/v2/dreamina/status",
+      "/api/v2/dreamina/login/runtime",
+      "/api/v2/dreamina/login/qr",
+      "/api/v2/dreamina/query_result",
+      "/api/v2/dreamina/login",
+      "/api/v2/dreamina/relogin",
+      "/api/v2/dreamina/login/web",
+      "/api/v2/dreamina/login/import",
+      "/api/v2/dreamina/logout",
+      "/api/v2/dreamina/video_queue/cancel",
+      "/api/v2/dreamina/text2image",
+      "/api/v2/dreamina/image2image",
+      "/api/v2/dreamina/image_upscale",
+      "/api/v2/dreamina/text2video",
+      "/api/v2/dreamina/image2video",
+      "/api/v2/dreamina/frames2video",
+      "/api/v2/dreamina/multiframe2video",
+      "/api/v2/dreamina/multimodal2video"
+    ],
+    "qualnames": [
+      "urllib.parse",
+      "backend.services.dreamina_route_service",
+      "DreaminaRouteService.__init__",
+      "DreaminaRouteService._json_ok",
+      "DreaminaRouteService._json_err",
+      "DreaminaRouteService._binary",
+      "DreaminaRouteService._parse_query",
+      "DreaminaRouteService._parse_query_flag",
+      "DreaminaRouteService._parse_payload_flag",
+      "DreaminaRouteService._parse_json_object",
+      "DreaminaRouteService._start_login_response",
+      "DreaminaRouteService._import_login_response",
+      "DreaminaRouteService._logout_response",
+      "DreaminaRouteService._submit_response",
+      "DreaminaRouteService._video_gate_denial_response",
+      "DreaminaRouteService.handle_get",
+      "DreaminaRouteService.handle_post",
+      "<module backend.services.dreamina_route_service>"
+    ],
+    "diagnostic_strings": [
+      "video_required_model_id",
+      "JSONDecodeError",
+      "Invalid JSON",
+      "required_model_id",
+      "Missing submitId",
+      "failed",
+      "Dreamina submitter unavailable: ",
+      "error"
+    ],
+    "string_count": 158
+  },
+  "functions": [
+    {
+      "module": "backend.services.dreamina_route_service",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$dreamina_route_service$$$function__1___init__",
+      "address": "0x0000000100b2e044",
+      "size_to_next_symbol": 1796,
+      "instruction_lines": 449,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "cli_service",
+        "subscription_gate_service",
+        "video_required_model_id"
+      ],
+      "qualname_candidates": [
+        "DreaminaRouteService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/dreamina_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/dreamina/status",
+        "/api/v2/dreamina/login/runtime",
+        "/api/v2/dreamina/login/qr",
+        "/api/v2/dreamina/query_result",
+        "/api/v2/dreamina/login",
+        "/api/v2/dreamina/relogin",
+        "/api/v2/dreamina/login/web",
+        "/api/v2/dreamina/login/import",
+        "/api/v2/dreamina/logout",
+        "/api/v2/dreamina/video_queue/cancel",
+        "/api/v2/dreamina/text2image",
+        "/api/v2/dreamina/image2image",
+        "/api/v2/dreamina/image_upscale",
+        "/api/v2/dreamina/text2video",
+        "/api/v2/dreamina/image2video",
+        "/api/v2/dreamina/frames2video",
+        "/api/v2/dreamina/multiframe2video",
+        "/api/v2/dreamina/multimodal2video"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 2,
+        "string": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.dreamina_route_service",
+      "function_path": "function__2__json_ok",
+      "simple_name": "_json_ok",
+      "symbol": "_impl_backend$services$dreamina_route_service$$$function__2__json_ok",
+      "address": "0x0000000100b2e808",
+      "size_to_next_symbol": 156,
+      "instruction_lines": 39,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "data"
+      ],
+      "qualname_candidates": [
+        "DreaminaRouteService._json_ok"
+      ],
+      "module_source_paths": [
+        "backend/services/dreamina_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/dreamina/status",
+        "/api/v2/dreamina/login/runtime",
+        "/api/v2/dreamina/login/qr",
+        "/api/v2/dreamina/query_result",
+        "/api/v2/dreamina/login",
+        "/api/v2/dreamina/relogin",
+        "/api/v2/dreamina/login/web",
+        "/api/v2/dreamina/login/import",
+        "/api/v2/dreamina/logout",
+        "/api/v2/dreamina/video_queue/cancel",
+        "/api/v2/dreamina/text2image",
+        "/api/v2/dreamina/image2image",
+        "/api/v2/dreamina/image_upscale",
+        "/api/v2/dreamina/text2video",
+        "/api/v2/dreamina/image2video",
+        "/api/v2/dreamina/frames2video",
+        "/api/v2/dreamina/multiframe2video",
+        "/api/v2/dreamina/multimodal2video"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.dreamina_route_service",
+      "function_path": "function__3__json_err",
+      "simple_name": "_json_err",
+      "symbol": "_impl_backend$services$dreamina_route_service$$$function__3__json_err",
+      "address": "0x0000000100b2e8a4",
+      "size_to_next_symbol": 1476,
+      "instruction_lines": 369,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "code",
+        "message"
+      ],
+      "qualname_candidates": [
+        "DreaminaRouteService._json_err"
+      ],
+      "module_source_paths": [
+        "backend/services/dreamina_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/dreamina/status",
+        "/api/v2/dreamina/login/runtime",
+        "/api/v2/dreamina/login/qr",
+        "/api/v2/dreamina/query_result",
+        "/api/v2/dreamina/login",
+        "/api/v2/dreamina/relogin",
+        "/api/v2/dreamina/login/web",
+        "/api/v2/dreamina/login/import",
+        "/api/v2/dreamina/logout",
+        "/api/v2/dreamina/video_queue/cancel",
+        "/api/v2/dreamina/text2image",
+        "/api/v2/dreamina/image2image",
+        "/api/v2/dreamina/image_upscale",
+        "/api/v2/dreamina/text2video",
+        "/api/v2/dreamina/image2video",
+        "/api/v2/dreamina/frames2video",
+        "/api/v2/dreamina/multiframe2video",
+        "/api/v2/dreamina/multimodal2video"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.dreamina_route_service",
+      "function_path": "function__4__binary",
+      "simple_name": "_binary",
+      "symbol": "_impl_backend$services$dreamina_route_service$$$function__4__binary",
+      "address": "0x0000000100b2ee68",
+      "size_to_next_symbol": 2416,
+      "instruction_lines": 604,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "status",
+        "body",
+        "content_type",
+        "headers",
+        "payload"
+      ],
+      "qualname_candidates": [
+        "DreaminaRouteService._binary"
+      ],
+      "module_source_paths": [
+        "backend/services/dreamina_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/dreamina/status",
+        "/api/v2/dreamina/login/runtime",
+        "/api/v2/dreamina/login/qr",
+        "/api/v2/dreamina/query_result",
+        "/api/v2/dreamina/login",
+        "/api/v2/dreamina/relogin",
+        "/api/v2/dreamina/login/web",
+        "/api/v2/dreamina/login/import",
+        "/api/v2/dreamina/logout",
+        "/api/v2/dreamina/video_queue/cancel",
+        "/api/v2/dreamina/text2image",
+        "/api/v2/dreamina/image2image",
+        "/api/v2/dreamina/image_upscale",
+        "/api/v2/dreamina/text2video",
+        "/api/v2/dreamina/image2video",
+        "/api/v2/dreamina/frames2video",
+        "/api/v2/dreamina/multiframe2video",
+        "/api/v2/dreamina/multimodal2video"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_BYTES1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.dreamina_route_service",
+      "function_path": "function__5__parse_query",
+      "simple_name": "_parse_query",
+      "symbol": "_impl_backend$services$dreamina_route_service$$$function__5__parse_query",
+      "address": "0x0000000100b2f7d8",
+      "size_to_next_symbol": 2204,
+      "instruction_lines": 551,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "raw_path",
+        "max_num_fields",
+        "parsed"
+      ],
+      "qualname_candidates": [
+        "DreaminaRouteService._parse_query"
+      ],
+      "module_source_paths": [
+        "backend/services/dreamina_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/dreamina/status",
+        "/api/v2/dreamina/login/runtime",
+        "/api/v2/dreamina/login/qr",
+        "/api/v2/dreamina/query_result",
+        "/api/v2/dreamina/login",
+        "/api/v2/dreamina/relogin",
+        "/api/v2/dreamina/login/web",
+        "/api/v2/dreamina/login/import",
+        "/api/v2/dreamina/logout",
+        "/api/v2/dreamina/video_queue/cancel",
+        "/api/v2/dreamina/text2image",
+        "/api/v2/dreamina/image2image",
+        "/api/v2/dreamina/image_upscale",
+        "/api/v2/dreamina/text2video",
+        "/api/v2/dreamina/image2video",
+        "/api/v2/dreamina/frames2video",
+        "/api/v2/dreamina/multiframe2video",
+        "/api/v2/dreamina/multimodal2video"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "exception": 4,
+        "string": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$dreamina_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$dreamina_route_service$urllib",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.dreamina_route_service",
+      "function_path": "function__6__parse_query_flag",
+      "simple_name": "_parse_query_flag",
+      "symbol": "_impl_backend$services$dreamina_route_service$$$function__6__parse_query_flag",
+      "address": "0x0000000100b30198",
+      "size_to_next_symbol": 2684,
+      "instruction_lines": 671,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "query",
+        "key",
+        "default",
+        "raw"
+      ],
+      "qualname_candidates": [
+        "DreaminaRouteService._parse_query_flag"
+      ],
+      "module_source_paths": [
+        "backend/services/dreamina_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/dreamina/status",
+        "/api/v2/dreamina/login/runtime",
+        "/api/v2/dreamina/login/qr",
+        "/api/v2/dreamina/query_result",
+        "/api/v2/dreamina/login",
+        "/api/v2/dreamina/relogin",
+        "/api/v2/dreamina/login/web",
+        "/api/v2/dreamina/login/import",
+        "/api/v2/dreamina/logout",
+        "/api/v2/dreamina/video_queue/cancel",
+        "/api/v2/dreamina/text2image",
+        "/api/v2/dreamina/image2image",
+        "/api/v2/dreamina/image_upscale",
+        "/api/v2/dreamina/text2video",
+        "/api/v2/dreamina/image2video",
+        "/api/v2/dreamina/frames2video",
+        "/api/v2/dreamina/multiframe2video",
+        "/api/v2/dreamina/multimodal2video"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "string": 2,
+        "call": 3,
+        "exception": 2,
+        "sequence": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.dreamina_route_service",
+      "function_path": "function__7__parse_payload_flag",
+      "simple_name": "_parse_payload_flag",
+      "symbol": "_impl_backend$services$dreamina_route_service$$$function__7__parse_payload_flag",
+      "address": "0x0000000100b30f74",
+      "size_to_next_symbol": 1736,
+      "instruction_lines": 434,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "value"
+      ],
+      "qualname_candidates": [
+        "DreaminaRouteService._parse_payload_flag"
+      ],
+      "module_source_paths": [
+        "backend/services/dreamina_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/dreamina/status",
+        "/api/v2/dreamina/login/runtime",
+        "/api/v2/dreamina/login/qr",
+        "/api/v2/dreamina/query_result",
+        "/api/v2/dreamina/login",
+        "/api/v2/dreamina/relogin",
+        "/api/v2/dreamina/login/web",
+        "/api/v2/dreamina/login/import",
+        "/api/v2/dreamina/logout",
+        "/api/v2/dreamina/video_queue/cancel",
+        "/api/v2/dreamina/text2image",
+        "/api/v2/dreamina/image2image",
+        "/api/v2/dreamina/image_upscale",
+        "/api/v2/dreamina/text2video",
+        "/api/v2/dreamina/image2video",
+        "/api/v2/dreamina/frames2video",
+        "/api/v2/dreamina/multiframe2video",
+        "/api/v2/dreamina/multimodal2video"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 2,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.dreamina_route_service",
+      "function_path": "function__8__parse_json_object",
+      "simple_name": "_parse_json_object",
+      "symbol": "_impl_backend$services$dreamina_route_service$$$function__8__parse_json_object",
+      "address": "0x0000000100b3163c",
+      "size_to_next_symbol": 2436,
+      "instruction_lines": 609,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "body",
+        "data"
+      ],
+      "qualname_candidates": [
+        "DreaminaRouteService._parse_json_object"
+      ],
+      "module_source_paths": [
+        "backend/services/dreamina_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/dreamina/status",
+        "/api/v2/dreamina/login/runtime",
+        "/api/v2/dreamina/login/qr",
+        "/api/v2/dreamina/query_result",
+        "/api/v2/dreamina/login",
+        "/api/v2/dreamina/relogin",
+        "/api/v2/dreamina/login/web",
+        "/api/v2/dreamina/login/import",
+        "/api/v2/dreamina/logout",
+        "/api/v2/dreamina/video_queue/cancel",
+        "/api/v2/dreamina/text2image",
+        "/api/v2/dreamina/image2image",
+        "/api/v2/dreamina/image_upscale",
+        "/api/v2/dreamina/text2video",
+        "/api/v2/dreamina/image2video",
+        "/api/v2/dreamina/frames2video",
+        "/api/v2/dreamina/multiframe2video",
+        "/api/v2/dreamina/multimodal2video"
+      ],
+      "operation_fingerprint": {
+        "exception": 10,
+        "sequence": 3,
+        "call": 3,
+        "attribute": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$dreamina_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$dreamina_route_service$DreaminaRouteService",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$dreamina_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$dreamina_route_service$DreaminaRouteService",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.dreamina_route_service",
+      "function_path": "function__9__start_login_response",
+      "simple_name": "_start_login_response",
+      "symbol": "_impl_backend$services$dreamina_route_service$$$function__9__start_login_response",
+      "address": "0x0000000100b3247c",
+      "size_to_next_symbol": 4008,
+      "instruction_lines": 1002,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "force",
+        "mode",
+        "runtime",
+        "exc"
+      ],
+      "qualname_candidates": [
+        "DreaminaRouteService._start_login_response"
+      ],
+      "module_source_paths": [
+        "backend/services/dreamina_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/dreamina/status",
+        "/api/v2/dreamina/login/runtime",
+        "/api/v2/dreamina/login/qr",
+        "/api/v2/dreamina/query_result",
+        "/api/v2/dreamina/login",
+        "/api/v2/dreamina/relogin",
+        "/api/v2/dreamina/login/web",
+        "/api/v2/dreamina/login/import",
+        "/api/v2/dreamina/logout",
+        "/api/v2/dreamina/video_queue/cancel",
+        "/api/v2/dreamina/text2image",
+        "/api/v2/dreamina/image2image",
+        "/api/v2/dreamina/image_upscale",
+        "/api/v2/dreamina/text2video",
+        "/api/v2/dreamina/image2video",
+        "/api/v2/dreamina/frames2video",
+        "/api/v2/dreamina/multiframe2video",
+        "/api/v2/dreamina/multimodal2video"
+      ],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "exception": 6,
+        "string": 3,
+        "call": 5
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.dreamina_route_service",
+      "function_path": "function__10__import_login_response",
+      "simple_name": "_import_login_response",
+      "symbol": "_impl_backend$services$dreamina_route_service$$$function__10__import_login_response",
+      "address": "0x0000000100b33424",
+      "size_to_next_symbol": 4436,
+      "instruction_lines": 1109,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "data",
+        "login_response",
+        "imported",
+        "exc"
+      ],
+      "qualname_candidates": [
+        "DreaminaRouteService._import_login_response"
+      ],
+      "module_source_paths": [
+        "backend/services/dreamina_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/dreamina/status",
+        "/api/v2/dreamina/login/runtime",
+        "/api/v2/dreamina/login/qr",
+        "/api/v2/dreamina/query_result",
+        "/api/v2/dreamina/login",
+        "/api/v2/dreamina/relogin",
+        "/api/v2/dreamina/login/web",
+        "/api/v2/dreamina/login/import",
+        "/api/v2/dreamina/logout",
+        "/api/v2/dreamina/video_queue/cancel",
+        "/api/v2/dreamina/text2image",
+        "/api/v2/dreamina/image2image",
+        "/api/v2/dreamina/image_upscale",
+        "/api/v2/dreamina/text2video",
+        "/api/v2/dreamina/image2video",
+        "/api/v2/dreamina/frames2video",
+        "/api/v2/dreamina/multiframe2video",
+        "/api/v2/dreamina/multimodal2video"
+      ],
+      "operation_fingerprint": {
+        "attribute": 10,
+        "exception": 7,
+        "call": 9,
+        "string": 2,
+        "dict": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 10
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function__unpack_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.dreamina_route_service",
+      "function_path": "function__11__logout_response",
+      "simple_name": "_logout_response",
+      "symbol": "_impl_backend$services$dreamina_route_service$$$function__11__logout_response",
+      "address": "0x0000000100b34578",
+      "size_to_next_symbol": 2508,
+      "instruction_lines": 627,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "exc"
+      ],
+      "qualname_candidates": [
+        "DreaminaRouteService._logout_response"
+      ],
+      "module_source_paths": [
+        "backend/services/dreamina_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/dreamina/status",
+        "/api/v2/dreamina/login/runtime",
+        "/api/v2/dreamina/login/qr",
+        "/api/v2/dreamina/query_result",
+        "/api/v2/dreamina/login",
+        "/api/v2/dreamina/relogin",
+        "/api/v2/dreamina/login/web",
+        "/api/v2/dreamina/login/import",
+        "/api/v2/dreamina/logout",
+        "/api/v2/dreamina/video_queue/cancel",
+        "/api/v2/dreamina/text2image",
+        "/api/v2/dreamina/image2image",
+        "/api/v2/dreamina/image_upscale",
+        "/api/v2/dreamina/text2video",
+        "/api/v2/dreamina/image2video",
+        "/api/v2/dreamina/frames2video",
+        "/api/v2/dreamina/multiframe2video",
+        "/api/v2/dreamina/multimodal2video"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "exception": 6,
+        "call": 4,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.dreamina_route_service",
+      "function_path": "function__12__submit_response",
+      "simple_name": "_submit_response",
+      "symbol": "_impl_backend$services$dreamina_route_service$$$function__12__submit_response",
+      "address": "0x0000000100b34f44",
+      "size_to_next_symbol": 2904,
+      "instruction_lines": 726,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "data",
+        "submitter",
+        "exc"
+      ],
+      "qualname_candidates": [
+        "DreaminaRouteService._submit_response"
+      ],
+      "module_source_paths": [
+        "backend/services/dreamina_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/dreamina/status",
+        "/api/v2/dreamina/login/runtime",
+        "/api/v2/dreamina/login/qr",
+        "/api/v2/dreamina/query_result",
+        "/api/v2/dreamina/login",
+        "/api/v2/dreamina/relogin",
+        "/api/v2/dreamina/login/web",
+        "/api/v2/dreamina/login/import",
+        "/api/v2/dreamina/logout",
+        "/api/v2/dreamina/video_queue/cancel",
+        "/api/v2/dreamina/text2image",
+        "/api/v2/dreamina/image2image",
+        "/api/v2/dreamina/image_upscale",
+        "/api/v2/dreamina/text2video",
+        "/api/v2/dreamina/image2video",
+        "/api/v2/dreamina/frames2video",
+        "/api/v2/dreamina/multiframe2video",
+        "/api/v2/dreamina/multimodal2video"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 4,
+        "exception": 7,
+        "string": 2,
+        "dict": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function__unpack_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.dreamina_route_service",
+      "function_path": "function__13__video_gate_denial_response",
+      "simple_name": "_video_gate_denial_response",
+      "symbol": "_impl_backend$services$dreamina_route_service$$$function__13__video_gate_denial_response",
+      "address": "0x0000000100b35a9c",
+      "size_to_next_symbol": 2304,
+      "instruction_lines": 576,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "handler",
+        "data",
+        "decision"
+      ],
+      "qualname_candidates": [
+        "DreaminaRouteService._video_gate_denial_response"
+      ],
+      "module_source_paths": [
+        "backend/services/dreamina_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/dreamina/status",
+        "/api/v2/dreamina/login/runtime",
+        "/api/v2/dreamina/login/qr",
+        "/api/v2/dreamina/query_result",
+        "/api/v2/dreamina/login",
+        "/api/v2/dreamina/relogin",
+        "/api/v2/dreamina/login/web",
+        "/api/v2/dreamina/login/import",
+        "/api/v2/dreamina/logout",
+        "/api/v2/dreamina/video_queue/cancel",
+        "/api/v2/dreamina/text2image",
+        "/api/v2/dreamina/image2image",
+        "/api/v2/dreamina/image_upscale",
+        "/api/v2/dreamina/text2video",
+        "/api/v2/dreamina/image2video",
+        "/api/v2/dreamina/frames2video",
+        "/api/v2/dreamina/multiframe2video",
+        "/api/v2/dreamina/multimodal2video"
+      ],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "exception": 2,
+        "call": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.dreamina_route_service",
+      "function_path": "function__14_handle_get",
+      "simple_name": "handle_get",
+      "symbol": "_impl_backend$services$dreamina_route_service$$$function__14_handle_get",
+      "address": "0x0000000100b3639c",
+      "size_to_next_symbol": 7248,
+      "instruction_lines": 1812,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "handler",
+        "path",
+        "qs",
+        "force_refresh",
+        "png_bytes",
+        "submit_id",
+        "auto_download",
+        "exc"
+      ],
+      "qualname_candidates": [
+        "DreaminaRouteService.handle_get"
+      ],
+      "module_source_paths": [
+        "backend/services/dreamina_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/dreamina/status",
+        "/api/v2/dreamina/login/runtime",
+        "/api/v2/dreamina/login/qr",
+        "/api/v2/dreamina/query_result",
+        "/api/v2/dreamina/login",
+        "/api/v2/dreamina/relogin",
+        "/api/v2/dreamina/login/web",
+        "/api/v2/dreamina/login/import",
+        "/api/v2/dreamina/logout",
+        "/api/v2/dreamina/video_queue/cancel",
+        "/api/v2/dreamina/text2image",
+        "/api/v2/dreamina/image2image",
+        "/api/v2/dreamina/image_upscale",
+        "/api/v2/dreamina/text2video",
+        "/api/v2/dreamina/image2video",
+        "/api/v2/dreamina/frames2video",
+        "/api/v2/dreamina/multiframe2video",
+        "/api/v2/dreamina/multimodal2video"
+      ],
+      "operation_fingerprint": {
+        "attribute": 20,
+        "call": 18,
+        "comparison": 4,
+        "string": 7,
+        "exception": 7,
+        "sequence": 3,
+        "subscript": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 20
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 6
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 5
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_DEEP_COPY_TUPLE_GUIDED",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.dreamina_route_service",
+      "function_path": "function__15_handle_post",
+      "simple_name": "handle_post",
+      "symbol": "_impl_backend$services$dreamina_route_service$$$function__15_handle_post",
+      "address": "0x0000000100b37fec",
+      "size_to_next_symbol": 12376,
+      "instruction_lines": 3094,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b3b24",
+          "cold_index": 1,
+          "size_to_next_symbol": 120
+        },
+        {
+          "address": "0x00000001024b3b9c",
+          "cold_index": 2,
+          "size_to_next_symbol": 116
+        },
+        {
+          "address": "0x00000001024b3c10",
+          "cold_index": 3,
+          "size_to_next_symbol": 116
+        }
+      ],
+      "co_varnames_candidate": [
+        "self",
+        "handler",
+        "path",
+        "body",
+        "data",
+        "error",
+        "exc",
+        "submit_routes",
+        "route",
+        "submitter_name",
+        "requires_video_gate",
+        "submitter",
+        "denial"
+      ],
+      "qualname_candidates": [
+        "DreaminaRouteService.handle_post"
+      ],
+      "module_source_paths": [
+        "backend/services/dreamina_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/dreamina/status",
+        "/api/v2/dreamina/login/runtime",
+        "/api/v2/dreamina/login/qr",
+        "/api/v2/dreamina/query_result",
+        "/api/v2/dreamina/login",
+        "/api/v2/dreamina/relogin",
+        "/api/v2/dreamina/login/web",
+        "/api/v2/dreamina/login/import",
+        "/api/v2/dreamina/logout",
+        "/api/v2/dreamina/video_queue/cancel",
+        "/api/v2/dreamina/text2image",
+        "/api/v2/dreamina/image2image",
+        "/api/v2/dreamina/image_upscale",
+        "/api/v2/dreamina/text2video",
+        "/api/v2/dreamina/image2video",
+        "/api/v2/dreamina/frames2video",
+        "/api/v2/dreamina/multiframe2video",
+        "/api/v2/dreamina/multimodal2video"
+      ],
+      "operation_fingerprint": {
+        "attribute": 16,
+        "iteration": 25,
+        "call": 24,
+        "comparison": 6,
+        "string": 11,
+        "exception": 7,
+        "dict": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 16
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 16
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 7
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 7
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$dreamina_route_service$$$function__15_handle_post.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$dreamina_route_service$$$function__15_handle_post.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$dreamina_route_service$$$function__15_handle_post.cold.3",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    }
+  ]
+}

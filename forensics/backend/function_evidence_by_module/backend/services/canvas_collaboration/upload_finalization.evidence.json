@@ -1,0 +1,368 @@
+{
+  "module": "backend.services.canvas_collaboration.upload_finalization",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/canvas_collaboration/upload_finalization.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      ".part",
+      "Hash large completed uploads outside room transactions, then commit atomically.",
+      "<module backend.services.canvas_collaboration.upload_finalization>"
+    ],
+    "diagnostic_strings": [
+      "INVALID_ASSET"
+    ],
+    "string_count": 48
+  },
+  "functions": [
+    {
+      "module": "backend.services.canvas_collaboration.upload_finalization",
+      "function_path": "function__1_prepare_upload",
+      "simple_name": "prepare_upload",
+      "symbol": "_impl_backend$services$canvas_collaboration$upload_finalization$$$function__1_prepare_upload",
+      "address": "0x0000000100753fcc",
+      "size_to_next_symbol": 5088,
+      "instruction_lines": 1272,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249a370",
+          "cold_index": 1,
+          "size_to_next_symbol": 124
+        },
+        {
+          "address": "0x000000010249a3ec",
+          "cold_index": 2,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x000000010249a458",
+          "cold_index": 3,
+          "size_to_next_symbol": 108
+        }
+      ],
+      "co_varnames_candidate": [
+        "directory",
+        "data",
+        "key",
+        "size",
+        "mime",
+        "path",
+        "stat"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/upload_finalization.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "exception": 7,
+        "call": 11,
+        "sequence": 2,
+        "iteration": 1,
+        "string": 1,
+        "filesystem": 2,
+        "comparison": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 7
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_finalization$require",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_FILE_ISFILE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_finalization$re",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_finalization$$$function__1_prepare_upload.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_finalization$$$function__1_prepare_upload.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_finalization$$$function__1_prepare_upload.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_finalization$require",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_finalization$re",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_finalization$MAX_ASSET_BYTES",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_finalization$file_hash",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_finalization$MIMES",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_collaboration.upload_finalization",
+      "function_path": "function__2_commit_upload",
+      "simple_name": "commit_upload",
+      "symbol": "_impl_backend$services$canvas_collaboration$upload_finalization$$$function__2_commit_upload",
+      "address": "0x0000000100755c90",
+      "size_to_next_symbol": 4528,
+      "instruction_lines": 1132,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249a528",
+          "cold_index": 1,
+          "size_to_next_symbol": 112
+        },
+        {
+          "address": "0x000000010249a598",
+          "cold_index": 2,
+          "size_to_next_symbol": 124
+        },
+        {
+          "address": "0x000000010249a614",
+          "cold_index": 3,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x000000010249a680",
+          "cold_index": 4,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x000000010249a6ec",
+          "cold_index": 5,
+          "size_to_next_symbol": 64
+        },
+        {
+          "address": "0x000000010249a72c",
+          "cold_index": 6,
+          "size_to_next_symbol": 44
+        }
+      ],
+      "co_varnames_candidate": [
+        "db",
+        "directory",
+        "data",
+        "prepared",
+        "path",
+        "size",
+        "mtime",
+        "stat"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/upload_finalization.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "subscript": 4,
+        "sequence": 3,
+        "call": 4,
+        "exception": 3,
+        "iteration": 1,
+        "comparison": 1,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_STAT",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_finalization$require",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_OBJECT_TUPLE_TUPLE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d54",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_finalization$$$function__2_commit_upload.cold.4",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_finalization$$$function__2_commit_upload.cold.5",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_finalization$$$function__2_commit_upload.cold.4",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_finalization$$$function__2_commit_upload.cold.5",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_finalization$$$function__2_commit_upload.cold.6",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_finalization$$$function__2_commit_upload.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_finalization$$$function__2_commit_upload.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_finalization$$$function__2_commit_upload.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_finalization$require",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+MODULE: backend.services.streaming_route_response
+CHUNK_SIZE: 1028
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/streaming_route_response.py
+
+CONSTANT STRINGS:
+chunks
+create_event_stream_response.<locals>.chunks
+kind
+stream
+status
+status_code
+urllib_response
+response
+raw
+callable
+read1
+decode_content
+iter_lines
+chunk_size
+send_response
+send_header
+Content-Type
+text/event-stream; charset=utf-8
+Cache-Control
+no-cache
+X-Accel-Buffering
+no
+Connection
+close
+end_headers
+close_connection
+handler
+wfile
+write
+flush
+BrokenPipeError
+ConnectionResetError
+ConnectionAbortedError
+json
+dumps
+error
+message
+Upstream response interrupted
+data: 
+utf-8
+Incremental route responses; the sender owns upstream cleanup after handoff.
+origin
+has_location
+acreate_event_stream_response
+send_event_stream_response
+backend/services/streaming_route_response.py
+<module backend.services.streaming_route_response>
+chunk
+line
+send_cors_origin_header

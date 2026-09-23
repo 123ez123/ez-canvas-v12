@@ -1,0 +1,432 @@
+{
+  "module": "backend.services.config_route_service",
+  "declared_count": 97,
+  "decoded_count": 97,
+  "decoded_bytes": 1811,
+  "chunk_size": 1812,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "exist_ok"
+    ],
+    [
+      "ensure_ascii",
+      "indent"
+    ],
+    [
+      "CUSTOM_AI_URL",
+      ""
+    ],
+    [
+      "CUSTOM_AI_KEY",
+      ""
+    ],
+    [
+      "apiUrl"
+    ],
+    [
+      "apiUrl",
+      ""
+    ],
+    [
+      "apiKey"
+    ],
+    [
+      "apiKey",
+      ""
+    ],
+    [
+      "GRSAI_API_KEY",
+      ""
+    ],
+    [
+      "apiKeyInput"
+    ],
+    [
+      "PPIO_API_KEY",
+      ""
+    ],
+    [
+      "source"
+    ],
+    [
+      "self",
+      "config_file_getter"
+    ],
+    [
+      "self"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "api_key",
+      "key"
+    ],
+    [
+      "body",
+      "data"
+    ],
+    [
+      "self",
+      "path",
+      "file",
+      "data"
+    ],
+    [
+      "self",
+      "cfg",
+      "api_key"
+    ],
+    [
+      "self",
+      "cfg",
+      "env_grsai_key",
+      "old_key",
+      "providers",
+      "grsai",
+      "env_ppio_key",
+      "ppio"
+    ],
+    [
+      "self",
+      "data",
+      "path",
+      "file"
+    ],
+    [
+      "self",
+      "env_url",
+      "env_key",
+      "cfg_url",
+      "cfg_key",
+      "cfg",
+      "custom_ai"
+    ],
+    [
+      "self",
+      "handler",
+      "path"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "body",
+      "data",
+      "error",
+      "existing",
+      "exc"
+    ]
+  ],
+  "constants": [
+    "_get_config_file",
+    "kind",
+    "json_ok",
+    "data",
+    "json_err",
+    "code",
+    "message",
+    "json",
+    "loads",
+    "JSONDecodeError",
+    "ConfigRouteService",
+    "_json_err",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid JSON"
+      ]
+    },
+    "_config_file",
+    "utf-8-sig",
+    "load",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    "utf-8",
+    "dump",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        2
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii",
+        "indent"
+      ]
+    },
+    "environ",
+    {
+      "_type": "tuple",
+      "items": [
+        "CUSTOM_AI_URL",
+        ""
+      ]
+    },
+    "strip",
+    {
+      "_type": "tuple",
+      "items": [
+        "CUSTOM_AI_KEY",
+        ""
+      ]
+    },
+    "_read_config",
+    "custom_ai",
+    {
+      "_type": "tuple",
+      "items": [
+        "apiUrl"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "apiUrl",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "apiKey"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "apiKey",
+        ""
+      ]
+    },
+    "apiUrl",
+    "apiKey",
+    "source",
+    "env",
+    "config",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        4,
+        null
+      ]
+    },
+    "*",
+    {
+      "_type": "tuple",
+      "items": [
+        "GRSAI_API_KEY",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "apiKeyInput"
+      ]
+    },
+    "providers",
+    "grsai",
+    {
+      "_type": "tuple",
+      "items": [
+        "PPIO_API_KEY",
+        ""
+      ]
+    },
+    "ppio",
+    "get_custom_ai_config",
+    "apiKeyMasked",
+    "_masked_key",
+    "hasKey",
+    "/api/config",
+    "_json_ok",
+    "_read_public_config",
+    "/api/v2/config/custom-ai",
+    "_read_custom_ai_public_config",
+    "_parse_json_object",
+    "_write_config",
+    {
+      "success": true
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "source"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        403,
+        "Config is locked by environment variables (CUSTOM_AI_URL / CUSTOM_AI_KEY)"
+      ]
+    },
+    500,
+    "origin",
+    "has_location",
+    "os",
+    "backend.services.config_route_service",
+    "__qualname__",
+    "ConfigRouteService.__init__",
+    "ConfigRouteService._json_ok",
+    "ConfigRouteService._json_err",
+    "ConfigRouteService._parse_json_object",
+    "ConfigRouteService._config_file",
+    "ConfigRouteService._read_config",
+    "ConfigRouteService._write_config",
+    "ConfigRouteService.get_custom_ai_config",
+    "ConfigRouteService._masked_key",
+    "ConfigRouteService._read_public_config",
+    "ConfigRouteService._read_custom_ai_public_config",
+    "handle_get",
+    "ConfigRouteService.handle_get",
+    "handle_post",
+    "ConfigRouteService.handle_post",
+    "backend/services/config_route_service.py",
+    "<module backend.services.config_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "config_file_getter"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "api_key",
+        "key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "body",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "file",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "cfg",
+        "api_key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "cfg",
+        "env_grsai_key",
+        "old_key",
+        "providers",
+        "grsai",
+        "env_ppio_key",
+        "ppio"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "path",
+        "file"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "env_url",
+        "env_key",
+        "cfg_url",
+        "cfg_key",
+        "cfg",
+        "custom_ai"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "body",
+        "data",
+        "error",
+        "existing",
+        "exc"
+      ]
+    }
+  ]
+}

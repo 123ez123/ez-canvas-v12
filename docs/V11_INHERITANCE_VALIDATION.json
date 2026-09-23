@@ -1,0 +1,25 @@
+{
+  "version": "V11",
+  "sourceV11": {
+    "files": 2386,
+    "bytes": 120767563,
+    "treeSha256": "b3efcb1c816dbf5c7f82bb019f11379fee38edc9d15d3e7e1565c27b7a26eb06"
+  },
+  "sourceV9Zip": {
+    "files": 2386,
+    "bytes": 120767563,
+    "treeSha256": "b3efcb1c816dbf5c7f82bb019f11379fee38edc9d15d3e7e1565c27b7a26eb06"
+  },
+  "runtimeV11": {
+    "files": 2,
+    "bytes": 56894038,
+    "treeSha256": "96bc3139429481f957b1d2244fcbe887a27f80691aaf0f9cd2d5fa6840912617"
+  },
+  "runtimeV9Zip": {
+    "files": 2,
+    "bytes": 56894038,
+    "treeSha256": "96bc3139429481f957b1d2244fcbe887a27f80691aaf0f9cd2d5fa6840912617"
+  },
+  "sourceIdentical": true,
+  "runtimeIdentical": true
+}

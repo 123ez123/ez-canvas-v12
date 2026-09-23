@@ -1,0 +1,26 @@
+[
+  {
+    "file": "server.py",
+    "ok": true
+  },
+  {
+    "file": "backend/__init__.py",
+    "ok": true
+  },
+  {
+    "file": "backend/services/outbound_http_transport.py",
+    "ok": true
+  },
+  {
+    "file": "backend/services/sortformer_diarization_service.py",
+    "ok": true
+  },
+  {
+    "file": "backend/services/funasr_transcription_service.py",
+    "ok": true
+  },
+  {
+    "file": "backend/services/__init__.py",
+    "ok": true
+  }
+]

@@ -1,0 +1,3982 @@
+{
+  "module": "backend.services.media_file_route_service",
+  "declared_count": 841,
+  "decoded_count": 841,
+  "decoded_bytes": 20582,
+  "chunk_size": 20583,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "\\",
+      "/"
+    ],
+    [
+      "/"
+    ],
+    [
+      "//"
+    ],
+    [
+      " ."
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "savedUrlOutputs"
+    ],
+    [
+      "localPath"
+    ],
+    [
+      "path"
+    ],
+    [
+      "output/"
+    ],
+    [
+      "data/uploads/"
+    ],
+    [
+      "data/assets/"
+    ],
+    [
+      "Image"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "RGBA",
+      "LA"
+    ],
+    [
+      "RGBA"
+    ],
+    [
+      "format",
+      "quality",
+      "method"
+    ],
+    [
+      "format",
+      "optimize"
+    ],
+    [
+      "RGB",
+      "L"
+    ],
+    [
+      "RGB"
+    ],
+    [
+      "format",
+      "quality",
+      "optimize",
+      "progressive"
+    ],
+    [
+      "format"
+    ],
+    [
+      "Image",
+      "ImageOps"
+    ],
+    [
+      "Content-Type",
+      ""
+    ],
+    [
+      "multipart/form-data"
+    ],
+    [
+      "\""
+    ],
+    [
+      "utf-8",
+      "ignore"
+    ],
+    [
+      "filename"
+    ],
+    [
+      "UPLOAD"
+    ],
+    [
+      "error_prefix"
+    ],
+    [
+      "stageId"
+    ],
+    [
+      "follow_symlinks"
+    ],
+    [
+      "items"
+    ],
+    [
+      "."
+    ],
+    [
+      "localhost",
+      "127.0.0.1",
+      "0.0.0.0"
+    ],
+    [
+      ".runninghub.cn"
+    ],
+    [
+      ".aitohumanize.com"
+    ],
+    [
+      "grsai.dakka.com.cn",
+      "grsai-file.dakka.com.cn"
+    ],
+    [
+      ".myqcloud.com"
+    ],
+    [
+      ".qcloud.com"
+    ],
+    [
+      ".volces.com"
+    ],
+    [
+      ".aliyuncs.com"
+    ],
+    [
+      ".bcebos.com"
+    ],
+    [
+      "image/jpeg",
+      "image/jpg"
+    ],
+    [
+      "video/webm",
+      "audio/webm"
+    ],
+    [
+      "idna"
+    ],
+    [
+      "ascii"
+    ],
+    [
+      "["
+    ],
+    [
+      ""
+    ],
+    [
+      "safe"
+    ],
+    [
+      "/%:@!$&'()*+,;="
+    ],
+    [
+      "=&%:@/?!$'()*+,;"
+    ],
+    [
+      "GET"
+    ],
+    [
+      "method"
+    ],
+    [
+      "Accept",
+      "image/avif,image/webp,image/apng,image/*,video/*,audio/*,*/*;q=0.8"
+    ],
+    [
+      "Accept-Encoding",
+      "identity"
+    ],
+    [
+      "Connection",
+      "close"
+    ],
+    [
+      "url"
+    ],
+    [
+      "flags"
+    ],
+    [
+      "http",
+      "https"
+    ],
+    [
+      "dedupeKey"
+    ],
+    [
+      "maxBytes"
+    ],
+    [
+      "ext"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "Content-Type"
+    ],
+    [
+      "Content-Length"
+    ],
+    [
+      "jpg",
+      "png",
+      "webp"
+    ],
+    [
+      "jpg",
+      "webp"
+    ],
+    [
+      "A"
+    ],
+    [
+      "mask"
+    ],
+    [
+      "output",
+      "data/uploads",
+      "data/assets"
+    ],
+    [
+      "cols"
+    ],
+    [
+      "rows"
+    ],
+    [
+      "quality"
+    ],
+    [
+      "subDir"
+    ],
+    [
+      "",
+      "."
+    ],
+    [
+      "../"
+    ],
+    [
+      "asc",
+      "desc"
+    ],
+    [
+      "min_value"
+    ],
+    [
+      "min_value",
+      "max_value"
+    ],
+    [
+      "image",
+      "video"
+    ],
+    [
+      "key"
+    ],
+    [
+      "_absPath",
+      ""
+    ],
+    [
+      "isDir"
+    ],
+    [
+      "mediaKind"
+    ],
+    [
+      "size"
+    ],
+    [
+      "mtime"
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "displayLocalPath",
+      "thumbLocalPath"
+    ],
+    [
+      "display",
+      "thumb"
+    ],
+    [
+      "localPaths"
+    ],
+    [
+      "thumbLocalPath"
+    ],
+    [
+      "version"
+    ],
+    [
+      "roots"
+    ],
+    [
+      "width",
+      "height",
+      "originalWidth",
+      "originalHeight",
+      "videoWidth",
+      "videoHeight",
+      "duration",
+      "thumbLocalPath",
+      "displayLocalPath"
+    ],
+    [
+      "capture_output",
+      "text",
+      "timeout",
+      "startupinfo"
+    ],
+    [
+      "streams"
+    ],
+    [
+      "width"
+    ],
+    [
+      "height"
+    ],
+    [
+      "duration"
+    ],
+    [
+      "paths"
+    ],
+    [
+      "materialize"
+    ],
+    [
+      "data/assets/_deferred/",
+      "data/assets/_hosted/"
+    ],
+    [
+      "outbound_http_transport"
+    ],
+    [
+      "collect_cached_derivatives"
+    ],
+    [
+      "normalize_remote_proxy_url"
+    ],
+    [
+      "copy_request_body_to_file"
+    ],
+    [
+      "prepare_resolved_media_file"
+    ],
+    [
+      "^[a-f0-9]{32}$"
+    ],
+    [
+      "^stage-([a-f0-9]{32})(?:\\.[a-z0-9]{1,8})?$"
+    ],
+    [
+      "Exception"
+    ],
+    [
+      ".0",
+      "item",
+      "self"
+    ],
+    [
+      "self"
+    ],
+    [
+      "item",
+      "reverse"
+    ],
+    [
+      "reverse"
+    ],
+    [
+      "output_file",
+      "file_bytes"
+    ],
+    [
+      "file_bytes"
+    ],
+    [
+      "self",
+      "abs_path",
+      "root_abs",
+      "root_prefix",
+      "rel_original_path"
+    ],
+    [
+      "abs_path",
+      "rel_original_path",
+      "root_abs",
+      "root_prefix",
+      "self"
+    ],
+    [
+      "self",
+      "directory",
+      "uploads_dir_getter",
+      "output_dir_getter",
+      "max_upload_bytes",
+      "next_output_filename",
+      "load_json_file",
+      "atomic_write_json",
+      "read_body",
+      "user_dir_getter",
+      "assets_dir_getter",
+      "ffprobe_getter",
+      "image_derivative_display_max_edge",
+      "image_derivative_thumb_max_edge",
+      "image_derivative_display_quality",
+      "image_derivative_thumb_quality",
+      "image_derivative_root_dirname"
+    ],
+    [
+      "self",
+      "candidates",
+      "seen",
+      "local_path",
+      "abs_path",
+      "normalized"
+    ],
+    [
+      "self",
+      "root_abs",
+      "root_prefix",
+      "rel_original_path",
+      "variant",
+      "ext",
+      "normalized_rel",
+      "rel_dir",
+      "base_name",
+      "rel_parts",
+      "rel_variant",
+      "abs_variant",
+      "local_variant"
+    ],
+    [
+      "self",
+      "abs_path",
+      "local_path",
+      "media_kind",
+      "size",
+      "mtime",
+      "media_payload",
+      "item"
+    ],
+    [
+      "request_url",
+      "request"
+    ],
+    [
+      "cls",
+      "filename",
+      "ext"
+    ],
+    [
+      "self",
+      "local_path",
+      "root_index",
+      "candidates",
+      "seen",
+      "index_items",
+      "indexed",
+      "key",
+      "root_abs",
+      "root_prefix",
+      "rel_original_path",
+      "derived_root",
+      "variant",
+      "ext",
+      "_",
+      "derivative_local"
+    ],
+    [
+      "self",
+      "index_data",
+      "output_root",
+      "roots",
+      "key",
+      "root_index"
+    ],
+    [
+      "content_type"
+    ],
+    [
+      "self",
+      "dedupe_hash",
+      "event",
+      "key",
+      "current"
+    ],
+    [
+      "self",
+      "abs_path",
+      "root_abs",
+      "root_prefix",
+      "rel_original_path",
+      "Image",
+      "ImageOps",
+      "opened",
+      "base_img",
+      "original_width",
+      "original_height",
+      "keep_alpha",
+      "variant_ext",
+      "display_abs",
+      "display_local",
+      "thumb_abs",
+      "thumb_local",
+      "original_local"
+    ],
+    [
+      "self",
+      "root_index",
+      "local_path",
+      "media_kind",
+      "size",
+      "mtime",
+      "items",
+      "cached"
+    ],
+    [
+      "self",
+      "index_data",
+      "root_index",
+      "mapping"
+    ],
+    [
+      "self",
+      "handler",
+      "body",
+      "data",
+      "error",
+      "stage_id",
+      "removed",
+      "upload_dir",
+      "entries",
+      "entry",
+      "match"
+    ],
+    [
+      "self",
+      "handler",
+      "body",
+      "data",
+      "error",
+      "local_path",
+      "abs_path",
+      "root_abs",
+      "root_prefix",
+      "_",
+      "cols",
+      "rows",
+      "ext",
+      "quality",
+      "sub_dir",
+      "Image",
+      "ImageOps",
+      "target_dir",
+      "rel_dir",
+      "tiles",
+      "opened",
+      "base_img",
+      "source_width",
+      "source_height",
+      "tile_w",
+      "tile_h",
+      "row",
+      "col",
+      "crop_box",
+      "tile_img",
+      "filename",
+      "fpath",
+      "rel_path",
+      "payload",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "body",
+      "data",
+      "error",
+      "local_path",
+      "abs_path",
+      "root_abs",
+      "root_prefix",
+      "rel_original_path",
+      "derivative_payload",
+      "response_payload"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "raw_paths",
+      "seen",
+      "targets",
+      "raw_path",
+      "abs_path",
+      "local_path",
+      "output_index",
+      "root_index",
+      "derivative_seen",
+      "derivative_targets",
+      "_",
+      "derivative_abs",
+      "derivative_local",
+      "deleted",
+      "missing",
+      "exc",
+      "deleted_derivatives",
+      "changed_index"
+    ],
+    [
+      "self",
+      "handler",
+      "qs",
+      "dir_value",
+      "order",
+      "offset",
+      "limit",
+      "abs_dir",
+      "rel_dir",
+      "candidates",
+      "entries",
+      "exc",
+      "output_root",
+      "output_index",
+      "root_index",
+      "changed_index",
+      "current_local_paths",
+      "entry",
+      "name",
+      "abs_path",
+      "rel_path",
+      "local_path",
+      "stat",
+      "is_dir",
+      "media_kind",
+      "size",
+      "mtime",
+      "reverse",
+      "total",
+      "page_start",
+      "page_end",
+      "items",
+      "item",
+      "cached",
+      "next_offset",
+      "has_more",
+      "parent",
+      "parts",
+      "breadcrumbs",
+      "acc",
+      "part"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "source_abs",
+      "source_local",
+      "thumb_abs",
+      "thumb_local",
+      "stat",
+      "size",
+      "mtime",
+      "output_index",
+      "root_index",
+      "cached"
+    ],
+    [
+      "self",
+      "handler",
+      "qs",
+      "ext",
+      "sub_dir",
+      "kind",
+      "target_dir",
+      "filename",
+      "fpath",
+      "rel_path",
+      "body",
+      "file",
+      "meta_file",
+      "meta",
+      "items",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "body",
+      "data",
+      "error",
+      "url",
+      "parsed",
+      "host_error",
+      "dedupe_hash",
+      "dedupe_owner",
+      "rel_path",
+      "cached_path",
+      "filename",
+      "max_bytes",
+      "requested_ext",
+      "request_url",
+      "fpath",
+      "partial_path",
+      "last_error",
+      "attempt_index",
+      "request",
+      "resp",
+      "content_type",
+      "ext",
+      "content_length",
+      "total",
+      "file",
+      "chunk",
+      "exc",
+      "can_retry",
+      "delay_index"
+    ],
+    [
+      "self",
+      "handler",
+      "query",
+      "requested_name",
+      "safe_name",
+      "extension",
+      "upload_dir",
+      "stage_id",
+      "stored_name",
+      "staged_path",
+      "_attempt",
+      "descriptor",
+      "size",
+      "write_request_body",
+      "error",
+      "code",
+      "local_path"
+    ],
+    [
+      "self",
+      "handler",
+      "qs",
+      "content_type",
+      "request_max_bytes",
+      "body",
+      "exc",
+      "filename",
+      "file_bytes",
+      "match",
+      "boundary",
+      "boundary_bytes",
+      "parts",
+      "part",
+      "header_end",
+      "header_blob",
+      "data_blob",
+      "mf",
+      "upload_dir",
+      "safe_fn",
+      "stored_fn",
+      "fpath",
+      "local_path"
+    ],
+    [
+      "value",
+      "text"
+    ],
+    [
+      "img"
+    ],
+    [
+      "host",
+      "host_value"
+    ],
+    [
+      "path",
+      "root",
+      "path_abs",
+      "root_abs"
+    ],
+    [
+      "exc",
+      "error_code"
+    ],
+    [
+      "cls",
+      "root_prefix",
+      "rel_path",
+      "root",
+      "rel"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "self",
+      "data",
+      "roots"
+    ],
+    [
+      "self",
+      "dedupe_hash",
+      "key",
+      "index_data",
+      "mapping",
+      "item",
+      "local_path",
+      "abs_path"
+    ],
+    [
+      "value",
+      "ext"
+    ],
+    [
+      "path_value"
+    ],
+    [
+      "cached",
+      "payload",
+      "key"
+    ],
+    [
+      "value",
+      "count"
+    ],
+    [
+      "value",
+      "default",
+      "quality"
+    ],
+    [
+      "value",
+      "default",
+      "min_value",
+      "max_value",
+      "parsed"
+    ],
+    [
+      "body",
+      "data"
+    ],
+    [
+      "self",
+      "tile",
+      "ext",
+      "Image",
+      "flattened",
+      "alpha_source"
+    ],
+    [
+      "self",
+      "root_index",
+      "rel_dir",
+      "current_local_paths",
+      "items",
+      "dir_prefix",
+      "prefix",
+      "changed",
+      "local_path",
+      "rel"
+    ],
+    [
+      "url",
+      "parts",
+      "hostname",
+      "host",
+      "userinfo",
+      "port",
+      "netloc",
+      "path",
+      "query"
+    ],
+    [
+      "self",
+      "abs_path",
+      "media_kind",
+      "Image",
+      "ImageOps",
+      "opened",
+      "img",
+      "width",
+      "height",
+      "startupinfo",
+      "proc",
+      "data",
+      "streams",
+      "stream",
+      "duration",
+      "payload"
+    ],
+    [
+      "self",
+      "dedupe_hash",
+      "local_path",
+      "url",
+      "key",
+      "path",
+      "index_data",
+      "mapping"
+    ],
+    [
+      "self",
+      "root_index",
+      "local_paths",
+      "normalized_paths",
+      "changed",
+      "index_items",
+      "local_path",
+      "saved_outputs",
+      "key",
+      "item",
+      "item_local_path"
+    ],
+    [
+      "cls",
+      "upload_dir",
+      "preferred_filename",
+      "safe_fn",
+      "stem",
+      "ext",
+      "stamp",
+      "attempt",
+      "stored_fn",
+      "fpath",
+      "descriptor"
+    ],
+    [
+      "self",
+      "local_path",
+      "normalized",
+      "rel",
+      "norm",
+      "output_dir",
+      "abs_path"
+    ],
+    [
+      "self",
+      "dir_value",
+      "rel",
+      "norm",
+      "output_dir",
+      "abs_dir"
+    ],
+    [
+      "filename",
+      "raw",
+      "sanitized"
+    ],
+    [
+      "self",
+      "tile",
+      "fpath",
+      "ext",
+      "quality",
+      "prepared"
+    ],
+    [
+      "self",
+      "source_img",
+      "out_path",
+      "max_edge",
+      "ext",
+      "quality",
+      "keep_alpha",
+      "temporary"
+    ],
+    [
+      "self",
+      "data",
+      "payload"
+    ],
+    [
+      "self",
+      "parsed",
+      "host",
+      "_",
+      "validation_error"
+    ],
+    [
+      "self",
+      "dedupe_hash",
+      "key",
+      "cached",
+      "event"
+    ],
+    [
+      "self",
+      "source_img",
+      "out_path",
+      "max_edge",
+      "ext",
+      "quality",
+      "keep_alpha",
+      "Image",
+      "resampling",
+      "img"
+    ],
+    [
+      "fpath",
+      "writer",
+      "temp_path",
+      "output_file",
+      "candidate"
+    ],
+    [
+      "cls",
+      "upload_dir",
+      "preferred_filename",
+      "file_bytes",
+      "safe_fn",
+      "stored_fn",
+      "fpath"
+    ],
+    [
+      "self",
+      "payload",
+      "abs_path",
+      "local_path",
+      "root_abs",
+      "root_prefix",
+      "rel_original_path",
+      "derivative_payload",
+      "next_payload",
+      "original_local",
+      "display_local",
+      "thumb_local"
+    ],
+    [
+      "self",
+      "abs_path",
+      "root_abs",
+      "root_prefix",
+      "rel_original_path",
+      "resolve_output",
+      "recipe"
+    ],
+    [
+      "self",
+      "handler",
+      "path"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "data",
+      "error",
+      "paths",
+      "item",
+      "target",
+      "native_target"
+    ],
+    [
+      "cls",
+      "path_value",
+      "raw",
+      "slash_path",
+      "lower",
+      "path_part",
+      "decoded",
+      "parts",
+      "part",
+      "segment",
+      "normalized"
+    ],
+    [
+      "self",
+      "src_path",
+      "materialize",
+      "norm_slash",
+      "resolved",
+      "rel",
+      "path"
+    ],
+    [
+      "local_path",
+      "prefix",
+      "path",
+      "root_prefix",
+      "root_abs",
+      "self"
+    ],
+    [
+      "root_abs",
+      "root_prefix",
+      "self"
+    ],
+    [
+      "self",
+      "local_path",
+      "abs_path",
+      "norm_local",
+      "rel",
+      "abs_candidate"
+    ],
+    [
+      "output_file",
+      "size",
+      "handler",
+      "self"
+    ],
+    [
+      "handler",
+      "self",
+      "size"
+    ]
+  ],
+  "constants": [
+    "directory",
+    "_get_uploads_dir",
+    "<lambda>",
+    "MediaFileRouteService.__init__.<locals>.<lambda>",
+    "_get_user_dir",
+    "_get_assets_dir",
+    "_get_output_dir",
+    "max_upload_bytes",
+    "_next_output_filename",
+    "_load_json_file",
+    "_atomic_write_json",
+    "_read_body",
+    "_get_ffprobe",
+    "image_derivative_display_max_edge",
+    "image_derivative_thumb_max_edge",
+    "image_derivative_display_quality",
+    "image_derivative_thumb_quality",
+    "_derived",
+    "image_derivative_root_dirname",
+    "threading",
+    "Lock",
+    "_save_output_from_url_lock",
+    "_save_output_from_url_inflight",
+    "deferred_source_resolver",
+    "self",
+    "join",
+    "data",
+    "assets",
+    "kind",
+    "json_ok",
+    "json_err",
+    "code",
+    "message",
+    "json",
+    "loads",
+    {
+      "_type": "bytes",
+      "text": "{}",
+      "hex": "7b7d",
+      "size": 2
+    },
+    "MediaFileRouteService",
+    "_json_err",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid JSON"
+      ]
+    },
+    "max",
+    "min",
+    "replace",
+    {
+      "_type": "tuple",
+      "items": [
+        "\\",
+        "/"
+      ]
+    },
+    "strip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "re",
+    "match",
+    "^[a-z][a-z0-9+.-]*:",
+    "^[a-zA-Z]:/",
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "//"
+      ]
+    },
+    "urllib",
+    "parse",
+    "urlsplit",
+    "unquote",
+    "lstrip",
+    "..",
+    "parts",
+    "output/",
+    "data/uploads/",
+    "data/assets/",
+    "_normalize_posix_rel_path",
+    "commonpath",
+    "upload",
+    "sub",
+    "[\\x00-\\x1f\\\\/:*?\"<>|#%]",
+    "rstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        " ."
+      ]
+    },
+    "_safe_filename",
+    "splitext",
+    "time",
+    1000,
+    {
+      "_type": "range",
+      "items": [
+        0,
+        1000,
+        1
+      ]
+    },
+    "03d",
+    "upload_dir",
+    "O_WRONLY",
+    "O_CREAT",
+    "O_EXCL",
+    384,
+    "Unable to allocate unique upload filename",
+    "getpid",
+    "get_ident",
+    "time_ns",
+    ".part",
+    "xb",
+    "flush",
+    "fsync",
+    "fileno",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "remove",
+    "_reserve_unique_upload_file",
+    "_write_reserved_upload_file",
+    "MediaFileRouteService._write_unique_upload_file.<locals>.<lambda>",
+    "write",
+    "file_bytes",
+    "_user_dir",
+    "OUTPUT_INDEX_FILENAME",
+    "ffprobe",
+    "hashlib",
+    "sha256",
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "hexdigest",
+    "_ensure_output_index_root",
+    "_output_dir",
+    {
+      "_type": "tuple",
+      "items": [
+        "savedUrlOutputs"
+      ]
+    },
+    "savedUrlOutputs",
+    "mapping",
+    "_load_output_index",
+    "_get_output_url_dedupe_map",
+    {
+      "_type": "tuple",
+      "items": [
+        "localPath"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path"
+      ]
+    },
+    "resolve_local_virtual_path",
+    {
+      "_type": "tuple",
+      "items": [
+        "output/"
+      ]
+    },
+    "_is_path_inside",
+    "pop",
+    "_save_output_index",
+    "localPath",
+    "url",
+    "savedAt",
+    "_lookup_saved_output_from_url",
+    "key",
+    "Event",
+    "event",
+    "wait",
+    "set",
+    "IMAGE_EXTENSIONS",
+    "image",
+    "VIDEO_EXTENSIONS",
+    "video",
+    "AUDIO_EXTENSIONS",
+    "audio",
+    "normalize_virtual_local_path",
+    {
+      "_type": "slice",
+      "items": [
+        7,
+        null,
+        null
+      ]
+    },
+    "output",
+    {
+      "_type": "tuple",
+      "items": [
+        "data/uploads/"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        13,
+        null,
+        null
+      ]
+    },
+    "_uploads_dir",
+    "data/uploads",
+    {
+      "_type": "tuple",
+      "items": [
+        "data/assets/"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        12,
+        null,
+        null
+      ]
+    },
+    "_assets_dir",
+    "data/assets",
+    "relpath",
+    "A",
+    "getbands",
+    "mode",
+    "P",
+    "transparency",
+    "info",
+    "_join_virtual_local_path",
+    "secrets",
+    "token_hex",
+    {
+      "_type": "tuple",
+      "items": [
+        6
+      ]
+    },
+    ".tmp",
+    "_write_image_derivative_variant",
+    "unlink",
+    "PIL",
+    {
+      "_type": "tuple",
+      "items": [
+        "Image"
+      ]
+    },
+    "Image",
+    "Resampling",
+    "LANCZOS",
+    "BICUBIC",
+    "copy",
+    "thumbnail",
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "RGBA",
+        "LA"
+      ]
+    },
+    "convert",
+    {
+      "_type": "tuple",
+      "items": [
+        "RGBA"
+      ]
+    },
+    "webp",
+    "img",
+    "save",
+    "WEBP",
+    6,
+    {
+      "_type": "tuple",
+      "items": [
+        "format",
+        "quality",
+        "method"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "PNG",
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "format",
+        "optimize"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "RGB",
+        "L"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "RGB"
+      ]
+    },
+    "L",
+    "jpg",
+    "JPEG",
+    {
+      "_type": "tuple",
+      "items": [
+        "format",
+        "quality",
+        "optimize",
+        "progressive"
+      ]
+    },
+    "upper",
+    {
+      "_type": "tuple",
+      "items": [
+        "format"
+      ]
+    },
+    "resolve_output",
+    "MediaFileRouteService.collect_image_derivative_payload.<locals>.resolve_output",
+    "collect_cached_derivatives",
+    "MediaFileRouteService.collect_image_derivative_payload.<locals>.<lambda>",
+    "root_prefix",
+    "root_abs",
+    "_generate_image_derivative_payload",
+    "abs_path",
+    "rel_original_path",
+    {
+      "_type": "tuple",
+      "items": [
+        "Image",
+        "ImageOps"
+      ]
+    },
+    "ImageOps",
+    "exif_transpose",
+    "size",
+    "_image_variant_needs_alpha",
+    "png",
+    "_build_image_derivative_target",
+    "display",
+    "thumb",
+    "_save_image_derivative_variant",
+    "originalLocalPath",
+    "displayLocalPath",
+    "display_local",
+    "thumbLocalPath",
+    "thumb_local",
+    "originalWidth",
+    "original_width",
+    "originalHeight",
+    "original_height",
+    "resolve_virtual_media_root",
+    "collect_image_derivative_payload",
+    "originalUrl",
+    "displayUrl",
+    "thumbUrl",
+    "parse_qs",
+    "urlparse",
+    "query",
+    "headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "multipart/form-data"
+      ]
+    },
+    "UPLOAD_REQUEST_OVERHEAD_BYTES",
+    "REQUEST_BODY_TOO_LARGE",
+    {
+      "_type": "tuple",
+      "items": [
+        413,
+        "Upload file too large"
+      ]
+    },
+    "filename",
+    {
+      "_type": "bytes",
+      "hex": "0d0a",
+      "size": 2
+    },
+    "search",
+    "boundary=([^;]+)",
+    "group",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "\""
+      ]
+    },
+    "--",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8",
+        "ignore"
+      ]
+    },
+    {
+      "_type": "bytes",
+      "text": "Content-Disposition:",
+      "hex": "436f6e74656e742d446973706f736974696f6e3a",
+      "size": 20
+    },
+    {
+      "_type": "bytes",
+      "text": "name=\"file\"",
+      "hex": "6e616d653d2266696c6522",
+      "size": 11
+    },
+    {
+      "_type": "bytes",
+      "text": "name='file'",
+      "hex": "6e616d653d2766696c6527",
+      "size": 11
+    },
+    "find",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "hex": "0d0a0d0a",
+          "size": 4
+        }
+      ]
+    },
+    "decode",
+    4,
+    "endswith",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "hex": "0d0a",
+          "size": 2
+        }
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        -2,
+        null
+      ]
+    },
+    "data_blob",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "text": "--",
+          "hex": "2d2d",
+          "size": 2
+        }
+      ]
+    },
+    "filename=\"([^\"]+)\"",
+    "_write_unique_upload_file",
+    "_json_ok",
+    "augment_saved_media_response",
+    "storedFilename",
+    500,
+    "Upload failed: ",
+    {
+      "_type": "tuple",
+      "items": [
+        "filename"
+      ]
+    },
+    "^\\.[a-z0-9]{1,8}$",
+    {
+      "_type": "range",
+      "items": [
+        0,
+        8,
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        16
+      ]
+    },
+    "stage-",
+    "extension",
+    "stage_id",
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "Unable to allocate staged upload"
+      ]
+    },
+    "write_request_body",
+    "MediaFileRouteService._handle_stage_asset_upload.<locals>.write_request_body",
+    "staged_path",
+    "UPLOAD_TOO_LARGE",
+    "UPLOAD_INVALID_LENGTH",
+    {
+      "_type": "tuple",
+      "items": [
+        411,
+        "Upload content length is required"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Upload is incomplete"
+      ]
+    },
+    "stored_name",
+    "success",
+    "stageId",
+    "copy_request_body_to_file",
+    "handler",
+    {
+      "_type": "tuple",
+      "items": [
+        "UPLOAD"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "error_prefix"
+      ]
+    },
+    65536,
+    "_parse_json_object",
+    {
+      "_type": "tuple",
+      "items": [
+        "stageId"
+      ]
+    },
+    "STAGED_UPLOAD_ID_RE",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid stageId"
+      ]
+    },
+    "scandir",
+    "STAGED_UPLOAD_FILENAME_RE",
+    "is_file",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "follow_symlinks"
+      ]
+    },
+    "removed",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing localPath"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        404,
+        "Image not found"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Derivative generation failed"
+      ]
+    },
+    {
+      "success": true
+    },
+    "ext",
+    "^[a-z0-9]{1,5}$",
+    "subDir",
+    "^[a-zA-Z0-9_-]+$",
+    "^[a-zA-Z0-9 _-]+$",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Empty payload"
+      ]
+    },
+    "wb",
+    ".output_meta.json",
+    {
+      "_type": "tuple",
+      "items": [
+        "items"
+      ]
+    },
+    "append",
+    "ts",
+    {
+      "_type": "slice",
+      "items": [
+        -2000,
+        null,
+        null
+      ]
+    },
+    "items",
+    "save_output failed: ",
+    {
+      "_type": "tuple",
+      "items": [
+        "."
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "localhost",
+        "127.0.0.1",
+        "0.0.0.0"
+      ]
+    },
+    "runninghub.cn",
+    {
+      "_type": "tuple",
+      "items": [
+        ".runninghub.cn"
+      ]
+    },
+    "aitohumanize.com",
+    {
+      "_type": "tuple",
+      "items": [
+        ".aitohumanize.com"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "grsai.dakka.com.cn",
+        "grsai-file.dakka.com.cn"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".myqcloud.com"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".qcloud.com"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".volces.com"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".aliyuncs.com"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".bcebos.com"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ";",
+        1
+      ]
+    },
+    "image/png",
+    {
+      "_type": "tuple",
+      "items": [
+        "image/jpeg",
+        "image/jpg"
+      ]
+    },
+    "image/webp",
+    "image/gif",
+    "gif",
+    "video/mp4",
+    "mp4",
+    {
+      "_type": "tuple",
+      "items": [
+        "video/webm",
+        "audio/webm"
+      ]
+    },
+    "webm",
+    "bin",
+    "hostname",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid host"
+      ]
+    },
+    "_is_allowlisted_download_host",
+    "normalize_remote_proxy_url",
+    "geturl",
+    "resolve",
+    {
+      "_type": "tuple",
+      "items": [
+        502,
+        "DNS resolve failed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Blocked private/reserved address"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "idna"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ascii"
+      ]
+    },
+    ":",
+    {
+      "_type": "tuple",
+      "items": [
+        "["
+      ]
+    },
+    "[",
+    "]",
+    "username",
+    "quote",
+    {
+      "_type": "tuple",
+      "items": [
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "safe"
+      ]
+    },
+    "password",
+    "@",
+    "port",
+    "host",
+    "netloc",
+    {
+      "_type": "tuple",
+      "items": [
+        "/%:@!$&'()*+,;="
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "=&%:@/?!$'()*+,;"
+      ]
+    },
+    "urlunsplit",
+    "scheme",
+    "error",
+    "HTTPError",
+    "REMOTE_DOWNLOAD_RETRYABLE_HTTP_CODES",
+    "URLError",
+    "socket",
+    "timeout",
+    "http",
+    "client",
+    "IncompleteRead",
+    "RemoteDisconnected",
+    "winerror",
+    "errno",
+    {
+      "_type": "tuple",
+      "items": [
+        54,
+        60,
+        10053,
+        10054,
+        10060,
+        10061
+      ]
+    },
+    "request",
+    "Request",
+    {
+      "_type": "tuple",
+      "items": [
+        "GET"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "method"
+      ]
+    },
+    "add_header",
+    "User-Agent",
+    "REMOTE_DOWNLOAD_USER_AGENT",
+    {
+      "_type": "tuple",
+      "items": [
+        "Accept",
+        "image/avif,image/webp,image/apng,image/*,video/*,audio/*,*/*;q=0.8"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Accept-Encoding",
+        "identity"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Connection",
+        "close"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "url"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing url"
+      ]
+    },
+    "https:",
+    "^https?://",
+    "I",
+    {
+      "_type": "tuple",
+      "items": [
+        "flags"
+      ]
+    },
+    "https://",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid url"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "http",
+        "https"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Only http/https url allowed"
+      ]
+    },
+    "_validate_download_host",
+    "_hash_dedupe_key",
+    {
+      "_type": "tuple",
+      "items": [
+        "dedupeKey"
+      ]
+    },
+    "_wait_for_save_output_from_url_owner",
+    "deduped",
+    {
+      "_type": "tuple",
+      "items": [
+        "maxBytes"
+      ]
+    },
+    314572800,
+    {
+      "_type": "tuple",
+      "items": [
+        "ext"
+      ]
+    },
+    "_quote_download_url_for_request",
+    "REMOTE_DOWNLOAD_ATTEMPTS",
+    "_build_remote_download_request",
+    "request_url",
+    "outbound_http_transport",
+    "urlopen",
+    "REMOTE_DOWNLOAD_TIMEOUT_SECONDS",
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type"
+      ]
+    },
+    "requested_ext",
+    "_extension_from_content_type",
+    "fpath",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Length"
+      ]
+    },
+    "_remove_partial_download",
+    "partial_path",
+    {
+      "_type": "tuple",
+      "items": [
+        413,
+        "File too large"
+      ]
+    },
+    "resp",
+    {
+      "_type": "tuple",
+      "items": [
+        262144
+      ]
+    },
+    "total",
+    "_RemoteDownloadTooLargeError",
+    "_is_retryable_download_error",
+    "REMOTE_DOWNLOAD_RETRY_DELAYS_SECONDS",
+    "sleep",
+    "last_error",
+    502,
+    "Download HTTPError: ",
+    "Download failed: ",
+    {
+      "_type": "tuple",
+      "items": [
+        502,
+        "Download failed: empty response"
+      ]
+    },
+    "_remember_saved_output_from_url",
+    "_finish_save_output_from_url_owner",
+    "round",
+    "GRID_TILE_MAX_AXIS",
+    95,
+    "jpeg",
+    {
+      "_type": "tuple",
+      "items": [
+        "jpg",
+        "png",
+        "webp"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "jpg",
+        "webp"
+      ]
+    },
+    "_image_has_alpha",
+    "new",
+    "RGB",
+    {
+      "_type": "tuple",
+      "items": [
+        255,
+        255,
+        255
+      ]
+    },
+    "paste",
+    "getchannel",
+    {
+      "_type": "tuple",
+      "items": [
+        "A"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "mask"
+      ]
+    },
+    "_prepare_grid_tile_for_save",
+    {
+      "_type": "tuple",
+      "items": [
+        "output",
+        "data/uploads",
+        "data/assets"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        403,
+        "Image path is not allowed"
+      ]
+    },
+    "_parse_grid_count",
+    {
+      "_type": "tuple",
+      "items": [
+        "cols"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "rows"
+      ]
+    },
+    "GRID_TILE_MAX_COUNT",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid grid size"
+      ]
+    },
+    "_normalize_output_image_ext",
+    "_parse_image_quality",
+    {
+      "_type": "tuple",
+      "items": [
+        "quality"
+      ]
+    },
+    85,
+    {
+      "_type": "tuple",
+      "items": [
+        "subDir"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "Pillow is required"
+      ]
+    },
+    "sub_dir",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Grid tile is too small"
+      ]
+    },
+    "tile_w",
+    "row",
+    "tile_h",
+    "base_img",
+    "crop",
+    "target_dir",
+    "_save_grid_tile_image",
+    "quality",
+    "col",
+    "h",
+    "width",
+    "height",
+    "tiles",
+    "cols",
+    "rows",
+    "tileWidth",
+    "tileHeight",
+    "sourceWidth",
+    "source_width",
+    "sourceHeight",
+    "source_height",
+    "grid_tiles crop failed: ",
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        "."
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "../"
+      ]
+    },
+    "/../",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null
+      ]
+    },
+    "dir",
+    "order",
+    "desc",
+    {
+      "_type": "tuple",
+      "items": [
+        "asc",
+        "desc"
+      ]
+    },
+    "_parse_int",
+    "offset",
+    "0",
+    {
+      "_type": "tuple",
+      "items": [
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "min_value"
+      ]
+    },
+    "limit",
+    "OUTPUT_FILES_MAX_LIMIT",
+    {
+      "_type": "tuple",
+      "items": [
+        "min_value",
+        "max_value"
+      ]
+    },
+    "_resolve_output_list_dir",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid output directory"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        404,
+        "Output directory not found"
+      ]
+    },
+    "List output failed: ",
+    "rel_dir",
+    "is_dir",
+    "folder",
+    "_classify_media_kind",
+    "st_size",
+    "st_mtime",
+    {
+      "_type": "tuple",
+      "items": [
+        "image",
+        "video"
+      ]
+    },
+    "current_local_paths",
+    "add",
+    "candidates",
+    "isDir",
+    "relPath",
+    "mtime",
+    "mediaKind",
+    "_absPath",
+    "sort",
+    "MediaFileRouteService._handle_output_files_list.<locals>.<lambda>",
+    {
+      "_type": "tuple",
+      "items": [
+        "key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "_absPath",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "isDir"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "mediaKind"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "size"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "mtime"
+      ]
+    },
+    "_get_output_index_item",
+    "root_index",
+    "_build_output_index_item",
+    "cached",
+    "update",
+    "_output_index_item_to_media_payload",
+    {
+      "_type": "tuple",
+      "items": [
+        "_absPath",
+        null
+      ]
+    },
+    "_prune_output_index_for_directory",
+    "changed_index",
+    [
+      {
+        "name": "output",
+        "dir": ""
+      }
+    ],
+    "acc",
+    "breadcrumbs",
+    "root",
+    "nextOffset",
+    "hasMore",
+    "reverse",
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        ""
+      ]
+    },
+    "_resolve_output_file_delete_path",
+    {
+      "_type": "tuple",
+      "items": [
+        "displayLocalPath",
+        "thumbLocalPath"
+      ]
+    },
+    "_add_output_derivative_delete_candidate",
+    "seen",
+    "indexed",
+    {
+      "_type": "tuple",
+      "items": [
+        "display",
+        "thumb"
+      ]
+    },
+    "variant",
+    "index_items",
+    "saved_outputs",
+    "changed",
+    {
+      "_type": "tuple",
+      "items": [
+        "localPaths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing localPaths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid output file path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Deleting folders is not allowed"
+      ]
+    },
+    "targets",
+    "_collect_output_derivative_delete_targets",
+    "derivative_seen",
+    "derivative_targets",
+    "missing",
+    "deleted",
+    "Delete output file failed: ",
+    "deleted_derivatives",
+    "_remove_output_index_references",
+    "deletedDerivatives",
+    {
+      "_type": "tuple",
+      "items": [
+        "thumbLocalPath"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid output thumbnail path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Thumbnail source must be a video"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Thumbnail must be an image"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        404,
+        "Output video not found"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        404,
+        "Output thumbnail not found"
+      ]
+    },
+    "indexedAt",
+    "_output_index_file",
+    {
+      "_type": "tuple",
+      "items": [
+        "version"
+      ]
+    },
+    "OUTPUT_INDEX_VERSION",
+    "version",
+    "roots",
+    {
+      "_type": "tuple",
+      "items": [
+        "roots"
+      ]
+    },
+    "outputRoot",
+    "_read_output_media_dimensions",
+    {
+      "_type": "tuple",
+      "items": [
+        "width",
+        "height",
+        "originalWidth",
+        "originalHeight",
+        "videoWidth",
+        "videoHeight",
+        "duration",
+        "thumbLocalPath",
+        "displayLocalPath"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        ""
+      ]
+    },
+    "payload",
+    "prefix",
+    "subprocess",
+    "run",
+    "_ffprobe",
+    "-v",
+    "-select_streams",
+    "v:0",
+    "-show_entries",
+    "stream=width,height,duration",
+    "-of",
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        true,
+        5,
+        null
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "capture_output",
+        "text",
+        "timeout",
+        "startupinfo"
+      ]
+    },
+    "returncode",
+    "stdout",
+    "{}",
+    {
+      "_type": "tuple",
+      "items": [
+        "streams"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "width"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "height"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "duration"
+      ]
+    },
+    "videoWidth",
+    "videoHeight",
+    "duration",
+    "/api/v2/output-files",
+    "_handle_output_files_list",
+    "/api/v2/assets/resolve-files",
+    {
+      "_type": "tuple",
+      "items": [
+        "paths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid media paths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        404,
+        "所选素材不可用，请确认房主仍在线"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "materialize"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "所选素材路径无效"
+      ]
+    },
+    "prepare_resolved_media_file",
+    409,
+    "/api/upload",
+    "_handle_upload",
+    "/api/v2/assets/stage",
+    "_handle_stage_asset_upload",
+    "/api/v2/assets/stage/discard",
+    "_handle_discard_staged_asset_upload",
+    "/api/v2/grid_tiles/crop",
+    "_handle_grid_tiles_crop",
+    "/api/v2/images/derivatives/ensure",
+    "_handle_images_derivatives_ensure",
+    "/api/v2/save_output",
+    "_handle_save_output",
+    "/api/v2/save_output_from_url",
+    "_handle_save_output_from_url",
+    "/api/v2/output-files/delete",
+    "_handle_output_files_delete",
+    "/api/v2/output-files/video-thumbnail",
+    "_handle_output_video_thumbnail",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": [
+            "data/assets/_deferred/",
+            "data/assets/_hosted/"
+          ]
+        }
+      ]
+    },
+    "<genexpr>",
+    "MediaFileRouteService.handle_post.<locals>.<genexpr>",
+    "origin",
+    "has_location",
+    "http.client",
+    "os",
+    "urllib.error",
+    "urllib.parse",
+    "urllib.request",
+    "backend.services",
+    {
+      "_type": "tuple",
+      "items": [
+        "outbound_http_transport"
+      ]
+    },
+    "backend.services.image_derivative_cache",
+    {
+      "_type": "tuple",
+      "items": [
+        "collect_cached_derivatives"
+      ]
+    },
+    "backend.services.remote_url_guard",
+    {
+      "_type": "tuple",
+      "items": [
+        "normalize_remote_proxy_url"
+      ]
+    },
+    "backend.services.request_body_stream",
+    {
+      "_type": "tuple",
+      "items": [
+        "copy_request_body_to_file"
+      ]
+    },
+    "backend.services.resolved_media_files",
+    {
+      "_type": "tuple",
+      "items": [
+        "prepare_resolved_media_file"
+      ]
+    },
+    10,
+    100,
+    {
+      "_type": "tuple",
+      "items": [
+        "^[a-f0-9]{32}$"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "^stage-([a-f0-9]{32})(?:\\.[a-z0-9]{1,8})?$"
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        ".svg",
+        ".png",
+        ".jpeg",
+        ".webp",
+        ".gif",
+        ".avif",
+        ".jpg",
+        ".bmp"
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        ".mov",
+        ".m4v",
+        ".avi",
+        ".mkv",
+        ".webm",
+        ".mp4"
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        ".ogg",
+        ".flac",
+        ".webm",
+        ".wav",
+        ".mp3",
+        ".m4a",
+        ".aac"
+      ]
+    },
+    ".output_index.json",
+    1048576,
+    3,
+    120,
+    {
+      "_type": "tuple",
+      "items": [
+        0.2,
+        0.6
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        504,
+        425,
+        429,
+        500,
+        502,
+        503,
+        408
+      ]
+    },
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    {
+      "_type": "tuple",
+      "items": [
+        "Exception"
+      ]
+    },
+    "__prepare__",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.media_file_route_service",
+    "__qualname__",
+    "__orig_bases__",
+    "user_dir_getter",
+    "assets_dir_getter",
+    "ffprobe_getter",
+    "MediaFileRouteService.<lambda>",
+    1280,
+    320,
+    78,
+    70,
+    "MediaFileRouteService.__init__",
+    "MediaFileRouteService._json_ok",
+    "MediaFileRouteService._json_err",
+    "MediaFileRouteService._parse_json_object",
+    {
+      "min_value": null,
+      "max_value": null
+    },
+    "MediaFileRouteService._parse_int",
+    "MediaFileRouteService._normalize_posix_rel_path",
+    "MediaFileRouteService.normalize_virtual_local_path",
+    "MediaFileRouteService._join_virtual_local_path",
+    "MediaFileRouteService._is_path_inside",
+    "MediaFileRouteService._safe_filename",
+    "MediaFileRouteService._reserve_unique_upload_file",
+    "MediaFileRouteService._write_reserved_upload_file",
+    "MediaFileRouteService._write_unique_upload_file",
+    "MediaFileRouteService._uploads_dir",
+    "MediaFileRouteService._output_dir",
+    "MediaFileRouteService._user_dir",
+    "MediaFileRouteService._assets_dir",
+    "MediaFileRouteService._output_index_file",
+    "MediaFileRouteService._ffprobe",
+    "MediaFileRouteService._hash_dedupe_key",
+    "MediaFileRouteService._get_output_url_dedupe_map",
+    "MediaFileRouteService._lookup_saved_output_from_url",
+    "MediaFileRouteService._remember_saved_output_from_url",
+    "MediaFileRouteService._wait_for_save_output_from_url_owner",
+    "MediaFileRouteService._finish_save_output_from_url_owner",
+    "MediaFileRouteService._classify_media_kind",
+    "MediaFileRouteService.resolve_virtual_media_root",
+    {
+      "materialize": true
+    },
+    "MediaFileRouteService.resolve_local_virtual_path",
+    "MediaFileRouteService._image_variant_needs_alpha",
+    "MediaFileRouteService._build_image_derivative_target",
+    "MediaFileRouteService._save_image_derivative_variant",
+    "MediaFileRouteService._write_image_derivative_variant",
+    "MediaFileRouteService.collect_image_derivative_payload",
+    "MediaFileRouteService._generate_image_derivative_payload",
+    "MediaFileRouteService.augment_saved_media_response",
+    "MediaFileRouteService._handle_upload",
+    "MediaFileRouteService._handle_stage_asset_upload",
+    "MediaFileRouteService._handle_discard_staged_asset_upload",
+    "MediaFileRouteService._handle_images_derivatives_ensure",
+    "MediaFileRouteService._handle_save_output",
+    "MediaFileRouteService._is_allowlisted_download_host",
+    "MediaFileRouteService._extension_from_content_type",
+    "MediaFileRouteService._validate_download_host",
+    "MediaFileRouteService._quote_download_url_for_request",
+    "MediaFileRouteService._is_retryable_download_error",
+    "MediaFileRouteService._remove_partial_download",
+    "MediaFileRouteService._build_remote_download_request",
+    "MediaFileRouteService._handle_save_output_from_url",
+    "MediaFileRouteService._parse_grid_count",
+    {
+      "_type": "tuple",
+      "items": [
+        85
+      ]
+    },
+    "MediaFileRouteService._parse_image_quality",
+    "MediaFileRouteService._normalize_output_image_ext",
+    "MediaFileRouteService._image_has_alpha",
+    "MediaFileRouteService._prepare_grid_tile_for_save",
+    "MediaFileRouteService._save_grid_tile_image",
+    "MediaFileRouteService._handle_grid_tiles_crop",
+    "MediaFileRouteService._resolve_output_list_dir",
+    "MediaFileRouteService._handle_output_files_list",
+    "MediaFileRouteService._resolve_output_file_delete_path",
+    "MediaFileRouteService._add_output_derivative_delete_candidate",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "MediaFileRouteService._collect_output_derivative_delete_targets",
+    "MediaFileRouteService._remove_output_index_references",
+    "MediaFileRouteService._handle_output_files_delete",
+    "MediaFileRouteService._handle_output_video_thumbnail",
+    "MediaFileRouteService._load_output_index",
+    "MediaFileRouteService._save_output_index",
+    "MediaFileRouteService._ensure_output_index_root",
+    "MediaFileRouteService._get_output_index_item",
+    "MediaFileRouteService._build_output_index_item",
+    "MediaFileRouteService._output_index_item_to_media_payload",
+    "MediaFileRouteService._prune_output_index_for_directory",
+    "MediaFileRouteService._read_output_media_dimensions",
+    "handle_get",
+    "MediaFileRouteService.handle_get",
+    "handle_post",
+    "MediaFileRouteService.handle_post",
+    "backend/services/media_file_route_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "item",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "item",
+        "reverse"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "reverse"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "output_file",
+        "file_bytes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "file_bytes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "abs_path",
+        "root_abs",
+        "root_prefix",
+        "rel_original_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "abs_path",
+        "rel_original_path",
+        "root_abs",
+        "root_prefix",
+        "self"
+      ]
+    },
+    "<module backend.services.media_file_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "directory",
+        "uploads_dir_getter",
+        "output_dir_getter",
+        "max_upload_bytes",
+        "next_output_filename",
+        "load_json_file",
+        "atomic_write_json",
+        "read_body",
+        "user_dir_getter",
+        "assets_dir_getter",
+        "ffprobe_getter",
+        "image_derivative_display_max_edge",
+        "image_derivative_thumb_max_edge",
+        "image_derivative_display_quality",
+        "image_derivative_thumb_quality",
+        "image_derivative_root_dirname"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "candidates",
+        "seen",
+        "local_path",
+        "abs_path",
+        "normalized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "root_abs",
+        "root_prefix",
+        "rel_original_path",
+        "variant",
+        "ext",
+        "normalized_rel",
+        "rel_dir",
+        "base_name",
+        "rel_parts",
+        "rel_variant",
+        "abs_variant",
+        "local_variant"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "abs_path",
+        "local_path",
+        "media_kind",
+        "size",
+        "mtime",
+        "media_payload",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "request_url",
+        "request"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "filename",
+        "ext"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "local_path",
+        "root_index",
+        "candidates",
+        "seen",
+        "index_items",
+        "indexed",
+        "key",
+        "root_abs",
+        "root_prefix",
+        "rel_original_path",
+        "derived_root",
+        "variant",
+        "ext",
+        "_",
+        "derivative_local"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "index_data",
+        "output_root",
+        "roots",
+        "key",
+        "root_index"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "content_type"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "dedupe_hash",
+        "event",
+        "key",
+        "current"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "abs_path",
+        "root_abs",
+        "root_prefix",
+        "rel_original_path",
+        "Image",
+        "ImageOps",
+        "opened",
+        "base_img",
+        "original_width",
+        "original_height",
+        "keep_alpha",
+        "variant_ext",
+        "display_abs",
+        "display_local",
+        "thumb_abs",
+        "thumb_local",
+        "original_local"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "root_index",
+        "local_path",
+        "media_kind",
+        "size",
+        "mtime",
+        "items",
+        "cached"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "index_data",
+        "root_index",
+        "mapping"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "body",
+        "data",
+        "error",
+        "stage_id",
+        "removed",
+        "upload_dir",
+        "entries",
+        "entry",
+        "match"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "body",
+        "data",
+        "error",
+        "local_path",
+        "abs_path",
+        "root_abs",
+        "root_prefix",
+        "_",
+        "cols",
+        "rows",
+        "ext",
+        "quality",
+        "sub_dir",
+        "Image",
+        "ImageOps",
+        "target_dir",
+        "rel_dir",
+        "tiles",
+        "opened",
+        "base_img",
+        "source_width",
+        "source_height",
+        "tile_w",
+        "tile_h",
+        "row",
+        "col",
+        "crop_box",
+        "tile_img",
+        "filename",
+        "fpath",
+        "rel_path",
+        "payload",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "body",
+        "data",
+        "error",
+        "local_path",
+        "abs_path",
+        "root_abs",
+        "root_prefix",
+        "rel_original_path",
+        "derivative_payload",
+        "response_payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "raw_paths",
+        "seen",
+        "targets",
+        "raw_path",
+        "abs_path",
+        "local_path",
+        "output_index",
+        "root_index",
+        "derivative_seen",
+        "derivative_targets",
+        "_",
+        "derivative_abs",
+        "derivative_local",
+        "deleted",
+        "missing",
+        "exc",
+        "deleted_derivatives",
+        "changed_index"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "qs",
+        "dir_value",
+        "order",
+        "offset",
+        "limit",
+        "abs_dir",
+        "rel_dir",
+        "candidates",
+        "entries",
+        "exc",
+        "output_root",
+        "output_index",
+        "root_index",
+        "changed_index",
+        "current_local_paths",
+        "entry",
+        "name",
+        "abs_path",
+        "rel_path",
+        "local_path",
+        "stat",
+        "is_dir",
+        "media_kind",
+        "size",
+        "mtime",
+        "reverse",
+        "total",
+        "page_start",
+        "page_end",
+        "items",
+        "item",
+        "cached",
+        "next_offset",
+        "has_more",
+        "parent",
+        "parts",
+        "breadcrumbs",
+        "acc",
+        "part"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "source_abs",
+        "source_local",
+        "thumb_abs",
+        "thumb_local",
+        "stat",
+        "size",
+        "mtime",
+        "output_index",
+        "root_index",
+        "cached"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "qs",
+        "ext",
+        "sub_dir",
+        "kind",
+        "target_dir",
+        "filename",
+        "fpath",
+        "rel_path",
+        "body",
+        "file",
+        "meta_file",
+        "meta",
+        "items",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "body",
+        "data",
+        "error",
+        "url",
+        "parsed",
+        "host_error",
+        "dedupe_hash",
+        "dedupe_owner",
+        "rel_path",
+        "cached_path",
+        "filename",
+        "max_bytes",
+        "requested_ext",
+        "request_url",
+        "fpath",
+        "partial_path",
+        "last_error",
+        "attempt_index",
+        "request",
+        "resp",
+        "content_type",
+        "ext",
+        "content_length",
+        "total",
+        "file",
+        "chunk",
+        "exc",
+        "can_retry",
+        "delay_index"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "query",
+        "requested_name",
+        "safe_name",
+        "extension",
+        "upload_dir",
+        "stage_id",
+        "stored_name",
+        "staged_path",
+        "_attempt",
+        "descriptor",
+        "size",
+        "write_request_body",
+        "error",
+        "code",
+        "local_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "qs",
+        "content_type",
+        "request_max_bytes",
+        "body",
+        "exc",
+        "filename",
+        "file_bytes",
+        "match",
+        "boundary",
+        "boundary_bytes",
+        "parts",
+        "part",
+        "header_end",
+        "header_blob",
+        "data_blob",
+        "mf",
+        "upload_dir",
+        "safe_fn",
+        "stored_fn",
+        "fpath",
+        "local_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "img"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "host",
+        "host_value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path",
+        "root",
+        "path_abs",
+        "root_abs"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exc",
+        "error_code"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "root_prefix",
+        "rel_path",
+        "root",
+        "rel"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "roots"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "dedupe_hash",
+        "key",
+        "index_data",
+        "mapping",
+        "item",
+        "local_path",
+        "abs_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "ext"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path_value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cached",
+        "payload",
+        "key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "count"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "default",
+        "quality"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "default",
+        "min_value",
+        "max_value",
+        "parsed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "body",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "tile",
+        "ext",
+        "Image",
+        "flattened",
+        "alpha_source"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "root_index",
+        "rel_dir",
+        "current_local_paths",
+        "items",
+        "dir_prefix",
+        "prefix",
+        "changed",
+        "local_path",
+        "rel"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "url",
+        "parts",
+        "hostname",
+        "host",
+        "userinfo",
+        "port",
+        "netloc",
+        "path",
+        "query"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "abs_path",
+        "media_kind",
+        "Image",
+        "ImageOps",
+        "opened",
+        "img",
+        "width",
+        "height",
+        "startupinfo",
+        "proc",
+        "data",
+        "streams",
+        "stream",
+        "duration",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "dedupe_hash",
+        "local_path",
+        "url",
+        "key",
+        "path",
+        "index_data",
+        "mapping"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "root_index",
+        "local_paths",
+        "normalized_paths",
+        "changed",
+        "index_items",
+        "local_path",
+        "saved_outputs",
+        "key",
+        "item",
+        "item_local_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "upload_dir",
+        "preferred_filename",
+        "safe_fn",
+        "stem",
+        "ext",
+        "stamp",
+        "attempt",
+        "stored_fn",
+        "fpath",
+        "descriptor"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "local_path",
+        "normalized",
+        "rel",
+        "norm",
+        "output_dir",
+        "abs_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "dir_value",
+        "rel",
+        "norm",
+        "output_dir",
+        "abs_dir"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "filename",
+        "raw",
+        "sanitized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "tile",
+        "fpath",
+        "ext",
+        "quality",
+        "prepared"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "source_img",
+        "out_path",
+        "max_edge",
+        "ext",
+        "quality",
+        "keep_alpha",
+        "temporary"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "parsed",
+        "host",
+        "_",
+        "validation_error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "dedupe_hash",
+        "key",
+        "cached",
+        "event"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "source_img",
+        "out_path",
+        "max_edge",
+        "ext",
+        "quality",
+        "keep_alpha",
+        "Image",
+        "resampling",
+        "img"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "fpath",
+        "writer",
+        "temp_path",
+        "output_file",
+        "candidate"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "upload_dir",
+        "preferred_filename",
+        "file_bytes",
+        "safe_fn",
+        "stored_fn",
+        "fpath"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "payload",
+        "abs_path",
+        "local_path",
+        "root_abs",
+        "root_prefix",
+        "rel_original_path",
+        "derivative_payload",
+        "next_payload",
+        "original_local",
+        "display_local",
+        "thumb_local"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "abs_path",
+        "root_abs",
+        "root_prefix",
+        "rel_original_path",
+        "resolve_output",
+        "recipe"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "data",
+        "error",
+        "paths",
+        "item",
+        "target",
+        "native_target"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "path_value",
+        "raw",
+        "slash_path",
+        "lower",
+        "path_part",
+        "decoded",
+        "parts",
+        "part",
+        "segment",
+        "normalized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "src_path",
+        "materialize",
+        "norm_slash",
+        "resolved",
+        "rel",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "local_path",
+        "prefix",
+        "path",
+        "root_prefix",
+        "root_abs",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "root_abs",
+        "root_prefix",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "local_path",
+        "abs_path",
+        "norm_local",
+        "rel",
+        "abs_candidate"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "output_file",
+        "size",
+        "handler",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "handler",
+        "self",
+        "size"
+      ]
+    }
+  ]
+}

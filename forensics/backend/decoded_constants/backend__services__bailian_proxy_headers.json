@@ -1,0 +1,72 @@
+{
+  "module": "backend.services.bailian_proxy_headers",
+  "declared_count": 20,
+  "decoded_count": 20,
+  "decoded_bytes": 482,
+  "chunk_size": 483,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      ".cn-beijing.maas.aliyuncs.com"
+    ],
+    [
+      "urlsplit"
+    ],
+    [
+      "api_url",
+      "parsed",
+      "host",
+      "official"
+    ]
+  ],
+  "constants": [
+    "urlsplit",
+    "hostname",
+    "dashscope.aliyuncs.com",
+    "endswith",
+    {
+      "_type": "tuple",
+      "items": [
+        ".cn-beijing.maas.aliyuncs.com"
+      ]
+    },
+    "scheme",
+    "https",
+    "port",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        443
+      ]
+    },
+    "/api/v1/services/aigc/video-generation/video-synthesis",
+    {
+      "X-DashScope-Async": "enable"
+    },
+    "Headers required by the official DashScope asynchronous generation protocol.",
+    "origin",
+    "has_location",
+    "urllib.parse",
+    {
+      "_type": "tuple",
+      "items": [
+        "urlsplit"
+      ]
+    },
+    "bailian_generation_headers",
+    "backend/services/bailian_proxy_headers.py",
+    "<module backend.services.bailian_proxy_headers>",
+    {
+      "_type": "tuple",
+      "items": [
+        "api_url",
+        "parsed",
+        "host",
+        "official"
+      ]
+    }
+  ]
+}

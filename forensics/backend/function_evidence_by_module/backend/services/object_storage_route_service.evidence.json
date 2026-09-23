@@ -1,0 +1,3223 @@
+{
+  "module": "backend.services.object_storage_route_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/object_storage_route_service.py"
+    ],
+    "routes": [
+      "/api/v2/object-storage/upload",
+      "/api/v2/object-storage/test"
+    ],
+    "qualnames": [
+      "ObjectStorageRouteService.__init__.<locals>.<lambda>",
+      "127.0.0.1",
+      "ObjectStorageRouteService._validate_remote_url.<locals>.<lambda>",
+      "[A-Za-z0-9._-]+",
+      ".",
+      "\r\nMIME-Version: 1.0\r\n\r\n",
+      "image.png",
+      "-_.~",
+      "ObjectStorageRouteService._signed_request.<locals>.<genexpr>",
+      "ObjectStorageRouteService._execute_signed_request.<locals>.<lambda>",
+      "\\.[a-z0-9]{1,10}",
+      ".bin",
+      "connection-test.png",
+      "urllib.error",
+      "urllib.parse",
+      "urllib.request",
+      "email.parser",
+      "backend.services",
+      "backend.services.remote_url_guard",
+      "%s.__prepare__() must return a mapping, not %s",
+      "backend.services.object_storage_route_service",
+      "ObjectStorageError.__init__",
+      "_NoRedirectHandler.redirect_request",
+      "^[A-Za-z0-9][A-Za-z0-9._-]{1,61}[A-Za-z0-9]$",
+      "ObjectStorageRouteService.__init__",
+      "ObjectStorageRouteService._json_ok",
+      "ObjectStorageRouteService._json_err",
+      "ObjectStorageRouteService._content_type",
+      "ObjectStorageRouteService._content_length",
+      "ObjectStorageRouteService._default_resolve_host_addresses",
+      "ObjectStorageRouteService._validate_remote_url",
+      "ObjectStorageRouteService._normalize_config",
+      "ObjectStorageRouteService._resolve_media_kind",
+      "ObjectStorageRouteService._parse_multipart_upload",
+      "ObjectStorageRouteService._sha256_hex",
+      "ObjectStorageRouteService._hmac",
+      "ObjectStorageRouteService._canonical_uri",
+      "ObjectStorageRouteService._build_object_request_url",
+      "ObjectStorageRouteService._signed_request",
+      "ObjectStorageRouteService._read_error_excerpt",
+      "ObjectStorageRouteService._execute_signed_request",
+      "ObjectStorageRouteService._build_object_key",
+      "ObjectStorageRouteService._build_public_url",
+      "ObjectStorageRouteService._upload",
+      "ObjectStorageRouteService._verify_public_read",
+      "ObjectStorageRouteService._delete_best_effort",
+      "ObjectStorageRouteService._handle_upload",
+      "ObjectStorageRouteService._handle_test",
+      "ObjectStorageRouteService.handle_post",
+      ".0",
+      "<module backend.services.object_storage_route_service>"
+    ],
+    "diagnostic_strings": [
+      "timeout",
+      "TypeError",
+      "ValueError",
+      "ObjectStorageError",
+      "JSONDecodeError",
+      "error",
+      "HTTPError",
+      "_read_error_excerpt",
+      "OBJECT_STORAGE_UPLOAD_TIMEOUT_BY_KIND",
+      "urllib.error",
+      "ObjectStorageError.__init__",
+      "ObjectStorageRouteService._read_error_excerpt"
+    ],
+    "string_count": 423
+  },
+  "functions": [
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__1___init__",
+      "address": "0x0000000100cc8a9c",
+      "size_to_next_symbol": 2344,
+      "instruction_lines": 586,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "__class__"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageError.__init__",
+        "ObjectStorageRouteService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 3,
+        "attribute": 3,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_SUPER0",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__3__open_no_redirect",
+      "simple_name": "_open_no_redirect",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__3__open_no_redirect",
+      "address": "0x0000000100cc9494",
+      "size_to_next_symbol": 2248,
+      "instruction_lines": 562,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bc234",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [
+        "self",
+        "raw_config",
+        "endpoint",
+        "public_base_url",
+        "bucket",
+        "region",
+        "access_key_id",
+        "secret_access_key",
+        "session_token",
+        "addressing_style"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "dict": 2,
+        "exception": 3,
+        "call": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$object_storage_route_service$$$function__3__open_no_redirect.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$object_storage_route_service$$$function__3__open_no_redirect.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__4___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__4___init__",
+      "address": "0x0000000100cc9d5c",
+      "size_to_next_symbol": 5460,
+      "instruction_lines": 1365,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bc2d4",
+          "cold_index": 1,
+          "size_to_next_symbol": 20
+        },
+        {
+          "address": "0x00000001024bc2e8",
+          "cold_index": 2,
+          "size_to_next_symbol": 124
+        },
+        {
+          "address": "0x00000001024bc364",
+          "cold_index": 3,
+          "size_to_next_symbol": 120
+        }
+      ],
+      "co_varnames_candidate": [
+        "__class__"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageError.__init__",
+        "ObjectStorageRouteService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 10,
+        "exception": 7,
+        "dict": 3,
+        "call": 2,
+        "iteration": 3,
+        "string": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$OBJECT_STORAGE_MAX_FILE_BYTES_BY_KIND",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$object_storage_route_service$$$function__4___init__.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$object_storage_route_service$$$function__4___init__.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$object_storage_route_service$$$function__4___init__.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$OBJECT_STORAGE_MAX_FILE_BYTES_BY_KIND",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$object_storage_route_service$$$function__4___init__$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$object_storage_route_service$$$function__4___init__$$$function__2_lambda",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__4___init__$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__4___init__$$$function__1_lambda",
+      "address": "0x0000000100ccb8b0",
+      "size_to_next_symbol": 1312,
+      "instruction_lines": 328,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bc4f8",
+          "cold_index": 1,
+          "size_to_next_symbol": 52
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 3,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$datetime",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$object_storage_route_service$$$function__4___init__$$$function__1_lambda.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$object_storage_route_service$$$function__4___init__$$$function__1_lambda.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$datetime",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__4___init__$$$function__2_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__4___init__$$$function__2_lambda",
+      "address": "0x0000000100ccbef4",
+      "size_to_next_symbol": 1376,
+      "instruction_lines": 344,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "dict": 1,
+        "call": 1,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__5__json_ok",
+      "simple_name": "_json_ok",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__5__json_ok",
+      "address": "0x0000000100ccc454",
+      "size_to_next_symbol": 156,
+      "instruction_lines": 39,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "code",
+        "message"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._json_ok"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__6__json_err",
+      "simple_name": "_json_err",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__6__json_err",
+      "address": "0x0000000100ccc4f0",
+      "size_to_next_symbol": 1476,
+      "instruction_lines": 369,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "key",
+        "value"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._json_err"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__7__content_type",
+      "simple_name": "_content_type",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__7__content_type",
+      "address": "0x0000000100cccab4",
+      "size_to_next_symbol": 1496,
+      "instruction_lines": 374,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "path",
+        "raw"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._content_type"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__8__content_length",
+      "simple_name": "_content_length",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__8__content_length",
+      "address": "0x0000000100ccd08c",
+      "size_to_next_symbol": 1972,
+      "instruction_lines": 493,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "config",
+        "object_key",
+        "encoded_key"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._content_length"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "exception": 6,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__9__default_resolve_host_addresses",
+      "simple_name": "_default_resolve_host_addresses",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__9__default_resolve_host_addresses",
+      "address": "0x0000000100ccdab4",
+      "size_to_next_symbol": 1388,
+      "instruction_lines": 347,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "handler",
+        "headers"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._default_resolve_host_addresses"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "dict": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592da8",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__10__validate_remote_url",
+      "simple_name": "_validate_remote_url",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__10__validate_remote_url",
+      "address": "0x0000000100cce020",
+      "size_to_next_symbol": 13044,
+      "instruction_lines": 3261,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "value",
+        "field_name",
+        "allow_loopback",
+        "resolve_hostname",
+        "raw",
+        "parsed",
+        "exc",
+        "hostname",
+        "is_loopback_name",
+        "normalized",
+        "error",
+        "addresses",
+        "address",
+        "ip"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._validate_remote_url"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 16,
+        "exception": 42,
+        "string": 19,
+        "sequence": 12,
+        "call": 22,
+        "comparison": 4,
+        "iteration": 5,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 16
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 15
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 12
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 12
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 12
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 12
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 12
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 12
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 9
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_CAUSE",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 12
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$urllib",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$normalize_remote_proxy_url",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$object_storage_route_service$$$function__10__validate_remote_url$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ipaddress",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__10__validate_remote_url$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__10__validate_remote_url$$$function__1_lambda",
+      "address": "0x0000000100cd16dc",
+      "size_to_next_symbol": 1392,
+      "instruction_lines": 348,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "call": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__11__normalize_config",
+      "simple_name": "_normalize_config",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__11__normalize_config",
+      "address": "0x0000000100cd1c4c",
+      "size_to_next_symbol": 8264,
+      "instruction_lines": 2066,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "data"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._normalize_config"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 18,
+        "exception": 18,
+        "call": 25,
+        "string": 6,
+        "comparison": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 18
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 10
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 9
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 8
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 7
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 7
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 6
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 4
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_CBOOL_LONG_DIGIT",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$re",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 7
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$re",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$OBJECT_STORAGE_KEY_PREFIX",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__12__resolve_media_kind",
+      "simple_name": "_resolve_media_kind",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__12__resolve_media_kind",
+      "address": "0x0000000100cd3db8",
+      "size_to_next_symbol": 7524,
+      "instruction_lines": 1881,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "error",
+        "text"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._resolve_media_kind"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 13,
+        "call": 13,
+        "string": 5,
+        "exception": 11,
+        "subscript": 4,
+        "iteration": 6,
+        "comparison": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 13
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 6
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__13__parse_multipart_upload",
+      "simple_name": "_parse_multipart_upload",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__13__parse_multipart_upload",
+      "address": "0x0000000100cd5d84",
+      "size_to_next_symbol": 12896,
+      "instruction_lines": 3224,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bc55c",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        },
+        {
+          "address": "0x00000001024bc5fc",
+          "cold_index": 2,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [
+        "request",
+        "timeout",
+        "opener"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._parse_multipart_upload"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 17,
+        "exception": 34,
+        "call": 25,
+        "sequence": 4,
+        "string": 12,
+        "subscript": 4,
+        "dict": 2,
+        "comparison": 5,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 17
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 8
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 7
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_CAUSE",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$re",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$object_storage_route_service$$$function__13__parse_multipart_upload.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$object_storage_route_service$$$function__13__parse_multipart_upload.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 7
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$re",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$json",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__14__sha256_hex",
+      "simple_name": "_sha256_hex",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__14__sha256_hex",
+      "address": "0x0000000100cd9108",
+      "size_to_next_symbol": 1508,
+      "instruction_lines": 377,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "explicit_kind",
+        "filename",
+        "content_type",
+        "explicit",
+        "mime_kind",
+        "extension",
+        "inferred_by_extension",
+        "extension_kinds",
+        "media_kind"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._sha256_hex"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "attribute": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$hashlib",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_BYTES1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$hashlib",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__15__hmac",
+      "simple_name": "_hmac",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__15__hmac",
+      "address": "0x0000000100cd9810",
+      "size_to_next_symbol": 1700,
+      "instruction_lines": 425,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bc69c",
+          "cold_index": 1,
+          "size_to_next_symbol": 76
+        }
+      ],
+      "co_varnames_candidate": [
+        "self",
+        "handler",
+        "content_length",
+        "max_upload_megabytes",
+        "max_upload_message",
+        "body",
+        "exc",
+        "config",
+        "media_kind",
+        "filename",
+        "content_type",
+        "file_bytes",
+        "uploaded"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._hmac"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 3,
+        "call": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$hmac",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$hashlib",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$object_storage_route_service$$$function__15__hmac.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$object_storage_route_service$$$function__15__hmac.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$hmac",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$hashlib",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__16__canonical_uri",
+      "simple_name": "_canonical_uri",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__16__canonical_uri",
+      "address": "0x0000000100cd9fd8",
+      "size_to_next_symbol": 1848,
+      "instruction_lines": 462,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "config",
+        "object_key",
+        "endpoint",
+        "encoded_key",
+        "endpoint_path",
+        "hostname",
+        "path",
+        "encoded_bucket"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._canonical_uri"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 4,
+        "string": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$urllib",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__17__build_object_request_url",
+      "simple_name": "_build_object_request_url",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__17__build_object_request_url",
+      "address": "0x0000000100cda710",
+      "size_to_next_symbol": 5532,
+      "instruction_lines": 1383,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "read_body",
+        "max_file_bytes",
+        "open_request",
+        "resolve_host_addresses",
+        "now",
+        "uuid_hex"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._build_object_request_url"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 15,
+        "string": 10,
+        "sequence": 5,
+        "subscript": 4,
+        "exception": 6,
+        "call": 5,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 15
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$urllib",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$urllib",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__18__signed_request",
+      "simple_name": "_signed_request",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__18__signed_request",
+      "address": "0x0000000100cdbcac",
+      "size_to_next_symbol": 11428,
+      "instruction_lines": 2857,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "config",
+        "method",
+        "request_url",
+        "payload",
+        "content_type",
+        "parsed",
+        "now",
+        "amz_date",
+        "date_stamp",
+        "payload_hash",
+        "headers",
+        "signed_header_names",
+        "canonical_headers",
+        "canonical_request",
+        "credential_scope",
+        "string_to_sign",
+        "date_key",
+        "region_key",
+        "service_key",
+        "signing_key",
+        "signature",
+        "authorization",
+        "request_headers",
+        "data"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._signed_request"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 15,
+        "subscript": 8,
+        "exception": 7,
+        "string": 13,
+        "sequence": 5,
+        "call": 16,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 15
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 11
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 8
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_UNICODE_JOIN",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 3
+        },
+        {
+          "symbol": "_UNICODE_ENCODE2",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$datetime",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$object_storage_route_service$$$function__18__signed_request$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$hmac",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$hashlib",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__19__read_error_excerpt",
+      "simple_name": "_read_error_excerpt",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__19__read_error_excerpt",
+      "address": "0x0000000100cdf3c4",
+      "size_to_next_symbol": 2048,
+      "instruction_lines": 512,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "body",
+        "content_type",
+        "message",
+        "exc",
+        "config",
+        "media_kind",
+        "file_bytes",
+        "filename",
+        "file_content_type",
+        "part",
+        "field_name",
+        "payload",
+        "candidate_name",
+        "max_file_bytes",
+        "max_megabytes"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._read_error_excerpt"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "exception": 7,
+        "attribute": 2,
+        "subscript": 2,
+        "call": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$re",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$re",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__20__execute_signed_request",
+      "simple_name": "_execute_signed_request",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__20__execute_signed_request",
+      "address": "0x0000000100cdfbc4",
+      "size_to_next_symbol": 8848,
+      "instruction_lines": 2212,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "config",
+        "object_key"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._execute_signed_request"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 9,
+        "exception": 24,
+        "sequence": 4,
+        "string": 6,
+        "call": 15,
+        "subscript": 1,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 9
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 4
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 4
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$object_storage_route_service$$$function__20__execute_signed_request$$$function__1_lambda",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__21__build_object_key",
+      "simple_name": "_build_object_key",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__21__build_object_key",
+      "address": "0x0000000100ce1f54",
+      "size_to_next_symbol": 6148,
+      "instruction_lines": 1537,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "status",
+        "message",
+        "__class__"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._build_object_key"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "string": 11,
+        "exception": 7,
+        "sequence": 5,
+        "call": 11,
+        "subscript": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$mimetypes",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$re",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 2
+        },
+        {
+          "symbol": "_LIST_EXTEND_FROM_ITERABLE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$mimetypes",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$re",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$datetime",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$OBJECT_STORAGE_KEY_PREFIX",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__22__build_public_url",
+      "simple_name": "_build_public_url",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__22__build_public_url",
+      "address": "0x0000000100ce387c",
+      "size_to_next_symbol": 2248,
+      "instruction_lines": 562,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "config",
+        "filename",
+        "test",
+        "extension",
+        "filename_extension",
+        "now",
+        "segments"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._build_public_url"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "string": 3,
+        "exception": 3,
+        "call": 2,
+        "subscript": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$urllib",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$urllib",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__23__upload",
+      "simple_name": "_upload",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__23__upload",
+      "address": "0x0000000100ce4144",
+      "size_to_next_symbol": 2192,
+      "instruction_lines": 548,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "config",
+        "filename",
+        "content_type",
+        "file_bytes",
+        "test",
+        "timeout",
+        "object_key"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._upload"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2,
+        "call": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__24__verify_public_read",
+      "simple_name": "_verify_public_read",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__24__verify_public_read",
+      "address": "0x0000000100ce49d4",
+      "size_to_next_symbol": 6916,
+      "instruction_lines": 1729,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "public_url",
+        "expected_bytes",
+        "validated_url",
+        "request",
+        "response",
+        "body",
+        "exc"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._verify_public_read"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "exception": 25,
+        "sequence": 3,
+        "string": 5,
+        "call": 14,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 4
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_CAUSE",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_DEEP_COPY_TUPLE_GUIDED",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$OBJECT_STORAGE_KEY_PREFIX",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__25__delete_best_effort",
+      "simple_name": "_delete_best_effort",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__25__delete_best_effort",
+      "address": "0x0000000100ce64d8",
+      "size_to_next_symbol": 1860,
+      "instruction_lines": 465,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "hostname"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._delete_best_effort"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "exception": 6,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__26__handle_upload",
+      "simple_name": "_handle_upload",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__26__handle_upload",
+      "address": "0x0000000100ce6c1c",
+      "size_to_next_symbol": 6280,
+      "instruction_lines": 1570,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "handler",
+        "payload",
+        "exc",
+        "config",
+        "uploaded",
+        "cleanup_ok"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._handle_upload"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "iteration": 7,
+        "exception": 14,
+        "call": 8,
+        "sequence": 2,
+        "string": 3,
+        "comparison": 2,
+        "subscript": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_FLOORDIV_OBJECT_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$OBJECT_STORAGE_REQUEST_OVERHEAD_BYTES",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$OBJECT_STORAGE_REQUEST_OVERHEAD_BYTES",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$OBJECT_STORAGE_UPLOAD_TIMEOUT_BY_KIND",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__27__handle_test",
+      "simple_name": "_handle_test",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__27__handle_test",
+      "address": "0x0000000100ce86ec",
+      "size_to_next_symbol": 5024,
+      "instruction_lines": 1256,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bc6e8",
+          "cold_index": 1,
+          "size_to_next_symbol": 76
+        }
+      ],
+      "co_varnames_candidate": [
+        "self",
+        "config",
+        "method",
+        "object_key",
+        "payload",
+        "content_type",
+        "timeout",
+        "request_url",
+        "endpoint_hostname",
+        "request",
+        "response",
+        "status",
+        "exc",
+        "excerpt",
+        "detail"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService._handle_test"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "attribute": 9,
+        "exception": 14,
+        "subscript": 4,
+        "call": 10
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 9
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$OBJECT_STORAGE_TEST_PNG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_CAUSE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$object_storage_route_service$$$function__27__handle_test.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$OBJECT_STORAGE_TEST_PNG",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.object_storage_route_service",
+      "function_path": "function__28_handle_post",
+      "simple_name": "handle_post",
+      "symbol": "_impl_backend$services$object_storage_route_service$$$function__28_handle_post",
+      "address": "0x0000000100ce9bb0",
+      "size_to_next_symbol": 3700,
+      "instruction_lines": 925,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "handler",
+        "path",
+        "exc"
+      ],
+      "qualname_candidates": [
+        "ObjectStorageRouteService.handle_post"
+      ],
+      "module_source_paths": [
+        "backend/services/object_storage_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/object-storage/upload",
+        "/api/v2/object-storage/test"
+      ],
+      "operation_fingerprint": {
+        "exception": 11,
+        "attribute": 4,
+        "sequence": 2,
+        "call": 4,
+        "dict": 1,
+        "comparison": 1,
+        "string": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$OBJECT_STORAGE_UPLOAD_PATH",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$OBJECT_STORAGE_UPLOAD_PATH",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$object_storage_route_service$ObjectStorageError",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

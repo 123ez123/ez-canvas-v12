@@ -1,0 +1,2688 @@
+{
+  "module": "backend.services.custom_provider_openapi_profiles",
+  "declared_count": 540,
+  "decoded_count": 540,
+  "decoded_bytes": 13689,
+  "chunk_size": 13690,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "#/"
+    ],
+    [
+      "/"
+    ],
+    [
+      "~1",
+      "/"
+    ],
+    [
+      "~0",
+      "~"
+    ],
+    [
+      "$ref"
+    ],
+    [
+      "allOf"
+    ],
+    [
+      "properties"
+    ],
+    [
+      "required"
+    ],
+    [
+      "operationId"
+    ],
+    [
+      "summary"
+    ],
+    [
+      "tags"
+    ],
+    [
+      "requestBody"
+    ],
+    [
+      "content"
+    ],
+    [
+      "application/json"
+    ],
+    [
+      "multipart/form-data"
+    ],
+    [
+      "schema"
+    ],
+    [
+      "parameters"
+    ],
+    [
+      "in"
+    ],
+    [
+      "responses"
+    ],
+    [
+      "2"
+    ],
+    [
+      "type"
+    ],
+    [
+      "items"
+    ],
+    [
+      "paths"
+    ],
+    [
+      "post"
+    ],
+    [
+      "key",
+      "reverse"
+    ],
+    [
+      "-",
+      "_"
+    ],
+    [
+      "enum"
+    ],
+    [
+      "str",
+      "int",
+      "float",
+      "bool"
+    ],
+    [
+      "oneOf"
+    ],
+    [
+      "const"
+    ],
+    [
+      "format"
+    ],
+    [
+      "default"
+    ],
+    [
+      "int",
+      "float"
+    ],
+    [
+      "integer",
+      "number"
+    ],
+    [
+      "minimum"
+    ],
+    [
+      "str",
+      "int"
+    ],
+    [
+      "uiMappings"
+    ],
+    [
+      "role"
+    ],
+    [
+      "values"
+    ],
+    [
+      "uiValue"
+    ],
+    [
+      "requestValue"
+    ],
+    [
+      "ensure_ascii",
+      "sort_keys"
+    ],
+    [
+      "label"
+    ],
+    [
+      "defaultUiValue"
+    ],
+    [
+      "dimensionValues"
+    ],
+    [
+      "imageSize"
+    ],
+    [
+      "aspectRatio"
+    ],
+    [
+      "aspectRatio",
+      "aspectRatioFromDimension",
+      "imageSize"
+    ],
+    [
+      "aspectRatio",
+      "aspectRatioFromDimension"
+    ],
+    [
+      "duration",
+      "faceCheck",
+      "generateAudio",
+      "imageSize",
+      "quality",
+      "videoResolution",
+      "watermark"
+    ],
+    [
+      "string",
+      "integer",
+      "number",
+      "boolean"
+    ],
+    [
+      "aspectRatio",
+      "imageSize",
+      "quality",
+      "videoResolution"
+    ],
+    [
+      "image",
+      "video"
+    ],
+    [
+      "minimum",
+      "maximum"
+    ],
+    [
+      "prompt",
+      "instruction",
+      "description"
+    ],
+    [
+      "faceCheck",
+      "generateAudio",
+      "watermark"
+    ],
+    [
+      "maximum"
+    ],
+    [
+      "title"
+    ],
+    [
+      "multipleOf"
+    ],
+    [
+      "TypeError",
+      "ValueError"
+    ],
+    [
+      "errorRules"
+    ],
+    [
+      "phase"
+    ],
+    [
+      "httpStatuses"
+    ],
+    [
+      "messageIncludesAny"
+    ],
+    [
+      "retryable"
+    ],
+    [
+      "userMessage"
+    ],
+    [
+      "hint"
+    ],
+    [
+      "fixedParams"
+    ],
+    [
+      "model",
+      "model_id",
+      "modelid",
+      "prompt",
+      "input",
+      "text"
+    ],
+    [
+      "dict",
+      "list"
+    ],
+    [
+      "resolution",
+      "ratio",
+      "aspect_ratio"
+    ],
+    [
+      "taskLifecycle"
+    ],
+    [
+      "taskIdPath"
+    ],
+    [
+      "statusEndpoint"
+    ],
+    [
+      "http",
+      "https"
+    ],
+    [
+      "{taskId}"
+    ],
+    [
+      "{taskId}",
+      ""
+    ],
+    [
+      "{taskId}",
+      "task-id"
+    ],
+    [
+      "resultPaths"
+    ],
+    [
+      "statusPath"
+    ],
+    [
+      "errorPaths"
+    ],
+    [
+      "successStatuses"
+    ],
+    [
+      "failedStatuses"
+    ],
+    [
+      "maxWaitMs"
+    ],
+    [
+      "."
+    ],
+    [
+      "constraintsByKind"
+    ],
+    [
+      "maxBytes"
+    ],
+    [
+      "AttributeError",
+      "TypeError",
+      "ValueError"
+    ],
+    [
+      "allowedExtensions"
+    ],
+    [
+      "assetUpload"
+    ],
+    [
+      "inputKinds"
+    ],
+    [
+      "endpoint"
+    ],
+    [
+      "method"
+    ],
+    [
+      "multipartField"
+    ],
+    [
+      "responsePath"
+    ],
+    [
+      "kind"
+    ],
+    [
+      "kinds"
+    ],
+    [
+      "modelIds"
+    ],
+    [
+      "upstreamModelId"
+    ],
+    [
+      "displayName"
+    ],
+    [
+      "modelId"
+    ],
+    [
+      "requestSchema"
+    ],
+    [
+      "image"
+    ],
+    [
+      "requestEncoding"
+    ],
+    [
+      "asset_form_fields",
+      "safe_asset_input_kinds"
+    ],
+    [
+      ".0",
+      "part"
+    ],
+    [
+      ".0",
+      "item"
+    ],
+    [
+      ".0",
+      "item",
+      "raw_default"
+    ],
+    [
+      ".0",
+      "tag"
+    ],
+    [
+      ".0",
+      "candidate"
+    ],
+    [
+      ".0",
+      "candidate",
+      "cls"
+    ],
+    [
+      ".0",
+      "key",
+      "value"
+    ],
+    [
+      ".0",
+      "key",
+      "schema"
+    ],
+    [
+      ".0",
+      "token",
+      "property_name"
+    ],
+    [
+      "candidate"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "cls",
+      "raw_upload",
+      "input_kind",
+      "constraints_by_kind",
+      "raw_constraints",
+      "max_bytes"
+    ],
+    [
+      "cls",
+      "profile",
+      "provider_base_url",
+      "input_kind",
+      "raw_upload",
+      "endpoint",
+      "multipart_field",
+      "response_path"
+    ],
+    [
+      "cls",
+      "schema_type",
+      "ui_mapping",
+      "transforms",
+      "values",
+      "primitive_transform"
+    ],
+    [
+      "value",
+      "parts"
+    ],
+    [
+      "cls",
+      "document",
+      "schema",
+      "prefix",
+      "depth",
+      "resolved",
+      "schema_type",
+      "next_prefix",
+      "properties",
+      "paths",
+      "name",
+      "child",
+      "child_path",
+      "normalized_name"
+    ],
+    [
+      "cls",
+      "schema",
+      "field_type",
+      "enum_values",
+      "value",
+      "valid",
+      "minimum"
+    ],
+    [
+      "cls",
+      "schema",
+      "ui_mapping",
+      "values",
+      "image_sizes",
+      "aspect_ratios",
+      "adaptive_aliases",
+      "concrete_aspect_ratios",
+      "raw_default",
+      "default_item",
+      "image_size_options",
+      "image_size",
+      "allowed_ratios",
+      "option",
+      "aspect_ratio_options",
+      "aspect_ratio",
+      "allowed_sizes"
+    ],
+    [
+      "cls",
+      "profile",
+      "raw_rules",
+      "rules",
+      "raw_rule",
+      "phase",
+      "error_type",
+      "http_statuses",
+      "message_matchers",
+      "user_message",
+      "hint"
+    ],
+    [
+      "cls",
+      "name",
+      "kind",
+      "normalized",
+      "aliases"
+    ],
+    [
+      "cls",
+      "property_name",
+      "kind",
+      "ui_mapping",
+      "role"
+    ],
+    [
+      "cls",
+      "profile",
+      "limit",
+      "raw_params",
+      "fixed_params",
+      "raw_name",
+      "value",
+      "name",
+      "normalized_name"
+    ],
+    [
+      "cls",
+      "property_name",
+      "value",
+      "normalized_name"
+    ],
+    [
+      "value"
+    ],
+    [
+      "cls",
+      "schema",
+      "field_type",
+      "enum_values",
+      "ui_mapping",
+      "values",
+      "default_ui_value",
+      "raw_default",
+      "item"
+    ],
+    [
+      "cls",
+      "raw_values",
+      "values",
+      "seen_request_values",
+      "raw_value",
+      "normalized_value",
+      "request_key",
+      "item",
+      "match",
+      "width",
+      "height",
+      "divisor"
+    ],
+    [
+      "cls",
+      "schema",
+      "ui_mapping",
+      "raw_values",
+      "request_values",
+      "schema_value"
+    ],
+    [
+      "cls",
+      "kind",
+      "path",
+      "operation",
+      "normalized_path",
+      "score",
+      "suffix",
+      "weight",
+      "haystack"
+    ],
+    [
+      "width",
+      "height",
+      "longest_edge"
+    ],
+    [
+      "cls",
+      "profile",
+      "model",
+      "kind",
+      "kinds",
+      "ids",
+      "custom_provider",
+      "upstream",
+      "model_id",
+      "normalized_ids"
+    ],
+    [
+      "cls",
+      "profile",
+      "request_schema",
+      "properties",
+      "media_kinds",
+      "property_name",
+      "normalized_name",
+      "media"
+    ],
+    [
+      "cls",
+      "profile",
+      "declared",
+      "request_schema",
+      "properties",
+      "raw_schema",
+      "schema",
+      "item_schema"
+    ],
+    [
+      "cls",
+      "document",
+      "paths",
+      "profiles",
+      "kind",
+      "candidates",
+      "path",
+      "path_item",
+      "method",
+      "operation",
+      "score",
+      "request_schema",
+      "selected",
+      "generation_candidate",
+      "edit_candidate",
+      "seen_paths",
+      "_score",
+      "response_schema"
+    ],
+    [
+      "cls",
+      "endpoint",
+      "provider_base_url",
+      "text",
+      "base_path",
+      "stripped"
+    ],
+    [
+      "operation",
+      "request_body",
+      "content",
+      "normalized_types"
+    ],
+    [
+      "cls",
+      "document",
+      "operation",
+      "request_body",
+      "content",
+      "media",
+      "parameters",
+      "parameter"
+    ],
+    [
+      "document",
+      "ref",
+      "cursor",
+      "part",
+      "key"
+    ],
+    [
+      "cls",
+      "document",
+      "schema",
+      "depth",
+      "resolved",
+      "merged",
+      "all_of",
+      "properties",
+      "required",
+      "item",
+      "part"
+    ],
+    [
+      "cls",
+      "document",
+      "operation",
+      "responses",
+      "code",
+      "response",
+      "content",
+      "media"
+    ],
+    [
+      "cls",
+      "values",
+      "limit",
+      "extensions",
+      "value",
+      "extension"
+    ],
+    [
+      "cls",
+      "value",
+      "provider_base_url",
+      "raw_endpoint",
+      "endpoint",
+      "parsed_endpoint",
+      "parsed_provider_base",
+      "path_parts"
+    ],
+    [
+      "cls",
+      "value",
+      "text"
+    ],
+    [
+      "cls",
+      "values",
+      "texts",
+      "value",
+      "text"
+    ],
+    [
+      "cls",
+      "values",
+      "limit",
+      "statuses",
+      "value",
+      "status"
+    ],
+    [
+      "cls",
+      "values",
+      "limit",
+      "paths",
+      "value",
+      "path"
+    ],
+    [
+      "cls",
+      "schema",
+      "resolved",
+      "values",
+      "one_of",
+      "out",
+      "item",
+      "scalar_values"
+    ],
+    [
+      "schema",
+      "item_schema"
+    ],
+    [
+      "cls",
+      "schema",
+      "value",
+      "normalized",
+      "enum_values",
+      "first"
+    ],
+    [
+      "cls",
+      "schema",
+      "raw_values"
+    ],
+    [
+      "cls",
+      "schema",
+      "ui_mapping",
+      "raw_values",
+      "request_values",
+      "seen_request_values",
+      "schema_value",
+      "normalized_value"
+    ],
+    [
+      "cls",
+      "profile",
+      "provider_base_url",
+      "raw_lifecycle",
+      "task_id_path",
+      "raw_status_endpoint",
+      "status_endpoint",
+      "parsed_status_endpoint",
+      "parsed_provider_base",
+      "parsed_endpoint",
+      "path_parts",
+      "result_paths",
+      "status_path",
+      "error_paths",
+      "success_statuses",
+      "failed_statuses",
+      "raw_interval",
+      "poll_interval_ms",
+      "task_polling",
+      "max_wait_ms"
+    ],
+    [
+      "cls",
+      "property_name",
+      "schema",
+      "kind",
+      "ui_mapping",
+      "field_type",
+      "mapped_values",
+      "enum_values",
+      "field_id",
+      "documented_default",
+      "default_value",
+      "adaptive_aliases",
+      "adaptive_values",
+      "concrete_values",
+      "control_type",
+      "maximum",
+      "placement",
+      "has_resolution_contract",
+      "label",
+      "field",
+      "mapped_values_by_ui_value"
+    ],
+    [
+      "cls",
+      "profile",
+      "raw_mappings",
+      "raw_parameters",
+      "mappings",
+      "raw_name",
+      "raw_mapping",
+      "name",
+      "role",
+      "mapping",
+      "values",
+      "seen_ui_values",
+      "raw_value",
+      "ui_value",
+      "request_value",
+      "ui_key",
+      "label",
+      "default_ui_value",
+      "dimensions",
+      "seen_dimension_values",
+      "image_size",
+      "aspect_ratio",
+      "item",
+      "item_key"
+    ]
+  ],
+  "constants": [
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "#/"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        2,
+        null,
+        null
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "replace",
+    {
+      "_type": "tuple",
+      "items": [
+        "~1",
+        "/"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "~0",
+        "~"
+      ]
+    },
+    "cursor",
+    12,
+    "$ref",
+    "_resolve_json_pointer",
+    {
+      "_type": "tuple",
+      "items": [
+        "$ref"
+      ]
+    },
+    "_resolve_schema",
+    {
+      "_type": "tuple",
+      "items": [
+        "allOf"
+      ]
+    },
+    "cls",
+    "document",
+    "depth",
+    "properties",
+    {
+      "_type": "tuple",
+      "items": [
+        "properties"
+      ]
+    },
+    "required",
+    {
+      "_type": "tuple",
+      "items": [
+        "required"
+      ]
+    },
+    "rstrip",
+    "_OPERATION_HINTS",
+    "normalized_path",
+    "endswith",
+    "max",
+    "score",
+    " ",
+    {
+      "_type": "tuple",
+      "items": [
+        "operationId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "summary"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "tags"
+      ]
+    },
+    10,
+    "generation",
+    "generate",
+    5,
+    "<genexpr>",
+    "CustomProviderOpenApiProfiles._operation_score.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "requestBody"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "content"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "application/json"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "multipart/form-data"
+      ]
+    },
+    "items",
+    {
+      "_type": "tuple",
+      "items": [
+        "schema"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "parameters"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "in"
+      ]
+    },
+    "body",
+    "json",
+    "CustomProviderOpenApiProfiles._request_schema_from_operation.<locals>.<genexpr>",
+    "application/json",
+    "strip",
+    "multipart/form-data",
+    {
+      "_type": "tuple",
+      "items": [
+        "responses"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "2"
+      ]
+    },
+    "default",
+    8,
+    {
+      "_type": "tuple",
+      "items": [
+        "type"
+      ]
+    },
+    "array",
+    {
+      "_type": "tuple",
+      "items": [
+        "items"
+      ]
+    },
+    "[]",
+    "_collect_response_paths",
+    {
+      "_type": "frozenset",
+      "items": [
+        "audiourl",
+        "imageurl",
+        "fileurl",
+        "image_url",
+        "video_url",
+        "videourl",
+        "audio_url",
+        "file_url",
+        "url"
+      ]
+    },
+    "paths",
+    "extend",
+    {
+      "_type": "tuple",
+      "items": [
+        "paths"
+      ]
+    },
+    "_SUPPORTED_KINDS",
+    {
+      "_type": "tuple",
+      "items": [
+        "post"
+      ]
+    },
+    "path_item",
+    "_operation_score",
+    "kind",
+    "_request_schema_from_operation",
+    "candidates",
+    "append",
+    "sort",
+    "<lambda>",
+    "CustomProviderOpenApiProfiles._profiles_from_openapi.<locals>.<lambda>",
+    {
+      "_type": "tuple",
+      "items": [
+        "key",
+        "reverse"
+      ]
+    },
+    "image",
+    "seen_paths",
+    "add",
+    "_response_schema_from_operation",
+    "profiles",
+    "kinds",
+    "modelIds",
+    "endpoint",
+    "method",
+    "upper",
+    "requestEncoding",
+    "_request_encoding_from_operation",
+    "requestSchema",
+    "responsePaths",
+    "operationId",
+    "re",
+    "search",
+    "/images?/edits/?$",
+    "IGNORECASE",
+    "CustomProviderOpenApiProfiles._profiles_from_openapi.<locals>.<genexpr>",
+    "_profile_media_kinds",
+    4,
+    "[-_\\s]+",
+    "param",
+    {
+      "_type": "slice",
+      "items": [
+        1,
+        null,
+        null
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        1,
+        null
+      ]
+    },
+    "CustomProviderOpenApiProfiles._camel_case.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "-",
+        "_"
+      ]
+    },
+    "aspect_ratio",
+    "aspectRatio",
+    "aspectratio",
+    "ratio",
+    "imagesize",
+    "imageSize",
+    "size",
+    "resolution",
+    "video",
+    "videoResolution",
+    "quality",
+    "duration",
+    "seconds",
+    "fps",
+    "seed",
+    "style",
+    "negative_prompt",
+    "negativePrompt",
+    "generate_audio",
+    "generateAudio",
+    "face_check",
+    "faceCheck",
+    "watermark",
+    "voice",
+    "speed",
+    "n",
+    "batchSize",
+    "nativeCount",
+    "count",
+    "num_images",
+    "max_tokens",
+    "maxTokens",
+    "_camel_case",
+    {
+      "_type": "tuple",
+      "items": [
+        "enum"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "str",
+        "int",
+        "float",
+        "bool"
+      ]
+    },
+    "_MAX_ENUM_OPTIONS",
+    {
+      "_type": "tuple",
+      "items": [
+        "oneOf"
+      ]
+    },
+    "const",
+    "out",
+    {
+      "_type": "tuple",
+      "items": [
+        "const"
+      ]
+    },
+    "_schema_enum",
+    "boolean",
+    "integer",
+    "number",
+    "string",
+    "null",
+    "CustomProviderOpenApiProfiles._schema_type.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "format"
+      ]
+    },
+    "binary",
+    {
+      "_type": "tuple",
+      "items": [
+        "default"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "int",
+        "float"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "integer",
+        "number"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "minimum"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "str",
+        "int"
+      ]
+    },
+    "math",
+    "isfinite",
+    {
+      "_type": "tuple",
+      "items": [
+        "uiMappings"
+      ]
+    },
+    "_MAX_FIELDS_PER_PROFILE",
+    "_SAFE_PROPERTY_RE",
+    "fullmatch",
+    {
+      "_type": "tuple",
+      "items": [
+        "role"
+      ]
+    },
+    "_UI_MAPPING_ROLES",
+    "role",
+    {
+      "_type": "tuple",
+      "items": [
+        "values"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "uiValue"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "requestValue"
+      ]
+    },
+    "_is_safe_ui_mapping_scalar",
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii",
+        "sort_keys"
+      ]
+    },
+    "seen_ui_values",
+    {
+      "_type": "tuple",
+      "items": [
+        "label"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        80,
+        null
+      ]
+    },
+    "values",
+    "uiValue",
+    "requestValue",
+    "label",
+    {
+      "_type": "tuple",
+      "items": [
+        "defaultUiValue"
+      ]
+    },
+    "defaultUiValue",
+    {
+      "_type": "tuple",
+      "items": [
+        "dimensionValues"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        48,
+        null
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "imageSize"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "aspectRatio"
+      ]
+    },
+    "seen_dimension_values",
+    "dimensions",
+    "dimension",
+    "dimensionValues",
+    "mappings",
+    "_normalized_dimension_mapping",
+    1920,
+    "1K",
+    2560,
+    "2K",
+    "4K",
+    "casefold",
+    "seen_request_values",
+    "auto",
+    {
+      "imageSize": "1K",
+      "aspectRatio": "自适应",
+      "requestValue": "auto"
+    },
+    "\\s*(\\d{2,5})\\s*[xX×]\\s*(\\d{2,5})\\s*",
+    "group",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        2
+      ]
+    },
+    "gcd",
+    "_pixel_dimension_tier",
+    ":",
+    "x",
+    {
+      "_type": "tuple",
+      "items": [
+        "aspectRatio",
+        "aspectRatioFromDimension",
+        "imageSize"
+      ]
+    },
+    "request_values",
+    "CustomProviderOpenApiProfiles._size_aspect_ratio_mapping_from_ui_mapping.<locals>.<genexpr>",
+    "CustomProviderOpenApiProfiles._one_dimensional_dimension_mapping.<locals>.<genexpr>",
+    "advanced",
+    {
+      "_type": "tuple",
+      "items": [
+        "aspectRatio",
+        "aspectRatioFromDimension"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "duration",
+        "faceCheck",
+        "generateAudio",
+        "imageSize",
+        "quality",
+        "videoResolution",
+        "watermark"
+      ]
+    },
+    "_field_id_for_property",
+    "_default_value",
+    "_schema_type",
+    {
+      "_type": "tuple",
+      "items": [
+        "string",
+        "integer",
+        "number",
+        "boolean"
+      ]
+    },
+    "_field_id_for_ui_mapping",
+    {
+      "_type": "tuple",
+      "items": [
+        "aspectRatio",
+        "imageSize",
+        "quality",
+        "videoResolution"
+      ]
+    },
+    "_mapped_default_value",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "image",
+        "video"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "默认",
+        "adaptive",
+        "auto",
+        "default",
+        "自适应"
+      ]
+    },
+    "_ADAPTIVE_RATIO_VALUE",
+    "enum_values",
+    "_STANDARD_SEGMENTED_UI_FIELD_IDS",
+    "segmented",
+    "select",
+    "toggle",
+    "stepper",
+    {
+      "_type": "tuple",
+      "items": [
+        "minimum",
+        "maximum"
+      ]
+    },
+    "slider",
+    {
+      "_type": "tuple",
+      "items": [
+        "prompt",
+        "instruction",
+        "description"
+      ]
+    },
+    "textarea",
+    "text",
+    {
+      "_type": "tuple",
+      "items": [
+        "faceCheck",
+        "generateAudio",
+        "watermark"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "maximum"
+      ]
+    },
+    "_RESOLUTION_UI_FIELD_IDS",
+    "batch",
+    "mode",
+    "_UI_FIELD_LABELS",
+    {
+      "_type": "tuple",
+      "items": [
+        "title"
+      ]
+    },
+    "id",
+    "defaultValue",
+    "placement",
+    "mapped_values_by_ui_value",
+    "value",
+    "options",
+    "min",
+    {
+      "_type": "tuple",
+      "items": [
+        "multipleOf"
+      ]
+    },
+    "step",
+    "displayRole",
+    "ratioPill",
+    "variant",
+    "durationPill",
+    "qualityRatio",
+    "resolutionComposite",
+    "advancedRow",
+    "schema",
+    "CustomProviderOpenApiProfiles._ui_field_from_property.<locals>.<genexpr>",
+    "property_name",
+    "field",
+    "not",
+    "disableWhen",
+    "image_size_options",
+    "aspect_ratio_options",
+    "CustomProviderOpenApiProfiles._dimension_fields_from_mapping.<locals>.<genexpr>",
+    "raw_default",
+    "customProviderDocumentedValueMap",
+    {
+      "boolean": "booleanParam",
+      "integer": "integerParam",
+      "number": "numberParam",
+      "string": "stringParam"
+    },
+    "urllib",
+    "parse",
+    "urlsplit",
+    "_SAFE_RESPONSE_PATH_RE",
+    "_SAFE_TASK_STATUS_RE",
+    "statuses",
+    {
+      "_type": "tuple",
+      "items": [
+        "TypeError",
+        "ValueError"
+      ]
+    },
+    400,
+    599,
+    "sub",
+    "\\s+",
+    "_MAX_ERROR_RULE_TEXT_CHARS",
+    "texts",
+    "_MAX_ERROR_RULE_MATCHERS",
+    "_MAX_AGENT_DIAGNOSTIC_CHARS",
+    {
+      "_type": "tuple",
+      "items": [
+        "errorRules"
+      ]
+    },
+    "_MAX_ERROR_RULES",
+    {
+      "_type": "tuple",
+      "items": [
+        "phase"
+      ]
+    },
+    "any",
+    "_safe_http_statuses",
+    {
+      "_type": "tuple",
+      "items": [
+        "httpStatuses"
+      ]
+    },
+    "_safe_error_rule_texts",
+    {
+      "_type": "tuple",
+      "items": [
+        "messageIncludesAny"
+      ]
+    },
+    "_SAFE_ERROR_RULE_PHASES",
+    "_SAFE_ERROR_RULE_TYPES",
+    {
+      "_type": "tuple",
+      "items": [
+        "retryable"
+      ]
+    },
+    "_safe_error_rule_message",
+    {
+      "_type": "tuple",
+      "items": [
+        "userMessage"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "hint"
+      ]
+    },
+    "rules",
+    "phase",
+    "httpStatuses",
+    "messageIncludesAny",
+    "retryable",
+    "userMessage",
+    "hint",
+    {
+      "_type": "tuple",
+      "items": [
+        "fixedParams"
+      ]
+    },
+    "_RESERVED_PROPERTIES",
+    {
+      "_type": "tuple",
+      "items": [
+        "model",
+        "model_id",
+        "modelid",
+        "prompt",
+        "input",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "dict",
+        "list"
+      ]
+    },
+    "fixed_params",
+    {
+      "_type": "tuple",
+      "items": [
+        "resolution",
+        "ratio",
+        "aspect_ratio"
+      ]
+    },
+    "_ui_field_from_property",
+    "enum",
+    {
+      "_type": "tuple",
+      "items": [
+        "taskLifecycle"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "taskIdPath"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "statusEndpoint"
+      ]
+    },
+    "scheme",
+    {
+      "_type": "tuple",
+      "items": [
+        "http",
+        "https"
+      ]
+    },
+    "netloc",
+    "query",
+    "?",
+    {
+      "_type": "tuple",
+      "items": [
+        "{taskId}"
+      ]
+    },
+    "{",
+    {
+      "_type": "tuple",
+      "items": [
+        "{taskId}",
+        ""
+      ]
+    },
+    "}",
+    {
+      "_type": "tuple",
+      "items": [
+        "{taskId}",
+        "task-id"
+      ]
+    },
+    "..",
+    "_safe_response_paths",
+    {
+      "_type": "tuple",
+      "items": [
+        "resultPaths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "statusPath"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "errorPaths"
+      ]
+    },
+    "_safe_task_statuses",
+    {
+      "_type": "tuple",
+      "items": [
+        "successStatuses"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "failedStatuses"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "pollIntervalMs",
+        5000
+      ]
+    },
+    5000,
+    "_MAX_TASK_POLL_INTERVAL_MS",
+    "_MIN_TASK_POLL_INTERVAL_MS",
+    "urlTemplate",
+    "{baseUrl}",
+    "GET",
+    "task-proxy",
+    "headersMode",
+    "bearer",
+    "pollIntervalMs",
+    "waitUntilTerminal",
+    "transportErrorPolicy",
+    "loads",
+    "_DEFAULT_TASK_TRANSPORT_ERROR_POLICY",
+    "successStatuses",
+    "failedStatuses",
+    {
+      "_type": "tuple",
+      "items": [
+        "maxWaitMs"
+      ]
+    },
+    "_MAX_TASK_MAX_WAIT_MS",
+    "_MIN_TASK_MAX_WAIT_MS",
+    "maxWaitMs",
+    "taskIdPath",
+    "resultPaths",
+    "statusPath",
+    "errorPaths",
+    "taskPolling",
+    "fragment",
+    "lstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "."
+      ]
+    },
+    "_SAFE_ASSET_EXTENSION_RE",
+    "extensions",
+    {
+      "_type": "tuple",
+      "items": [
+        "constraintsByKind"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "maxBytes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "AttributeError",
+        "TypeError",
+        "ValueError"
+      ]
+    },
+    "_MAX_ASSET_UPLOAD_BYTES",
+    "allowedExtensions",
+    "_safe_asset_extensions",
+    {
+      "_type": "tuple",
+      "items": [
+        "allowedExtensions"
+      ]
+    },
+    "maxBytes",
+    {
+      "_type": "frozenset",
+      "items": [
+        "audio",
+        "image",
+        "video"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "assetUpload"
+      ]
+    },
+    "_safe_asset_input_kinds",
+    {
+      "_type": "tuple",
+      "items": [
+        "inputKinds"
+      ]
+    },
+    "_safe_asset_upload_endpoint",
+    {
+      "_type": "tuple",
+      "items": [
+        "endpoint"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "method"
+      ]
+    },
+    "POST",
+    {
+      "_type": "tuple",
+      "items": [
+        "multipartField"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "responsePath"
+      ]
+    },
+    "url",
+    {
+      "provider": "customProviderAsset"
+    },
+    "inputKinds",
+    "multipartField",
+    "responsePath",
+    "asset_form_fields",
+    "_asset_upload_constraints",
+    {
+      "compress": false
+    },
+    {
+      "applyInputQualityProfile": false
+    },
+    {
+      "strictUpload": true
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "kind"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "kinds"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "modelIds"
+      ]
+    },
+    "customProvider",
+    {
+      "_type": "tuple",
+      "items": [
+        "upstreamModelId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "displayName"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "modelId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "requestSchema"
+      ]
+    },
+    "_MEDIA_PROPERTIES",
+    "media_kinds",
+    "_native_gemini_inline_data_contract",
+    {
+      "_type": "tuple",
+      "items": [
+        "image"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "requestEncoding"
+      ]
+    },
+    "origin",
+    "has_location",
+    "backend.services.custom_provider_media_contract",
+    {
+      "_type": "tuple",
+      "items": [
+        "asset_form_fields",
+        "safe_asset_input_kinds"
+      ]
+    },
+    "safe_asset_input_kinds",
+    "urllib.parse",
+    "backend.services.custom_provider_openapi_profiles",
+    "CustomProviderOpenApiProfiles",
+    "__qualname__",
+    "CustomProviderOpenApiProfiles._resolve_json_pointer",
+    {
+      "_type": "tuple",
+      "items": [
+        0
+      ]
+    },
+    "CustomProviderOpenApiProfiles._resolve_schema",
+    "CustomProviderOpenApiProfiles._operation_score",
+    "CustomProviderOpenApiProfiles._request_schema_from_operation",
+    "CustomProviderOpenApiProfiles._request_encoding_from_operation",
+    "CustomProviderOpenApiProfiles._response_schema_from_operation",
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        0
+      ]
+    },
+    "CustomProviderOpenApiProfiles._collect_response_paths",
+    "_profiles_from_openapi",
+    "CustomProviderOpenApiProfiles._profiles_from_openapi",
+    "CustomProviderOpenApiProfiles._camel_case",
+    "CustomProviderOpenApiProfiles._field_id_for_property",
+    "CustomProviderOpenApiProfiles._schema_enum",
+    "CustomProviderOpenApiProfiles._schema_type",
+    "_schema_is_binary",
+    "CustomProviderOpenApiProfiles._schema_is_binary",
+    "CustomProviderOpenApiProfiles._default_value",
+    "CustomProviderOpenApiProfiles._is_safe_ui_mapping_scalar",
+    "_ui_mappings_from_profile",
+    "CustomProviderOpenApiProfiles._ui_mappings_from_profile",
+    "_size_aspect_ratio_mapping_from_schema",
+    "CustomProviderOpenApiProfiles._size_aspect_ratio_mapping_from_schema",
+    "CustomProviderOpenApiProfiles._pixel_dimension_tier",
+    "CustomProviderOpenApiProfiles._normalized_dimension_mapping",
+    "_size_aspect_ratio_mapping_from_ui_mapping",
+    "CustomProviderOpenApiProfiles._size_aspect_ratio_mapping_from_ui_mapping",
+    "_one_dimensional_dimension_mapping",
+    "CustomProviderOpenApiProfiles._one_dimensional_dimension_mapping",
+    "CustomProviderOpenApiProfiles._field_id_for_ui_mapping",
+    "CustomProviderOpenApiProfiles._mapped_default_value",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "CustomProviderOpenApiProfiles._ui_field_from_property",
+    "_dimension_fields_from_mapping",
+    "CustomProviderOpenApiProfiles._dimension_fields_from_mapping",
+    "_body_mapping_transform",
+    "CustomProviderOpenApiProfiles._body_mapping_transform",
+    "_relative_endpoint",
+    "CustomProviderOpenApiProfiles._relative_endpoint",
+    {
+      "_type": "tuple",
+      "items": [
+        20
+      ]
+    },
+    "CustomProviderOpenApiProfiles._safe_response_paths",
+    {
+      "_type": "tuple",
+      "items": [
+        16
+      ]
+    },
+    "CustomProviderOpenApiProfiles._safe_task_statuses",
+    {
+      "_type": "tuple",
+      "items": [
+        12
+      ]
+    },
+    "CustomProviderOpenApiProfiles._safe_http_statuses",
+    "CustomProviderOpenApiProfiles._safe_error_rule_texts",
+    "CustomProviderOpenApiProfiles._safe_error_rule_message",
+    "_error_rules_from_profile",
+    "CustomProviderOpenApiProfiles._error_rules_from_profile",
+    "_fixed_params_from_profile",
+    "CustomProviderOpenApiProfiles._fixed_params_from_profile",
+    "_fixed_video_ui_field",
+    "CustomProviderOpenApiProfiles._fixed_video_ui_field",
+    "_task_lifecycle_from_profile",
+    "CustomProviderOpenApiProfiles._task_lifecycle_from_profile",
+    "CustomProviderOpenApiProfiles._safe_asset_upload_endpoint",
+    "CustomProviderOpenApiProfiles._safe_asset_extensions",
+    "CustomProviderOpenApiProfiles._asset_upload_constraints",
+    "_asset_upload_from_profile",
+    "CustomProviderOpenApiProfiles._asset_upload_from_profile",
+    "_profile_matches_model",
+    "CustomProviderOpenApiProfiles._profile_matches_model",
+    "CustomProviderOpenApiProfiles._profile_media_kinds",
+    "_profile_request_encoding",
+    "CustomProviderOpenApiProfiles._profile_request_encoding",
+    "backend/services/custom_provider_openapi_profiles.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "part"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "item",
+        "raw_default"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "tag"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "candidate"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "candidate",
+        "cls"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "key",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "key",
+        "schema"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "token",
+        "property_name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "candidate"
+      ]
+    },
+    "<module backend.services.custom_provider_openapi_profiles>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "raw_upload",
+        "input_kind",
+        "constraints_by_kind",
+        "raw_constraints",
+        "max_bytes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profile",
+        "provider_base_url",
+        "input_kind",
+        "raw_upload",
+        "endpoint",
+        "multipart_field",
+        "response_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "schema_type",
+        "ui_mapping",
+        "transforms",
+        "values",
+        "primitive_transform"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "parts"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "document",
+        "schema",
+        "prefix",
+        "depth",
+        "resolved",
+        "schema_type",
+        "next_prefix",
+        "properties",
+        "paths",
+        "name",
+        "child",
+        "child_path",
+        "normalized_name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "schema",
+        "field_type",
+        "enum_values",
+        "value",
+        "valid",
+        "minimum"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "schema",
+        "ui_mapping",
+        "values",
+        "image_sizes",
+        "aspect_ratios",
+        "adaptive_aliases",
+        "concrete_aspect_ratios",
+        "raw_default",
+        "default_item",
+        "image_size_options",
+        "image_size",
+        "allowed_ratios",
+        "option",
+        "aspect_ratio_options",
+        "aspect_ratio",
+        "allowed_sizes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profile",
+        "raw_rules",
+        "rules",
+        "raw_rule",
+        "phase",
+        "error_type",
+        "http_statuses",
+        "message_matchers",
+        "user_message",
+        "hint"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "name",
+        "kind",
+        "normalized",
+        "aliases"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "property_name",
+        "kind",
+        "ui_mapping",
+        "role"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profile",
+        "limit",
+        "raw_params",
+        "fixed_params",
+        "raw_name",
+        "value",
+        "name",
+        "normalized_name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "property_name",
+        "value",
+        "normalized_name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "schema",
+        "field_type",
+        "enum_values",
+        "ui_mapping",
+        "values",
+        "default_ui_value",
+        "raw_default",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "raw_values",
+        "values",
+        "seen_request_values",
+        "raw_value",
+        "normalized_value",
+        "request_key",
+        "item",
+        "match",
+        "width",
+        "height",
+        "divisor"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "schema",
+        "ui_mapping",
+        "raw_values",
+        "request_values",
+        "schema_value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "kind",
+        "path",
+        "operation",
+        "normalized_path",
+        "score",
+        "suffix",
+        "weight",
+        "haystack"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "width",
+        "height",
+        "longest_edge"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profile",
+        "model",
+        "kind",
+        "kinds",
+        "ids",
+        "custom_provider",
+        "upstream",
+        "model_id",
+        "normalized_ids"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profile",
+        "request_schema",
+        "properties",
+        "media_kinds",
+        "property_name",
+        "normalized_name",
+        "media"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profile",
+        "declared",
+        "request_schema",
+        "properties",
+        "raw_schema",
+        "schema",
+        "item_schema"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "document",
+        "paths",
+        "profiles",
+        "kind",
+        "candidates",
+        "path",
+        "path_item",
+        "method",
+        "operation",
+        "score",
+        "request_schema",
+        "selected",
+        "generation_candidate",
+        "edit_candidate",
+        "seen_paths",
+        "_score",
+        "response_schema"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "endpoint",
+        "provider_base_url",
+        "text",
+        "base_path",
+        "stripped"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "operation",
+        "request_body",
+        "content",
+        "normalized_types"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "document",
+        "operation",
+        "request_body",
+        "content",
+        "media",
+        "parameters",
+        "parameter"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "document",
+        "ref",
+        "cursor",
+        "part",
+        "key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "document",
+        "schema",
+        "depth",
+        "resolved",
+        "merged",
+        "all_of",
+        "properties",
+        "required",
+        "item",
+        "part"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "document",
+        "operation",
+        "responses",
+        "code",
+        "response",
+        "content",
+        "media"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "values",
+        "limit",
+        "extensions",
+        "value",
+        "extension"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "value",
+        "provider_base_url",
+        "raw_endpoint",
+        "endpoint",
+        "parsed_endpoint",
+        "parsed_provider_base",
+        "path_parts"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "value",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "values",
+        "texts",
+        "value",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "values",
+        "limit",
+        "statuses",
+        "value",
+        "status"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "values",
+        "limit",
+        "paths",
+        "value",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "schema",
+        "resolved",
+        "values",
+        "one_of",
+        "out",
+        "item",
+        "scalar_values"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "schema",
+        "item_schema"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "schema",
+        "value",
+        "normalized",
+        "enum_values",
+        "first"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "schema",
+        "raw_values"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "schema",
+        "ui_mapping",
+        "raw_values",
+        "request_values",
+        "seen_request_values",
+        "schema_value",
+        "normalized_value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profile",
+        "provider_base_url",
+        "raw_lifecycle",
+        "task_id_path",
+        "raw_status_endpoint",
+        "status_endpoint",
+        "parsed_status_endpoint",
+        "parsed_provider_base",
+        "parsed_endpoint",
+        "path_parts",
+        "result_paths",
+        "status_path",
+        "error_paths",
+        "success_statuses",
+        "failed_statuses",
+        "raw_interval",
+        "poll_interval_ms",
+        "task_polling",
+        "max_wait_ms"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "property_name",
+        "schema",
+        "kind",
+        "ui_mapping",
+        "field_type",
+        "mapped_values",
+        "enum_values",
+        "field_id",
+        "documented_default",
+        "default_value",
+        "adaptive_aliases",
+        "adaptive_values",
+        "concrete_values",
+        "control_type",
+        "maximum",
+        "placement",
+        "has_resolution_contract",
+        "label",
+        "field",
+        "mapped_values_by_ui_value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profile",
+        "raw_mappings",
+        "raw_parameters",
+        "mappings",
+        "raw_name",
+        "raw_mapping",
+        "name",
+        "role",
+        "mapping",
+        "values",
+        "seen_ui_values",
+        "raw_value",
+        "ui_value",
+        "request_value",
+        "ui_key",
+        "label",
+        "default_ui_value",
+        "dimensions",
+        "seen_dimension_values",
+        "image_size",
+        "aspect_ratio",
+        "item",
+        "item_key"
+      ]
+    }
+  ]
+}

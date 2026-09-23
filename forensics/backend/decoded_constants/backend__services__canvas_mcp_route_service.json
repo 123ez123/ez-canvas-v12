@@ -1,0 +1,280 @@
+{
+  "module": "backend.services.canvas_mcp_route_service",
+  "declared_count": 86,
+  "decoded_count": 86,
+  "decoded_bytes": 1592,
+  "chunk_size": 1593,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "port"
+    ],
+    [
+      "action"
+    ],
+    [
+      "owner"
+    ],
+    [
+      "sessionId"
+    ],
+    [
+      "binding"
+    ],
+    [
+      "tools"
+    ],
+    [
+      "allowGeneration"
+    ],
+    [
+      "requestId"
+    ],
+    [
+      "result"
+    ],
+    [
+      "ValueError",
+      "TypeError"
+    ],
+    [
+      "CanvasMcpBroker",
+      "MAX_BYTES"
+    ],
+    [
+      "start_mcp_server"
+    ],
+    [
+      "CanvasMcpCodexConfig"
+    ],
+    [
+      "self",
+      "auto_register",
+      "codex_config_path"
+    ],
+    [
+      "self",
+      "registration",
+      "port",
+      "server"
+    ],
+    [
+      "self"
+    ],
+    [
+      "self",
+      "handler",
+      "body",
+      "payload",
+      "action",
+      "owner",
+      "session_id",
+      "result",
+      "exc"
+    ]
+  ],
+  "constants": [
+    "CanvasMcpBroker",
+    "broker",
+    "server",
+    "threading",
+    "Lock",
+    "lock",
+    "auto_register",
+    "codex_config_path",
+    "CanvasMcpCodexConfig",
+    "connection",
+    "token",
+    "reserve_request",
+    "condition",
+    "session",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "start_mcp_server",
+    {
+      "_type": "tuple",
+      "items": [
+        "port"
+      ]
+    },
+    "http://127.0.0.1:",
+    "server_port",
+    "/mcp",
+    "shutdown",
+    "server_close",
+    "ipaddress",
+    "ip_address",
+    "client_address",
+    "is_loopback",
+    "Canvas MCP can only be enabled on this computer",
+    "MAX_BYTES",
+    "Canvas MCP request is too large",
+    "json",
+    "loads",
+    "Invalid canvas MCP request",
+    {
+      "_type": "tuple",
+      "items": [
+        "action"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "owner"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "sessionId"
+      ]
+    },
+    "enable",
+    {
+      "_type": "tuple",
+      "items": [
+        "binding"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "tools"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "allowGeneration"
+      ]
+    },
+    "_start",
+    "disable",
+    "id",
+    "url",
+    "poll",
+    "complete",
+    {
+      "_type": "tuple",
+      "items": [
+        "requestId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "result"
+      ]
+    },
+    "Unknown canvas MCP action",
+    "kind",
+    "json_ok",
+    "data",
+    "result",
+    "json_err",
+    "code",
+    403,
+    "message",
+    {
+      "_type": "tuple",
+      "items": [
+        "ValueError",
+        "TypeError"
+      ]
+    },
+    400,
+    {
+      "kind": "json_err",
+      "code": 503,
+      "message": "Automatic Codex MCP registration is temporarily unavailable"
+    },
+    "notify_all",
+    "Trusted renderer control plane, protected by the local API access guard.",
+    "origin",
+    "has_location",
+    "canvas_mcp_broker",
+    {
+      "_type": "tuple",
+      "items": [
+        "CanvasMcpBroker",
+        "MAX_BYTES"
+      ]
+    },
+    "canvas_mcp_http",
+    {
+      "_type": "tuple",
+      "items": [
+        "start_mcp_server"
+      ]
+    },
+    "canvas_mcp_codex_config",
+    {
+      "_type": "tuple",
+      "items": [
+        "CanvasMcpCodexConfig"
+      ]
+    },
+    "backend.services.canvas_mcp_route_service",
+    "CanvasMcpRouteService",
+    "__qualname__",
+    "/api/v2/canvas-mcp/control",
+    "PATH",
+    {
+      "auto_register": false,
+      "codex_config_path": null
+    },
+    "CanvasMcpRouteService.__init__",
+    "CanvasMcpRouteService._start",
+    "handle_post",
+    "CanvasMcpRouteService.handle_post",
+    "CanvasMcpRouteService.close",
+    "backend/services/canvas_mcp_route_service.py",
+    "<module backend.services.canvas_mcp_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "auto_register",
+        "codex_config_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "registration",
+        "port",
+        "server"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "body",
+        "payload",
+        "action",
+        "owner",
+        "session_id",
+        "result",
+        "exc"
+      ]
+    }
+  ]
+}

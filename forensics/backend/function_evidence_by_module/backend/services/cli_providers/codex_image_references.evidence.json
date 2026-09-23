@@ -1,0 +1,149 @@
+{
+  "module": "backend.services.cli_providers.codex_image_references",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/cli_providers/codex_image_references.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "-compact.jpg",
+      "Reduce CLI image transfer size without changing reference pixel dimensions.",
+      "<module backend.services.cli_providers.codex_image_references>"
+    ],
+    "diagnostic_strings": [],
+    "string_count": 47
+  },
+  "functions": [
+    {
+      "module": "backend.services.cli_providers.codex_image_references",
+      "function_path": "function__1_compact_image_reference",
+      "simple_name": "compact_image_reference",
+      "symbol": "_impl_backend$services$cli_providers$codex_image_references$$$function__1_compact_image_reference",
+      "address": "0x0000000100809368",
+      "size_to_next_symbol": 8872,
+      "instruction_lines": 2218,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249f5f8",
+          "cold_index": 1,
+          "size_to_next_symbol": 212
+        }
+      ],
+      "co_varnames_candidate": [
+        "path",
+        "source",
+        "Image",
+        "ImageOps",
+        "opened",
+        "image",
+        "buffer",
+        "content",
+        "destination"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_image_references.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "call": 25,
+        "exception": 13,
+        "comparison": 3,
+        "dict": 1,
+        "string": 2,
+        "sequence": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592e14",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_NAME_OR_MODULE",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_NAME_FROM_MODULE",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$cli_providers$codex_image_references$$$function__1_compact_image_reference.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    }
+  ]
+}

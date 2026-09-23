@@ -1,0 +1,963 @@
+{
+  "module": "backend.services.custom_provider_documentation_service",
+  "declared_count": 253,
+  "decoded_count": 253,
+  "decoded_bytes": 8477,
+  "chunk_size": 8478,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "text"
+    ],
+    [
+      "contentType"
+    ],
+    [
+      "url"
+    ],
+    [
+      "paths"
+    ],
+    [
+      "openapi"
+    ],
+    [
+      "swagger"
+    ],
+    [
+      "profiles"
+    ],
+    [
+      "agentModelResults"
+    ],
+    [
+      "status"
+    ],
+    [
+      "upstreamModelId"
+    ],
+    [
+      "modelIds"
+    ],
+    [
+      "baseUrl",
+      ""
+    ],
+    [
+      "models"
+    ],
+    [
+      "compile_image_catalog",
+      "image_profiles"
+    ],
+    [
+      "MEDIA_PROPERTIES"
+    ],
+    [
+      "compile_video_catalog"
+    ],
+    [
+      "CustomProviderAgentReview"
+    ],
+    [
+      "CustomProviderCapabilityCompiler"
+    ],
+    [
+      "CustomProviderDocumentationDiscovery"
+    ],
+    [
+      "CustomProviderLocalDocumentProfiles"
+    ],
+    [
+      "CustomProviderOpenApiProfiles"
+    ],
+    [
+      "CustomProviderStructuredDocumentProfiles"
+    ],
+    [
+      "CustomProviderDocumentationTransport"
+    ],
+    [
+      "/openapi.json",
+      "/doc/index.html",
+      "/v3/api-docs",
+      "/swagger.json",
+      "/swagger/v1/swagger.json",
+      "/api-json",
+      "/docs/"
+    ],
+    [
+      "^[A-Za-z_][A-Za-z0-9_-]{0,63}$"
+    ],
+    [
+      "^[A-Za-z0-9_.\\[\\]-]{1,160}$"
+    ],
+    [
+      "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+    ],
+    [
+      "^[a-z0-9]{1,10}$"
+    ],
+    [
+      "(?<!\\d)(\\d{1,3})\\s*:\\s*(\\d{1,3})(?!\\d)"
+    ],
+    [
+      "1:1",
+      "2:3",
+      "3:2",
+      "3:4",
+      "4:3",
+      "4:5",
+      "5:4",
+      "9:16",
+      "16:9",
+      "21:9"
+    ],
+    [
+      ".0",
+      "model_id"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "fetch_document",
+      "resolve_host_addresses"
+    ],
+    [
+      "self",
+      "bundle",
+      "documentation_url",
+      "agent_analysis",
+      "local_document",
+      "prepared_document",
+      "video_catalog",
+      "url",
+      "has_local_document",
+      "has_prepared_document",
+      "fetched",
+      "text",
+      "content_type",
+      "final_url",
+      "video_result",
+      "image_result",
+      "apifox_document",
+      "apifox_warning",
+      "exc",
+      "fingerprint",
+      "document",
+      "parsed",
+      "spec_version",
+      "profiles",
+      "compiled",
+      "summary",
+      "agent_diagnostics",
+      "unsupported_model_ids",
+      "document_text",
+      "agent_review",
+      "structured_result",
+      "warnings"
+    ]
+  ],
+  "constants": [
+    "_fetch_remote_document",
+    "_fetch_document",
+    "_resolve_host_addresses",
+    "strip",
+    "Use either documentationDocument or preparedDocument",
+    "preparedDocument requires agentAnalysis",
+    "Missing documentationUrl",
+    "_prepare_local_document",
+    "_prepare_remote_document_snapshot",
+    "_DEFAULT_TIMEOUT_SECONDS",
+    {
+      "_type": "tuple",
+      "items": [
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "contentType"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "url"
+      ]
+    },
+    "compile_video_catalog",
+    "compile_image_catalog",
+    "_prepare_apifox_agent_document",
+    "urllib",
+    "error",
+    "URLError",
+    "Apifox site index could not be read: ",
+    "_fingerprint",
+    "json",
+    "loads",
+    "JSONDecodeError",
+    {
+      "_type": "tuple",
+      "items": [
+        "paths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "openapi"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "swagger"
+      ]
+    },
+    "unknown",
+    "_profiles_from_openapi",
+    "_apply_document_asset_upload",
+    "_compile_profiles",
+    "source",
+    "openapi",
+    "documentationUrl",
+    "fingerprint",
+    "specVersion",
+    "ok",
+    "needsAgent",
+    "bundle",
+    "analysis",
+    {
+      "mode": "openapi"
+    },
+    "documentFingerprint",
+    {
+      "_type": "tuple",
+      "items": [
+        "profiles"
+      ]
+    },
+    "Agent documentation analysis must contain profiles",
+    "_agent_diagnostics",
+    {
+      "_type": "tuple",
+      "items": [
+        "agentModelResults"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "status"
+      ]
+    },
+    "unsupported_lifecycle",
+    {
+      "_type": "tuple",
+      "items": [
+        "upstreamModelId"
+      ]
+    },
+    "unsupported_model_ids",
+    "intersection",
+    {
+      "_type": "tuple",
+      "items": [
+        "modelIds"
+      ]
+    },
+    "_plain_document_text",
+    "_supplement_documented_image_generation_profiles",
+    "_supplement_documented_image_edit_profiles",
+    "_supplement_structured_apifox_image_profiles",
+    "_supplement_structured_image_dimension_profiles",
+    "_supplement_documented_native_gemini_image_profiles",
+    "_apply_local_document_seedance2_capabilities",
+    "_apply_local_document_ratio_enum",
+    "_apply_local_document_video_task_lifecycle",
+    "image_profiles",
+    "provider",
+    {
+      "_type": "tuple",
+      "items": [
+        "baseUrl",
+        ""
+      ]
+    },
+    2,
+    "_MAX_AGENT_MODEL_RESULTS",
+    "agent-documentation",
+    "agent-extracted",
+    "_apply_structured_wire_models",
+    "_review_agent_analysis",
+    {
+      "mode": "agent-documentation"
+    },
+    {
+      "specVersion": "agent-extracted"
+    },
+    "agentReview",
+    "application/json",
+    "_compile_complete_structured_apifox_bundle",
+    "machine-readable OpenAPI schema was not found",
+    "Apifox site index matched ",
+    {
+      "_type": "tuple",
+      "items": [
+        "matchedModels",
+        0
+      ]
+    },
+    " of ",
+    {
+      "_type": "tuple",
+      "items": [
+        "totalModels",
+        0
+      ]
+    },
+    " selected models",
+    "no static document text was available; Agent web access is required",
+    "document",
+    "url",
+    "contentType",
+    "content_type",
+    "text",
+    {
+      "source": "apifox_site_index"
+    },
+    {
+      "source": "local_document"
+    },
+    "mode",
+    "agent-required",
+    "documentedModels",
+    "minimalModels",
+    {
+      "_type": "tuple",
+      "items": [
+        "models"
+      ]
+    },
+    "warnings",
+    "<genexpr>",
+    "CustomProviderDocumentationService.analyze_bundle.<locals>.<genexpr>",
+    "origin",
+    "has_location",
+    "backend.services.custom_provider_image_catalog",
+    {
+      "_type": "tuple",
+      "items": [
+        "compile_image_catalog",
+        "image_profiles"
+      ]
+    },
+    "backend.services.custom_provider_media_contract",
+    {
+      "_type": "tuple",
+      "items": [
+        "MEDIA_PROPERTIES"
+      ]
+    },
+    "MEDIA_PROPERTIES",
+    "backend.services.custom_provider_video_contracts",
+    {
+      "_type": "tuple",
+      "items": [
+        "compile_video_catalog"
+      ]
+    },
+    "re",
+    "urllib.error",
+    "backend.services.custom_provider_agent_review",
+    {
+      "_type": "tuple",
+      "items": [
+        "CustomProviderAgentReview"
+      ]
+    },
+    "CustomProviderAgentReview",
+    "backend.services.custom_provider_capability_compiler",
+    {
+      "_type": "tuple",
+      "items": [
+        "CustomProviderCapabilityCompiler"
+      ]
+    },
+    "CustomProviderCapabilityCompiler",
+    "backend.services.custom_provider_documentation_discovery",
+    {
+      "_type": "tuple",
+      "items": [
+        "CustomProviderDocumentationDiscovery"
+      ]
+    },
+    "CustomProviderDocumentationDiscovery",
+    "backend.services.custom_provider_local_document_profiles",
+    {
+      "_type": "tuple",
+      "items": [
+        "CustomProviderLocalDocumentProfiles"
+      ]
+    },
+    "CustomProviderLocalDocumentProfiles",
+    "backend.services.custom_provider_openapi_profiles",
+    {
+      "_type": "tuple",
+      "items": [
+        "CustomProviderOpenApiProfiles"
+      ]
+    },
+    "CustomProviderOpenApiProfiles",
+    "backend.services.custom_provider_structured_document_profiles",
+    {
+      "_type": "tuple",
+      "items": [
+        "CustomProviderStructuredDocumentProfiles"
+      ]
+    },
+    "CustomProviderStructuredDocumentProfiles",
+    "backend.services.custom_provider_documentation_transport",
+    {
+      "_type": "tuple",
+      "items": [
+        "CustomProviderDocumentationTransport"
+      ]
+    },
+    "CustomProviderDocumentationTransport",
+    "__prepare__",
+    "CustomProviderDocumentationService",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.custom_provider_documentation_service",
+    "__qualname__",
+    30,
+    5,
+    "_AUTO_DISCOVERY_TIMEOUT_SECONDS",
+    2097152,
+    "_MAX_DOCUMENT_BYTES",
+    60000,
+    "_MAX_AGENT_TEXT_CHARS",
+    24,
+    "_MAX_FIELDS_PER_PROFILE",
+    50,
+    "_MAX_ENUM_OPTIONS",
+    500,
+    "_MAX_AGENT_DIAGNOSTIC_CHARS",
+    12,
+    "_MAX_ERROR_RULES",
+    6,
+    "_MAX_ERROR_RULE_MATCHERS",
+    240,
+    "_MAX_ERROR_RULE_TEXT_CHARS",
+    5000,
+    "_MAX_APIFOX_TREE_NODES",
+    "_MAX_APIFOX_MATCHED_PAGES",
+    4,
+    "_MAX_APIFOX_MATCHED_PAGES_PER_MODEL",
+    8,
+    "_APIFOX_DETAIL_FETCH_CONCURRENCY",
+    14,
+    "_MAX_APIFOX_DETAIL_DEPTH",
+    40,
+    "_MAX_APIFOX_DETAIL_LIST_ITEMS",
+    4000,
+    "_MAX_APIFOX_DETAIL_STRING_CHARS",
+    {
+      "_type": "tuple",
+      "items": [
+        "/openapi.json",
+        "/doc/index.html",
+        "/v3/api-docs",
+        "/swagger.json",
+        "/swagger/v1/swagger.json",
+        "/api-json",
+        "/docs/"
+      ]
+    },
+    "_AUTO_DOCUMENTATION_PATHS",
+    "(?:api[-_\\s]*docs?|documentation|openapi|swagger|redoc|rapidoc|apifox|接口文档|开发文档|文档)",
+    "IGNORECASE",
+    "_DOCUMENTATION_LINK_RE",
+    {
+      ".md": "text/markdown",
+      ".txt": "text/plain",
+      ".json": "application/json",
+      ".yaml": "application/yaml",
+      ".yml": "application/yaml",
+      ".html": "text/html",
+      ".htm": "text/html"
+    },
+    "_LOCAL_DOCUMENT_EXTENSIONS",
+    {
+      "_type": "set",
+      "items": [
+        "text",
+        "audio",
+        "image",
+        "video"
+      ]
+    },
+    "_SUPPORTED_KINDS",
+    {
+      "_type": "set",
+      "items": [
+        "unsupported_lifecycle",
+        "inaccessible",
+        "found",
+        "response_unverified",
+        "async_lifecycle",
+        "not_found"
+      ]
+    },
+    "_AGENT_MODEL_STATUSES",
+    {
+      "_type": "tuple",
+      "items": [
+        "^[A-Za-z_][A-Za-z0-9_-]{0,63}$"
+      ]
+    },
+    "_SAFE_PROPERTY_RE",
+    {
+      "_type": "tuple",
+      "items": [
+        "^[A-Za-z0-9_.\\[\\]-]{1,160}$"
+      ]
+    },
+    "_SAFE_RESPONSE_PATH_RE",
+    {
+      "_type": "tuple",
+      "items": [
+        "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+      ]
+    },
+    "_SAFE_TASK_STATUS_RE",
+    "[\"']status[\"']\\s*:\\s*[\"']([A-Za-z][A-Za-z0-9_-]{0,63})[\"']",
+    "_LOCAL_TASK_STATUS_VALUE_RE",
+    {
+      "_type": "tuple",
+      "items": [
+        "^[a-z0-9]{1,10}$"
+      ]
+    },
+    "_SAFE_ASSET_EXTENSION_RE",
+    {
+      "_type": "set",
+      "items": [
+        "poll",
+        "submit",
+        "any"
+      ]
+    },
+    "_SAFE_ERROR_RULE_PHASES",
+    {
+      "_type": "set",
+      "items": [
+        "TIMEOUT",
+        "RATE_LIMIT",
+        "SERVER_ERROR",
+        "FORBIDDEN",
+        "INSUFFICIENT_BALANCE",
+        "TASK_FAILED",
+        "CONTENT_FILTERED",
+        "UNKNOWN",
+        "MODEL_UNAVAILABLE",
+        "INVALID_PARAMS",
+        "SERVICE_UNAVAILABLE",
+        "AUTH_ERROR",
+        "NETWORK_ERROR"
+      ]
+    },
+    "_SAFE_ERROR_RULE_TYPES",
+    "(?<![A-Za-z0-9_])(?:ratio|aspect_ratio)(?![A-Za-z0-9_])",
+    "_LOCAL_RATIO_PARAMETER_RE",
+    {
+      "_type": "tuple",
+      "items": [
+        "(?<!\\d)(\\d{1,3})\\s*:\\s*(\\d{1,3})(?!\\d)"
+      ]
+    },
+    "_LOCAL_RATIO_VALUE_RE",
+    "(?P<path>/v\\d+(?:/[A-Za-z0-9_-]+)*/(?:video/generations|videos))/(?:\\{(?:task_id|taskId)\\}|task_[A-Za-z0-9_-]+)",
+    "_LOCAL_VIDEO_TASK_STATUS_ENDPOINT_RE",
+    "(?P<path>/v\\d+(?:/[A-Za-z0-9_-]+)*/assets/uploads)(?![A-Za-z0-9_/-])",
+    "_LOCAL_ASSET_UPLOAD_ENDPOINT_RE",
+    "(?:^|/)(?:v\\d+(?:beta|alpha)?/)?models/(?P<model>[A-Za-z0-9][A-Za-z0-9._-]{0,191}):[A-Za-z][A-Za-z0-9_-]*(?:$|[/?#])",
+    "_DOCUMENTED_MODEL_PATH_RE",
+    1000,
+    "_MIN_TASK_POLL_INTERVAL_MS",
+    30000,
+    "_MAX_TASK_POLL_INTERVAL_MS",
+    "_MIN_TASK_MAX_WAIT_MS",
+    7200000,
+    "_MAX_TASK_MAX_WAIT_MS",
+    {
+      "maxConsecutiveErrors": 3,
+      "retryableStatuses": [
+        408,
+        425,
+        429,
+        500,
+        502,
+        503,
+        504
+      ],
+      "terminalStatuses": [
+        400,
+        401,
+        403,
+        404,
+        405,
+        409,
+        410,
+        413,
+        422
+      ],
+      "surfaceLastError": true
+    },
+    "_DEFAULT_TASK_TRANSPORT_ERROR_POLICY",
+    {
+      "_type": "set",
+      "items": [
+        "completed",
+        "success",
+        "complete",
+        "succeeded",
+        "done",
+        "finished"
+      ]
+    },
+    "_TASK_SUCCESS_STATUS_ALIASES",
+    {
+      "_type": "set",
+      "items": [
+        "failure",
+        "canceled",
+        "error",
+        "cancelled",
+        "fail",
+        "failed",
+        "expired"
+      ]
+    },
+    "_TASK_FAILURE_STATUS_ALIASES",
+    104857600,
+    "_MAX_ASSET_UPLOAD_BYTES",
+    64,
+    "_MAX_MEDIA_INPUTS_PER_KIND",
+    {
+      "_type": "set",
+      "items": [
+        "authorization",
+        "metadata",
+        "api_key",
+        "token",
+        "response_format",
+        "extra_headers",
+        "apikey",
+        "user",
+        "extra_body"
+      ]
+    },
+    "_RESERVED_PROPERTIES",
+    {
+      "aspectRatio": "比例",
+      "background": "背景",
+      "duration": "视频时长",
+      "faceCheck": "人脸检查",
+      "generateAudio": "生成音频",
+      "imageSize": "分辨率",
+      "moderation": "内容审核级别",
+      "quality": "画质",
+      "videoResolution": "分辨率",
+      "watermark": "添加水印"
+    },
+    "_UI_FIELD_LABELS",
+    {
+      "_type": "set",
+      "items": [
+        "dimension",
+        "aspectRatio",
+        "advanced",
+        "quality",
+        "faceCheck",
+        "duration",
+        "aspectRatioFromDimension",
+        "imageSize",
+        "videoResolution",
+        "generateAudio",
+        "watermark"
+      ]
+    },
+    "_UI_MAPPING_ROLES",
+    "frozenset",
+    {
+      "_type": "set",
+      "items": [
+        "aspectRatio",
+        "quality",
+        "imageSize",
+        "videoResolution",
+        "batchSize"
+      ]
+    },
+    "_STANDARD_SEGMENTED_UI_FIELD_IDS",
+    {
+      "_type": "set",
+      "items": [
+        "quality",
+        "aspectRatio",
+        "imageSize",
+        "videoResolution"
+      ]
+    },
+    "_RESOLUTION_UI_FIELD_IDS",
+    "自适应",
+    "_ADAPTIVE_RATIO_VALUE",
+    {
+      "_type": "tuple",
+      "items": [
+        "1:1",
+        "2:3",
+        "3:2",
+        "3:4",
+        "4:3",
+        "4:5",
+        "5:4",
+        "9:16",
+        "16:9",
+        "21:9"
+      ]
+    },
+    "_GEMINI_NATIVE_IMAGE_ASPECT_RATIOS",
+    "_GEMINI_2_5_FLASH_IMAGE_ASPECT_RATIOS",
+    {
+      "id": "batchSize",
+      "type": "segmented",
+      "label": "生成数量",
+      "defaultValue": 1,
+      "placement": "batch",
+      "options": [
+        {
+          "label": "1×",
+          "value": 1
+        },
+        {
+          "label": "2×",
+          "value": 2
+        },
+        {
+          "label": "4×",
+          "value": 4
+        }
+      ]
+    },
+    "_IMAGE_BATCH_FIELD",
+    {
+      "text": {
+        "_type": "tuple",
+        "items": [
+          {
+            "_type": "tuple",
+            "items": [
+              "/chat/completions",
+              100
+            ]
+          },
+          {
+            "_type": "tuple",
+            "items": [
+              "/responses",
+              90
+            ]
+          },
+          {
+            "_type": "tuple",
+            "items": [
+              "/completions",
+              70
+            ]
+          }
+        ]
+      },
+      "image": {
+        "_type": "tuple",
+        "items": [
+          {
+            "_type": "tuple",
+            "items": [
+              "/images/generations",
+              100
+            ]
+          },
+          {
+            "_type": "tuple",
+            "items": [
+              "/image/generations",
+              95
+            ]
+          },
+          {
+            "_type": "tuple",
+            "items": [
+              "/images/edits",
+              90
+            ]
+          },
+          {
+            "_type": "tuple",
+            "items": [
+              "/image/edits",
+              85
+            ]
+          },
+          {
+            "_type": "tuple",
+            "items": [
+              "/images/generate",
+              85
+            ]
+          }
+        ]
+      },
+      "video": {
+        "_type": "tuple",
+        "items": [
+          {
+            "_type": "tuple",
+            "items": [
+              "/video/generations",
+              100
+            ]
+          },
+          {
+            "_type": "tuple",
+            "items": [
+              "/videos/generations",
+              100
+            ]
+          },
+          {
+            "_type": "tuple",
+            "items": [
+              "/video/generate",
+              85
+            ]
+          }
+        ]
+      },
+      "audio": {
+        "_type": "tuple",
+        "items": [
+          {
+            "_type": "tuple",
+            "items": [
+              "/audio/speech",
+              100
+            ]
+          },
+          {
+            "_type": "tuple",
+            "items": [
+              "/audio/generations",
+              90
+            ]
+          },
+          {
+            "_type": "tuple",
+            "items": [
+              "/audio/generate",
+              85
+            ]
+          }
+        ]
+      }
+    },
+    "_OPERATION_HINTS",
+    "_MEDIA_PROPERTIES",
+    {
+      "fetch_document": null,
+      "resolve_host_addresses": null
+    },
+    "CustomProviderDocumentationService.__init__",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "analyze_bundle",
+    "CustomProviderDocumentationService.analyze_bundle",
+    "__orig_bases__",
+    "backend/services/custom_provider_documentation_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "model_id"
+      ]
+    },
+    "<module backend.services.custom_provider_documentation_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "fetch_document",
+        "resolve_host_addresses"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "bundle",
+        "documentation_url",
+        "agent_analysis",
+        "local_document",
+        "prepared_document",
+        "video_catalog",
+        "url",
+        "has_local_document",
+        "has_prepared_document",
+        "fetched",
+        "text",
+        "content_type",
+        "final_url",
+        "video_result",
+        "image_result",
+        "apifox_document",
+        "apifox_warning",
+        "exc",
+        "fingerprint",
+        "document",
+        "parsed",
+        "spec_version",
+        "profiles",
+        "compiled",
+        "summary",
+        "agent_diagnostics",
+        "unsupported_model_ids",
+        "document_text",
+        "agent_review",
+        "structured_result",
+        "warnings"
+      ]
+    }
+  ]
+}

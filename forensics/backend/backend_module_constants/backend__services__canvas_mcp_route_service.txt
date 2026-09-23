@@ -1,0 +1,93 @@
+MODULE: backend.services.canvas_mcp_route_service
+CHUNK_SIZE: 1593
+
+ROUTES:
+/api/v2/canvas-mcp/control
+
+SOURCE_PATHS:
+backend/services/canvas_mcp_route_service.py
+
+CONSTANT STRINGS:
+CanvasMcpBroker
+broker
+server
+threading
+Lock
+lock
+auto_register
+codex_config_path
+CanvasMcpCodexConfig
+connection
+token
+reserve_request
+condition
+session
+nnnastart_mcp_server
+port
+http://127.0.0.1:
+server_port
+/mcp
+shutdown
+server_close
+ipaddress
+ip_address
+client_address
+is_loopback
+Canvas MCP can only be enabled on this computer
+MAX_BYTES
+Canvas MCP request is too large
+json
+loads
+Invalid canvas MCP request
+action
+owner
+sessionId
+enable
+binding
+tools
+allowGeneration
+_start
+disable
+id
+url
+poll
+complete
+requestId
+result
+Unknown canvas MCP action
+kind
+json_ok
+data
+json_err
+code
+message
+ValueError
+TypeError
+Automatic Codex MCP registration is temporarily unavailable
+notify_all
+Trusted renderer control plane, protected by the local API access guard.
+origin
+has_location
+canvas_mcp_broker
+canvas_mcp_http
+start_mcp_server
+canvas_mcp_codex_config
+backend.services.canvas_mcp_route_service
+CanvasMcpRouteService
+__qualname__
+/api/v2/canvas-mcp/control
+PATH
+nuCanvasMcpRouteService.__init__
+CanvasMcpRouteService._start
+handle_post
+CanvasMcpRouteService.handle_post
+CanvasMcpRouteService.close
+backend/services/canvas_mcp_route_service.py
+<module backend.services.canvas_mcp_route_service>
+self
+registration
+handler
+body
+payload
+session_id
+exc

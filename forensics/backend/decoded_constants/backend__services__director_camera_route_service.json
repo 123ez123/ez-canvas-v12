@@ -1,0 +1,721 @@
+{
+  "module": "backend.services.director_camera_route_service",
+  "declared_count": 210,
+  "decoded_count": 210,
+  "decoded_bytes": 3919,
+  "chunk_size": 3920,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "seq"
+    ],
+    [
+      "sequence",
+      "pose",
+      "receivedAt"
+    ],
+    [
+      "int",
+      "float"
+    ],
+    [
+      "AIC_APP_ROOT"
+    ],
+    [
+      "application/json"
+    ],
+    [
+      "AIC_DIRECTOR_CAMERA_CERT"
+    ],
+    [
+      "AIC_DIRECTOR_CAMERA_KEY"
+    ],
+    [
+      "server_side"
+    ],
+    [
+      "target",
+      "daemon",
+      "name"
+    ],
+    [
+      "Cache-Control",
+      "no-store"
+    ],
+    [
+      "X-Content-Type-Options",
+      "nosniff"
+    ],
+    [
+      "Referrer-Policy",
+      "no-referrer"
+    ],
+    [
+      "X-Director-Token",
+      ""
+    ],
+    [
+      "ValueError",
+      "TypeError"
+    ],
+    [
+      "action"
+    ],
+    [
+      "enableLan"
+    ],
+    [
+      "readToken"
+    ],
+    [
+      "ValueError",
+      "TypeError",
+      "OSError"
+    ],
+    [
+      "Path"
+    ],
+    [
+      "BaseHTTPRequestHandler",
+      "ThreadingHTTPServer"
+    ],
+    [
+      ".0",
+      "path",
+      "_content_type"
+    ],
+    [
+      ".0",
+      "v",
+      "limit"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "bind_host",
+      "ttl"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "self",
+      "server"
+    ],
+    [
+      "self",
+      "root",
+      "files",
+      "service",
+      "Handler",
+      "server",
+      "protocol",
+      "certificate",
+      "key",
+      "context",
+      "addresses",
+      "port"
+    ],
+    [
+      "self",
+      "item",
+      "files"
+    ],
+    [
+      "files"
+    ],
+    [
+      "self",
+      "size",
+      "payload",
+      "service"
+    ],
+    [
+      "service"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "body",
+      "payload",
+      "action",
+      "result",
+      "error"
+    ],
+    [
+      "self",
+      "_args"
+    ],
+    [
+      "self",
+      "token",
+      "payload",
+      "state",
+      "pose",
+      "field",
+      "limit",
+      "value",
+      "seq"
+    ],
+    [
+      "self",
+      "token"
+    ],
+    [
+      "self",
+      "code",
+      "body",
+      "content_type"
+    ]
+  ],
+  "constants": [
+    "bind_host",
+    "ttl",
+    "threading",
+    "RLock",
+    "lock",
+    "server",
+    "timer",
+    "session",
+    "kind",
+    "json_err",
+    "code",
+    "message",
+    "time",
+    "monotonic",
+    "expiry",
+    "hmac",
+    "compare_digest",
+    "writeToken",
+    "配对已失效",
+    "无效摄像机数据",
+    {
+      "_type": "tuple",
+      "items": [
+        "translation",
+        100
+      ]
+    },
+    "rotation",
+    "math",
+    "pi",
+    4,
+    "payload",
+    "摄像机参数越界",
+    "pose",
+    {
+      "_type": "tuple",
+      "items": [
+        "seq"
+      ]
+    },
+    "sequence",
+    "update",
+    {
+      "_type": "tuple",
+      "items": [
+        "sequence",
+        "pose",
+        "receivedAt"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "int",
+        "float"
+      ]
+    },
+    "isfinite",
+    "limit",
+    "<genexpr>",
+    "DirectorCameraRouteService.publish.<locals>.<genexpr>",
+    "Path",
+    "environ",
+    {
+      "_type": "tuple",
+      "items": [
+        "AIC_APP_ROOT"
+      ]
+    },
+    "resolve",
+    "parents",
+    2,
+    "src/modules/storyboard3d/mobileCamera.html",
+    "text/html; charset=utf-8",
+    "/client.js",
+    "src/modules/storyboard3d/mobileCameraClient.js",
+    "text/javascript; charset=utf-8",
+    "/api/directorMobileClientApi.js",
+    "api/directorMobileClientApi.js",
+    "/client.css",
+    "styles/storyboard-3d/mobile-camera.css",
+    "text/css; charset=utf-8",
+    "/variables.css",
+    "styles/variables.css",
+    "/dark.css",
+    "styles/themes/dark.css",
+    "手机摄像机页面资源缺失，请修复应用安装",
+    "BaseHTTPRequestHandler",
+    "__prepare__",
+    "Handler",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.director_camera_route_service",
+    "DirectorCameraRouteService.create.<locals>.Handler",
+    "__qualname__",
+    "log_message",
+    "DirectorCameraRouteService.create.<locals>.Handler.log_message",
+    {
+      "_type": "tuple",
+      "items": [
+        "application/json"
+      ]
+    },
+    "send_body",
+    "DirectorCameraRouteService.create.<locals>.Handler.send_body",
+    "do_GET",
+    "DirectorCameraRouteService.create.<locals>.Handler.do_GET",
+    "do_POST",
+    "DirectorCameraRouteService.create.<locals>.Handler.do_POST",
+    "__orig_bases__",
+    "ThreadingHTTPServer",
+    "daemon_threads",
+    "http",
+    {
+      "_type": "tuple",
+      "items": [
+        "AIC_DIRECTOR_CAMERA_CERT"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "AIC_DIRECTOR_CAMERA_KEY"
+      ]
+    },
+    "server_close",
+    "HTTPS 证书和私钥必须同时配置",
+    "ssl",
+    "SSLContext",
+    "PROTOCOL_TLS_SERVER",
+    "load_cert_chain",
+    "wrap_socket",
+    "socket",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "server_side"
+      ]
+    },
+    "https",
+    "readToken",
+    "secrets",
+    "token_urlsafe",
+    {
+      "_type": "tuple",
+      "items": [
+        32
+      ]
+    },
+    "receivedAt",
+    "Thread",
+    "serve_forever",
+    "director-camera-relay",
+    {
+      "_type": "tuple",
+      "items": [
+        "target",
+        "daemon",
+        "name"
+      ]
+    },
+    "start",
+    "Timer",
+    "daemon",
+    "sorted",
+    "getaddrinfo",
+    "gethostname",
+    "AF_INET",
+    {
+      "_type": "set",
+      "items": [
+        "127.0.0.1"
+      ]
+    },
+    "127.0.0.1",
+    "server_address",
+    "urls",
+    "://",
+    ":",
+    "/#",
+    "self",
+    "expiresIn",
+    "secure",
+    "is_file",
+    "DirectorCameraRouteService.create.<locals>.<genexpr>",
+    "send_response",
+    "send_header",
+    "Content-Type",
+    "Content-Length",
+    {
+      "_type": "tuple",
+      "items": [
+        "Cache-Control",
+        "no-store"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "X-Content-Type-Options",
+        "nosniff"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Referrer-Policy",
+        "no-referrer"
+      ]
+    },
+    "end_headers",
+    "wfile",
+    "write",
+    "files",
+    {
+      "_type": "tuple",
+      "items": [
+        404,
+        {
+          "_type": "bytes",
+          "text": "{}",
+          "hex": "7b7d",
+          "size": 2
+        }
+      ]
+    },
+    200,
+    "read_bytes",
+    "/pose",
+    "headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Length",
+        0
+      ]
+    },
+    2048,
+    "invalid size",
+    "json",
+    "loads",
+    "rfile",
+    "service",
+    "publish",
+    {
+      "_type": "tuple",
+      "items": [
+        "X-Director-Token",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        200,
+        {
+          "_type": "bytes",
+          "text": "{\"ok\":true}",
+          "hex": "7b226f6b223a747275657d",
+          "size": 11
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        403,
+        {
+          "_type": "bytes",
+          "text": "{\"error\":\"Pairing expired\"}",
+          "hex": "7b226572726f72223a2250616972696e672065787069726564227d",
+          "size": 27
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ValueError",
+        "TypeError"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        {
+          "_type": "bytes",
+          "text": "{\"error\":\"Invalid camera pose\"}",
+          "hex": "7b226572726f72223a22496e76616c69642063616d65726120706f7365227d",
+          "size": 31
+        }
+      ]
+    },
+    "cancel",
+    "shutdown",
+    "PATH",
+    "ipaddress",
+    "ip_address",
+    "client_address",
+    "is_loopback",
+    "_error",
+    {
+      "_type": "tuple",
+      "items": [
+        403,
+        "仅本机可开启摄像机配对"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        413,
+        "请求过大"
+      ]
+    },
+    "无效配对请求",
+    {
+      "_type": "tuple",
+      "items": [
+        "action"
+      ]
+    },
+    "create",
+    {
+      "_type": "tuple",
+      "items": [
+        "enableLan"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "readToken"
+      ]
+    },
+    {
+      "closed": true
+    },
+    "无效配对操作",
+    403,
+    {
+      "_type": "tuple",
+      "items": [
+        "ValueError",
+        "TypeError",
+        "OSError"
+      ]
+    },
+    400,
+    "json_ok",
+    "data",
+    "Opt-in, short-lived camera relay. LAN clients can only publish bounded camera poses.",
+    "origin",
+    "has_location",
+    "os",
+    "pathlib",
+    {
+      "_type": "tuple",
+      "items": [
+        "Path"
+      ]
+    },
+    "http.server",
+    {
+      "_type": "tuple",
+      "items": [
+        "BaseHTTPRequestHandler",
+        "ThreadingHTTPServer"
+      ]
+    },
+    "DirectorCameraRouteService",
+    "/api/v2/storyboard3d/director-camera",
+    {
+      "bind_host": "0.0.0.0",
+      "ttl": 900
+    },
+    "DirectorCameraRouteService.__init__",
+    "DirectorCameraRouteService._error",
+    "DirectorCameraRouteService.publish",
+    "DirectorCameraRouteService.create",
+    "DirectorCameraRouteService.read",
+    "DirectorCameraRouteService.close",
+    "handle_post",
+    "DirectorCameraRouteService.handle_post",
+    "backend/services/director_camera_route_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "path",
+        "_content_type"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "v",
+        "limit"
+      ]
+    },
+    "<module backend.services.director_camera_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "bind_host",
+        "ttl"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "server"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "root",
+        "files",
+        "service",
+        "Handler",
+        "server",
+        "protocol",
+        "certificate",
+        "key",
+        "context",
+        "addresses",
+        "port"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "item",
+        "files"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "files"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "size",
+        "payload",
+        "service"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "service"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "body",
+        "payload",
+        "action",
+        "result",
+        "error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "_args"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "token",
+        "payload",
+        "state",
+        "pose",
+        "field",
+        "limit",
+        "value",
+        "seq"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "token"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "code",
+        "body",
+        "content_type"
+      ]
+    }
+  ]
+}

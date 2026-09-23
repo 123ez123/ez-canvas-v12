@@ -1,0 +1,151 @@
+{
+  "module": "backend.services.canvas_collaboration.upload_finalization",
+  "declared_count": 44,
+  "decoded_count": 44,
+  "decoded_bytes": 864,
+  "chunk_size": 865,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "hash"
+    ],
+    [
+      "size"
+    ],
+    [
+      "mime"
+    ],
+    [
+      "MAX_ASSET_BYTES",
+      "MIMES",
+      "file_hash"
+    ],
+    [
+      "require"
+    ],
+    [
+      "db",
+      "directory",
+      "data",
+      "prepared",
+      "path",
+      "size",
+      "mtime",
+      "stat"
+    ],
+    [
+      "directory",
+      "data",
+      "key",
+      "size",
+      "mime",
+      "path",
+      "stat"
+    ]
+  ],
+  "constants": [
+    {
+      "_type": "tuple",
+      "items": [
+        "hash"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "size"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "mime"
+      ]
+    },
+    "require",
+    "re",
+    "fullmatch",
+    "[a-f0-9]{64}",
+    "MAX_ASSET_BYTES",
+    "MIMES",
+    "INVALID_ASSET",
+    "素材信息无效",
+    "join",
+    ".part",
+    "getsize",
+    "素材尚未传输完成",
+    "file_hash",
+    "remove",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        "ASSET_HASH_MISMATCH",
+        "素材校验失败，请重新上传"
+      ]
+    },
+    "st_size",
+    "st_mtime_ns",
+    "ASSET_CHANGED",
+    "校验期间素材发生变化",
+    "replace",
+    "hash",
+    "execute",
+    "INSERT OR REPLACE INTO assets VALUES(?,?,?,?)",
+    "roomId",
+    "mime",
+    "complete",
+    "offset",
+    "Hash large completed uploads outside room transactions, then commit atomically.",
+    "origin",
+    "has_location",
+    "os",
+    "assets",
+    {
+      "_type": "tuple",
+      "items": [
+        "MAX_ASSET_BYTES",
+        "MIMES",
+        "file_hash"
+      ]
+    },
+    "document",
+    {
+      "_type": "tuple",
+      "items": [
+        "require"
+      ]
+    },
+    "prepare_upload",
+    "commit_upload",
+    "backend/services/canvas_collaboration/upload_finalization.py",
+    "<module backend.services.canvas_collaboration.upload_finalization>",
+    {
+      "_type": "tuple",
+      "items": [
+        "db",
+        "directory",
+        "data",
+        "prepared",
+        "path",
+        "size",
+        "mtime",
+        "stat"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "directory",
+        "data",
+        "key",
+        "size",
+        "mime",
+        "path",
+        "stat"
+      ]
+    }
+  ]
+}

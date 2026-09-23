@@ -1,0 +1,346 @@
+MODULE: backend.services.canvas_collaboration.room_service
+CHUNK_SIZE: 11880
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_collaboration/room_service.py
+
+CONSTANT STRINGS:
+hashlib
+sha256
+encode
+utf-8
+hexdigest
+require
+valid_id
+INVALID_ASSET
+join
+collaboration
+rooms.db
+ASSET_MISSING
+sqlite3
+connect
+Row
+row_factory
+execute
+SELECT * FROM assets WHERE room=? AND hash=?
+fetchone
+asset_source
+assets
+getsize
+size
+ASSET_CHANGED
+hash
+mime
+Read the host's persisted asset index without opening a network room.
+0123456789abcdef
+<genexpr>
+CollaborationService.local_asset.<locals>.<genexpr>
+owner_actor
+clock
+data_dir
+makedirs
+exist_ok
+db_path
+threading
+RLock
+lock
+papresence
+leases
+attention
+_active_room
+RoomSnapshots
+snapshots
+executescript
+            
+UPDATE rooms SET version=? WHERE version='0.7.13'
+VERSION
+discussions
+initialize
+nnnaself
+timeout
+CollaborationService.connect
+w*uid,name,version,revision,closed
+SELECT 
+u FROM rooms WHERE id=? AND closed=0
+SELECT * FROM members WHERE room=? AND actor=?
+ROOM_FORBIDDEN
+role
+ROLE_FORBIDDEN
+setdefault
+live
+expiresAt
+locks
+values
+member
+include_document
+SELECT actor AS id,name,role FROM members WHERE room=? ORDER BY role,name
+SELECT actor,color FROM member_colors WHERE room=?
+id
+colors
+;l
+used
+add
+db
+DELETE FROM member_colors WHERE room=? AND color=?
+room
+INSERT INTO member_colors VALUES(?,?,?)
+colorIndex
+roomId
+revision
+members
+reviewRevision
+live_presence
+jobs
+SELECT node,id,actor,client,status FROM jobs WHERE room=?
+CollaborationService.metadata.<locals>.<genexpr>
+action
+actor
+create
+open
+rpc
+owner
+SELECT room FROM invites WHERE token=?
+digest
+invite
+ainvite
+INVITE_EXPIRED
+ROOM_OFFLINE
+rooms
+CollaborationError
+paged
+document
+clientId
+pop
+snapshot
+The public hosted-room contract; transports never inspect room storage.
+clear
+describe_source
+register_source
+editor
+admin
+prepare_upload
+commit_upload
+aINVALID_CLIENT
+presence
+observe
+BEGIN
+BEGIN IMMEDIATE
+SELECT r.id,r.name,m.role FROM rooms r JOIN members m ON m.room=r.id WHERE m.actor=? AND r.closed=0 ORDER BY r.rowid DESC LIMIT 100
+name
+strip
+validate_graph
+asset_ids
+SELECT COUNT(*) FROM members m JOIN rooms r ON r.id=m.room WHERE m.actor=? AND m.role='owner' AND r.closed=0
+daROOM_LIMIT
+secrets
+token_hex
+INSERT INTO rooms VALUES(?,?,?,?,?,0)
+json
+dumps
+INSERT INTO members VALUES(?,?,?,'owner')
+metadata
+SELECT * FROM invites WHERE token=? AND (expires=0 OR expires>?) AND uses!=0
+SELECT * FROM rooms WHERE id=? AND closed=0
+version
+VERSION_MISMATCH
+SELECT 1 FROM members WHERE room=? AND actor=?
+SELECT COUNT(*) FROM members WHERE room=?
+INSERT INTO members VALUES(?,?,?,?)
+UPDATE invites SET uses=uses-1 WHERE token=? AND uses>0
+token
+loads
+snapshotPart
+commentRead
+commentAdd
+reviewRead
+commentResolve
+command
+renameSelf
+displayName
+INVALID_REQUEST
+UPDATE members SET name=? WHERE room=? AND actor=?
+actorId
+beginEdit
+endEdit
+update_edit_lease
+view
+xwyazoom
+zoom
+assetInfo
+hashes
+SELECT hash,size,mime FROM assets WHERE room=? AND hash=?
+assetPut
+assetStatus
+assetGet
+transfer_asset
+sync
+yaselected
+int
+float
+Awyarenew_edit_leases
+editing
+update
+read_geometry_preview
+geometry
+geometryRevision
+INVALID_REVISION
+SELECT COALESCE(SUM(length(CAST(changes AS BLOB))),0) FROM operations WHERE room=? AND revision>?
+MAX_DOCUMENT_BYTES
+SELECT * FROM operations WHERE room=? AND revision>? ORDER BY revision
+changes
+operations
+apply
+operationId
+INVALID_OPERATION
+sort_keys
+separators
+SELECT * FROM receipts WHERE room=? AND id=?
+OPERATION_REUSED
+SELECT changes FROM operations WHERE room=? AND id=?
+acceptedRevision
+apply_changes
+before
+kind
+after
+nodes
+sourceId
+targetId
+NODE_BUSY
+SELECT * FROM jobs WHERE room=? AND node=? AND status='running'
+client
+TASK_BUSY
+SELECT 1 FROM assets WHERE room=? AND hash=?
+UPDATE rooms SET revision=?,document=? WHERE id=?
+INSERT INTO operations VALUES(?,?,?,?,?)
+INSERT INTO receipts VALUES(?,?,?,?,?)
+DELETE FROM operations WHERE room=? AND revision<=?
+graph_activity
+viewer
+INVALID_ROLE
+validity
+permanent
+7d
+3d
+1d
+INVALID_INVITE_VALIDITY
+SELECT invite FROM invitation_links WHERE room=? AND role=? AND validity=?
+SELECT expires FROM invites WHERE token=? AND (expires=0 OR expires>?) AND uses!=0
+expires
+token_urlsafe
+INSERT INTO invites VALUES(?,?,?,?,?)
+INSERT OR REPLACE INTO invitation_links VALUES(?,?,?,?)
+revokeInvites
+DELETE FROM invites WHERE room=?
+DELETE FROM invitation_links WHERE room=?
+remove
+transfer
+memberId
+SELECT 1 FROM jobs WHERE room=? AND actor=? AND status='running'
+DELETE FROM members WHERE room=? AND actor=?
+UPDATE members SET role=? WHERE room=? AND actor=?
+clear_presence
+SELECT 1 FROM jobs WHERE room=? AND status='running'
+UPDATE rooms SET closed=1 WHERE id=?
+leave
+OWNER_REQUIRED
+disconnect
+claimTask
+finishTask
+resolveTask
+nodeId
+taskId
+INVALID_TASK
+SELECT * FROM jobs WHERE room=? AND node=?
+status
+running
+TASK_FINISHED
+ok
+INSERT OR REPLACE INTO jobs VALUES(?,?,?,?,?,'running')
+record
+generating
+TASK_FORBIDDEN
+confirmedStopped
+UPDATE jobs SET status='finished' WHERE room=? AND node=?
+generationEnd
+UNKNOWN_ACTION
+CollaborationService.rpc.<locals>.<genexpr>
+CollaborationService.rpc.<locals>.<genexpr>.<locals>.<genexpr>
+items
+Canvas collaboration owner; SQLite commits serialize room operations.
+origin
+has_location
+os
+time
+contextlib
+contextmanager
+PROTOCOL
+upload_finalization
+edit_leases
+renew_edit_leases
+geometry_presence
+backend.services.canvas_collaboration.room_service
+CollaborationService
+__qualname__
+local_asset
+CollaborationService.local_asset
+CollaborationService.__init__
+tuCollaborationService.member
+CollaborationService.live_presence
+CollaborationService.metadata
+host_rpc
+CollaborationService.host_rpc
+stop_hosting
+CollaborationService.stop_hosting
+register_local_asset
+CollaborationService.register_local_asset
+finalize_upload
+CollaborationService.finalize_upload
+CollaborationService.rpc
+CollaborationService.name
+CollaborationService.clear_presence
+backend/services/canvas_collaboration/room_service.py
+.0
+char
+index
+key
+<module backend.services.canvas_collaboration.room_service>
+__class__
+self
+value
+data
+directory
+prepared
+session
+result
+now
+database
+path
+roles
+columns
+entry
+row
+person
+unused
+color
+1aself
+graph
+existing
+previous
+xwyaselected
+since
+backlog_bytes
+op_id
+changes_hash
+operation
+before_graph
+canonical
+change
+node_id
+lease
+job
+asset
+invitation
+target
+node

@@ -1,0 +1,78 @@
+{
+  "project": "SHUO Canvas / ai-canvaspro 0.7.14",
+  "recovery_version": "V3",
+  "js_validation": {
+    "total": 1789,
+    "passed": 1789,
+    "failed": 0
+  },
+  "semantic_v3": {
+    "files_changed": 782,
+    "identifiers_renamed": 4523,
+    "references_replaced": 24689
+  },
+  "backend_constants": {
+    "modules": 94,
+    "modules_decoded_ok": 94,
+    "constants_declared": 18413,
+    "constants_decoded": 18413
+  },
+  "backend_routes_native": 155,
+  "frontend_routes": 207,
+  "backend_variable_alignment": {
+    "modules": 41,
+    "functions": 317
+  },
+  "module_graph": {
+    "modules": 1776,
+    "edges": 5986,
+    "unresolved_relative_imports": 0
+  },
+  "key_files": [
+    {
+      "path": "README.md",
+      "size": 1882,
+      "sha256": "b5742b126fe86b021f1959b08c11409f1e91a484d0ca4d8c85647343a656cbec"
+    },
+    {
+      "path": "docs/RECOVERY_REPORT_V3.md",
+      "size": 7592,
+      "sha256": "8d3bac48824a8f0c94e6ce46f2bb9c7e2a4a561c37b21b19ff51b84efd454017"
+    },
+    {
+      "path": "docs/JS_VALIDATION_V3.json",
+      "size": 59,
+      "sha256": "27be6ebe08f10ff3f8a2a4f5baa87b939cf0f93481915552e3406515bd809735"
+    },
+    {
+      "path": "docs/API_CONTRACT_MATRIX_V3.json",
+      "size": 49500,
+      "sha256": "a74edc5203f2bf227e2e7f229b7e434b20aead3878939000e3e49cade7ed6767"
+    },
+    {
+      "path": "docs/MODULE_DEPENDENCY_GRAPH_V3.json",
+      "size": 680635,
+      "sha256": "85c4dd3aff098dc213f4c715025600f468306f10a65b5d26fad5273fb6417df4"
+    },
+    {
+      "path": "forensics/backend/decoded_constants_summary.json",
+      "size": 415243,
+      "sha256": "b0aa7e84184bf0a179d10bb2076eb6479874f6c28284dc8700b31ac0f91e4969"
+    },
+    {
+      "path": "forensics/backend/backend_function_variables_v3.json",
+      "size": 283622,
+      "sha256": "4147083bf1f41b7c0808cc0802996c3b5e81d0fa0111fe0711a8033db722f252"
+    },
+    {
+      "path": "forensics/backend/constant_bin.raw",
+      "size": 13507380,
+      "sha256": "8401afa8f7c180083cd64babb1addd0f2d5eb3877ea47cf818b8e35183081f47"
+    },
+    {
+      "path": "runtime/backend/aicanvas-backend",
+      "size": 56893856,
+      "sha256": "a9613591ff345d486e2f33c6a6b5ee5a735317508a9d043dc8adf7ac7fb276e3"
+    }
+  ]
+}

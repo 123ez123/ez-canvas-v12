@@ -1,0 +1,29 @@
+MODULE: backend.services.canvas_collaboration.document_errors
+CHUNK_SIZE: 537
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_collaboration/document_errors.py
+
+CONSTANT STRINGS:
+code
+status
+Shared errors for document validation and property merge, without import cycles.
+origin
+has_location
+Exception
+__prepare__
+CollaborationError
+__getitem__
+%s.__prepare__() must return a mapping, not %s
+<metaclass>
+backend.services.canvas_collaboration.document_errors
+__qualname__
+CollaborationError.__init__
+__orig_bases__
+backend/services/canvas_collaboration/document_errors.py
+<module backend.services.canvas_collaboration.document_errors>
+__class__
+self
+message

@@ -1,0 +1,413 @@
+{
+  "module": "backend.services.canvas_collaboration.discussions",
+  "declared_count": 122,
+  "decoded_count": 122,
+  "decoded_bytes": 3602,
+  "chunk_size": 3603,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "\n        CREATE TABLE IF NOT EXISTS comments(room TEXT NOT NULL,id TEXT NOT NULL,node TEXT NOT NULL,thread TEXT NOT NULL,actor TEXT NOT NULL,name TEXT NOT NULL,body TEXT NOT NULL,mentions TEXT NOT NULL,created REAL NOT NULL,resolved INTEGER NOT NULL DEFAULT 0,PRIMARY KEY(room,id));\n        CREATE INDEX IF NOT EXISTS comments_node ON comments(room,node,created);\n        CREATE TABLE IF NOT EXISTS activity(seq INTEGER PRIMARY KEY AUTOINCREMENT,room TEXT NOT NULL,actor TEXT NOT NULL,name TEXT NOT NULL,kind TEXT NOT NULL,nodes TEXT NOT NULL,mentions TEXT NOT NULL,created REAL NOT NULL);\n        CREATE INDEX IF NOT EXISTS activity_room ON activity(room,seq);\n    "
+    ],
+    [
+      "PRAGMA table_info(activity)"
+    ],
+    [
+      "ALTER TABLE activity ADD COLUMN preview TEXT NOT NULL DEFAULT ''"
+    ],
+    [
+      "name"
+    ],
+    [
+      "nodeId"
+    ],
+    [
+      "commentId"
+    ],
+    [
+      "body"
+    ],
+    [
+      "threadId"
+    ],
+    [
+      "resolved"
+    ],
+    [
+      "require",
+      "valid_id"
+    ],
+    [
+      ".0",
+      "value"
+    ],
+    [
+      ".0",
+      "value",
+      "members"
+    ],
+    [
+      "c"
+    ],
+    [
+      "db",
+      "room",
+      "actor",
+      "member",
+      "entry",
+      "data",
+      "now",
+      "action",
+      "node_id",
+      "rows",
+      "row",
+      "graph",
+      "node",
+      "comment_id",
+      "body",
+      "mentions",
+      "thread",
+      "previous",
+      "members",
+      "root",
+      "preview",
+      "resolved"
+    ],
+    [
+      "db",
+      "room",
+      "actor",
+      "name",
+      "changes",
+      "now",
+      "kind",
+      "predicate",
+      "nodes"
+    ],
+    [
+      "db"
+    ],
+    [
+      "db",
+      "room",
+      "summaries",
+      "activity",
+      "item"
+    ],
+    [
+      "db",
+      "room",
+      "actor",
+      "name",
+      "kind",
+      "nodes",
+      "now",
+      "mentions",
+      "preview"
+    ],
+    [
+      "db",
+      "room"
+    ]
+  ],
+  "constants": [
+    "executescript",
+    {
+      "_type": "tuple",
+      "items": [
+        "\n        CREATE TABLE IF NOT EXISTS comments(room TEXT NOT NULL,id TEXT NOT NULL,node TEXT NOT NULL,thread TEXT NOT NULL,actor TEXT NOT NULL,name TEXT NOT NULL,body TEXT NOT NULL,mentions TEXT NOT NULL,created REAL NOT NULL,resolved INTEGER NOT NULL DEFAULT 0,PRIMARY KEY(room,id));\n        CREATE INDEX IF NOT EXISTS comments_node ON comments(room,node,created);\n        CREATE TABLE IF NOT EXISTS activity(seq INTEGER PRIMARY KEY AUTOINCREMENT,room TEXT NOT NULL,actor TEXT NOT NULL,name TEXT NOT NULL,kind TEXT NOT NULL,nodes TEXT NOT NULL,mentions TEXT NOT NULL,created REAL NOT NULL);\n        CREATE INDEX IF NOT EXISTS activity_room ON activity(room,seq);\n    "
+      ]
+    },
+    "preview",
+    "execute",
+    {
+      "_type": "tuple",
+      "items": [
+        "PRAGMA table_info(activity)"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ALTER TABLE activity ADD COLUMN preview TEXT NOT NULL DEFAULT ''"
+      ]
+    },
+    "SELECT COALESCE(MAX(seq),0) FROM activity WHERE room=?",
+    "fetchone",
+    "INSERT INTO activity(room,actor,name,kind,nodes,mentions,created,preview) VALUES(?,?,?,?,?,?,?,?)",
+    "json",
+    "dumps",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        20,
+        null
+      ]
+    },
+    "DELETE FROM activity WHERE room=? AND seq NOT IN (SELECT seq FROM activity WHERE room=? ORDER BY seq DESC LIMIT 100)",
+    "create",
+    "<lambda>",
+    "graph_activity.<locals>.<lambda>",
+    "delete",
+    "update",
+    "changes",
+    "kind",
+    "nodes",
+    "predicate",
+    "id",
+    "after",
+    "before",
+    {
+      "_type": "tuple",
+      "items": [
+        "name"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        80,
+        null
+      ]
+    },
+    "record",
+    "db",
+    "room",
+    "actor",
+    "now",
+    "SELECT node,COUNT(*) AS count,SUM(CASE WHEN id=thread AND resolved=0 THEN 1 ELSE 0 END) AS unresolved FROM comments WHERE room=? GROUP BY node",
+    "SELECT seq,actor,name,kind,nodes,mentions,created,preview FROM activity WHERE room=? ORDER BY seq DESC LIMIT 100",
+    "loads",
+    "mentions",
+    "revision",
+    "summaries",
+    "activities",
+    "action",
+    "reviewRead",
+    "read_summary",
+    {
+      "_type": "tuple",
+      "items": [
+        "nodeId"
+      ]
+    },
+    "require",
+    "valid_id",
+    "INVALID_REQUEST",
+    "评论节点无效",
+    "commentRead",
+    "SELECT id,node,thread,actor,name,body,mentions,created,resolved FROM comments WHERE room=? AND node=? ORDER BY created,id",
+    "comments",
+    "document",
+    "NODE_MISSING",
+    "节点已删除，无法继续评论",
+    "commentAdd",
+    {
+      "_type": "tuple",
+      "items": [
+        "commentId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "body"
+      ]
+    },
+    "strip",
+    "评论请输入 1–2000 个字符",
+    "提及成员无效",
+    "sorted",
+    {
+      "_type": "tuple",
+      "items": [
+        "threadId"
+      ]
+    },
+    "回复目标无效",
+    "SELECT * FROM comments WHERE room=? AND id=?",
+    "node",
+    "thread",
+    "body",
+    "OPERATION_REUSED",
+    "评论请求身份已使用",
+    409,
+    "SELECT actor FROM members WHERE room=?",
+    "被提及的成员已离开房间，请重新选择",
+    "SELECT * FROM comments WHERE room=? AND node=? AND id=? AND id=thread",
+    "resolved",
+    "COMMENT_CLOSED",
+    "此评论已解决或不存在，请重新打开后回复",
+    "SELECT COUNT(*) FROM comments WHERE room=? AND node=?",
+    200,
+    "COMMENT_LIMIT",
+    "此节点已达到 200 条评论上限",
+    "SELECT COUNT(*) FROM comments WHERE room=?",
+    10000,
+    "此房间已达到评论容量上限",
+    "INSERT INTO comments VALUES(?,?,?,?,?,?,?,?,?,0)",
+    " ",
+    "comment",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        120,
+        null
+      ]
+    },
+    "…",
+    "commentResolve",
+    "评论目标无效",
+    "评论不存在",
+    "role",
+    {
+      "_type": "frozenset",
+      "items": [
+        "owner",
+        "admin"
+      ]
+    },
+    "ROLE_FORBIDDEN",
+    "仅评论发起人或管理员可修改解决状态",
+    403,
+    {
+      "_type": "tuple",
+      "items": [
+        "resolved"
+      ]
+    },
+    "解决状态无效",
+    "UPDATE comments SET resolved=? WHERE room=? AND id=?",
+    "resolve",
+    "reopen",
+    "<genexpr>",
+    "command.<locals>.<genexpr>",
+    "members",
+    "Room-owned comments and a bounded, transactional activity feed.",
+    "origin",
+    "has_location",
+    {
+      "_type": "tuple",
+      "items": [
+        "require",
+        "valid_id"
+      ]
+    },
+    "initialize",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        ""
+      ]
+    },
+    "graph_activity",
+    "command",
+    "backend/services/canvas_collaboration/discussions.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "value",
+        "members"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "c"
+      ]
+    },
+    "<module backend.services.canvas_collaboration.discussions>",
+    {
+      "_type": "tuple",
+      "items": [
+        "db",
+        "room",
+        "actor",
+        "member",
+        "entry",
+        "data",
+        "now",
+        "action",
+        "node_id",
+        "rows",
+        "row",
+        "graph",
+        "node",
+        "comment_id",
+        "body",
+        "mentions",
+        "thread",
+        "previous",
+        "members",
+        "root",
+        "preview",
+        "resolved"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "db",
+        "room",
+        "actor",
+        "name",
+        "changes",
+        "now",
+        "kind",
+        "predicate",
+        "nodes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "db"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "db",
+        "room",
+        "summaries",
+        "activity",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "db",
+        "room",
+        "actor",
+        "name",
+        "kind",
+        "nodes",
+        "now",
+        "mentions",
+        "preview"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "db",
+        "room"
+      ]
+    }
+  ]
+}

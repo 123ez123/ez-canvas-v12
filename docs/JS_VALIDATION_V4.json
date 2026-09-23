@@ -1,0 +1,9 @@
+{
+  "method": "V4 source JS tree byte-for-byte digest compared with V3, whose 1789 JS/CJS/MJS files passed node --check.",
+  "v3_count": 1789,
+  "v4_count": 1789,
+  "v3_digest": "0a28f4ffc7dd27e428f2fa485f38c3172230b0ed8da6390f4fc85b45b674e7d5",
+  "v4_digest": "0a28f4ffc7dd27e428f2fa485f38c3172230b0ed8da6390f4fc85b45b674e7d5",
+  "identical": true,
+  "inherited_v3_validation": "1789/1789 syntax passed"
+}

@@ -1,0 +1,23 @@
+MODULE: backend.services.canvas_collaboration
+CHUNK_SIZE: 466
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_collaboration/__init__.py
+
+CONSTANT STRINGS:
+Host-owned canvas rooms. No desktop capability or provider credentials are shared.
+join
+environ
+NUITKA_PACKAGE_backend
+/not_existing
+services/canvas_collaboration
+NUITKA_PACKAGE_backend_services
+canvas_collaboration
+NUITKA_PACKAGE_backend_services_canvas_collaboration
+origin
+has_location
+submodule_search_locations
+backend/services/canvas_collaboration/__init__.py
+<module backend.services.canvas_collaboration>

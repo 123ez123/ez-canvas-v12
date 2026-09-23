@@ -1,0 +1,1172 @@
+{
+  "module": "backend.services.file_save_migration_runner",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/file_save_migration_runner.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      ".tmp-",
+      "backend.services.file_save_migration_runner",
+      "FileSaveMigrationRunner.__init__",
+      "FileSaveMigrationRunner.remove_empty_dirs",
+      "FileSaveMigrationRunner._file_digest",
+      "FileSaveMigrationRunner._files_match",
+      "FileSaveMigrationRunner._resolve_migration_target",
+      "FileSaveMigrationRunner._copy_file_verified",
+      "FileSaveMigrationRunner._move_file_with_copy_fallback",
+      "FileSaveMigrationRunner.move_missing_tree",
+      "FileSaveMigrationRunner.move_legacy_default_tree",
+      "FileSaveMigrationRunner.count_files",
+      "FileSaveMigrationRunner.move_missing_tree_with_progress",
+      "<module backend.services.file_save_migration_runner>"
+    ],
+    "diagnostic_strings": [
+      "Copied file verification failed",
+      "Failed to migrate ",
+      "Failed to preserve ",
+      "target_error",
+      "failedCount",
+      "errors",
+      "error",
+      "move_missing_tree",
+      "FileSaveMigrationRunner.move_missing_tree",
+      "move_missing_tree_with_progress",
+      "FileSaveMigrationRunner.move_missing_tree_with_progress",
+      "move_error",
+      "first_error"
+    ],
+    "string_count": 137
+  },
+  "functions": [
+    {
+      "module": "backend.services.file_save_migration_runner",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$file_save_migration_runner$$$function__1___init__",
+      "address": "0x0000000100b3ce44",
+      "size_to_next_symbol": 1692,
+      "instruction_lines": 423,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSaveMigrationRunner.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_migration_runner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_migration_runner",
+      "function_path": "function__2_remove_empty_dirs",
+      "simple_name": "remove_empty_dirs",
+      "symbol": "_impl_backend$services$file_save_migration_runner$$$function__2_remove_empty_dirs",
+      "address": "0x0000000100b3d4e0",
+      "size_to_next_symbol": 4316,
+      "instruction_lines": 1079,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSaveMigrationRunner.remove_empty_dirs"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_migration_runner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 11,
+        "filesystem": 5,
+        "attribute": 1,
+        "call": 2,
+        "iteration": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL_SINGLE",
+          "count": 3
+        },
+        {
+          "symbol": "_CLEAR_ERROR_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_OS_PATH_FILE_ISDIR",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592e8c",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_LISTDIR",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_migration_runner",
+      "function_path": "function__3__file_digest",
+      "simple_name": "_file_digest",
+      "symbol": "_impl_backend$services$file_save_migration_runner$$$function__3__file_digest",
+      "address": "0x0000000100b3ef14",
+      "size_to_next_symbol": 3648,
+      "instruction_lines": 912,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b4370",
+          "cold_index": 1,
+          "size_to_next_symbol": 212
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSaveMigrationRunner._file_digest"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_migration_runner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 8,
+        "call": 8,
+        "attribute": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_OPEN",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$file_save_migration_runner$$$function__3__file_digest.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$file_save_migration_runner$$$function__3__file_digest.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_migration_runner",
+      "function_path": "function__4__files_match",
+      "simple_name": "_files_match",
+      "symbol": "_impl_backend$services$file_save_migration_runner$$$function__4__files_match",
+      "address": "0x0000000100b3febc",
+      "size_to_next_symbol": 2780,
+      "instruction_lines": 695,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSaveMigrationRunner._files_match"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_migration_runner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "call": 4,
+        "filesystem": 3,
+        "exception": 6,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_OS_PATH_FILE_ISFILE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_migration_runner",
+      "function_path": "function__5__resolve_migration_target",
+      "simple_name": "_resolve_migration_target",
+      "symbol": "_impl_backend$services$file_save_migration_runner$$$function__5__resolve_migration_target",
+      "address": "0x0000000100b40998",
+      "size_to_next_symbol": 4848,
+      "instruction_lines": 1212,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b4444",
+          "cold_index": 1,
+          "size_to_next_symbol": 156
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSaveMigrationRunner._resolve_migration_target"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_migration_runner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "string": 10,
+        "filesystem": 4,
+        "sequence": 4,
+        "exception": 5,
+        "call": 4,
+        "attribute": 2,
+        "iteration": 4,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 7
+        },
+        {
+          "symbol": "_OS_PATH_FILE_EXISTS",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_INPLACE_OPERATION_ADD_LONG_DIGIT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$file_save_migration_runner$$$function__5__resolve_migration_target.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_migration_runner",
+      "function_path": "function__6__copy_file_verified",
+      "simple_name": "_copy_file_verified",
+      "symbol": "_impl_backend$services$file_save_migration_runner$$$function__6__copy_file_verified",
+      "address": "0x0000000100b41ef0",
+      "size_to_next_symbol": 4412,
+      "instruction_lines": 1103,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSaveMigrationRunner._copy_file_verified"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_migration_runner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "filesystem": 8,
+        "exception": 16,
+        "attribute": 4,
+        "string": 3,
+        "call": 9,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_OS_PATH_FILE_EXISTS",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_DIRNAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_migration_runner$time",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_migration_runner$shutil",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_migration_runner$time",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_migration_runner$shutil",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.file_save_migration_runner",
+      "function_path": "function__7__move_file_with_copy_fallback",
+      "simple_name": "_move_file_with_copy_fallback",
+      "symbol": "_impl_backend$services$file_save_migration_runner$$$function__7__move_file_with_copy_fallback",
+      "address": "0x0000000100b43150",
+      "size_to_next_symbol": 4852,
+      "instruction_lines": 1213,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSaveMigrationRunner._move_file_with_copy_fallback"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_migration_runner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 24,
+        "call": 7,
+        "filesystem": 4,
+        "attribute": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 4
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_migration_runner$shutil",
+          "count": 2
+        },
+        {
+          "symbol": "_OS_PATH_FILE_EXISTS",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$file_save_migration_runner$shutil",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.file_save_migration_runner",
+      "function_path": "function__8_move_missing_tree",
+      "simple_name": "move_missing_tree",
+      "symbol": "_impl_backend$services$file_save_migration_runner$$$function__8_move_missing_tree",
+      "address": "0x0000000100b44444",
+      "size_to_next_symbol": 12348,
+      "instruction_lines": 3087,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSaveMigrationRunner.move_missing_tree"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_migration_runner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "iteration": 18,
+        "call": 15,
+        "string": 9,
+        "exception": 20,
+        "filesystem": 9,
+        "sequence": 4,
+        "comparison": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 7
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 5
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 5
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "_OS_PATH_FILE_ISDIR",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_migration_runner",
+      "function_path": "function__9_move_legacy_default_tree",
+      "simple_name": "move_legacy_default_tree",
+      "symbol": "_impl_backend$services$file_save_migration_runner$$$function__9_move_legacy_default_tree",
+      "address": "0x0000000100b47714",
+      "size_to_next_symbol": 12012,
+      "instruction_lines": 3003,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSaveMigrationRunner.move_legacy_default_tree"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_migration_runner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "iteration": 19,
+        "string": 10,
+        "exception": 16,
+        "filesystem": 6,
+        "call": 17,
+        "sequence": 3,
+        "comparison": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 7
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 6
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 6
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 5
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 3
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_migration_runner",
+      "function_path": "function__10_count_files",
+      "simple_name": "count_files",
+      "symbol": "_impl_backend$services$file_save_migration_runner$$$function__10_count_files",
+      "address": "0x0000000100b4a600",
+      "size_to_next_symbol": 3696,
+      "instruction_lines": 924,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSaveMigrationRunner.count_files"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_migration_runner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 8,
+        "filesystem": 4,
+        "string": 2,
+        "call": 1,
+        "iteration": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL_SINGLE",
+          "count": 3
+        },
+        {
+          "symbol": "_CLEAR_ERROR_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_OS_PATH_FILE_ISDIR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592e8c",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_INPLACE_OPERATION_ADD_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.file_save_migration_runner",
+      "function_path": "function__11_move_missing_tree_with_progress",
+      "simple_name": "move_missing_tree_with_progress",
+      "symbol": "_impl_backend$services$file_save_migration_runner$$$function__11_move_missing_tree_with_progress",
+      "address": "0x0000000100b4b470",
+      "size_to_next_symbol": 37516,
+      "instruction_lines": 9379,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "FileSaveMigrationRunner.move_missing_tree_with_progress"
+      ],
+      "module_source_paths": [
+        "backend/services/file_save_migration_runner.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 50,
+        "subscript": 28,
+        "call": 89,
+        "exception": 60,
+        "string": 16,
+        "iteration": 15,
+        "filesystem": 7,
+        "comparison": 3,
+        "sequence": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 50
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 34
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 22
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 21
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 18
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 17
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 14
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 14
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 14
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 11
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 11
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 11
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 11
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 9
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 9
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_LONG",
+          "count": 8
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 8
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 7
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

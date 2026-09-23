@@ -1,0 +1,154 @@
+MODULE: backend.services.custom_provider_agent_review
+CHUNK_SIZE: 4181
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/custom_provider_agent_review.py
+
+CONSTANT STRINGS:
+_safe_response_paths
+responsePaths
+strip
+casefold
+text
+_response_base64_from_profile
+url
+<genexpr>
+CustomProviderAgentReview._agent_profile_has_direct_result.<locals>.<genexpr>
+_task_lifecycle_from_profile
+rstrip
+/a_OPERATION_HINTS
+normalized
+endswith
+json
+loads
+JSONDecodeError
+source
+apifox_site_index
+matchedPages
+detail
+upstreamModelId
+kind_by_model_id
+method
+upper
+path
+cls
+_agent_operation_signature
+POST
+operations
+append
+image
+_apifox_page_dimension_evidence
+dimensions
+values
+uiMappings
+parameters
+dimensionValues
+requestValue
+models
+extensions
+customProvider
+kind
+selected_models
+selected_model_objects
+agentModelResults
+_agent_documented_operations
+_agent_documented_dimensions
+provider
+baseUrl
+aadd_issue
+CustomProviderAgentReview._review_agent_analysis.<locals>.add_issue
+results_by_model
+profiles
+_profile_matches_model
+model
+missing_model_result
+The selected model is missing its required modelResults entry.
+status
+documented_operations
+not_found
+inaccessible
+documented_model_rejected
+The prepared documentation contains a matched operation for this model, but the Agent reported that it was unavailable.
+found
+async_lifecycle
+missing_profile
+The Agent reported a usable model but returned no matching API profile.
+matching_profiles
+missing_documented_operation
+model_id
+The documentation contains POST 
+u, but the Agent did not return a matching profile.
+endpoint
+requestSchema
+properties
+items
+_SAFE_PROPERTY_RE
+fullmatch
+invalid_profile_operation
+A matching profile is missing a documented POST endpoint.
+missing_request_schema
+A matching profile has no usable requestSchema properties.
+documented_dimensions
+_agent_profile_dimension_values
+incomplete_dimension_mapping
+The documented image size presets were not all compiled into the dimension mapping: 
+u, 
+_agent_profile_has_direct_result
+missing_direct_response
+A profile marked as found has no documented direct result path or base64 result path.
+_agent_profile_has_async_result
+provider_base_url
+missing_async_lifecycle
+An async profile is missing its task ID, status endpoint, or final result path.
+needsRepair
+issues
+seen_issues
+_MAX_AGENT_REVIEW_ISSUES
+add
+code
+modelId
+message
+signature
+CustomProviderAgentReview._review_agent_analysis.<locals>.<genexpr>
+origin
+has_location
+backend.services.custom_provider_agent_review
+CustomProviderAgentReview
+__qualname__
+CustomProviderAgentReview._agent_profile_has_direct_result
+CustomProviderAgentReview._agent_profile_has_async_result
+CustomProviderAgentReview._agent_operation_signature
+CustomProviderAgentReview._agent_documented_operations
+CustomProviderAgentReview._agent_documented_dimensions
+CustomProviderAgentReview._agent_profile_dimension_values
+_review_agent_analysis
+CustomProviderAgentReview._review_agent_analysis
+backend/services/custom_provider_agent_review.py
+.0
+profile
+<module backend.services.custom_provider_agent_review>
+document_text
+document
+page
+evidence
+key
+value
+suffix
+_score
+ui_mappings
+mapping
+item
+response_paths
+bundle
+agent_diagnostics
+add_issue
+result
+documented_signatures
+request_schema
+usable_properties
+expected_dimensions
+actual_dimensions
+missing_dimensions
+marker

@@ -1,0 +1,492 @@
+{
+  "module": "backend.services.cli_providers.codex_text_stream_protocol",
+  "declared_count": 126,
+  "decoded_count": 126,
+  "decoded_bytes": 2554,
+  "chunk_size": 2555,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "cliModel"
+    ],
+    [
+      "reasoningEffort"
+    ],
+    [
+      "mcp_servers"
+    ],
+    [
+      "thread"
+    ],
+    [
+      "id"
+    ],
+    [
+      "params"
+    ],
+    [
+      "threadId"
+    ],
+    [
+      "method"
+    ],
+    [
+      "willRetry"
+    ],
+    [
+      "error"
+    ],
+    [
+      "turn"
+    ],
+    [
+      "status"
+    ],
+    [
+      "item"
+    ],
+    [
+      "itemId"
+    ],
+    [
+      "item/started",
+      "item/completed"
+    ],
+    [
+      "type"
+    ],
+    [
+      "phase"
+    ],
+    [
+      "text"
+    ],
+    [
+      "delta"
+    ],
+    [
+      "message"
+    ],
+    [
+      "Mapping"
+    ],
+    [
+      "shell_tool",
+      "unified_exec",
+      "code_mode",
+      "js_repl",
+      "apps",
+      "plugins",
+      "hooks",
+      "codex_hooks",
+      "plugin_hooks",
+      "multi_agent",
+      "multi_agent_v2",
+      "image_generation",
+      "browser_use",
+      "computer_use"
+    ],
+    [
+      ".0",
+      "path"
+    ],
+    [
+      "self",
+      "adapter",
+      "prompt",
+      "system_prompt",
+      "params",
+      "schema"
+    ],
+    [
+      "self",
+      "args",
+      "feature"
+    ],
+    [
+      "self",
+      "message",
+      "params",
+      "method",
+      "turn",
+      "item",
+      "item_id",
+      "state",
+      "final",
+      "delta"
+    ],
+    [
+      "error",
+      "detail"
+    ],
+    [
+      "self",
+      "request"
+    ],
+    [
+      "self",
+      "config",
+      "cwd",
+      "servers",
+      "overrides"
+    ],
+    [
+      "self",
+      "result"
+    ]
+  ],
+  "constants": [
+    "adapter",
+    "_normalize_model_id",
+    {
+      "_type": "tuple",
+      "items": [
+        "cliModel"
+      ]
+    },
+    "model",
+    "_normalize_reasoning_effort",
+    {
+      "_type": "tuple",
+      "items": [
+        "reasoningEffort"
+      ]
+    },
+    "effort",
+    "prompt",
+    "system_prompt",
+    "schema",
+    "thread_id",
+    "turn_id",
+    "items",
+    "has_text",
+    "image_paths",
+    "app-server",
+    "--stdio",
+    "_DISABLED_FEATURES",
+    "--config",
+    "features.",
+    "=false",
+    "model_catalog_initialize_request",
+    {
+      "_type": "tuple",
+      "items": [
+        0
+      ]
+    },
+    {
+      "experimentalApi": true
+    },
+    "params",
+    "capabilities",
+    {
+      "_type": "tuple",
+      "items": [
+        "mcp_servers"
+      ]
+    },
+    "mcp_servers",
+    {
+      "enabled": false
+    },
+    "web_search",
+    "disabled",
+    "project_doc_max_bytes",
+    "model_provider",
+    "openai",
+    "id",
+    2,
+    "method",
+    "thread/start",
+    "cwd",
+    {
+      "ephemeral": true
+    },
+    {
+      "approvalPolicy": "never"
+    },
+    {
+      "sandbox": "read-only"
+    },
+    {
+      "environments": []
+    },
+    {
+      "dynamicTools": []
+    },
+    {
+      "baseInstructions": "You are a text assistant. Answer the user's request directly. Do not use tools."
+    },
+    "developerInstructions",
+    "Respond directly to the user.",
+    "config",
+    {
+      "_type": "tuple",
+      "items": [
+        "thread"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "id"
+      ]
+    },
+    "OpenAI CLI 未返回会话标识",
+    3,
+    "turn/start",
+    "threadId",
+    "input",
+    "text",
+    "outputSchema",
+    "localImage",
+    "<genexpr>",
+    "CodexTextStreamProtocol.turn_request.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "params"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "threadId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        false
+      ]
+    },
+    "turnId",
+    {
+      "_type": "tuple",
+      "items": [
+        "method"
+      ]
+    },
+    "error",
+    {
+      "_type": "tuple",
+      "items": [
+        "willRetry"
+      ]
+    },
+    "error_detail",
+    {
+      "_type": "tuple",
+      "items": [
+        "error"
+      ]
+    },
+    "turn/completed",
+    {
+      "_type": "tuple",
+      "items": [
+        "turn"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "status"
+      ]
+    },
+    "completed",
+    "OpenAI CLI 完成但未返回正文",
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "itemId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "item/started",
+        "item/completed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "type"
+      ]
+    },
+    "agentMessage",
+    "setdefault",
+    {
+      "text": "",
+      "hidden": false
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "phase"
+      ]
+    },
+    "phase",
+    "commentary",
+    "hidden",
+    "item/completed",
+    {
+      "_type": "tuple",
+      "items": [
+        "text"
+      ]
+    },
+    "startswith",
+    "OpenAI CLI 流式正文与最终正文不一致",
+    "item/agentMessage/delta",
+    {
+      "_type": "tuple",
+      "items": [
+        "delta"
+      ]
+    },
+    "Return (text delta, completed); reasoning and commentary stay private.",
+    "Mapping",
+    {
+      "_type": "tuple",
+      "items": [
+        "message"
+      ]
+    },
+    "OpenAI CLI 回答未完整结束",
+    "Codex app-server JSONL protocol for an isolated, ephemeral text turn.",
+    "origin",
+    "has_location",
+    "collections.abc",
+    {
+      "_type": "tuple",
+      "items": [
+        "Mapping"
+      ]
+    },
+    "backend.services.cli_providers.codex_text_stream_protocol",
+    "CodexTextStreamProtocol",
+    "__qualname__",
+    {
+      "_type": "tuple",
+      "items": [
+        "shell_tool",
+        "unified_exec",
+        "code_mode",
+        "js_repl",
+        "apps",
+        "plugins",
+        "hooks",
+        "codex_hooks",
+        "plugin_hooks",
+        "multi_agent",
+        "multi_agent_v2",
+        "image_generation",
+        "browser_use",
+        "computer_use"
+      ]
+    },
+    "CodexTextStreamProtocol.__init__",
+    "CodexTextStreamProtocol.args",
+    "initialize",
+    "CodexTextStreamProtocol.initialize",
+    "thread_request",
+    "CodexTextStreamProtocol.thread_request",
+    "turn_request",
+    "CodexTextStreamProtocol.turn_request",
+    "consume",
+    "CodexTextStreamProtocol.consume",
+    "CodexTextStreamProtocol.error_detail",
+    "backend/services/cli_providers/codex_text_stream_protocol.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "path"
+      ]
+    },
+    "<module backend.services.cli_providers.codex_text_stream_protocol>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "adapter",
+        "prompt",
+        "system_prompt",
+        "params",
+        "schema"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "args",
+        "feature"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "message",
+        "params",
+        "method",
+        "turn",
+        "item",
+        "item_id",
+        "state",
+        "final",
+        "delta"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "error",
+        "detail"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "request"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "config",
+        "cwd",
+        "servers",
+        "overrides"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "result"
+      ]
+    }
+  ]
+}

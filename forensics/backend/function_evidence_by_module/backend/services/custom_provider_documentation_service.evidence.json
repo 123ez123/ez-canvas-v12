@@ -1,0 +1,254 @@
+{
+  "module": "backend.services.custom_provider_documentation_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/custom_provider_documentation_service.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "CustomProviderDocumentationService.analyze_bundle.<locals>.<genexpr>",
+      "backend.services.custom_provider_image_catalog",
+      "backend.services.custom_provider_media_contract",
+      "backend.services.custom_provider_video_contracts",
+      "urllib.error",
+      "backend.services.custom_provider_agent_review",
+      "backend.services.custom_provider_capability_compiler",
+      "backend.services.custom_provider_documentation_discovery",
+      "backend.services.custom_provider_local_document_profiles",
+      "backend.services.custom_provider_openapi_profiles",
+      "backend.services.custom_provider_structured_document_profiles",
+      "backend.services.custom_provider_documentation_transport",
+      "%s.__prepare__() must return a mapping, not %s",
+      "backend.services.custom_provider_documentation_service",
+      ".md",
+      ".txt",
+      ".json",
+      ".yaml",
+      ".yml",
+      ".html",
+      ".htm",
+      "^[A-Za-z0-9_.\\[\\]-]{1,160}$",
+      "(?:^|/)(?:v\\d+(?:beta|alpha)?/)?models/(?P<model>[A-Za-z0-9][A-Za-z0-9._-]{0,191}):[A-Za-z][A-Za-z0-9_-]*(?:$|[/?#])",
+      "CustomProviderDocumentationService.__init__",
+      "CustomProviderDocumentationService.analyze_bundle",
+      ".0",
+      "<module backend.services.custom_provider_documentation_service>"
+    ],
+    "diagnostic_strings": [
+      "Missing documentationUrl",
+      "_DEFAULT_TIMEOUT_SECONDS",
+      "error",
+      "URLError",
+      "JSONDecodeError",
+      "machine-readable OpenAPI schema was not found",
+      "no static document text was available; Agent web access is required",
+      "agent-required",
+      "urllib.error",
+      "_AUTO_DISCOVERY_TIMEOUT_SECONDS",
+      "_MAX_ERROR_RULES",
+      "_MAX_ERROR_RULE_MATCHERS",
+      "_MAX_ERROR_RULE_TEXT_CHARS",
+      "_SAFE_ERROR_RULE_PHASES",
+      "TIMEOUT",
+      "SERVER_ERROR",
+      "TASK_FAILED",
+      "MODEL_UNAVAILABLE",
+      "INVALID_PARAMS",
+      "SERVICE_UNAVAILABLE",
+      "AUTH_ERROR",
+      "NETWORK_ERROR",
+      "_SAFE_ERROR_RULE_TYPES",
+      "maxConsecutiveErrors",
+      "surfaceLastError",
+      "_DEFAULT_TASK_TRANSPORT_ERROR_POLICY",
+      "failed"
+    ],
+    "string_count": 347
+  },
+  "functions": [
+    {
+      "module": "backend.services.custom_provider_documentation_service",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$custom_provider_documentation_service$$$function__1___init__",
+      "address": "0x0000000100955aac",
+      "size_to_next_symbol": 1464,
+      "instruction_lines": 366,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CustomProviderDocumentationService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_documentation_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_documentation_service",
+      "function_path": "function__2_analyze_bundle",
+      "simple_name": "analyze_bundle",
+      "symbol": "_impl_backend$services$custom_provider_documentation_service$$$function__2_analyze_bundle",
+      "address": "0x0000000100956064",
+      "size_to_next_symbol": 27808,
+      "instruction_lines": 6952,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CustomProviderDocumentationService.analyze_bundle"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_documentation_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 32,
+        "call": 56,
+        "string": 11,
+        "exception": 24,
+        "sequence": 11,
+        "iteration": 13,
+        "dict": 7,
+        "subscript": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 36
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 32
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 32
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 16
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 15
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 15
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 11
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS3",
+          "count": 6
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 4
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_documentation_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_documentation_service$compile_video_catalog",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_documentation_service$compile_image_catalog",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_documentation_service$urllib",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$custom_provider_documentation_service$$$function__2_analyze_bundle$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_documentation_service$image_profiles",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

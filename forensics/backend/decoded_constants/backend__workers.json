@@ -1,0 +1,54 @@
+{
+  "module": "backend.workers",
+  "declared_count": 10,
+  "decoded_count": 10,
+  "decoded_bytes": 188,
+  "chunk_size": 189,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "NUITKA_PACKAGE_backend",
+      "/not_existing"
+    ],
+    [
+      "NUITKA_PACKAGE_backend_workers",
+      "/not_existing"
+    ],
+    [
+      "args",
+      "kw"
+    ]
+  ],
+  "constants": [
+    "_NamespacePath",
+    "backend.workers",
+    "join",
+    "environ",
+    {
+      "_type": "tuple",
+      "items": [
+        "NUITKA_PACKAGE_backend",
+        "/not_existing"
+      ]
+    },
+    "workers",
+    {
+      "_type": "tuple",
+      "items": [
+        "NUITKA_PACKAGE_backend_workers",
+        "/not_existing"
+      ]
+    },
+    "<lambda>",
+    "backend/workers",
+    {
+      "_type": "tuple",
+      "items": [
+        "args",
+        "kw"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1263 @@
+{
+  "module": "backend.services.hot_update_service",
+  "declared_count": 289,
+  "decoded_count": 289,
+  "decoded_bytes": 6936,
+  "chunk_size": 6937,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "origin",
+      "github",
+      "gitee"
+    ],
+    [
+      "utf-8",
+      "gbk"
+    ],
+    [
+      "utf-8",
+      "replace"
+    ],
+    [
+      "errors"
+    ],
+    [
+      "vV"
+    ],
+    [
+      "arm64",
+      "aarch64"
+    ],
+    [
+      "cwd",
+      "stderr"
+    ],
+    [
+      "headers"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "platforms"
+    ],
+    [
+      "url"
+    ],
+    [
+      ".blockmap"
+    ],
+    [
+      ".yml"
+    ],
+    [
+      ".yaml"
+    ],
+    [
+      ".json"
+    ],
+    [
+      "assets"
+    ],
+    [
+      "name"
+    ],
+    [
+      "browser_download_url"
+    ],
+    [
+      "windows"
+    ],
+    [
+      "key"
+    ],
+    [
+      "previewVideoUrl",
+      "preview_video_url",
+      "videoUrl"
+    ],
+    [
+      "tag_name"
+    ],
+    [
+      "html_url"
+    ],
+    [
+      "body"
+    ],
+    [
+      "published_at"
+    ],
+    [
+      "created_at"
+    ],
+    [
+      "target_commitish"
+    ],
+    [
+      "force",
+      "include_current"
+    ],
+    [
+      "include_current"
+    ],
+    [
+      "version"
+    ],
+    [
+      "git"
+    ],
+    [
+      "release_url"
+    ],
+    [
+      "pub_date"
+    ],
+    [
+      "notes"
+    ],
+    [
+      "canHotApply"
+    ],
+    [
+      "reason"
+    ],
+    [
+      "commit"
+    ],
+    [
+      "target",
+      "daemon",
+      "name"
+    ],
+    [
+      "cwd"
+    ],
+    [
+      "remote"
+    ],
+    [
+      "restartScript"
+    ],
+    [
+      "cwd",
+      "capture_output",
+      "timeout"
+    ],
+    [
+      "outbound_http_transport"
+    ],
+    [
+      "origin",
+      "github",
+      "gitee"
+    ],
+    [
+      ".0",
+      "token",
+      "name"
+    ],
+    [
+      "must_include",
+      "preferred"
+    ],
+    [
+      ".0",
+      "part"
+    ],
+    [
+      "is_dev_build"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "directory",
+      "local_version",
+      "is_dev_build",
+      "update_manifest_url",
+      "update_release_url",
+      "update_release_api_url",
+      "update_branch",
+      "remote_priority",
+      "update_interval_sec",
+      "initial_delay_sec"
+    ],
+    [
+      "restart_script",
+      "self"
+    ],
+    [
+      "self",
+      "restart_script",
+      "_restart"
+    ],
+    [
+      "self",
+      "info"
+    ],
+    [
+      "self",
+      "hot",
+      "remote",
+      "restart_script",
+      "fetch",
+      "err",
+      "reset"
+    ],
+    [
+      "self",
+      "release",
+      "include_current",
+      "remote_version",
+      "has_update",
+      "message",
+      "release_url",
+      "notes",
+      "download_url",
+      "info",
+      "preview_video_url"
+    ],
+    [
+      "self",
+      "info",
+      "preview",
+      "version"
+    ],
+    [
+      "self",
+      "manifest",
+      "include_current",
+      "remote_version",
+      "git_info",
+      "has_update",
+      "message",
+      "hot",
+      "release_url",
+      "download_url",
+      "info",
+      "preview_video_url"
+    ],
+    [
+      "self",
+      "force",
+      "include_current"
+    ],
+    [
+      "raw",
+      "enc"
+    ],
+    [
+      "self",
+      "force",
+      "include_current",
+      "info",
+      "manifest"
+    ],
+    [
+      "self",
+      "notes",
+      "match"
+    ],
+    [
+      "self",
+      "headers",
+      "req",
+      "resp"
+    ],
+    [
+      "self"
+    ],
+    [
+      "self",
+      "remotes_raw"
+    ],
+    [
+      "manifest",
+      "key",
+      "value"
+    ],
+    [
+      "self",
+      "machine"
+    ],
+    [
+      "self",
+      "remote",
+      "restart_script"
+    ],
+    [
+      "name",
+      "text"
+    ],
+    [
+      "cls",
+      "local_version",
+      "remote_version"
+    ],
+    [
+      "cls",
+      "local_version",
+      "remote_version",
+      "local",
+      "remote",
+      "local_parts",
+      "remote_parts",
+      "length",
+      "padded_remote",
+      "padded_local"
+    ],
+    [
+      "value"
+    ],
+    [
+      "asset",
+      "name",
+      "value",
+      "index",
+      "suffix",
+      "must_include",
+      "preferred"
+    ],
+    [
+      "self",
+      "remotes",
+      "name"
+    ],
+    [
+      "self",
+      "release",
+      "assets",
+      "valid_assets",
+      "platform_key",
+      "preferred",
+      "must_include",
+      "score",
+      "selected"
+    ],
+    [
+      "self",
+      "manifest",
+      "platforms",
+      "entry"
+    ],
+    [
+      "cls",
+      "value",
+      "text",
+      "parts"
+    ]
+  ],
+  "constants": [
+    "directory",
+    "strip",
+    "local_version",
+    "callable",
+    "<lambda>",
+    "HotUpdateService.__init__.<locals>.<lambda>",
+    "_is_dev_build",
+    "update_manifest_url",
+    "update_release_url",
+    "update_release_api_url",
+    "master",
+    "update_branch",
+    {
+      "_type": "tuple",
+      "items": [
+        "origin",
+        "github",
+        "gitee"
+      ]
+    },
+    "remote_priority",
+    "max",
+    1800,
+    "update_interval_sec",
+    10,
+    "initial_delay_sec",
+    "_update_info",
+    "threading",
+    "Lock",
+    "_update_lock",
+    "is_dev_build",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8",
+        "gbk"
+      ]
+    },
+    "raw",
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8",
+        "replace"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "errors"
+      ]
+    },
+    "normalize_version",
+    "lstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "vV"
+      ]
+    },
+    "re",
+    "findall",
+    "\\d+",
+    "<genexpr>",
+    "HotUpdateService.version_parts.<locals>.<genexpr>",
+    "version_parts",
+    {
+      "_type": "tuple",
+      "items": [
+        0
+      ]
+    },
+    "is_remote_version_newer",
+    "runtime_platform",
+    "machine",
+    {
+      "_type": "tuple",
+      "items": [
+        "arm64",
+        "aarch64"
+      ]
+    },
+    "darwin-aarch64",
+    "darwin-x64",
+    "join",
+    "双击启动.command",
+    "subprocess",
+    "check_output",
+    "DEVNULL",
+    {
+      "_type": "tuple",
+      "items": [
+        [
+          "git",
+          "remote"
+        ]
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cwd",
+        "stderr"
+      ]
+    },
+    "decode_proc_output",
+    "get_git_remotes",
+    ".git",
+    {
+      "canHotApply": false,
+      "remote": null,
+      "restartScript": null,
+      "reason": "当前不是可热更新包，缺少 .git 目录"
+    },
+    "select_git_remote",
+    {
+      "canHotApply": false,
+      "remote": null,
+      "restartScript": null,
+      "reason": "当前包缺少 git remote，无法执行热更新"
+    },
+    "get_restart_script_path",
+    "canHotApply",
+    "remote",
+    "restartScript",
+    "reason",
+    "当前平台暂不支持自动重启",
+    "未找到当前平台启动脚本: ",
+    {
+      "User-Agent": "AI-CanvasPro-AutoUpdate/2.0",
+      "Accept": "application/json, application/octet-stream;q=0.9, */*;q=0.8"
+    },
+    "urllib",
+    "request",
+    "Request",
+    {
+      "_type": "tuple",
+      "items": [
+        "headers"
+      ]
+    },
+    "outbound_http_transport",
+    "urlopen",
+    {
+      "_type": "tuple",
+      "items": [
+        10
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    "json",
+    "loads",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "User-Agent": "AI-CanvasPro-AutoUpdate/2.0",
+      "Accept": "application/vnd.github+json, application/json;q=0.9, */*;q=0.8"
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "platforms"
+      ]
+    },
+    "get_update_platform_key",
+    {
+      "_type": "tuple",
+      "items": [
+        "url"
+      ]
+    },
+    "endswith",
+    {
+      "_type": "tuple",
+      "items": [
+        ".blockmap"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".yml"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".yaml"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".json"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "assets"
+      ]
+    },
+    "self",
+    "is_downloadable_release_asset_name",
+    {
+      "_type": "tuple",
+      "items": [
+        "name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "browser_download_url"
+      ]
+    },
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "windows"
+      ]
+    },
+    ".exe",
+    ".msi",
+    ".zip",
+    "windows",
+    "win",
+    ".dmg",
+    [
+      "arm64",
+      "aarch64",
+      "mac",
+      "darwin"
+    ],
+    "x64",
+    "mac",
+    "darwin",
+    [
+      ".appimage",
+      ".deb",
+      ".rpm",
+      ".tar.gz",
+      ".zip"
+    ],
+    "linux",
+    "score",
+    "HotUpdateService.select_github_release_download_url.<locals>.score",
+    {
+      "_type": "tuple",
+      "items": [
+        "key"
+      ]
+    },
+    "must_include",
+    "preferred",
+    50,
+    "HotUpdateService.select_github_release_download_url.<locals>.score.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "previewVideoUrl",
+        "preview_video_url",
+        "videoUrl"
+      ]
+    },
+    "manifest",
+    "RELEASE_NOTES_PREVIEW_VIDEO_RE",
+    "search",
+    "group",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "tag_name"
+      ]
+    },
+    "发现新版本 ",
+    "is_local_version_newer",
+    "本地版本高于线上发布 ",
+    "当前已是最新版本 ",
+    {
+      "_type": "tuple",
+      "items": [
+        "html_url"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "body"
+      ]
+    },
+    "select_github_release_download_url",
+    "hasUpdate",
+    "localVersion",
+    "remoteVersion",
+    "pubDate",
+    {
+      "_type": "tuple",
+      "items": [
+        "published_at"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "created_at"
+      ]
+    },
+    "message",
+    "notes",
+    "downloadUrl",
+    "releaseUrl",
+    "hotApplyReason",
+    "GitHub Releases 信息预览不执行热更新",
+    "platform",
+    "remoteCommit",
+    {
+      "_type": "tuple",
+      "items": [
+        "target_commitish"
+      ]
+    },
+    "get_manifest_preview_video_url",
+    "extract_preview_video_url_from_notes",
+    "previewVideoUrl",
+    "check_for_updates",
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "force",
+        "include_current"
+      ]
+    },
+    "build_github_release_update_info",
+    "fetch_latest_github_release",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "include_current"
+      ]
+    },
+    "previewOnly",
+    "更新信息预览不会执行真实更新",
+    "线上发布未提供详细说明。",
+    "V_unknown",
+    "线上更新信息预览",
+    "titleText",
+    "subtitleText",
+    "当前版本 ",
+    "没有获取到线上发布信息，请稍后再试。",
+    {
+      "_type": "tuple",
+      "items": [
+        "version"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "git"
+      ]
+    },
+    "hot_update_status",
+    {
+      "_type": "tuple",
+      "items": [
+        "release_url"
+      ]
+    },
+    "select_manifest_download_url",
+    {
+      "_type": "tuple",
+      "items": [
+        "pub_date"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "notes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "canHotApply"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "reason"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "commit"
+      ]
+    },
+    "_set_cached_update_info",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "fetch_update_manifest",
+    "update manifest does not contain a version",
+    "build_update_info",
+    "get_cached_update_info",
+    "do_update_check",
+    "time",
+    "sleep",
+    "_restart",
+    "HotUpdateService._schedule_restart.<locals>._restart",
+    "Thread",
+    "HotUpdateRestart",
+    {
+      "_type": "tuple",
+      "items": [
+        "target",
+        "daemon",
+        "name"
+      ]
+    },
+    "start",
+    {
+      "_type": "tuple",
+      "items": [
+        0.8
+      ]
+    },
+    "Popen",
+    "restart_script",
+    {
+      "_type": "tuple",
+      "items": [
+        "cwd"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        0.3
+      ]
+    },
+    "_exit",
+    "success",
+    "error",
+    "当前环境不支持热更新",
+    {
+      "_type": "tuple",
+      "items": [
+        "remote"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "restartScript"
+      ]
+    },
+    "run",
+    "git",
+    "fetch",
+    60,
+    {
+      "_type": "tuple",
+      "items": [
+        "cwd",
+        "capture_output",
+        "timeout"
+      ]
+    },
+    "returncode",
+    "stderr",
+    "stdout",
+    {
+      "_type": "tuple",
+      "items": [
+        [
+          "git",
+          "reset",
+          "--hard",
+          "FETCH_HEAD"
+        ]
+      ]
+    },
+    "_schedule_restart",
+    {
+      "success": true
+    },
+    "origin",
+    "has_location",
+    "os",
+    "sys",
+    "urllib.request",
+    "backend.services",
+    {
+      "_type": "tuple",
+      "items": [
+        "outbound_http_transport"
+      ]
+    },
+    "backend.services.hot_update_service",
+    "HotUpdateService",
+    "__qualname__",
+    "^\\[previewVideoUrl\\]\\s*:\\s*(\\S+)\\s*$",
+    "IGNORECASE",
+    "MULTILINE",
+    {
+      "update_manifest_url": "https://github.com/ashuoAI/SHUO-Canvas/releases/latest/download/latest.json",
+      "update_release_url": "https://github.com/ashuoAI/SHUO-Canvas/releases/latest",
+      "update_release_api_url": "https://api.github.com/repos/ashuoAI/SHUO-Canvas/releases/latest",
+      "update_branch": "master",
+      "remote_priority": {
+        "_type": "tuple",
+        "items": [
+          "origin",
+          "github",
+          "gitee"
+        ]
+      },
+      "update_interval_sec": 1800,
+      "initial_delay_sec": 10
+    },
+    "HotUpdateService.__init__",
+    "HotUpdateService.decode_proc_output",
+    "HotUpdateService.normalize_version",
+    "HotUpdateService.version_parts",
+    "HotUpdateService.is_remote_version_newer",
+    "HotUpdateService.is_local_version_newer",
+    "HotUpdateService.get_update_platform_key",
+    "HotUpdateService.get_restart_script_path",
+    "HotUpdateService.get_git_remotes",
+    "HotUpdateService.select_git_remote",
+    "HotUpdateService.hot_update_status",
+    "HotUpdateService.fetch_update_manifest",
+    "HotUpdateService.fetch_latest_github_release",
+    "HotUpdateService.select_manifest_download_url",
+    "HotUpdateService.is_downloadable_release_asset_name",
+    "HotUpdateService.select_github_release_download_url",
+    "HotUpdateService.get_manifest_preview_video_url",
+    "HotUpdateService.extract_preview_video_url_from_notes",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    "HotUpdateService.build_github_release_update_info",
+    "build_local_update_preview",
+    "HotUpdateService.build_local_update_preview",
+    "HotUpdateService.build_update_info",
+    "HotUpdateService.get_cached_update_info",
+    "HotUpdateService._set_cached_update_info",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        false
+      ]
+    },
+    "HotUpdateService.do_update_check",
+    "HotUpdateService.check_for_updates",
+    "update_check_loop",
+    "HotUpdateService.update_check_loop",
+    "HotUpdateService._schedule_restart",
+    "apply_hot_update",
+    "HotUpdateService.apply_hot_update",
+    "backend/services/hot_update_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "token",
+        "name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "must_include",
+        "preferred"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "part"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "is_dev_build"
+      ]
+    },
+    "<module backend.services.hot_update_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "directory",
+        "local_version",
+        "is_dev_build",
+        "update_manifest_url",
+        "update_release_url",
+        "update_release_api_url",
+        "update_branch",
+        "remote_priority",
+        "update_interval_sec",
+        "initial_delay_sec"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "restart_script",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "restart_script",
+        "_restart"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "info"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "hot",
+        "remote",
+        "restart_script",
+        "fetch",
+        "err",
+        "reset"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "release",
+        "include_current",
+        "remote_version",
+        "has_update",
+        "message",
+        "release_url",
+        "notes",
+        "download_url",
+        "info",
+        "preview_video_url"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "info",
+        "preview",
+        "version"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "manifest",
+        "include_current",
+        "remote_version",
+        "git_info",
+        "has_update",
+        "message",
+        "hot",
+        "release_url",
+        "download_url",
+        "info",
+        "preview_video_url"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "force",
+        "include_current"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "raw",
+        "enc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "force",
+        "include_current",
+        "info",
+        "manifest"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "notes",
+        "match"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "headers",
+        "req",
+        "resp"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "remotes_raw"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "manifest",
+        "key",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "machine"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "remote",
+        "restart_script"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "name",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "local_version",
+        "remote_version"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "local_version",
+        "remote_version",
+        "local",
+        "remote",
+        "local_parts",
+        "remote_parts",
+        "length",
+        "padded_remote",
+        "padded_local"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "asset",
+        "name",
+        "value",
+        "index",
+        "suffix",
+        "must_include",
+        "preferred"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "remotes",
+        "name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "release",
+        "assets",
+        "valid_assets",
+        "platform_key",
+        "preferred",
+        "must_include",
+        "score",
+        "selected"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "manifest",
+        "platforms",
+        "entry"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "value",
+        "text",
+        "parts"
+      ]
+    }
+  ]
+}

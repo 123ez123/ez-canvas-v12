@@ -1,0 +1,66 @@
+{
+  "module": "backend.services.cli_providers",
+  "declared_count": 12,
+  "decoded_count": 12,
+  "decoded_bytes": 313,
+  "chunk_size": 314,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "NUITKA_PACKAGE_backend",
+      "/not_existing"
+    ],
+    [
+      "NUITKA_PACKAGE_backend_services",
+      "/not_existing"
+    ],
+    [
+      "NUITKA_PACKAGE_backend_services_cli_providers",
+      "/not_existing"
+    ],
+    [
+      "args",
+      "kw"
+    ]
+  ],
+  "constants": [
+    "_NamespacePath",
+    "backend.services.cli_providers",
+    "join",
+    "environ",
+    {
+      "_type": "tuple",
+      "items": [
+        "NUITKA_PACKAGE_backend",
+        "/not_existing"
+      ]
+    },
+    "services/cli_providers",
+    {
+      "_type": "tuple",
+      "items": [
+        "NUITKA_PACKAGE_backend_services",
+        "/not_existing"
+      ]
+    },
+    "cli_providers",
+    {
+      "_type": "tuple",
+      "items": [
+        "NUITKA_PACKAGE_backend_services_cli_providers",
+        "/not_existing"
+      ]
+    },
+    "<lambda>",
+    "backend/services/cli_providers",
+    {
+      "_type": "tuple",
+      "items": [
+        "args",
+        "kw"
+      ]
+    }
+  ]
+}

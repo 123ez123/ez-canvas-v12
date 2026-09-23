@@ -1,0 +1,423 @@
+{
+  "module": "backend.services.story_asset_local_extraction_worker_client",
+  "declared_count": 123,
+  "decoded_count": 123,
+  "decoded_bytes": 2458,
+  "chunk_size": 2459,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "AIC_STORY_ASSET_PYTHON",
+      ""
+    ],
+    [
+      "未安装本地 PP-UIE 可选组件，将改用 API 分批扫描。"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "本地 PP-UIE worker 不存在，将改用 API 分批扫描。"
+    ],
+    [
+      "cwd",
+      "env",
+      "stdin",
+      "stdout",
+      "stderr",
+      "text",
+      "encoding",
+      "errors",
+      "bufsize",
+      "creationflags"
+    ],
+    [
+      "target",
+      "args",
+      "daemon",
+      "name"
+    ],
+    [
+      "ensure_ascii"
+    ],
+    [
+      "无法向本地 PP-UIE worker 发送任务。"
+    ],
+    [
+      "本地 PP-UIE worker 意外退出。"
+    ],
+    [
+      "id"
+    ],
+    [
+      "ok"
+    ],
+    [
+      "error"
+    ],
+    [
+      "RuntimeError"
+    ],
+    [
+      ".0",
+      "text"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "project_root",
+      "timeout_seconds",
+      "environ",
+      "popen_factory"
+    ],
+    [
+      "self",
+      "worker_script",
+      "python_path",
+      "process",
+      "exc",
+      "reader"
+    ],
+    [
+      "self",
+      "configured",
+      "candidates"
+    ],
+    [
+      "self",
+      "process",
+      "line",
+      "text"
+    ],
+    [
+      "self",
+      "process"
+    ],
+    [
+      "self"
+    ],
+    [
+      "self",
+      "texts",
+      "normalized",
+      "process",
+      "request_id",
+      "exc",
+      "raw_response",
+      "response"
+    ],
+    [
+      "self",
+      "candidate",
+      "path"
+    ]
+  ],
+  "constants": [
+    "_project_root",
+    "max",
+    10,
+    600,
+    "_timeout_seconds",
+    "environ",
+    "_environ",
+    "subprocess",
+    "Popen",
+    "_popen_factory",
+    "_process",
+    "queue",
+    "Queue",
+    "_responses",
+    "threading",
+    "Lock",
+    "_lock",
+    "atexit",
+    "join",
+    "backend",
+    "workers",
+    "story_asset_local_extraction_worker.py",
+    {
+      "_type": "tuple",
+      "items": [
+        "AIC_STORY_ASSET_PYTHON",
+        ""
+      ]
+    },
+    "strip",
+    "venv-story-assets",
+    "Scripts",
+    "python.exe",
+    "bin",
+    "python",
+    "_python_candidates",
+    "StoryAssetLocalWorkerUnavailable",
+    {
+      "_type": "tuple",
+      "items": [
+        "未安装本地 PP-UIE 可选组件，将改用 API 分批扫描。"
+      ]
+    },
+    "poll",
+    "terminate",
+    "wait",
+    {
+      "_type": "tuple",
+      "items": [
+        3
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    "TimeoutExpired",
+    "kill",
+    "_reset_process",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "stdout",
+    "self",
+    "put",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "worker_script",
+    {
+      "_type": "tuple",
+      "items": [
+        "本地 PP-UIE worker 不存在，将改用 API 分批扫描。"
+      ]
+    },
+    "resolve_python",
+    "-u",
+    "PIPE",
+    "DEVNULL",
+    "utf-8",
+    "replace",
+    {
+      "_type": "tuple",
+      "items": [
+        "cwd",
+        "env",
+        "stdin",
+        "stdout",
+        "stderr",
+        "text",
+        "encoding",
+        "errors",
+        "bufsize",
+        "creationflags"
+      ]
+    },
+    "无法启动本地 PP-UIE worker：",
+    "Thread",
+    "_read_stdout",
+    "story-asset-local-worker-reader",
+    {
+      "_type": "tuple",
+      "items": [
+        "target",
+        "args",
+        "daemon",
+        "name"
+      ]
+    },
+    "start",
+    "本地 PP-UIE 缺少有效文本块。",
+    "_ensure_process",
+    "uuid",
+    "uuid4",
+    "hex",
+    "stdin",
+    "write",
+    "json",
+    "dumps",
+    "id",
+    "texts",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii"
+      ]
+    },
+    "\n",
+    "flush",
+    {
+      "_type": "tuple",
+      "items": [
+        "无法向本地 PP-UIE worker 发送任务。"
+      ]
+    },
+    "Empty",
+    "本地 PP-UIE 抽取超过 ",
+    " 秒。",
+    {
+      "_type": "tuple",
+      "items": [
+        "本地 PP-UIE worker 意外退出。"
+      ]
+    },
+    "loads",
+    "JSONDecodeError",
+    {
+      "_type": "tuple",
+      "items": [
+        "id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ok"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "error"
+      ]
+    },
+    "本地 PP-UIE 抽取失败。",
+    "<genexpr>",
+    "StoryAssetLocalWorkerClient.extract.<locals>.<genexpr>",
+    "origin",
+    "has_location",
+    "os",
+    {
+      "_type": "tuple",
+      "items": [
+        "RuntimeError"
+      ]
+    },
+    "__prepare__",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.story_asset_local_extraction_worker_client",
+    "__qualname__",
+    "__orig_bases__",
+    "StoryAssetLocalWorkerClient",
+    {
+      "timeout_seconds": 600,
+      "environ": null,
+      "popen_factory": null
+    },
+    "StoryAssetLocalWorkerClient.__init__",
+    "StoryAssetLocalWorkerClient.worker_script",
+    "StoryAssetLocalWorkerClient._python_candidates",
+    "StoryAssetLocalWorkerClient.resolve_python",
+    "StoryAssetLocalWorkerClient._reset_process",
+    "StoryAssetLocalWorkerClient.close",
+    "StoryAssetLocalWorkerClient._read_stdout",
+    "StoryAssetLocalWorkerClient._ensure_process",
+    "extract",
+    "StoryAssetLocalWorkerClient.extract",
+    "backend/services/story_asset_local_extraction_worker_client.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "text"
+      ]
+    },
+    "<module backend.services.story_asset_local_extraction_worker_client>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "project_root",
+        "timeout_seconds",
+        "environ",
+        "popen_factory"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "worker_script",
+        "python_path",
+        "process",
+        "exc",
+        "reader"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "configured",
+        "candidates"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "process",
+        "line",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "process"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "texts",
+        "normalized",
+        "process",
+        "request_id",
+        "exc",
+        "raw_response",
+        "response"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "candidate",
+        "path"
+      ]
+    }
+  ]
+}

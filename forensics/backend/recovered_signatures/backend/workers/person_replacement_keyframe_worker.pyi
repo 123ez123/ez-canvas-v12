@@ -1,0 +1,26 @@
+# Forensic signature reconstruction from shipped Nuitka binary.
+# NOT the original source. Types/default values were not recovered.
+
+# native 0x0000000100ed14a0 | locals: number
+def _finite_number(value, fallback): ...
+
+# native 0x0000000100ed21ac | locals: start, end, duration, sample_cap, interval, last_safe_time, leading_time, evenly_spaced_count, sample_times, index, candidate
+def build_person_keyframe_sample_times(start_sec, end_sec, target_interval_sec, max_samples, leading_offset_sec): ...
+
+# native 0x0000000100ed5270 | locals: value, bbox, confidence, x, y, width, height, area_quality, edge_margin, edge_quality
+def _person_visibility_score(person): ...
+
+# native 0x0000000100ed7304 | locals: value, detection, people, visibility, people_bonus, sharpness
+def _candidate_score(candidate): ...
+
+# native 0x0000000100ed8b0c | locals: normalized, best, best_score, candidate, score, selected
+def select_best_person_keyframe_candidate(candidates): ...
+
+# native 0x0000000100eda124 | locals: gray, height, width, max_edge, scale, variance
+def _frame_sharpness(frame, cv2_module): ...
+
+# native 0x0000000100edb7ac | locals: parent, encode_options, success, encoded
+def _write_jpeg(frame, output_path, cv2_module): ...
+
+# native 0x0000000100edc348 | locals: capture, start, end, fps, sample_times, candidates, index, timestamp, readable, frame, selected
+def select_person_keyframe(video_path, start_sec, end_sec, output_path, output_fps, cv2_module, detect_people, max_samples, target_interval_sec, on_progress): ...

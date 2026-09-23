@@ -1,0 +1,64 @@
+MODULE: backend.services.custom_provider_catalog_documents
+CHUNK_SIZE: 1115
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/custom_provider_catalog_documents.py
+
+CONSTANT STRINGS:
+_fetch_document
+callable
+time
+monotonic
+bounded_fetch
+collect_catalog_documents.<locals>.bounded_fetch
+copy
+discover_documentation_url
+RuntimeError
+ValueError
+OSError
+D
+documentation-unavailable
+url
+urlsplit
+text
+encode
+utf-8
+_documentation_links_from_homepage
+scheme
+netloc
+origin
+sources
+endswith
+.yaml
+.yml
+.json
+total
+service
+_MAX_DOCUMENT_BYTES
+Catalog documentation size limit exceeded
+texts
+warnings
+documentation-source-unavailable
+cache
+deadline
+Documentation discovery deadline exceeded
+fetch
+min
+Bounded, credential-free document collection for model discovery.
+has_location
+urllib.parse
+collect_catalog_documents
+backend/services/custom_provider_catalog_documents.py
+<module backend.services.custom_provider_catalog_documents>
+timeout
+remaining
+documentation_url
+base_url
+resolver
+root
+final_url
+child
+parsed
+page

@@ -1,0 +1,111 @@
+{
+  "passed": 12,
+  "total": 12,
+  "results": [
+    {
+      "name": "v10:runtime",
+      "passed": true,
+      "value": {
+        "version": "0.7.14",
+        "appVersion": "0.7.14",
+        "isDevBuild": false,
+        "isAdvancedMode": true,
+        "platform": "linux",
+        "arch": "x86_64",
+        "recoveryVersion": "V10",
+        "nativeBackend": false,
+        "compatBackend": true
+      }
+    },
+    {
+      "name": "v10:config",
+      "passed": true,
+      "value": {
+        "marker": 1790144380486
+      }
+    },
+    {
+      "name": "v10:canvas-shortcuts",
+      "passed": true,
+      "value": {
+        "catalog": {
+          "save": "Cmd+S"
+        },
+        "revision": 7,
+        "developerMode": true
+      }
+    },
+    {
+      "name": "v10:subscription",
+      "passed": true,
+      "value": {
+        "active": true,
+        "plan": "recovery"
+      }
+    },
+    {
+      "name": "v10:update",
+      "passed": true,
+      "value": {
+        "success": true,
+        "updateAvailable": false,
+        "currentVersion": "0.7.14",
+        "latestVersion": "0.7.14",
+        "recoveryMode": true
+      }
+    },
+    {
+      "name": "v10:director-camera",
+      "passed": true,
+      "value": {
+        "hasToken": true,
+        "pose": null
+      }
+    },
+    {
+      "name": "v10:legacy-projects",
+      "passed": true,
+      "value": {
+        "id": "legacy-1790144380486",
+        "count": 1
+      }
+    },
+    {
+      "name": "v10:dreamina-status",
+      "passed": true,
+      "value": {
+        "loggedIn": false
+      }
+    },
+    {
+      "name": "v10:dreamina-submit-query",
+      "passed": true,
+      "value": {
+        "genStatus": "success"
+      }
+    },
+    {
+      "name": "v10:person-model-status",
+      "passed": true,
+      "value": {
+        "installed": false
+      }
+    },
+    {
+      "name": "v10:user-settings",
+      "passed": true,
+      "value": {
+        "theme": "dark",
+        "marker": 1790144380486
+      }
+    },
+    {
+      "name": "v10:project-crud",
+      "passed": true,
+      "value": {
+        "filename": "V10 Frontend 1790144380486.aicanvas"
+      }
+    }
+  ],
+  "returncode": 0
+}

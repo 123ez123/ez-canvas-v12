@@ -1,0 +1,59 @@
+MODULE: backend.services.custom_provider_catalog
+CHUNK_SIZE: 1060
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/custom_provider_catalog.py
+
+CONSTANT STRINGS:
+collect_catalog_documents
+load_video_catalog
+documentationUrl
+warnings
+documented_image_models
+text
+imageModels
+imageEntries
+rstrip
+/u/models
+RuntimeError
+ValueError
+OSError
+append
+image-capabilities-unavailable
+entries
+image_capabilities
+model
+<genexpr>
+load_provider_catalog.<locals>.<genexpr>
+available
+kind
+video
+live
+setdefault
+image
+Compose model-discovery sources without conflating execution protocols.
+origin
+has_location
+backend.services.custom_provider_image_catalog
+backend.services.custom_provider_video_contracts
+backend.services.custom_provider_catalog_documents
+naload_provider_catalog
+catalog_candidates
+backend/services/custom_provider_catalog.py
+.0
+entry
+<module backend.services.custom_provider_catalog>
+catalog
+video_available
+name
+service
+documentation_url
+base_url
+api_key
+fetch_models
+model_payloads
+document
+payloads
+payload

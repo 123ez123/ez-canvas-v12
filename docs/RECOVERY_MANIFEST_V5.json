@@ -1,0 +1,45 @@
+{
+  "version": "V5",
+  "files": [
+    {
+      "path": "runtime/backend/aicanvas-backend",
+      "bytes": 56893856,
+      "sha256": "a9613591ff345d486e2f33c6a6b5ee5a735317508a9d043dc8adf7ac7fb276e3"
+    },
+    {
+      "path": "docs/RECOVERY_REPORT_V5.md",
+      "bytes": 2346,
+      "sha256": "3ac8f8fcc454752c0f1142e015f106eddc18fd1179739e955a2dfcd3f0626345"
+    },
+    {
+      "path": "docs/RECOVERY_PROGRESS_V5.md",
+      "bytes": 2859,
+      "sha256": "2e82a44497e30d1838f80f58054f869a3f3b2d62cb13573b5c8186d647aba07b"
+    },
+    {
+      "path": "forensics/backend/cfg_v5/cfg_stats_v5.json",
+      "bytes": 225,
+      "sha256": "298ebf47dfb8d1952ded823cb9c4740ebb1ee581574e5e287bac4f2305438f23"
+    },
+    {
+      "path": "forensics/backend/native_symbols/backend_function_evidence_v4.json",
+      "bytes": 4204949,
+      "sha256": "77aec4dc35f43e646af8e6240913d2627bf8c233ca64ca2d09c23e643359a689"
+    },
+    {
+      "path": "forensics/backend/reconstructed_behavior_v5/backend/services/story_document_route_service.py",
+      "bytes": 12282,
+      "sha256": "b6a3b16a486d343704cb6866119538f2c7e7a84466a53665b18f43ef93df635c"
+    },
+    {
+      "path": "forensics/backend/reconstructed_behavior_v5/backend/services/person_replacement_identity_service.py",
+      "bytes": 12555,
+      "sha256": "93700ab2c3e1ee87ef841e2becd44bdf902084ecf1bea8207973718966f4d65d"
+    },
+    {
+      "path": "forensics/backend/reconstructed_behavior_v5/backend/services/dreamina_route_service.py",
+      "bytes": 7000,
+      "sha256": "c4cc17c0ca5a9e85978bf9ba369e962e486e0601fe6c6e3a1aec111201d02fa0"
+    }
+  ]
+}

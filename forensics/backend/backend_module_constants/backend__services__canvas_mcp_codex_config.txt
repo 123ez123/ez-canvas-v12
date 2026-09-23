@@ -1,0 +1,186 @@
+MODULE: backend.services.canvas_mcp_codex_config
+CHUNK_SIZE: 2921
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_mcp_codex_config.py
+
+CONSTANT STRINGS:
+environ
+CODEX_HOME
+astrip
+Path
+expanduser
+USERPROFILE
+HOME
+home
+.codex
+config.toml
+json
+dumps
+ensure_ascii
+true
+false
+int
+float
+datetime
+date
+time
+isoformat
+[u, 
+w]u{ 
+items
+u }
+Unsupported Codex setting type
+_toml_value
+<genexpr>
+_toml_value.<locals>.<genexpr>
+u = 
+tomllib
+loads
+value
+__shuo_probe__
+TOMLDecodeError
+copy
+deepcopy
+setdefault
+mcp_servers
+Codex mcp_servers must be a table
+NAME
+Codex shuo_canvas must be a table
+command
+args
+cwd
+env
+env_vars
+bearer_token_env_var
+entry
+pop
+update
+url
+enabled
+tool_timeout_sec
+startup_timeout_sec
+http_headers
+Codex MCP http_headers must be a table
+authorization
+headers
+Bearer 
+Authorization
+HEADER
+finditer
+_header_path
+group
+naspans
+start
+updated
+[mcp_servers.
+endswith
+Cannot safely merge the Codex configuration
+merge_codex_config.<locals>.<genexpr>
+codex_config_path
+resolve
+read_bytes
+_read
+decode
+utf-8-sig
+Codex MCP configuration must contain tables
+uCodex MCP URL and authorization must be strings
+urlparse
+removeprefix
+scheme
+http
+hostname
+127.0.0.1
+/mcp
+port
+secrets
+token_urlsafe
+l amerge_codex_config
+encode
+utf-8
+startswith
+mkdir
+parents
+exist_ok
+with_name
+config.toml.shuo-canvas.bak
+xb
+write
+nnnachmod
+tempfile
+mkstemp
+.shuo-mcp-
+prefix
+dir
+fdopen
+wb
+flush
+fsync
+fileno
+Codex configuration changed during registration; retrying is safe
+st_mode
+replace
+unlink
+closing
+sqlite3
+connect
+shuo-canvas-requests.sqlite
+timeout
+execute
+CREATE TABLE IF NOT EXISTS requests (key_hash TEXT PRIMARY KEY)
+INSERT OR IGNORE INTO requests VALUES (?)
+hashlib
+sha256
+hexdigest
+rowcount
+Error
+Canvas request history is unavailable; the operation was not submitted
+Register this app's local MCP connection without rewriting unrelated Codex settings.
+origin
+has_location
+contextlib
+os
+pathlib
+re
+urllib.parse
+shuo_canvas
+u(?m)^[ \t]*\[([^\r\n]+)\][ \t]*(?:\#[^\r\n]*)?\r?$
+backend.services.canvas_mcp_codex_config
+CanvasMcpCodexConfig
+__qualname__
+nuCanvasMcpCodexConfig.__init__
+CanvasMcpCodexConfig._read
+connection
+CanvasMcpCodexConfig.connection
+CanvasMcpCodexConfig.register
+reserve_request
+CanvasMcpCodexConfig.reserve_request
+backend/services/canvas_mcp_codex_config.py
+.0
+item
+key
+<module backend.services.canvas_mcp_codex_config>
+self
+path
+header
+configured
+servers
+token
+source
+original
+expected
+matches
+spans
+index
+match
+end
+eol
+section
+backup
+handle
+descriptor
+temporary
+result
+exc

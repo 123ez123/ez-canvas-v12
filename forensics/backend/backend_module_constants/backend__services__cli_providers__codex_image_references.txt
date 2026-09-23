@@ -1,0 +1,53 @@
+MODULE: backend.services.cli_providers.codex_image_references
+CHUNK_SIZE: 695
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/cli_providers/codex_image_references.py
+
+CONSTANT STRINGS:
+Path
+st_size
+ aPIL
+Image
+ImageOps
+is_animated
+mode
+RGBA
+LaLA
+RGB
+Paexif_transpose
+Aagetbands
+transparency
+info
+convert
+getchannel
+Aagetextrema
+BytesIO
+save
+JPEG
+icc_profile
+format
+quality
+optimize
+getvalue
+nnnacontent
+with_name
+stem
+u-compact.jpg
+write_bytes
+Reduce CLI image transfer size without changing reference pixel dimensions.
+origin
+has_location
+pathlib
+compact_image_reference
+backend/services/cli_providers/codex_image_references.py
+<module backend.services.cli_providers.codex_image_references>
+path
+source
+opened
+image
+buffer
+content
+destination

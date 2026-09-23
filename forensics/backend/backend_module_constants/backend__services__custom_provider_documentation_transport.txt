@@ -1,0 +1,127 @@
+MODULE: backend.services.custom_provider_documentation_transport
+CHUNK_SIZE: 2709
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/custom_provider_documentation_transport.py
+
+CONSTANT STRINGS:
+normalize_remote_proxy_url
+strip
+_resolve_host_addresses
+resolve_addresses
+replace
+apiUrl
+documentationUrl
+urllib
+request
+Request
+GET
+Accept
+User-Agent
+application/json, application/yaml, text/yaml, text/plain, text/html;q=0.8
+AI-CanvasPro/CustomProviderDocumentation
+method
+headers
+outbound_http_transport
+build_opener
+_NoRedirectHandler
+timeout
+Content-Length
+_MAX_DOCUMENT_BYTES
+API documentation is too large
+Content-Type
+nnnaerror
+HTTPError
+code
+API documentation redirects are not allowed; use the final URL
+documentation endpoint returned HTTP 
+re
+search
+charset=([^;\s]+)
+content_type
+IGNORECASE
+group
+u"'
+utf-8
+raw
+decode
+errors
+url
+contentType
+text
+preparedDocument must be an object
+Prepared API documentation text is required
+encode
+Prepared API documentation is too large
+Prepared API documentation URL does not match documentationUrl
+source
+aapifox_site_index
+Unsupported prepared API documentation source
+fingerprint
+_fingerprint
+Prepared API documentation fingerprint does not match its text
+text/plain
+namin
+_APIFOX_DETAIL_FETCH_CONCURRENCY
+ThreadPoolExecutor
+max_workers
+items
+executor
+submit
+self
+_fetch_document
+_DEFAULT_TIMEOUT_SECONDS
+as_completed
+_json_response_data
+result
+detail_by_id
+URLError
+origin
+has_location
+concurrent.futures
+urllib.error
+urllib.request
+backend.services
+backend.services.remote_url_guard
+HTTPRedirectHandler
+__prepare__
+__getitem__
+%s.__prepare__() must return a mapping, not %s
+<metaclass>
+backend.services.custom_provider_documentation_transport
+__qualname__
+redirect_request
+_NoRedirectHandler.redirect_request
+__orig_bases__
+CustomProviderDocumentationTransport
+_fetch_remote_document
+CustomProviderDocumentationTransport._fetch_remote_document
+_prepare_remote_document_snapshot
+CustomProviderDocumentationTransport._prepare_remote_document_snapshot
+_fetch_apifox_detail_documents
+CustomProviderDocumentationTransport._fetch_apifox_detail_documents
+backend/services/custom_provider_documentation_transport.py
+<module backend.services.custom_provider_documentation_transport>
+__class__
+detail_urls
+future_keys
+future
+cache_key
+normalized
+error
+opener
+response
+length
+exc
+charset_match
+charset
+cls
+prepared_document
+documentation_url
+expected_url
+req
+fp
+msg
+newurl

@@ -1,0 +1,13 @@
+[
+  {"name":"dreamina status","method":"GET","path":"/api/v2/dreamina/status"},
+  {"name":"dreamina runtime","method":"GET","path":"/api/v2/dreamina/login/runtime"},
+  {"name":"dreamina query missing id","method":"GET","path":"/api/v2/dreamina/query_result"},
+  {"name":"dreamina empty text2image","method":"POST","path":"/api/v2/dreamina/text2image","json":{}},
+  {"name":"comfy history missing id","method":"GET","path":"/api/v2/comfyui/history"},
+  {"name":"comfy prompt missing prompt","method":"POST","path":"/api/v2/comfyui/prompt","json":{}},
+  {"name":"person pack status","method":"GET","path":"/api/v2/person-replacement/model-pack/status"},
+  {"name":"person pack install native-required","method":"POST","path":"/api/v2/person-replacement/model-pack/install","json":{}},
+  {"name":"video meta missing src","method":"POST","path":"/api/v2/video/meta","json":{}},
+  {"name":"video first frame missing src","method":"POST","path":"/api/v2/video/first_frame","json":{}},
+  {"name":"story document invalid body","method":"POST","path":"/api/v2/story-workspace/document/extract","headers":{"Content-Type":"application/octet-stream"}}
+]

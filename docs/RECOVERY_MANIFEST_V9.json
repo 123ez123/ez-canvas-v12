@@ -1,0 +1,37 @@
+{
+  "version": "V9",
+  "source": {
+    "files": 2386,
+    "bytes": 120767563,
+    "treeSha256": "ee1e8b29a3f9d867bc72cc71ee86173df16db9588ac476343c609e7eae833632"
+  },
+  "runtime": {
+    "files": 2,
+    "bytes": 56894038,
+    "treeSha256": "01f30d6234679cc4ff3aa8029e9122d8b0d2c6cad0aa5ef3dbfa1ed4b5e4c7b8"
+  },
+  "behaviorLayer": {
+    "files": 21,
+    "parseOk": 21,
+    "parseFailed": 0,
+    "functions": 464,
+    "classes": 17,
+    "errors": []
+  },
+  "compatibilityServer": {
+    "files": 9,
+    "parseOk": 9,
+    "parseFailed": 0,
+    "functions": 140,
+    "classes": 5,
+    "errors": []
+  },
+  "tests": {
+    "http": "24/24",
+    "frontend": "10/10"
+  },
+  "selectedInfrastructureRoutes": 33,
+  "localExecutableInfrastructureRoutes": 29,
+  "overallSourceEquivalentEstimate": "85-88%",
+  "midpointEstimate": "~87%"
+}

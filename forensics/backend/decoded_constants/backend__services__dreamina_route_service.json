@@ -1,0 +1,612 @@
+{
+  "module": "backend.services.dreamina_route_service",
+  "declared_count": 137,
+  "decoded_count": 137,
+  "decoded_bytes": 3442,
+  "chunk_size": 3443,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "bytes",
+      "bytearray"
+    ],
+    [
+      "keep_blank_values",
+      "max_num_fields"
+    ],
+    [
+      "force",
+      "mode"
+    ],
+    [
+      "force_refresh"
+    ],
+    [
+      "loginResponse"
+    ],
+    [
+      "jsonText"
+    ],
+    [
+      "required_model_id"
+    ],
+    [
+      "allowed"
+    ],
+    [
+      "default"
+    ],
+    [
+      "content_type",
+      "headers"
+    ],
+    [
+      "submitId"
+    ],
+    [
+      "submit_id",
+      "auto_download"
+    ],
+    [
+      "mode"
+    ],
+    [
+      "force"
+    ],
+    [
+      "1",
+      "true",
+      "yes",
+      "on"
+    ],
+    [
+      "self",
+      "cli_service",
+      "subscription_gate_service",
+      "video_required_model_id"
+    ],
+    [
+      "status",
+      "body",
+      "content_type",
+      "headers",
+      "payload"
+    ],
+    [
+      "self",
+      "data",
+      "login_response",
+      "imported",
+      "exc"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "self",
+      "exc"
+    ],
+    [
+      "body",
+      "data"
+    ],
+    [
+      "cls",
+      "value"
+    ],
+    [
+      "cls",
+      "raw_path",
+      "max_num_fields",
+      "parsed"
+    ],
+    [
+      "cls",
+      "query",
+      "key",
+      "default",
+      "raw"
+    ],
+    [
+      "self",
+      "force",
+      "mode",
+      "runtime",
+      "exc"
+    ],
+    [
+      "self",
+      "data",
+      "submitter",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "decision"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "qs",
+      "force_refresh",
+      "png_bytes",
+      "submit_id",
+      "auto_download",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "body",
+      "data",
+      "error",
+      "exc",
+      "submit_routes",
+      "route",
+      "submitter_name",
+      "requires_video_gate",
+      "submitter",
+      "denial"
+    ]
+  ],
+  "constants": [
+    "cli_service",
+    "subscription_gate_service",
+    "strip",
+    "video_required_model_id",
+    "kind",
+    "json_ok",
+    "data",
+    "json_err",
+    "code",
+    "message",
+    {
+      "_type": "tuple",
+      "items": [
+        "bytes",
+        "bytearray"
+      ]
+    },
+    "binary",
+    "status",
+    "body",
+    "contentType",
+    "application/octet-stream",
+    "headers",
+    "urllib",
+    "parse",
+    "urlparse",
+    "parse_qs",
+    "query",
+    {
+      "_type": "tuple",
+      "items": [
+        "keep_blank_values",
+        "max_num_fields"
+      ]
+    },
+    "_TRUE_VALUES",
+    "json",
+    "loads",
+    "JSONDecodeError",
+    "DreaminaRouteService",
+    "_json_err",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid JSON"
+      ]
+    },
+    "start_login",
+    "headless",
+    {
+      "_type": "tuple",
+      "items": [
+        "force",
+        "mode"
+      ]
+    },
+    "_json_ok",
+    "success",
+    "runtime",
+    "get_status",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "force_refresh"
+      ]
+    },
+    "get_login_runtime",
+    {
+      "_type": "tuple",
+      "items": [
+        "loginResponse"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "jsonText"
+      ]
+    },
+    "import_login_response",
+    {
+      "success": true
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    "logout",
+    400,
+    "check_vip_subscription_gate",
+    {
+      "_type": "tuple",
+      "items": [
+        "required_model_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "allowed"
+      ]
+    },
+    "build_subscription_denial_payload",
+    "/api/v2/dreamina/status",
+    "_parse_query",
+    "_parse_query_flag",
+    "refresh",
+    {
+      "_type": "tuple",
+      "items": [
+        "default"
+      ]
+    },
+    "/api/v2/dreamina/login/runtime",
+    "/api/v2/dreamina/login/qr",
+    "get_qr_png",
+    {
+      "_type": "tuple",
+      "items": [
+        404,
+        "Dreamina QR code not ready"
+      ]
+    },
+    "_binary",
+    200,
+    {
+      "_type": "tuple",
+      "items": [
+        "image/png",
+        {
+          "Cache-Control": "no-store, no-cache, must-revalidate, max-age=0"
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "content_type",
+        "headers"
+      ]
+    },
+    "/api/v2/dreamina/query_result",
+    {
+      "_type": "tuple",
+      "items": [
+        "submitId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing submitId"
+      ]
+    },
+    "autoDownload",
+    "query_result",
+    {
+      "_type": "tuple",
+      "items": [
+        "submit_id",
+        "auto_download"
+      ]
+    },
+    "submitId",
+    "failed",
+    "outputs",
+    "/api/v2/dreamina/login",
+    "_parse_json_object",
+    "_start_login_response",
+    {
+      "_type": "tuple",
+      "items": [
+        "mode"
+      ]
+    },
+    "/api/v2/dreamina/relogin",
+    "/api/v2/dreamina/login/web",
+    "_parse_payload_flag",
+    {
+      "_type": "tuple",
+      "items": [
+        "force"
+      ]
+    },
+    "oauth",
+    "/api/v2/dreamina/login/import",
+    "_import_login_response",
+    "/api/v2/dreamina/logout",
+    "_logout_response",
+    "/api/v2/dreamina/video_queue/cancel",
+    "cancel_video_queue_task",
+    {
+      "/api/v2/dreamina/text2image": {
+        "_type": "tuple",
+        "items": [
+          "submit_text2image",
+          false
+        ]
+      },
+      "/api/v2/dreamina/image2image": {
+        "_type": "tuple",
+        "items": [
+          "submit_image2image",
+          false
+        ]
+      },
+      "/api/v2/dreamina/image_upscale": {
+        "_type": "tuple",
+        "items": [
+          "submit_image_upscale",
+          false
+        ]
+      },
+      "/api/v2/dreamina/text2video": {
+        "_type": "tuple",
+        "items": [
+          "submit_text2video",
+          true
+        ]
+      },
+      "/api/v2/dreamina/image2video": {
+        "_type": "tuple",
+        "items": [
+          "submit_image2video",
+          true
+        ]
+      },
+      "/api/v2/dreamina/frames2video": {
+        "_type": "tuple",
+        "items": [
+          "submit_frames2video",
+          true
+        ]
+      },
+      "/api/v2/dreamina/multiframe2video": {
+        "_type": "tuple",
+        "items": [
+          "submit_multiframe2video",
+          true
+        ]
+      },
+      "/api/v2/dreamina/multimodal2video": {
+        "_type": "tuple",
+        "items": [
+          "submit_multimodal2video",
+          true
+        ]
+      }
+    },
+    "callable",
+    501,
+    "Dreamina submitter unavailable: ",
+    "_video_gate_denial_response",
+    "_submit_response",
+    "origin",
+    "has_location",
+    "urllib.parse",
+    "backend.services.dreamina_route_service",
+    "__qualname__",
+    {
+      "_type": "tuple",
+      "items": [
+        "1",
+        "true",
+        "yes",
+        "on"
+      ]
+    },
+    "DreaminaRouteService.__init__",
+    "DreaminaRouteService._json_ok",
+    "DreaminaRouteService._json_err",
+    {
+      "headers": null
+    },
+    "DreaminaRouteService._binary",
+    {
+      "max_num_fields": 20
+    },
+    "DreaminaRouteService._parse_query",
+    {
+      "default": false
+    },
+    "DreaminaRouteService._parse_query_flag",
+    "DreaminaRouteService._parse_payload_flag",
+    "DreaminaRouteService._parse_json_object",
+    "DreaminaRouteService._start_login_response",
+    "DreaminaRouteService._import_login_response",
+    "DreaminaRouteService._logout_response",
+    "DreaminaRouteService._submit_response",
+    "DreaminaRouteService._video_gate_denial_response",
+    "handle_get",
+    "DreaminaRouteService.handle_get",
+    "handle_post",
+    "DreaminaRouteService.handle_post",
+    "backend/services/dreamina_route_service.py",
+    "<module backend.services.dreamina_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "cli_service",
+        "subscription_gate_service",
+        "video_required_model_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "body",
+        "content_type",
+        "headers",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "login_response",
+        "imported",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "body",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "raw_path",
+        "max_num_fields",
+        "parsed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "query",
+        "key",
+        "default",
+        "raw"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "force",
+        "mode",
+        "runtime",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "submitter",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "decision"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "qs",
+        "force_refresh",
+        "png_bytes",
+        "submit_id",
+        "auto_download",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "body",
+        "data",
+        "error",
+        "exc",
+        "submit_routes",
+        "route",
+        "submitter_name",
+        "requires_video_gate",
+        "submitter",
+        "denial"
+      ]
+    }
+  ]
+}

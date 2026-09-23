@@ -1,0 +1,717 @@
+{
+  "module": "backend.services.canvas_collaboration.upload_jobs",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/canvas_collaboration/upload_jobs.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "UploadJobs.start.<locals>.<genexpr>",
+      "Local file streaming jobs. Renderer sees progress, never the original file bytes.",
+      "backend.services.canvas_collaboration.upload_jobs",
+      "UploadJobs.__init__",
+      "UploadJobs.start",
+      "UploadJobs.run",
+      "UploadJobs.status",
+      "UploadJobs.discard",
+      ".0",
+      "<module backend.services.canvas_collaboration.upload_jobs>"
+    ],
+    "diagnostic_strings": [
+      "ASSET_MISSING",
+      "error",
+      "UPLOAD_BUSY",
+      "INVALID_OFFSET",
+      "INVALID_ASSET",
+      "MEDIA_UNAVAILABLE",
+      "CollaborationError",
+      "INVALID_UPLOAD"
+    ],
+    "string_count": 110
+  },
+  "functions": [
+    {
+      "module": "backend.services.canvas_collaboration.upload_jobs",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__1___init__",
+      "address": "0x0000000100758724",
+      "size_to_next_symbol": 2876,
+      "instruction_lines": 719,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249abd4",
+          "cold_index": 1,
+          "size_to_next_symbol": 124
+        },
+        {
+          "address": "0x000000010249ac50",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        },
+        {
+          "address": "0x000000010249acc0",
+          "cold_index": 3,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "UploadJobs.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/upload_jobs.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "sequence": 2,
+        "iteration": 5,
+        "exception": 3,
+        "call": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_jobs$threading",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR_INFALLIBLE",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__1___init__.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__1___init__.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__1___init__.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__1___init__.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__1___init__.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__1___init__.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_jobs$threading",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_collaboration.upload_jobs",
+      "function_path": "function__2_start",
+      "simple_name": "start",
+      "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__2_start",
+      "address": "0x000000010075975c",
+      "size_to_next_symbol": 12320,
+      "instruction_lines": 3080,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "UploadJobs.start"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/upload_jobs.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 19,
+        "string": 9,
+        "exception": 20,
+        "subscript": 7,
+        "sequence": 4,
+        "call": 18,
+        "comparison": 6,
+        "iteration": 9,
+        "filesystem": 1,
+        "dict": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 19
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 12
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 8
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 7
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 6
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_jobs$threading",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_OBJECT",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_jobs$require",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS4",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_jobs$threading",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_jobs$require",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$canvas_collaboration$upload_jobs$$$function__2_start$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_jobs$secrets",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_collaboration.upload_jobs",
+      "function_path": "function__3_run",
+      "simple_name": "run",
+      "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__3_run",
+      "address": "0x000000010075dfe4",
+      "size_to_next_symbol": 15084,
+      "instruction_lines": 3771,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249ae38",
+          "cold_index": 1,
+          "size_to_next_symbol": 124
+        },
+        {
+          "address": "0x000000010249aeb4",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        },
+        {
+          "address": "0x000000010249af24",
+          "cold_index": 3,
+          "size_to_next_symbol": 112
+        },
+        {
+          "address": "0x000000010249af94",
+          "cold_index": 4,
+          "size_to_next_symbol": 208
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "UploadJobs.run"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/upload_jobs.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 23,
+        "exception": 31,
+        "subscript": 15,
+        "sequence": 7,
+        "string": 8,
+        "call": 26,
+        "dict": 4,
+        "comparison": 8,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 23
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 11
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 10
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 9
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 8
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_jobs$require",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 7
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 7
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 6
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function__unpack_dict",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__3_run.cold.4",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__3_run.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__3_run.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__3_run.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_jobs$require",
+          "count": 8
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_jobs$source_mime",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_jobs$validate_media",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_jobs$file_hash",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_jobs$CHUNK_BYTES",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_collaboration.upload_jobs",
+      "function_path": "function__4_status",
+      "simple_name": "status",
+      "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__4_status",
+      "address": "0x0000000100761ffc",
+      "size_to_next_symbol": 4532,
+      "instruction_lines": 1133,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "UploadJobs.status"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/upload_jobs.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 9,
+        "call": 6,
+        "subscript": 2,
+        "comparison": 1,
+        "iteration": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_jobs$require",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS4",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR_INFALLIBLE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$upload_jobs$require",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_collaboration.upload_jobs",
+      "function_path": "function__5_discard",
+      "simple_name": "discard",
+      "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__5_discard",
+      "address": "0x00000001007631b0",
+      "size_to_next_symbol": 4720,
+      "instruction_lines": 1180,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249b07c",
+          "cold_index": 1,
+          "size_to_next_symbol": 124
+        },
+        {
+          "address": "0x000000010249b0f8",
+          "cold_index": 2,
+          "size_to_next_symbol": 120
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "UploadJobs.discard"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/upload_jobs.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 9,
+        "call": 6,
+        "subscript": 2,
+        "sequence": 1,
+        "iteration": 3,
+        "comparison": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR_INFALLIBLE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592c40",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__5_discard.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$canvas_collaboration$upload_jobs$$$function__5_discard.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    }
+  ]
+}

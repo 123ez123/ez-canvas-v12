@@ -1,0 +1,1659 @@
+{
+  "module": "backend.services.story_document_route_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/story_document_route_service.py"
+    ],
+    "routes": [
+      "/api/v2/story-workspace/document/extract"
+    ],
+    "qualnames": [
+      ".",
+      "\r\nMIME-Version: 1.0\r\n\r\n",
+      "StoryDocumentRouteService._looks_binary_text.<locals>.<genexpr>",
+      "[Content_Types].xml",
+      "word/document.xml",
+      "StoryDocumentRouteService._extract_pdf.<locals>.<genexpr>",
+      ".doc",
+      ".txt",
+      ".docx",
+      "email.parser",
+      "xml.etree",
+      "%s.__prepare__() must return a mapping, not %s",
+      "backend.services.story_document_route_service",
+      "StoryDocumentError.__init__",
+      ".pdf",
+      "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
+      "StoryDocumentRouteService.__init__",
+      "StoryDocumentRouteService._json_ok",
+      "StoryDocumentRouteService._json_err",
+      "StoryDocumentRouteService._content_type",
+      "StoryDocumentRouteService._safe_file_name",
+      "StoryDocumentRouteService._normalize_text",
+      "StoryDocumentRouteService._finalize_text",
+      "StoryDocumentRouteService._parse_multipart_file",
+      "StoryDocumentRouteService._looks_binary_text",
+      "StoryDocumentRouteService._extract_txt",
+      "StoryDocumentRouteService._validate_docx_archive",
+      "StoryDocumentRouteService._extract_docx",
+      "StoryDocumentRouteService._get_pdf_reader_factory",
+      "StoryDocumentRouteService._extract_pdf",
+      "StoryDocumentRouteService._extract_document",
+      "StoryDocumentRouteService.handle_post",
+      ".0",
+      "<module backend.services.story_document_route_service>"
+    ],
+    "diagnostic_strings": [
+      "StoryDocumentError",
+      "ParseError",
+      "StoryDocumentError.__init__"
+    ],
+    "string_count": 248
+  },
+  "functions": [
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__1___init__",
+      "address": "0x0000000100e26444",
+      "size_to_next_symbol": 2344,
+      "instruction_lines": 586,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentError.__init__",
+        "StoryDocumentRouteService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 3,
+        "attribute": 3,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_SUPER0",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__2___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__2___init__",
+      "address": "0x0000000100e26e3c",
+      "size_to_next_symbol": 2444,
+      "instruction_lines": 611,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentError.__init__",
+        "StoryDocumentRouteService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__3__json_ok",
+      "simple_name": "_json_ok",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__3__json_ok",
+      "address": "0x0000000100e277c8",
+      "size_to_next_symbol": 156,
+      "instruction_lines": 39,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentRouteService._json_ok"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__4__json_err",
+      "simple_name": "_json_err",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__4__json_err",
+      "address": "0x0000000100e27864",
+      "size_to_next_symbol": 1476,
+      "instruction_lines": 369,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentRouteService._json_err"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__5__content_type",
+      "simple_name": "_content_type",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__5__content_type",
+      "address": "0x0000000100e27e28",
+      "size_to_next_symbol": 1920,
+      "instruction_lines": 480,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentRouteService._content_type"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "exception": 6,
+        "attribute": 1,
+        "call": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__6__safe_file_name",
+      "simple_name": "_safe_file_name",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__6__safe_file_name",
+      "address": "0x0000000100e2881c",
+      "size_to_next_symbol": 2200,
+      "instruction_lines": 550,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentRouteService._safe_file_name"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 4,
+        "exception": 4,
+        "string": 1,
+        "filesystem": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_BASENAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__7__normalize_text",
+      "simple_name": "_normalize_text",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__7__normalize_text",
+      "address": "0x0000000100e29440",
+      "size_to_next_symbol": 1544,
+      "instruction_lines": 386,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentRouteService._normalize_text"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 3,
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__8__finalize_text",
+      "simple_name": "_finalize_text",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__8__finalize_text",
+      "address": "0x0000000100e29a48",
+      "size_to_next_symbol": 2524,
+      "instruction_lines": 631,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentRouteService._finalize_text"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 6,
+        "call": 4,
+        "comparison": 1,
+        "sequence": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_LONG_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__9__parse_multipart_file",
+      "simple_name": "_parse_multipart_file",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__9__parse_multipart_file",
+      "address": "0x0000000100e2a424",
+      "size_to_next_symbol": 7504,
+      "instruction_lines": 1876,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c266c",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        },
+        {
+          "address": "0x00000001024c270c",
+          "cold_index": 2,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentRouteService._parse_multipart_file"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "exception": 21,
+        "call": 16,
+        "sequence": 2,
+        "dict": 2,
+        "comparison": 3,
+        "string": 5,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 8
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 6
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$re",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_BYTES1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_UNICODE",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$story_document_route_service$$$function__9__parse_multipart_file.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$story_document_route_service$$$function__9__parse_multipart_file.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 6
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$re",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__10__looks_binary_text",
+      "simple_name": "_looks_binary_text",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__10__looks_binary_text",
+      "address": "0x0000000100e2c3f0",
+      "size_to_next_symbol": 1772,
+      "instruction_lines": 443,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentRouteService._looks_binary_text"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "subscript": 1,
+        "iteration": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_BYTES1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_SUM1",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_OBJECT_OBJECT_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__11__extract_txt",
+      "simple_name": "_extract_txt",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__11__extract_txt",
+      "address": "0x0000000100e2d420",
+      "size_to_next_symbol": 4124,
+      "instruction_lines": 1031,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentRouteService._extract_txt"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "call": 8,
+        "exception": 12,
+        "subscript": 1,
+        "string": 1,
+        "sequence": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_BYTES1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__12__validate_docx_archive",
+      "simple_name": "_validate_docx_archive",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__12__validate_docx_archive",
+      "address": "0x0000000100e2e43c",
+      "size_to_next_symbol": 5220,
+      "instruction_lines": 1305,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c27ac",
+          "cold_index": 1,
+          "size_to_next_symbol": 24
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentRouteService._validate_docx_archive"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "call": 9,
+        "exception": 14,
+        "comparison": 3,
+        "string": 2,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d9c",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_LONG_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_BITAND_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_INPLACE_OPERATION_ADD_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$story_document_route_service$$$function__12__validate_docx_archive.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__13__extract_docx",
+      "simple_name": "_extract_docx",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__13__extract_docx",
+      "address": "0x0000000100e2f8a0",
+      "size_to_next_symbol": 11252,
+      "instruction_lines": 2813,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentRouteService._extract_docx"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "attribute": 16,
+        "exception": 37,
+        "sequence": 10,
+        "string": 17,
+        "call": 15,
+        "iteration": 4,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 16
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 7
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 7
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 6
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 4
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 4
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$ElementTree",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$zipfile",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$ElementTree",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$zipfile",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__14__get_pdf_reader_factory",
+      "simple_name": "_get_pdf_reader_factory",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__14__get_pdf_reader_factory",
+      "address": "0x0000000100e32774",
+      "size_to_next_symbol": 2072,
+      "instruction_lines": 518,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentRouteService._get_pdf_reader_factory"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "exception": 8,
+        "attribute": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_MODULE5",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592e14",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_NAME_OR_MODULE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_CAUSE",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_NAME_FROM_MODULE",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__15__extract_pdf",
+      "simple_name": "_extract_pdf",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__15__extract_pdf",
+      "address": "0x0000000100e32f8c",
+      "size_to_next_symbol": 9664,
+      "instruction_lines": 2416,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentRouteService._extract_pdf"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "attribute": 12,
+        "exception": 28,
+        "string": 11,
+        "call": 15,
+        "sequence": 6,
+        "iteration": 3,
+        "subscript": 1,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 12
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 7
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 6
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 6
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$story_document_route_service$$$function__15__extract_pdf$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__16__extract_document",
+      "simple_name": "_extract_document",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__16__extract_document",
+      "address": "0x0000000100e35bf4",
+      "size_to_next_symbol": 4764,
+      "instruction_lines": 1191,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentRouteService._extract_document"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "iteration": 13,
+        "call": 9,
+        "attribute": 4,
+        "comparison": 3,
+        "string": 3,
+        "exception": 6,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.story_document_route_service",
+      "function_path": "function__17_handle_post",
+      "simple_name": "handle_post",
+      "symbol": "_impl_backend$services$story_document_route_service$$$function__17_handle_post",
+      "address": "0x0000000100e37144",
+      "size_to_next_symbol": 5348,
+      "instruction_lines": 1337,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c28e4",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        },
+        {
+          "address": "0x00000001024c2984",
+          "cold_index": 2,
+          "size_to_next_symbol": 156
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "StoryDocumentRouteService.handle_post"
+      ],
+      "module_source_paths": [
+        "backend/services/story_document_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/story-workspace/document/extract"
+      ],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "call": 9,
+        "exception": 10,
+        "dict": 2,
+        "comparison": 2,
+        "string": 2,
+        "iteration": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$story_document_route_service$$$function__17_handle_post.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$story_document_route_service$$$function__17_handle_post.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$story_document_route_service$$$function__17_handle_post.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$story_document_route_service$StoryDocumentError",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "module": "backend.services.canvas_collaboration.document",
+  "declared_count": 116,
+  "decoded_count": 116,
+  "decoded_bytes": 2481,
+  "chunk_size": 2482,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "apikey"
+    ],
+    [
+      "bool",
+      "int"
+    ],
+    [
+      "ensure_ascii"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "nodes",
+      "edges"
+    ],
+    [
+      "id"
+    ],
+    [
+      "type"
+    ],
+    [
+      "x",
+      "y",
+      "width",
+      "height"
+    ],
+    [
+      "int",
+      "float"
+    ],
+    [
+      "parentId"
+    ],
+    [
+      "sourceId"
+    ],
+    [
+      "targetId"
+    ],
+    [
+      "kind"
+    ],
+    [
+      "PROTOCOL",
+      "DOCUMENT_SCHEMA"
+    ],
+    [
+      "CollaborationError"
+    ],
+    [
+      "merge_fields"
+    ],
+    [
+      "^[A-Za-z0-9_.:-]{1,128}$"
+    ],
+    [
+      ".0",
+      "k",
+      "graph"
+    ],
+    [
+      "graph",
+      "changes",
+      "result",
+      "touched",
+      "change",
+      "kind",
+      "key",
+      "before",
+      "after",
+      "current"
+    ],
+    [
+      "value",
+      "child"
+    ],
+    [
+      "condition",
+      "code",
+      "message",
+      "status"
+    ],
+    [
+      "value"
+    ],
+    [
+      "graph",
+      "kind",
+      "key",
+      "entity",
+      "field",
+      "parent",
+      "seen"
+    ],
+    [
+      "value",
+      "depth",
+      "key",
+      "item",
+      "normalized"
+    ]
+  ],
+  "constants": [
+    "CollaborationError",
+    "ID_PATTERN",
+    "fullmatch",
+    {
+      "_type": "frozenset",
+      "items": [
+        "__proto__",
+        "prototype",
+        "constructor"
+      ]
+    },
+    "require",
+    24,
+    "INVALID_DOCUMENT",
+    "画布数据层级过深",
+    "items",
+    "不支持的数据字段",
+    "re",
+    "sub",
+    "[^a-z]",
+    "SECRET_KEYS",
+    "endswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "apikey"
+      ]
+    },
+    "PRIVATE_DATA",
+    "协作画布不能包含凭据或个人模型配置",
+    "PRIVATE_FIELDS",
+    "[_-]",
+    "协作画布不能写入其他成员的本地执行状态",
+    "validate_value",
+    "depth",
+    "math",
+    "isfinite",
+    "画布包含无效数值",
+    "match",
+    "^(?:file:|blob:|[A-Za-z]:[\\\\/]|\\\\\\\\|https?://(?:localhost|127\\.0\\.0\\.1)(?::|/))",
+    "I",
+    "LOCAL_MEDIA",
+    "请先上传本地素材",
+    {
+      "_type": "tuple",
+      "items": [
+        "bool",
+        "int"
+      ]
+    },
+    "画布包含不支持的数据",
+    {
+      "_type": "set",
+      "items": [
+        "edges",
+        "nodes"
+      ]
+    },
+    "画布结构无效",
+    "nodes",
+    "edges",
+    "ROOM_LIMIT",
+    "超过协作画布容量",
+    "json",
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii"
+      ]
+    },
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "MAX_DOCUMENT_BYTES",
+    "协作画布数据超过 8 MiB",
+    {
+      "_type": "tuple",
+      "items": [
+        "nodes",
+        "edges"
+      ]
+    },
+    "graph",
+    "valid_id",
+    {
+      "_type": "tuple",
+      "items": [
+        "id"
+      ]
+    },
+    "节点或连线身份无效",
+    {
+      "_type": "tuple",
+      "items": [
+        "type"
+      ]
+    },
+    "节点缺少类型",
+    {
+      "_type": "tuple",
+      "items": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "int",
+        "float"
+      ]
+    },
+    100000000.0,
+    "节点尺寸或位置无效",
+    {
+      "_type": "tuple",
+      "items": [
+        "parentId"
+      ]
+    },
+    "seen",
+    "分组引用无效",
+    "add",
+    {
+      "_type": "tuple",
+      "items": [
+        "sourceId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "targetId"
+      ]
+    },
+    "连线端点已不存在",
+    "<genexpr>",
+    "validate_graph.<locals>.<genexpr>",
+    "INVALID_OPERATION",
+    "操作为空或过大",
+    "copy",
+    "deepcopy",
+    "操作格式无效",
+    {
+      "_type": "tuple",
+      "items": [
+        "kind"
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        "edges",
+        "nodes"
+      ]
+    },
+    "操作目标无效",
+    "touched",
+    "重复操作目标",
+    "before",
+    "after",
+    "缺少操作版本",
+    "merge_fields",
+    "pop",
+    "validate_graph",
+    "value",
+    "aic-asset:[a-f0-9]{64}",
+    {
+      "_type": "slice",
+      "items": [
+        10,
+        null,
+        null
+      ]
+    },
+    "values",
+    "asset_ids",
+    "Validated, conditional graph transactions. No provider credentials or local paths.",
+    "origin",
+    "has_location",
+    "compatibility",
+    {
+      "_type": "tuple",
+      "items": [
+        "PROTOCOL",
+        "DOCUMENT_SCHEMA"
+      ]
+    },
+    "PROTOCOL",
+    "DOCUMENT_SCHEMA",
+    "VERSION",
+    "document_errors",
+    {
+      "_type": "tuple",
+      "items": [
+        "CollaborationError"
+      ]
+    },
+    "field_merge",
+    {
+      "_type": "tuple",
+      "items": [
+        "merge_fields"
+      ]
+    },
+    8388608,
+    {
+      "_type": "tuple",
+      "items": [
+        "^[A-Za-z0-9_.:-]{1,128}$"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "authorization",
+        "cookie",
+        "rhproviderprofileid",
+        "providerprofileid",
+        "cookies",
+        "apikey",
+        "password",
+        "accesstoken",
+        "refreshtoken",
+        "providerassetrefs",
+        "secret",
+        "cdkey"
+      ]
+    },
+    "^(?:_.*|selected|isSelected|isGenerating|isLoading|loading|progress|generation(?:StartTime|EndTime|Duration|Progress|Error|Queue.*|Task.*|Request.*|History|Recover.*)|rhTask.*|rhStatus.*|taskId|taskStatus|asyncTask.*|job.*|error|statusMessage|hydratedAt|waveformLocalPath|waveformUrl)$",
+    {
+      "_type": "tuple",
+      "items": [
+        400
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        0
+      ]
+    },
+    "apply_changes",
+    "backend/services/canvas_collaboration/document.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "k",
+        "graph"
+      ]
+    },
+    "<module backend.services.canvas_collaboration.document>",
+    {
+      "_type": "tuple",
+      "items": [
+        "graph",
+        "changes",
+        "result",
+        "touched",
+        "change",
+        "kind",
+        "key",
+        "before",
+        "after",
+        "current"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "child"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "condition",
+        "code",
+        "message",
+        "status"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "graph",
+        "kind",
+        "key",
+        "entity",
+        "field",
+        "parent",
+        "seen"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "depth",
+        "key",
+        "item",
+        "normalized"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "module": "backend.services.cli_providers.codex_image_references",
+  "declared_count": 44,
+  "decoded_count": 44,
+  "decoded_bytes": 694,
+  "chunk_size": 695,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "Image",
+      "ImageOps"
+    ],
+    [
+      "RGBA"
+    ],
+    [
+      "A"
+    ],
+    [
+      "RGB"
+    ],
+    [
+      "icc_profile"
+    ],
+    [
+      "format",
+      "quality",
+      "optimize",
+      "icc_profile"
+    ],
+    [
+      "Path"
+    ],
+    [
+      "path",
+      "source",
+      "Image",
+      "ImageOps",
+      "opened",
+      "image",
+      "buffer",
+      "content",
+      "destination"
+    ]
+  ],
+  "constants": [
+    "Path",
+    "st_size",
+    524288,
+    "PIL",
+    {
+      "_type": "tuple",
+      "items": [
+        "Image",
+        "ImageOps"
+      ]
+    },
+    "Image",
+    "ImageOps",
+    "is_animated",
+    "mode",
+    {
+      "_type": "frozenset",
+      "items": [
+        "LA",
+        "L",
+        "P",
+        "RGBA",
+        "RGB"
+      ]
+    },
+    "exif_transpose",
+    "A",
+    "getbands",
+    "transparency",
+    "info",
+    "convert",
+    {
+      "_type": "tuple",
+      "items": [
+        "RGBA"
+      ]
+    },
+    "getchannel",
+    {
+      "_type": "tuple",
+      "items": [
+        "A"
+      ]
+    },
+    "getextrema",
+    255,
+    "BytesIO",
+    {
+      "_type": "tuple",
+      "items": [
+        "RGB"
+      ]
+    },
+    "save",
+    "JPEG",
+    95,
+    {
+      "_type": "tuple",
+      "items": [
+        "icc_profile"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "format",
+        "quality",
+        "optimize",
+        "icc_profile"
+      ]
+    },
+    "getvalue",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "content",
+    "with_name",
+    "stem",
+    "-compact.jpg",
+    "write_bytes",
+    "Reduce CLI image transfer size without changing reference pixel dimensions.",
+    "origin",
+    "has_location",
+    "pathlib",
+    {
+      "_type": "tuple",
+      "items": [
+        "Path"
+      ]
+    },
+    "compact_image_reference",
+    "backend/services/cli_providers/codex_image_references.py",
+    "<module backend.services.cli_providers.codex_image_references>",
+    {
+      "_type": "tuple",
+      "items": [
+        "path",
+        "source",
+        "Image",
+        "ImageOps",
+        "opened",
+        "image",
+        "buffer",
+        "content",
+        "destination"
+      ]
+    }
+  ]
+}

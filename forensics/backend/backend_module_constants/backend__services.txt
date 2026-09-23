@@ -1,0 +1,20 @@
+MODULE: backend.services
+CHUNK_SIZE: 226
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/__init__.py
+
+CONSTANT STRINGS:
+join
+environ
+NUITKA_PACKAGE_backend
+/not_existing
+services
+NUITKA_PACKAGE_backend_services
+origin
+has_location
+submodule_search_locations
+backend/services/__init__.py
+<module backend.services>

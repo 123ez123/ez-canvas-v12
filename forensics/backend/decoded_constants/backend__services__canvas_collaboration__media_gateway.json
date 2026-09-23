@@ -1,0 +1,608 @@
+{
+  "module": "backend.services.canvas_collaboration.media_gateway",
+  "declared_count": 200,
+  "decoded_count": 200,
+  "decoded_bytes": 3616,
+  "chunk_size": 3617,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "roomId"
+    ],
+    [
+      "clientId"
+    ],
+    [
+      "hashes"
+    ],
+    [
+      "hash",
+      "size",
+      "mime"
+    ],
+    [
+      "path"
+    ],
+    [
+      "validate"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "/"
+    ],
+    [
+      "Sec-Fetch-Site"
+    ],
+    [
+      "Origin"
+    ],
+    [
+      ".svg"
+    ],
+    [
+      "Range"
+    ],
+    [
+      "Accept-Ranges",
+      "bytes"
+    ],
+    [
+      "Cache-Control",
+      "private, no-store"
+    ],
+    [
+      "X-Content-Type-Options",
+      "nosniff"
+    ],
+    [
+      "Content-Security-Policy",
+      "sandbox; default-src 'none'; style-src 'unsafe-inline'; img-src data:"
+    ],
+    [
+      "OSError",
+      "ValueError",
+      "KeyError"
+    ],
+    [
+      "CHUNK_BYTES",
+      "EXTENSIONS",
+      "MAX_ASSET_BYTES"
+    ],
+    [
+      "CollaborationError",
+      "require",
+      "valid_id"
+    ],
+    [
+      "MediaBlocks"
+    ],
+    [
+      "_connection"
+    ],
+    [
+      "self",
+      "relay",
+      "resolve_path",
+      "transfer",
+      "local_asset",
+      "is_host"
+    ],
+    [
+      "self",
+      "connection",
+      "data",
+      "room",
+      "client",
+      "result",
+      "sources",
+      "asset",
+      "key",
+      "mime",
+      "path"
+    ],
+    [
+      "self",
+      "binding",
+      "start",
+      "end",
+      "source",
+      "remaining",
+      "block",
+      "offset",
+      "block_start",
+      "length",
+      "key",
+      "result",
+      "part"
+    ],
+    [
+      "self",
+      "connection"
+    ],
+    [
+      "self",
+      "handler",
+      "raw_path",
+      "path",
+      "started",
+      "origin",
+      "target",
+      "binding",
+      "size",
+      "start",
+      "end",
+      "status",
+      "requested",
+      "match",
+      "first",
+      "last",
+      "part",
+      "error"
+    ],
+    [
+      "self",
+      "path",
+      "match",
+      "asset",
+      "binding",
+      "error",
+      "result"
+    ],
+    [
+      "self",
+      "path",
+      "target",
+      "binding",
+      "partial",
+      "hasher",
+      "output",
+      "part"
+    ]
+  ],
+  "constants": [
+    "relay",
+    "resolve_path",
+    "transfer",
+    "local_asset",
+    "is_host",
+    "threading",
+    "RLock",
+    "bindings",
+    "lock",
+    "Lock",
+    "download_lock",
+    "MediaBlocks",
+    "blocks",
+    {
+      "_type": "tuple",
+      "items": [
+        "roomId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "clientId"
+      ]
+    },
+    "require",
+    "valid_id",
+    "INVALID_CLIENT",
+    "协作身份无效",
+    "action",
+    "assetInfo",
+    "roomId",
+    "clientId",
+    "hashes",
+    {
+      "_type": "tuple",
+      "items": [
+        "hashes"
+      ]
+    },
+    "assets",
+    "hash",
+    "mime",
+    "re",
+    "fullmatch",
+    "[a-f0-9]{64}",
+    "EXTENSIONS",
+    "size",
+    "MAX_ASSET_BYTES",
+    "INVALID_ASSET",
+    "共享素材信息无效",
+    "self",
+    "connection",
+    "HOST_PREFIX",
+    "room",
+    "PREFIX",
+    "client",
+    "sources",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "discard",
+    "items",
+    "startswith",
+    "data/assets/_hosted/([\\w-]+)/([a-f0-9]{64})\\.([a-z0-9]+)",
+    "本机素材地址无效",
+    404,
+    2,
+    3,
+    "本机素材类型无效",
+    "binding",
+    "data/assets/_deferred/[\\w-]+/([\\w-]+)/([a-f0-9]{64})\\.([a-z0-9]+)",
+    "CollaborationError",
+    "code",
+    "ASSET_MISSING",
+    "HOST_OFFLINE",
+    "素材尚未保存在本机，请重新加入房主的画布",
+    410,
+    {
+      "_type": "tuple",
+      "items": [
+        "hash",
+        "size",
+        "mime"
+      ]
+    },
+    "ASSET_CHANGED",
+    "共享素材信息已变化",
+    409,
+    {
+      "_type": "tuple",
+      "items": [
+        "path"
+      ]
+    },
+    "seek",
+    "start",
+    "remaining",
+    "source",
+    "min",
+    "CHUNK_BYTES",
+    "本机素材读取不完整",
+    "offset",
+    "assetGet",
+    "length",
+    "data",
+    "base64",
+    "b64decode",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "validate"
+      ]
+    },
+    "共享素材读取不完整",
+    "put",
+    "block",
+    "chunks",
+    "CollaborationMediaGateway.chunks",
+    "info",
+    "本机素材目录不可用",
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    ".part",
+    "hashlib",
+    "sha256",
+    "wb",
+    "hasher",
+    "update",
+    "output",
+    "write",
+    "hexdigest",
+    "ASSET_HASH_MISMATCH",
+    "共享素材校验失败",
+    "replace",
+    "remove",
+    "Called only by explicit file consumers (generation/export), never by joining.",
+    "urllib",
+    "parse",
+    "unquote",
+    "lstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "ipaddress",
+    "ip_address",
+    "client_address",
+    "is_loopback",
+    "headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "Sec-Fetch-Site"
+      ]
+    },
+    "cross-site",
+    "LOCAL_ONLY",
+    "只能在本机读取共享素材",
+    403,
+    {
+      "_type": "tuple",
+      "items": [
+        "Origin"
+      ]
+    },
+    "null",
+    "urlsplit",
+    "hostname",
+    {
+      "_type": "frozenset",
+      "items": [
+        "localhost",
+        "127.0.0.1",
+        "::1"
+      ]
+    },
+    "不允许此网页读取素材",
+    "data/assets/(?:_deferred/[\\w-]+|_hosted)/[\\w-]+/[a-f0-9]{64}\\.[a-z0-9]+",
+    "素材地址无效",
+    "endswith",
+    {
+      "_type": "tuple",
+      "items": [
+        ".svg"
+      ]
+    },
+    "getsize",
+    "image/svg+xml",
+    200,
+    {
+      "_type": "tuple",
+      "items": [
+        "Range"
+      ]
+    },
+    "bytes=(\\d*)-(\\d*)",
+    "groups",
+    "INVALID_RANGE",
+    "读取范围无效",
+    416,
+    "max",
+    1048576,
+    206,
+    "send_response",
+    "send_header",
+    "Content-Type",
+    "Content-Length",
+    {
+      "_type": "tuple",
+      "items": [
+        "Accept-Ranges",
+        "bytes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Cache-Control",
+        "private, no-store"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "X-Content-Type-Options",
+        "nosniff"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Security-Policy",
+        "sandbox; default-src 'none'; style-src 'unsafe-inline'; img-src data:"
+      ]
+    },
+    "Content-Range",
+    "bytes ",
+    "-",
+    "end_headers",
+    "command",
+    "HEAD",
+    "handler",
+    "wfile",
+    "flush",
+    "send_error",
+    "status",
+    "close_connection",
+    {
+      "_type": "tuple",
+      "items": [
+        "OSError",
+        "ValueError",
+        "KeyError"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        502,
+        "MEDIA_UNAVAILABLE"
+      ]
+    },
+    "Local lazy media URLs; room bytes travel through the authenticated pinned relay.",
+    "origin",
+    "has_location",
+    "os",
+    "urllib.parse",
+    {
+      "_type": "tuple",
+      "items": [
+        "CHUNK_BYTES",
+        "EXTENSIONS",
+        "MAX_ASSET_BYTES"
+      ]
+    },
+    "document",
+    {
+      "_type": "tuple",
+      "items": [
+        "CollaborationError",
+        "require",
+        "valid_id"
+      ]
+    },
+    "media_blocks",
+    {
+      "_type": "tuple",
+      "items": [
+        "MediaBlocks"
+      ]
+    },
+    "data/assets/_deferred/",
+    "data/assets/_hosted/",
+    "backend.services.canvas_collaboration.media_gateway",
+    "CollaborationMediaGateway",
+    "__qualname__",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "<lambda>",
+    "CollaborationMediaGateway.<lambda>",
+    "CollaborationMediaGateway.__init__",
+    "bind",
+    "CollaborationMediaGateway.bind",
+    "CollaborationMediaGateway.discard",
+    "CollaborationMediaGateway.info",
+    "materialize",
+    "CollaborationMediaGateway.materialize",
+    "handle_get",
+    "CollaborationMediaGateway.handle_get",
+    "backend/services/canvas_collaboration/media_gateway.py",
+    {
+      "_type": "tuple",
+      "items": [
+        "_connection"
+      ]
+    },
+    "<module backend.services.canvas_collaboration.media_gateway>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "relay",
+        "resolve_path",
+        "transfer",
+        "local_asset",
+        "is_host"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "connection",
+        "data",
+        "room",
+        "client",
+        "result",
+        "sources",
+        "asset",
+        "key",
+        "mime",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "binding",
+        "start",
+        "end",
+        "source",
+        "remaining",
+        "block",
+        "offset",
+        "block_start",
+        "length",
+        "key",
+        "result",
+        "part"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "connection"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "raw_path",
+        "path",
+        "started",
+        "origin",
+        "target",
+        "binding",
+        "size",
+        "start",
+        "end",
+        "status",
+        "requested",
+        "match",
+        "first",
+        "last",
+        "part",
+        "error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "match",
+        "asset",
+        "binding",
+        "error",
+        "result"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "target",
+        "binding",
+        "partial",
+        "hasher",
+        "output",
+        "part"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2061 @@
+{
+  "module": "backend.services.local_media_processing_route_service",
+  "declared_count": 454,
+  "decoded_count": 454,
+  "decoded_bytes": 11629,
+  "chunk_size": 11630,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "/"
+    ],
+    [
+      ".."
+    ],
+    [
+      "../"
+    ],
+    [
+      "..\\"
+    ],
+    [
+      "stdout",
+      "stderr",
+      "startupinfo"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "timeout",
+      "startupinfo"
+    ],
+    [
+      "utf-8",
+      "ignore"
+    ],
+    [
+      "errors"
+    ],
+    [
+      "streams"
+    ],
+    [
+      "avg_frame_rate"
+    ],
+    [
+      "r_frame_rate"
+    ],
+    [
+      "0/0",
+      "0"
+    ],
+    [
+      "width"
+    ],
+    [
+      "height"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "key"
+    ],
+    [
+      "open_video",
+      "SceneManager"
+    ],
+    [
+      "ContentDetector"
+    ],
+    [
+      "threshold",
+      "min_scene_len"
+    ],
+    [
+      "show_progress"
+    ],
+    [
+      "src"
+    ],
+    [
+      "options"
+    ],
+    [
+      "maxFrames"
+    ],
+    [
+      "exactCount"
+    ],
+    [
+      "Source video not found"
+    ],
+    [
+      "missing_message"
+    ],
+    [
+      "frameRate"
+    ],
+    [
+      "cut",
+      "mp4"
+    ],
+    [
+      "Source audio not found"
+    ],
+    [
+      "cut",
+      "mp3"
+    ],
+    [
+      "videoSrc"
+    ],
+    [
+      "audioSrc"
+    ],
+    [
+      "clip",
+      "mp4"
+    ],
+    [
+      "srcs"
+    ],
+    [
+      "sources"
+    ],
+    [
+      "compose",
+      "mp3"
+    ],
+    [
+      "reverse",
+      "mp4"
+    ],
+    [
+      "video",
+      "mp4"
+    ],
+    [
+      "audio",
+      "mp3"
+    ],
+    [
+      "compose",
+      "mp4"
+    ],
+    [
+      "format"
+    ],
+    [
+      "duration"
+    ],
+    [
+      "nb_frames"
+    ],
+    [
+      "index",
+      "out"
+    ],
+    [
+      "out"
+    ],
+    [
+      "self",
+      "output_dir_getter",
+      "resolve_local_virtual_path",
+      "read_body",
+      "path_exists",
+      "ffmpeg_getter",
+      "ffprobe_getter"
+    ],
+    [
+      "duration_sec",
+      "count",
+      "step",
+      "segments",
+      "index",
+      "start",
+      "end"
+    ],
+    [
+      "self",
+      "local_src",
+      "duration_sec",
+      "count",
+      "open_video",
+      "SceneManager",
+      "ContentDetector",
+      "video",
+      "fps",
+      "scene_manager",
+      "min_scene_len",
+      "scene_list",
+      "segments",
+      "start_tc",
+      "end_tc",
+      "start",
+      "end"
+    ],
+    [
+      "self",
+      "local_src",
+      "rel_src",
+      "startupinfo",
+      "stat_result",
+      "norm_src",
+      "signature",
+      "digest",
+      "thumb_dir",
+      "filename",
+      "out_path",
+      "cmd",
+      "returncode",
+      "_",
+      "stderr",
+      "exc",
+      "rel_path"
+    ],
+    [
+      "self"
+    ],
+    [
+      "self",
+      "path",
+      "startupinfo",
+      "cmd",
+      "returncode",
+      "stdout",
+      "_",
+      "text",
+      "duration"
+    ],
+    [
+      "self",
+      "path",
+      "startupinfo",
+      "cmd",
+      "returncode",
+      "stdout",
+      "_",
+      "text"
+    ],
+    [
+      "self",
+      "path",
+      "startupinfo",
+      "meta",
+      "streams",
+      "stream",
+      "avg",
+      "fallback",
+      "candidate",
+      "fps_value"
+    ],
+    [
+      "self",
+      "path",
+      "startupinfo",
+      "meta",
+      "streams",
+      "stream",
+      "width",
+      "height"
+    ],
+    [
+      "value",
+      "number"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "sources",
+      "abs_sources",
+      "source",
+      "source_path",
+      "local_src",
+      "out_dir",
+      "filename",
+      "out_path",
+      "startupinfo",
+      "path",
+      "cmd",
+      "parts",
+      "index",
+      "join",
+      "returncode",
+      "_",
+      "stderr",
+      "err_text",
+      "rel_path",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "src_path",
+      "start_sec",
+      "end_sec",
+      "local_src",
+      "cut_dir",
+      "filename",
+      "out_path",
+      "cmd",
+      "returncode",
+      "_",
+      "stderr",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "src_path",
+      "audio_src_path",
+      "start_sec",
+      "end_sec",
+      "audio_start_sec",
+      "audio_end_sec",
+      "local_src",
+      "local_audio_src",
+      "out_dir",
+      "filename",
+      "out_path",
+      "startupinfo",
+      "wh",
+      "video_duration",
+      "cmd",
+      "audio_duration",
+      "fps_int",
+      "returncode",
+      "_",
+      "stderr",
+      "err_text",
+      "rel_path",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "sources",
+      "abs_sources",
+      "source",
+      "source_path",
+      "local_src",
+      "out_dir",
+      "filename",
+      "out_path",
+      "startupinfo",
+      "fps_int",
+      "wh",
+      "target_w",
+      "target_h",
+      "has_audio",
+      "path",
+      "cmd",
+      "parts",
+      "index",
+      "join",
+      "returncode",
+      "_",
+      "stderr",
+      "err_text",
+      "rel_path",
+      "poster_fields",
+      "poster_error",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "src_path",
+      "start_sec",
+      "end_sec",
+      "requested_fps",
+      "local_src",
+      "cut_dir",
+      "filename",
+      "out_path",
+      "cmd",
+      "startupinfo",
+      "fps_int",
+      "returncode",
+      "_",
+      "stderr",
+      "payload",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "src_path",
+      "local_src",
+      "poster_fields",
+      "poster_error"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "local_src",
+      "cmd",
+      "startupinfo",
+      "returncode",
+      "stdout",
+      "stderr",
+      "err_text",
+      "meta",
+      "streams",
+      "stream",
+      "fmt",
+      "duration",
+      "fps",
+      "frame_count",
+      "width",
+      "height",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "src_path",
+      "local_src",
+      "startupinfo",
+      "wh",
+      "duration",
+      "fps_int",
+      "has_audio",
+      "out_dir",
+      "filename",
+      "out_path",
+      "filters",
+      "cmd",
+      "returncode",
+      "_",
+      "stderr",
+      "err_text",
+      "rel_path",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "src_path",
+      "local_src",
+      "startupinfo",
+      "video_dir",
+      "audio_dir",
+      "video_filename",
+      "audio_filename",
+      "video_path",
+      "audio_path",
+      "video_cmd",
+      "returncode",
+      "_",
+      "stderr",
+      "err_text",
+      "audio_cmd",
+      "video_rel_path",
+      "audio_rel_path",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "src_path",
+      "options",
+      "count",
+      "exact_count",
+      "local_src",
+      "startupinfo",
+      "duration_sec",
+      "exc",
+      "stat_result",
+      "norm_src",
+      "signature",
+      "digest",
+      "frame_dir",
+      "segments",
+      "frames",
+      "index",
+      "start",
+      "end",
+      "duration",
+      "offset",
+      "capture_time",
+      "start_tag",
+      "end_tag",
+      "filename",
+      "out_path",
+      "cmd",
+      "returncode",
+      "_",
+      "stderr",
+      "rel_path"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "segments",
+      "limit",
+      "out",
+      "shortest_i",
+      "left_d",
+      "right_d"
+    ],
+    [
+      "prefix",
+      "ext",
+      "ts",
+      "rand_str"
+    ],
+    [
+      "fps_value",
+      "buckets",
+      "closest",
+      "closest_delta",
+      "bucket",
+      "delta",
+      "fps_int"
+    ],
+    [
+      "value",
+      "fps"
+    ],
+    [
+      "value",
+      "count"
+    ],
+    [
+      "body",
+      "data"
+    ],
+    [
+      "value",
+      "raw",
+      "numerator",
+      "denominator",
+      "denominator_value"
+    ],
+    [
+      "self",
+      "cmd",
+      "timeout",
+      "startupinfo",
+      "returncode",
+      "stdout",
+      "_",
+      "text"
+    ],
+    [
+      "self",
+      "handler"
+    ],
+    [
+      "self",
+      "local_src",
+      "duration_sec",
+      "count",
+      "exact_count",
+      "detected",
+      "auto_count"
+    ],
+    [
+      "self",
+      "cmd",
+      "timeout",
+      "startupinfo",
+      "process",
+      "stdout",
+      "stderr"
+    ],
+    [
+      "startupinfo"
+    ],
+    [
+      "self",
+      "src_path",
+      "missing_message",
+      "src",
+      "safe_src",
+      "norm_src",
+      "local_src"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "normalized"
+    ]
+  ],
+  "constants": [
+    "_get_output_dir",
+    "_resolve_local_virtual_path",
+    "_read_body",
+    "_path_exists",
+    "_get_ffmpeg",
+    "_get_ffprobe",
+    "kind",
+    "json_ok",
+    "data",
+    "json_err",
+    "code",
+    "message",
+    "json",
+    "loads",
+    {
+      "_type": "bytes",
+      "text": "{}",
+      "hex": "7b7d",
+      "size": 2
+    },
+    "LocalMediaProcessingRouteService",
+    "_json_err",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid JSON"
+      ]
+    },
+    "strip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/",
+        1
+      ]
+    },
+    999.0,
+    {
+      "_type": "tuple",
+      "items": [
+        24,
+        25,
+        30,
+        50,
+        60
+      ]
+    },
+    "closest_delta",
+    "closest",
+    0.2,
+    "round",
+    "VIDEO_CLIP_FPS_OPTIONS",
+    "ffmpeg",
+    "ffprobe",
+    "_parse_json_object",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing src"
+      ]
+    },
+    "lstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        ".."
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "../"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "..\\"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid src path"
+      ]
+    },
+    404,
+    "time",
+    1000,
+    "random",
+    "randint",
+    {
+      "_type": "tuple",
+      "items": [
+        100,
+        999
+      ]
+    },
+    "subprocess",
+    "Popen",
+    "PIPE",
+    {
+      "_type": "tuple",
+      "items": [
+        "stdout",
+        "stderr",
+        "startupinfo"
+      ]
+    },
+    "communicate",
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    "TimeoutExpired",
+    "kill",
+    "returncode",
+    "_run_process",
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout",
+        "startupinfo"
+      ]
+    },
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8",
+        "ignore"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "errors"
+      ]
+    },
+    "_read_ffprobe_json",
+    "_ffprobe",
+    "-v",
+    "error",
+    "-select_streams",
+    "v:0",
+    "-show_entries",
+    "stream=avg_frame_rate,r_frame_rate",
+    "-of",
+    20,
+    {
+      "_type": "tuple",
+      "items": [
+        "streams"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "avg_frame_rate"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "r_frame_rate"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "0/0",
+        "0"
+      ]
+    },
+    "_parse_ratio",
+    "_normalize_fps_int",
+    "a:0",
+    "stream=codec_type",
+    "default=nw=1:nk=1",
+    15,
+    "audio",
+    "stream=width,height",
+    {
+      "_type": "tuple",
+      "items": [
+        "width"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "height"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "Cannot stat source video"
+      ]
+    },
+    "|",
+    "st_mtime_ns",
+    "st_mtime",
+    1000000000.0,
+    "st_size",
+    "hashlib",
+    "sha1",
+    "utf-8",
+    "ignore",
+    "hexdigest",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        12,
+        null
+      ]
+    },
+    "join",
+    "_output_dir",
+    "VideoThumbs",
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    "vthumb_",
+    ".jpg",
+    "_ffmpeg",
+    "-y",
+    "-ss",
+    "0",
+    "-i",
+    "-frames:v",
+    "1",
+    "-vf",
+    "scale=240:-2",
+    "-q:v",
+    "8",
+    "-an",
+    30,
+    "FFmpeg first_frame error: ",
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "FFmpeg processing failed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        504,
+        "FFmpeg process timeout"
+      ]
+    },
+    500,
+    "Error extracting first frame: ",
+    "output/VideoThumbs/",
+    "posterLocalPath",
+    "thumbLocalPath",
+    "posterUrl",
+    "thumbUrl",
+    "STORYBOARD_FRAME_DEFAULT_COUNT",
+    "max",
+    "min",
+    "STORYBOARD_FRAME_MAX_COUNT",
+    ".3f",
+    "format=duration",
+    "out",
+    "<lambda>",
+    "LocalMediaProcessingRouteService._merge_storyboard_segments_to_limit.<locals>.<lambda>",
+    {
+      "_type": "tuple",
+      "items": [
+        "key"
+      ]
+    },
+    "pop",
+    {
+      "_type": "tuple",
+      "items": [
+        0
+      ]
+    },
+    -2,
+    [
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "step",
+    "count",
+    "segments",
+    "scenedetect",
+    {
+      "_type": "tuple",
+      "items": [
+        "open_video",
+        "SceneManager"
+      ]
+    },
+    "open_video",
+    "SceneManager",
+    "scenedetect.detectors",
+    {
+      "_type": "tuple",
+      "items": [
+        "ContentDetector"
+      ]
+    },
+    "ContentDetector",
+    "frame_rate",
+    30.0,
+    0.6,
+    "add_detector",
+    23.0,
+    {
+      "_type": "tuple",
+      "items": [
+        "threshold",
+        "min_scene_len"
+      ]
+    },
+    "detect_scenes",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "show_progress"
+      ]
+    },
+    "get_scene_list",
+    "get_seconds",
+    "_merge_storyboard_segments_to_limit",
+    "_build_equal_storyboard_segments",
+    "_detect_storyboard_scene_segments",
+    2.0,
+    "_read_json_request",
+    {
+      "_type": "tuple",
+      "items": [
+        "src"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "options"
+      ]
+    },
+    "_normalize_storyboard_frame_count",
+    "maxFrames",
+    "frameCount",
+    {
+      "_type": "tuple",
+      "items": [
+        "maxFrames"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exactCount"
+      ]
+    },
+    "_validate_src_path",
+    {
+      "_type": "tuple",
+      "items": [
+        "Source video not found"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "missing_message"
+      ]
+    },
+    "_startupinfo",
+    "_ffprobe_duration_sec",
+    {
+      "_type": "tuple",
+      "items": [
+        504,
+        "FFprobe process timeout"
+      ]
+    },
+    "Error reading video duration: ",
+    "StoryboardFrames",
+    "_resolve_storyboard_frame_segments",
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "No storyboard frames could be resolved"
+      ]
+    },
+    0.1,
+    0.001,
+    "frame_",
+    "03d",
+    "-",
+    "frame_dir",
+    "self",
+    "_format_storyboard_frame_time",
+    "scale=480:-2",
+    "5",
+    45,
+    "startupinfo",
+    "FFmpeg storyboard frame error: ",
+    "output/StoryboardFrames/",
+    "frames",
+    "index",
+    "start",
+    "duration",
+    "captureTime",
+    "localPath",
+    "url",
+    "_json_ok",
+    "success",
+    "src",
+    {
+      "_type": "tuple",
+      "items": [
+        "start",
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "end",
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid parameters"
+      ]
+    },
+    "_normalize_requested_clip_fps",
+    "fps",
+    {
+      "_type": "tuple",
+      "items": [
+        "frameRate"
+      ]
+    },
+    "CutVideo",
+    "_new_filename",
+    {
+      "_type": "tuple",
+      "items": [
+        "cut",
+        "mp4"
+      ]
+    },
+    "-t",
+    "-c:v",
+    "libx264",
+    "-preset",
+    "fast",
+    "-c:a",
+    "aac",
+    "-r",
+    120,
+    "FFmpeg error: ",
+    "filename",
+    "output/CutVideo/",
+    "/output/CutVideo/",
+    "Error processing video: ",
+    {
+      "_type": "tuple",
+      "items": [
+        "Source audio not found"
+      ]
+    },
+    "CutAudio",
+    {
+      "_type": "tuple",
+      "items": [
+        "cut",
+        "mp3"
+      ]
+    },
+    "-vn",
+    "libmp3lame",
+    "-b:a",
+    "192k",
+    "output/CutAudio/",
+    "/output/CutAudio/",
+    "Error processing audio: ",
+    {
+      "_type": "tuple",
+      "items": [
+        "videoSrc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "audioSrc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "videoStart",
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "videoEnd",
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "audioStart",
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "audioEnd",
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid audio parameters"
+      ]
+    },
+    "ClipVideo",
+    {
+      "_type": "tuple",
+      "items": [
+        "clip",
+        "mp4"
+      ]
+    },
+    "_ffprobe_video_wh",
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "FFprobe failed: missing width/height"
+      ]
+    },
+    "-filter_complex",
+    "[1:a]aformat=sample_rates=44100:channel_layouts=stereo,asetpts=PTS-STARTPTS,apad[a]",
+    "-map",
+    "0:v:0",
+    "[a]",
+    [
+      "-map",
+      "0:v:0",
+      "-map",
+      "0:a?"
+    ],
+    [
+      "-c:v",
+      "libx264",
+      "-pix_fmt",
+      "yuv420p",
+      "-profile:v",
+      "high",
+      "-preset",
+      "fast",
+      "-c:a",
+      "aac"
+    ],
+    "_ffprobe_video_fps_int",
+    "-movflags",
+    "+faststart",
+    300,
+    "FFmpeg clip export failed: ",
+    "unknown error",
+    "output/ClipVideo/",
+    "videoDuration",
+    "videoWidth",
+    "videoHeight",
+    "Error exporting clip: ",
+    {
+      "_type": "tuple",
+      "items": [
+        "srcs"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "sources"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid srcs"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Too many clips"
+      ]
+    },
+    "abs_sources",
+    "ComposeAudio",
+    {
+      "_type": "tuple",
+      "items": [
+        "compose",
+        "mp3"
+      ]
+    },
+    "_ffprobe_has_audio",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Source audio has no audio stream"
+      ]
+    },
+    "cmd",
+    "parts",
+    "[",
+    ":a]aformat=sample_rates=44100:channel_layouts=stereo,asetpts=PTS-STARTPTS[a",
+    "]",
+    "[a",
+    "concat=n=",
+    ":v=0:a=1[a]",
+    ";",
+    900,
+    "FFmpeg audio compose failed: ",
+    "output/ComposeAudio/",
+    "Error composing audio: ",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Source video has no video stream"
+      ]
+    },
+    "ReverseVideo",
+    {
+      "_type": "tuple",
+      "items": [
+        "reverse",
+        "mp4"
+      ]
+    },
+    "[0:v]reverse,setpts=PTS-STARTPTS,format=yuv420p[v]",
+    "[0:a]areverse,asetpts=PTS-STARTPTS[a]",
+    "[v]",
+    [
+      "-c:v",
+      "libx264",
+      "-pix_fmt",
+      "yuv420p",
+      "-profile:v",
+      "high",
+      "-preset",
+      "fast"
+    ],
+    600,
+    "FFmpeg video reverse failed: ",
+    "output/ReverseVideo/",
+    "Error reversing video: ",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "当前视频没有可分离的音频"
+      ]
+    },
+    "SeparateVideo",
+    "SeparateAudio",
+    {
+      "_type": "tuple",
+      "items": [
+        "video",
+        "mp4"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "audio",
+        "mp3"
+      ]
+    },
+    "copy",
+    "FFmpeg video separation failed: ",
+    "0:a:0",
+    "FFmpeg audio separation failed: ",
+    "output/SeparateVideo/",
+    "output/SeparateAudio/",
+    "video",
+    "Error separating video audio: ",
+    "ComposeVideo",
+    {
+      "_type": "tuple",
+      "items": [
+        "compose",
+        "mp4"
+      ]
+    },
+    ":v]scale=",
+    ":",
+    ":force_original_aspect_ratio=decrease,pad=",
+    ":(ow-iw)/2:(oh-ih)/2,setsar=1,fps=",
+    ",format=yuv420p,setpts=PTS-STARTPTS[v",
+    "append",
+    "[v",
+    "][a",
+    ":v=1:a=1[v][a]",
+    ":v=1:a=0[v]",
+    "extend",
+    "FFmpeg compose failed: ",
+    "output/ComposeVideo/",
+    "_extract_video_poster_fields",
+    {
+      "success": true
+    },
+    "videoFps",
+    "Error composing video: ",
+    "format=duration:stream=avg_frame_rate,r_frame_rate,nb_frames,duration,width,height",
+    "FFprobe failed: ",
+    "{}",
+    {
+      "_type": "tuple",
+      "items": [
+        "format"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "duration"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "nb_frames"
+      ]
+    },
+    "width",
+    "height",
+    "Error reading video meta: ",
+    "rstrip",
+    "/api/v2/video/cut",
+    "_handle_video_cut",
+    "/api/v2/audio/cut",
+    "_handle_audio_cut",
+    "/api/v2/video/clip_export",
+    "_handle_video_clip_export",
+    "/api/v2/audio/compose",
+    "_handle_audio_compose",
+    "/api/v2/video/reverse",
+    "_handle_video_reverse",
+    "/api/v2/video/separate_audio_video",
+    "_handle_video_separate_audio_video",
+    "/api/v2/video/compose",
+    "_handle_video_compose",
+    "/api/v2/video/meta",
+    "_handle_video_meta",
+    "/api/v2/video/first_frame",
+    "_handle_video_first_frame",
+    "/api/v2/video/storyboard_frames",
+    "_handle_video_storyboard_frames",
+    "origin",
+    "has_location",
+    "os",
+    {
+      "_type": "tuple",
+      "items": [
+        16,
+        24,
+        30
+      ]
+    },
+    100,
+    "backend.services.local_media_processing_route_service",
+    "__qualname__",
+    "path_exists",
+    "ffmpeg_getter",
+    "LocalMediaProcessingRouteService.<lambda>",
+    "ffprobe_getter",
+    "LocalMediaProcessingRouteService.__init__",
+    "LocalMediaProcessingRouteService._json_ok",
+    "LocalMediaProcessingRouteService._json_err",
+    "LocalMediaProcessingRouteService._parse_json_object",
+    "LocalMediaProcessingRouteService._startupinfo",
+    "LocalMediaProcessingRouteService._parse_ratio",
+    "LocalMediaProcessingRouteService._normalize_fps_int",
+    "LocalMediaProcessingRouteService._normalize_requested_clip_fps",
+    "LocalMediaProcessingRouteService._output_dir",
+    "LocalMediaProcessingRouteService._ffmpeg",
+    "LocalMediaProcessingRouteService._ffprobe",
+    "LocalMediaProcessingRouteService._read_json_request",
+    "LocalMediaProcessingRouteService._validate_src_path",
+    "LocalMediaProcessingRouteService._new_filename",
+    {
+      "startupinfo": null
+    },
+    "LocalMediaProcessingRouteService._run_process",
+    "LocalMediaProcessingRouteService._read_ffprobe_json",
+    "LocalMediaProcessingRouteService._ffprobe_video_fps_int",
+    "LocalMediaProcessingRouteService._ffprobe_has_audio",
+    "LocalMediaProcessingRouteService._ffprobe_video_wh",
+    "LocalMediaProcessingRouteService._extract_video_poster_fields",
+    "LocalMediaProcessingRouteService._normalize_storyboard_frame_count",
+    "LocalMediaProcessingRouteService._format_storyboard_frame_time",
+    "LocalMediaProcessingRouteService._ffprobe_duration_sec",
+    "LocalMediaProcessingRouteService._merge_storyboard_segments_to_limit",
+    "LocalMediaProcessingRouteService._build_equal_storyboard_segments",
+    "LocalMediaProcessingRouteService._detect_storyboard_scene_segments",
+    "LocalMediaProcessingRouteService._resolve_storyboard_frame_segments",
+    "LocalMediaProcessingRouteService._handle_video_storyboard_frames",
+    "LocalMediaProcessingRouteService._handle_video_cut",
+    "LocalMediaProcessingRouteService._handle_audio_cut",
+    "LocalMediaProcessingRouteService._handle_video_clip_export",
+    "LocalMediaProcessingRouteService._handle_audio_compose",
+    "LocalMediaProcessingRouteService._handle_video_reverse",
+    "LocalMediaProcessingRouteService._handle_video_separate_audio_video",
+    "LocalMediaProcessingRouteService._handle_video_compose",
+    "LocalMediaProcessingRouteService._handle_video_meta",
+    "LocalMediaProcessingRouteService._handle_video_first_frame",
+    "handle_post",
+    "LocalMediaProcessingRouteService.handle_post",
+    "backend/services/local_media_processing_route_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        "index",
+        "out"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "out"
+      ]
+    },
+    "<module backend.services.local_media_processing_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "output_dir_getter",
+        "resolve_local_virtual_path",
+        "read_body",
+        "path_exists",
+        "ffmpeg_getter",
+        "ffprobe_getter"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "duration_sec",
+        "count",
+        "step",
+        "segments",
+        "index",
+        "start",
+        "end"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "local_src",
+        "duration_sec",
+        "count",
+        "open_video",
+        "SceneManager",
+        "ContentDetector",
+        "video",
+        "fps",
+        "scene_manager",
+        "min_scene_len",
+        "scene_list",
+        "segments",
+        "start_tc",
+        "end_tc",
+        "start",
+        "end"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "local_src",
+        "rel_src",
+        "startupinfo",
+        "stat_result",
+        "norm_src",
+        "signature",
+        "digest",
+        "thumb_dir",
+        "filename",
+        "out_path",
+        "cmd",
+        "returncode",
+        "_",
+        "stderr",
+        "exc",
+        "rel_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "startupinfo",
+        "cmd",
+        "returncode",
+        "stdout",
+        "_",
+        "text",
+        "duration"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "startupinfo",
+        "cmd",
+        "returncode",
+        "stdout",
+        "_",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "startupinfo",
+        "meta",
+        "streams",
+        "stream",
+        "avg",
+        "fallback",
+        "candidate",
+        "fps_value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "startupinfo",
+        "meta",
+        "streams",
+        "stream",
+        "width",
+        "height"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "number"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "sources",
+        "abs_sources",
+        "source",
+        "source_path",
+        "local_src",
+        "out_dir",
+        "filename",
+        "out_path",
+        "startupinfo",
+        "path",
+        "cmd",
+        "parts",
+        "index",
+        "join",
+        "returncode",
+        "_",
+        "stderr",
+        "err_text",
+        "rel_path",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "src_path",
+        "start_sec",
+        "end_sec",
+        "local_src",
+        "cut_dir",
+        "filename",
+        "out_path",
+        "cmd",
+        "returncode",
+        "_",
+        "stderr",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "src_path",
+        "audio_src_path",
+        "start_sec",
+        "end_sec",
+        "audio_start_sec",
+        "audio_end_sec",
+        "local_src",
+        "local_audio_src",
+        "out_dir",
+        "filename",
+        "out_path",
+        "startupinfo",
+        "wh",
+        "video_duration",
+        "cmd",
+        "audio_duration",
+        "fps_int",
+        "returncode",
+        "_",
+        "stderr",
+        "err_text",
+        "rel_path",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "sources",
+        "abs_sources",
+        "source",
+        "source_path",
+        "local_src",
+        "out_dir",
+        "filename",
+        "out_path",
+        "startupinfo",
+        "fps_int",
+        "wh",
+        "target_w",
+        "target_h",
+        "has_audio",
+        "path",
+        "cmd",
+        "parts",
+        "index",
+        "join",
+        "returncode",
+        "_",
+        "stderr",
+        "err_text",
+        "rel_path",
+        "poster_fields",
+        "poster_error",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "src_path",
+        "start_sec",
+        "end_sec",
+        "requested_fps",
+        "local_src",
+        "cut_dir",
+        "filename",
+        "out_path",
+        "cmd",
+        "startupinfo",
+        "fps_int",
+        "returncode",
+        "_",
+        "stderr",
+        "payload",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "src_path",
+        "local_src",
+        "poster_fields",
+        "poster_error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "local_src",
+        "cmd",
+        "startupinfo",
+        "returncode",
+        "stdout",
+        "stderr",
+        "err_text",
+        "meta",
+        "streams",
+        "stream",
+        "fmt",
+        "duration",
+        "fps",
+        "frame_count",
+        "width",
+        "height",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "src_path",
+        "local_src",
+        "startupinfo",
+        "wh",
+        "duration",
+        "fps_int",
+        "has_audio",
+        "out_dir",
+        "filename",
+        "out_path",
+        "filters",
+        "cmd",
+        "returncode",
+        "_",
+        "stderr",
+        "err_text",
+        "rel_path",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "src_path",
+        "local_src",
+        "startupinfo",
+        "video_dir",
+        "audio_dir",
+        "video_filename",
+        "audio_filename",
+        "video_path",
+        "audio_path",
+        "video_cmd",
+        "returncode",
+        "_",
+        "stderr",
+        "err_text",
+        "audio_cmd",
+        "video_rel_path",
+        "audio_rel_path",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "src_path",
+        "options",
+        "count",
+        "exact_count",
+        "local_src",
+        "startupinfo",
+        "duration_sec",
+        "exc",
+        "stat_result",
+        "norm_src",
+        "signature",
+        "digest",
+        "frame_dir",
+        "segments",
+        "frames",
+        "index",
+        "start",
+        "end",
+        "duration",
+        "offset",
+        "capture_time",
+        "start_tag",
+        "end_tag",
+        "filename",
+        "out_path",
+        "cmd",
+        "returncode",
+        "_",
+        "stderr",
+        "rel_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "segments",
+        "limit",
+        "out",
+        "shortest_i",
+        "left_d",
+        "right_d"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prefix",
+        "ext",
+        "ts",
+        "rand_str"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "fps_value",
+        "buckets",
+        "closest",
+        "closest_delta",
+        "bucket",
+        "delta",
+        "fps_int"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "fps"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "count"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "body",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "raw",
+        "numerator",
+        "denominator",
+        "denominator_value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "cmd",
+        "timeout",
+        "startupinfo",
+        "returncode",
+        "stdout",
+        "_",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "local_src",
+        "duration_sec",
+        "count",
+        "exact_count",
+        "detected",
+        "auto_count"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "cmd",
+        "timeout",
+        "startupinfo",
+        "process",
+        "stdout",
+        "stderr"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "startupinfo"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "src_path",
+        "missing_message",
+        "src",
+        "safe_src",
+        "norm_src",
+        "local_src"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "normalized"
+      ]
+    }
+  ]
+}

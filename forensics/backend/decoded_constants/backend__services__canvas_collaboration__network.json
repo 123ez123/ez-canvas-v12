@@ -1,0 +1,588 @@
+{
+  "module": "backend.services.canvas_collaboration.network",
+  "declared_count": 180,
+  "decoded_count": 180,
+  "decoded_bytes": 3143,
+  "chunk_size": 3144,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "url",
+      ""
+    ],
+    [
+      "INVALID_HOST",
+      "请使用局域网或 VPN 的 IP 地址"
+    ],
+    [
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "100.64.0.0/10",
+      "127.0.0.0/8"
+    ],
+    [
+      "",
+      "/"
+    ],
+    [
+      "fingerprint"
+    ],
+    [
+      "hostId"
+    ],
+    [
+      "context",
+      "timeout"
+    ],
+    [
+      "binary_form"
+    ],
+    [
+      ",",
+      ":"
+    ],
+    [
+      "ensure_ascii",
+      "separators"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      ",",
+      ":"
+    ],
+    [
+      "separators"
+    ],
+    [
+      "Content-Encoding"
+    ],
+    [
+      "fileobj"
+    ],
+    [
+      "X-Canvas-Asset"
+    ],
+    [
+      "success"
+    ],
+    [
+      "code",
+      "HOST_UNAVAILABLE"
+    ],
+    [
+      "message",
+      "房主暂时不可用"
+    ],
+    [
+      "OSError",
+      "AttributeError"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "prefix",
+      "dir"
+    ],
+    [
+      "ascii"
+    ],
+    [
+      "CollaborationError",
+      "require"
+    ],
+    [
+      ".0",
+      "block",
+      "address"
+    ],
+    [
+      "self"
+    ],
+    [
+      "data_dir",
+      "identity",
+      "context",
+      "temporary",
+      "cert_path",
+      "key_path",
+      "output",
+      "descriptor"
+    ],
+    [
+      "endpoint",
+      "path",
+      "payload",
+      "ticket",
+      "timeout",
+      "transport",
+      "binary",
+      "host",
+      "port",
+      "fingerprint",
+      "context",
+      "connection",
+      "actual",
+      "headers",
+      "body",
+      "response",
+      "raw",
+      "io",
+      "compressed",
+      "result",
+      "error"
+    ],
+    [
+      "endpoint",
+      "url",
+      "address",
+      "port",
+      "networks",
+      "fingerprint",
+      "host_id"
+    ]
+  ],
+  "constants": [
+    "require",
+    "INVALID_HOST",
+    "邀请中的房主信息无效",
+    "urllib",
+    "parse",
+    "urlsplit",
+    {
+      "_type": "tuple",
+      "items": [
+        "url",
+        ""
+      ]
+    },
+    "ipaddress",
+    "ip_address",
+    "hostname",
+    "port",
+    "CollaborationError",
+    {
+      "_type": "tuple",
+      "items": [
+        "INVALID_HOST",
+        "请使用局域网或 VPN 的 IP 地址"
+      ]
+    },
+    "version",
+    4,
+    {
+      "_type": "tuple",
+      "items": [
+        "10.0.0.0/8",
+        "172.16.0.0/12",
+        "192.168.0.0/16",
+        "100.64.0.0/10",
+        "127.0.0.0/8"
+      ]
+    },
+    "第一版只允许局域网或 VPN 地址",
+    "scheme",
+    "https",
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        "/"
+      ]
+    },
+    "query",
+    "fragment",
+    "username",
+    "password",
+    1024,
+    65535,
+    "房主地址无效",
+    {
+      "_type": "tuple",
+      "items": [
+        "fingerprint"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "hostId"
+      ]
+    },
+    "re",
+    "fullmatch",
+    "[a-f0-9]{64}",
+    "[a-f0-9]{32}",
+    "邀请缺少房主证书指纹",
+    "address",
+    "ip_network",
+    "<genexpr>",
+    "validate_endpoint.<locals>.<genexpr>",
+    "closed",
+    "HOST_OFFLINE",
+    "连接已结束",
+    410,
+    "validate_endpoint",
+    {
+      "_type": "frozenset",
+      "items": [
+        "/api/collaboration/v1/info",
+        "/api/collaboration/v1/asset",
+        "/api/collaboration/v1/rpc"
+      ]
+    },
+    "INVALID_REQUEST",
+    "不支持的房主接口",
+    "ssl",
+    "SSLContext",
+    "PROTOCOL_TLS_CLIENT",
+    "check_hostname",
+    "CERT_NONE",
+    "verify_mode",
+    "TLSVersion",
+    "TLSv1_2",
+    "minimum_version",
+    "connection",
+    "time",
+    "monotonic",
+    "last_used",
+    10,
+    "http",
+    "client",
+    "HTTPSConnection",
+    {
+      "_type": "tuple",
+      "items": [
+        "context",
+        "timeout"
+      ]
+    },
+    "sock",
+    "connect",
+    "hashlib",
+    "sha256",
+    "getpeercert",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "binary_form"
+      ]
+    },
+    "hexdigest",
+    "hmac",
+    "compare_digest",
+    "HOST_CERT_CHANGED",
+    "房主证书与邀请不一致，请索取新的邀请",
+    403,
+    "settimeout",
+    "setsockopt",
+    "socket",
+    "IPPROTO_TCP",
+    "TCP_NODELAY",
+    {
+      "Accept": "application/json",
+      "Accept-Encoding": "gzip"
+    },
+    "json",
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        {
+          "_type": "tuple",
+          "items": [
+            ",",
+            ":"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii",
+        "separators"
+      ]
+    },
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "REQUEST_LIMIT",
+    "协作请求过大",
+    413,
+    "application/json",
+    "Content-Type",
+    "素材分片过大",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": [
+            ",",
+            ":"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "separators"
+      ]
+    },
+    "X-Canvas-Asset",
+    "application/octet-stream",
+    "Bearer ",
+    "Authorization",
+    "request",
+    "POST",
+    "GET",
+    "body",
+    "getresponse",
+    {
+      "_type": "tuple",
+      "items": [
+        20971521
+      ]
+    },
+    "RESPONSE_LIMIT",
+    "房主响应过大",
+    "getheader",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Encoding"
+      ]
+    },
+    "gzip",
+    "GzipFile",
+    "BytesIO",
+    {
+      "_type": "tuple",
+      "items": [
+        "fileobj"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "raw",
+    "status",
+    200,
+    {
+      "_type": "tuple",
+      "items": [
+        "X-Canvas-Asset"
+      ]
+    },
+    "loads",
+    "data",
+    "INVALID_RESPONSE",
+    "房主响应无效",
+    {
+      "_type": "tuple",
+      "items": [
+        "success"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "HOST_UNAVAILABLE"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "message",
+        "房主暂时不可用"
+      ]
+    },
+    "will_close",
+    "HTTPException",
+    {
+      "_type": "tuple",
+      "items": [
+        "HOST_UNAVAILABLE",
+        "无法连接房主，请检查房主是否在线、局域网/VPN及防火墙",
+        503
+      ]
+    },
+    "shutdown",
+    {
+      "_type": "tuple",
+      "items": [
+        2
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "OSError",
+        "AttributeError"
+      ]
+    },
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    "PROTOCOL_TLS_SERVER",
+    "tempfile",
+    "TemporaryDirectory",
+    "host-tls-",
+    {
+      "_type": "tuple",
+      "items": [
+        "prefix",
+        "dir"
+      ]
+    },
+    "join",
+    "certificate.pem",
+    "key.pem",
+    "wb",
+    "write",
+    "certificate",
+    {
+      "_type": "tuple",
+      "items": [
+        "ascii"
+      ]
+    },
+    "O_WRONLY",
+    "O_CREAT",
+    "O_EXCL",
+    384,
+    "fdopen",
+    "privateKey",
+    "load_cert_chain",
+    "PEM_cert_to_DER_cert",
+    "TLS pinned to the certificate shared in an invitation; only LAN/VPN IP endpoints.",
+    "origin",
+    "has_location",
+    "http.client",
+    "os",
+    "urllib.parse",
+    "document",
+    {
+      "_type": "tuple",
+      "items": [
+        "CollaborationError",
+        "require"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        "",
+        15
+      ]
+    },
+    {
+      "transport": null,
+      "binary": null
+    },
+    "pinned_request",
+    "backend.services.canvas_collaboration.network",
+    "One serialized request lane, owned and closed by a local connection.",
+    "PinnedTransport",
+    "__qualname__",
+    "PinnedTransport.__init__",
+    "PinnedTransport.close",
+    "create_host_tls",
+    "backend/services/canvas_collaboration/network.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "block",
+        "address"
+      ]
+    },
+    "<module backend.services.canvas_collaboration.network>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data_dir",
+        "identity",
+        "context",
+        "temporary",
+        "cert_path",
+        "key_path",
+        "output",
+        "descriptor"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "endpoint",
+        "path",
+        "payload",
+        "ticket",
+        "timeout",
+        "transport",
+        "binary",
+        "host",
+        "port",
+        "fingerprint",
+        "context",
+        "connection",
+        "actual",
+        "headers",
+        "body",
+        "response",
+        "raw",
+        "io",
+        "compressed",
+        "result",
+        "error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "endpoint",
+        "url",
+        "address",
+        "port",
+        "networks",
+        "fingerprint",
+        "host_id"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "passed": 5,
+  "total": 5,
+  "files": [
+    {
+      "file": "app.py",
+      "ok": true
+    },
+    {
+      "file": "build_route_coverage.py",
+      "ok": true
+    },
+    {
+      "file": "native_diff_replay.py",
+      "ok": true
+    },
+    {
+      "file": "run_contract_tests.py",
+      "ok": true
+    },
+    {
+      "file": "tests/test_contracts.py",
+      "ok": true
+    }
+  ]
+}

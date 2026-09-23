@@ -1,0 +1,269 @@
+MODULE: backend.services.cli_providers.codex_cli_adapter
+CHUNK_SIZE: 6027
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/cli_providers/codex_cli_adapter.py
+
+CONSTANT STRINGS:
+u--version
+_as_text
+stdout
+stderr
+returncode
+_command_error
+OpenAI CLI version check failed
+_VERSION_PATTERN
+search
+OpenAI CLI returned an unrecognized version string
+group
+login
+status
+strip
+chatgpt
+api key
+api-key
+api_key
+access token
+access_token
+unknown
+authenticated
+auth_mode
+detail
+not logged in
+not authenticated
+login required
+OpenAI CLI login status check failed
+lowered
+<genexpr>
+CodexCliAdapter.parse_status.<locals>.<genexpr>
+logout
+_normalize_model_id
+_normalize_reasoning_effort
+u--ask-for-approval
+never
+exec
+u--model
+u--config
+model_reasoning_effort="
+w"u--output-schema
+u--image
+u--ephemeral
+u--ignore-user-config
+u--ignore-rules
+u--skip-git-repo-check
+u--sandbox
+read-only
+u--json
+u--color
+w-uapp-server
+u--stdio
+CodexTextStreamProtocol
+id
+method
+initialize
+params
+clientInfo
+capabilities
+name
+title
+version
+shuo-canvas
+SHUO Canvas
+1.0.0
+initialized
+model/list
+limit
+daMapping
+OpenAI CLI returned an invalid model catalog
+data
+OpenAI CLI model catalog is missing data
+self
+model
+seen
+_MODEL_ID_PATTERN
+fullmatch
+add
+isDefault
+default_model
+supportedReasoningEfforts
+reasoningEffort
+effort
+value
+_REASONING_EFFORTS
+supported_efforts
+defaultReasoningEffort
+inputModalities
+models
+displayName
+provider
+provider_id
+defaultModel
+OpenAI CLI image generation requires an output schema path
+u--enable
+image_generation
+workspace-write
+w-aitems
+upper
+_NESTED_ENV_NAMES
+splitlines
+start
+json
+loads
+JSONDecodeError
+OpenAI CLI returned invalid JSONL at line 
+OpenAI CLI returned a non-object JSONL event at line 
+type
+turn.failed
+_event_error
+error
+item
+item.completed
+agent_message
+text
+turn.completed
+saw_event
+OpenAI CLI returned no JSONL events
+last_item_error
+turn_completed
+last_agent_message
+OpenAI CLI generation ended before turn.completed
+OpenAI CLI completed without an agent message
+last_error
+parse_generation
+OpenAI CLI image generation returned invalid final JSON
+OpenAI CLI image generation returned a non-object final JSON
+imagePath
+OpenAI CLI image generation completed without imagePath
+auto
+decode
+utf-8
+replace
+errors
+u: 
+message
+unknown error
+OpenAI CLI generation failed: 
+cls
+CodexCliAdapter._event_error.<locals>.<genexpr>
+Pure command and output contract for the OpenAI CLI.
+origin
+has_location
+annotations
+re
+collections.abc
+Mapping
+Any
+backend.services.cli_providers.codex_text_stream_protocol
+backend.services.cli_providers.codex_cli_adapter
+CodexCliAdapter
+__qualname__
+codex
+OpenAI CLI
+display_name
+codex.cmd
+codex.exe
+executable_names
+^codex-cli\s+(\S+)\s*$
+MULTILINE
+^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$
+high
+xhigh
+medium
+low
+minimal
+ultra
+none
+max
+CODEX_THREAD_ID
+CODEX_INTERNAL_ORIGINATOR_OVERRIDE
+CODEX_SHELL
+return
+list[str]
+version_args
+CodexCliAdapter.version_args
+completed
+str
+parse_version
+CodexCliAdapter.parse_version
+status_args
+CodexCliAdapter.status_args
+dict[str, Any]
+parse_status
+CodexCliAdapter.parse_status
+login_args
+CodexCliAdapter.login_args
+logout_args
+CodexCliAdapter.logout_args
+reasoning_effort
+output_schema_path
+input_image_paths
+ppT
+ppulist[str]
+generation_args
+CodexCliAdapter.generation_args
+model_catalog_args
+CodexCliAdapter.model_catalog_args
+text_stream_protocol
+CodexCliAdapter.text_stream_protocol
+model_catalog_initialize_request
+CodexCliAdapter.model_catalog_initialize_request
+model_catalog_initialized_notification
+CodexCliAdapter.model_catalog_initialized_notification
+model_catalog_request
+CodexCliAdapter.model_catalog_request
+result
+parse_model_catalog
+CodexCliAdapter.parse_model_catalog
+image_generation_args
+CodexCliAdapter.image_generation_args
+env
+Mapping[str, str]
+dict[str, str]
+sanitize_env
+CodexCliAdapter.sanitize_env
+str | bytes
+CodexCliAdapter.parse_generation
+parse_generation_failure
+CodexCliAdapter.parse_generation_failure
+parse_image_generation
+CodexCliAdapter.parse_image_generation
+CodexCliAdapter._normalize_model_id
+CodexCliAdapter._normalize_reasoning_effort
+CodexCliAdapter._as_text
+prefix
+ppuCodexCliAdapter._command_error
+event
+CodexCliAdapter._event_error
+backend/services/cli_providers/codex_cli_adapter.py
+.0
+candidate
+marker
+<module backend.services.cli_providers.codex_cli_adapter>
+__class__
+clean_detail
+candidates
+model_id
+normalized_model
+normalized_effort
+args
+schema_path
+path
+request_id
+line_number
+raw_line
+line
+exc
+event_type
+image_path
+raw_models
+raw_model
+is_default
+raw_efforts
+raw_effort
+default_effort
+raw_modalities
+input_modalities
+match
+kwargs

@@ -1,0 +1,4860 @@
+{
+  "module": "backend.services.person_replacement_model_pack_route_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/person_replacement_model_pack_route_service.py"
+    ],
+    "routes": [
+      "/api/v2/person-replacement/model-pack/status",
+      "/api/v2/person-replacement/detect",
+      "/api/v2/person-replacement/identify",
+      "/api/v2/person-replacement/model-pack/install"
+    ],
+    "qualnames": [
+      "_configured_model_sources.<locals>.<genexpr>",
+      "_configured_reid_model_sources.<locals>.<genexpr>",
+      "..",
+      "PersonReplacementModelPackRouteService.__init__.<locals>.<lambda>",
+      "manifest.json",
+      "PersonReplacementModelPackRouteService._sha256.<locals>.<lambda>",
+      "AI-Canvas-Person-Replacement-Model-Pack/1.0",
+      "Apache-2.0",
+      "PersonReplacementModelPackRouteService._download_from_sources.<locals>.on_chunk",
+      ".v",
+      "OpenCV Zoo YOLOX-S (Apache-2.0); Torchreid OSNet x0.25 MSMT17 (MIT)",
+      "PersonReplacementModelPackRouteService._detect_people_in_image.<locals>.<lambda>",
+      "PersonReplacementModelPackRouteService.select_video_keyframe.<locals>.<lambda>",
+      "PersonReplacementModelPackRouteService._identify_people.<locals>.<lambda>",
+      "PersonReplacementModelPackRouteService._identify_people.<locals>.<genexpr>",
+      "urllib.parse",
+      "urllib.request",
+      "backend.services",
+      "backend.services.person_replacement_identity_service",
+      "backend.services.person_replacement_keyframe_worker_client",
+      "object_detection_yolox_2022nov.onnx",
+      "osnet_x0_25_msmt17.onnx",
+      "pp_lcnet_x1_0_pedestrian_attribute.aicmodel",
+      "Apache-2.0 + MIT",
+      "https://modelscope.cn/models/nndeploy/nndeploy/resolve/ff561fb10006bec9aee83d790f3dae2f40702270/detect/yolox_s.onnx",
+      "https://modelscope.cn/models/q502892879/Shuo-Canvas/resolve/61b7ea70226bfbb4082ec50f04bd79bb0fa0cfbc/osnet_x0_25_msmt17.onnx",
+      "backend.services.person_replacement_model_pack_route_service",
+      "PersonReplacementModelPackRouteService.__init__",
+      "PersonReplacementModelPackRouteService._new_progress",
+      "PersonReplacementModelPackRouteService._set_progress",
+      "PersonReplacementModelPackRouteService._progress_snapshot",
+      "PersonReplacementModelPackRouteService._json_ok",
+      "PersonReplacementModelPackRouteService._json_err",
+      "PersonReplacementModelPackRouteService._pack_dir",
+      "PersonReplacementModelPackRouteService._manifest_path",
+      "PersonReplacementModelPackRouteService._model_path",
+      "PersonReplacementModelPackRouteService._reid_model_path",
+      "PersonReplacementModelPackRouteService._sha256",
+      "PersonReplacementModelPackRouteService._source_label",
+      "PersonReplacementModelPackRouteService._download_to_file",
+      "PersonReplacementModelPackRouteService._read_valid_manifest",
+      "PersonReplacementModelPackRouteService._mark_installed_progress",
+      "PersonReplacementModelPackRouteService._orientation_model_metadata",
+      "PersonReplacementModelPackRouteService._status_payload",
+      "PersonReplacementModelPackRouteService._download_from_sources",
+      "PersonReplacementModelPackRouteService._install",
+      "PersonReplacementModelPackRouteService._parse_json_body",
+      "PersonReplacementModelPackRouteService._resolve_image_path",
+      "PersonReplacementModelPackRouteService._get_cv2",
+      "PersonReplacementModelPackRouteService._get_network",
+      "PersonReplacementModelPackRouteService._get_reid_network",
+      "PersonReplacementModelPackRouteService._get_orientation_network",
+      "PersonReplacementModelPackRouteService._read_image",
+      "PersonReplacementModelPackRouteService._normalise_bbox",
+      "PersonReplacementModelPackRouteService._expand_detection_bbox",
+      "PersonReplacementModelPackRouteService._extract_reid_embedding",
+      "PersonReplacementModelPackRouteService._resolve_person_orientation",
+      "PersonReplacementModelPackRouteService._classify_person_orientation",
+      "PersonReplacementModelPackRouteService._decode_yolox_people",
+      "PersonReplacementModelPackRouteService._detect_people_in_image",
+      "PersonReplacementModelPackRouteService._detect_people",
+      "PersonReplacementModelPackRouteService.select_video_keyframe",
+      "PersonReplacementModelPackRouteService._identify_people",
+      "PersonReplacementModelPackRouteService.handle_get",
+      "PersonReplacementModelPackRouteService.handle_post",
+      ".0",
+      "<module backend.services.person_replacement_model_pack_route_service>"
+    ],
+    "diagnostic_strings": [
+      "timeout",
+      "JSONDecodeError",
+      "requiredVersion",
+      "ignore_errors",
+      "ValueError",
+      "RuntimeError",
+      "reviewRequired",
+      "error"
+    ],
+    "string_count": 607
+  },
+  "functions": [
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__1__configured_model_sources",
+      "simple_name": "_configured_model_sources",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__1__configured_model_sources",
+      "address": "0x0000000100d2193c",
+      "size_to_next_symbol": 2576,
+      "instruction_lines": 644,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 3,
+        "filesystem": 1,
+        "call": 2,
+        "string": 1,
+        "sequence": 1,
+        "dict": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_EXTEND_FROM_ITERABLE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d84",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__2__configured_reid_model_sources",
+      "simple_name": "_configured_reid_model_sources",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__2__configured_reid_model_sources",
+      "address": "0x0000000100d22eac",
+      "size_to_next_symbol": 2620,
+      "instruction_lines": 655,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 3,
+        "filesystem": 1,
+        "call": 2,
+        "string": 1,
+        "sequence": 1,
+        "dict": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_EXTEND_FROM_ITERABLE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d84",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__3__configured_orientation_model_path",
+      "simple_name": "_configured_orientation_model_path",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__3__configured_orientation_model_path",
+      "address": "0x0000000100d23f30",
+      "size_to_next_symbol": 3192,
+      "instruction_lines": 798,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "filesystem": 6,
+        "call": 5,
+        "exception": 4,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 3
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$__file__",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_DIRNAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_MODEL_FILENAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS4",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$__file__",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_MODEL_FILENAME",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__4___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__4___init__",
+      "address": "0x0000000100d24de8",
+      "size_to_next_symbol": 7668,
+      "instruction_lines": 1917,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024be1dc",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 27,
+        "call": 16,
+        "exception": 8,
+        "dict": 3,
+        "string": 3,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 21
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 10
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 6
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$threading",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d84",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__4___init__.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$_configured_orientation_model_path",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__4___init__.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$threading",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$_configured_orientation_model_path",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$person_replacement_model_pack_route_service$$$function__4___init__$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$PersonReplacementKeyframeWorkerClient",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__5__new_progress",
+      "simple_name": "_new_progress",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__5__new_progress",
+      "address": "0x0000000100d27010",
+      "size_to_next_symbol": 2048,
+      "instruction_lines": 512,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._new_progress"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 8
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_LONG_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025928e0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__6__set_progress",
+      "simple_name": "_set_progress",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__6__set_progress",
+      "address": "0x0000000100d27810",
+      "size_to_next_symbol": 2896,
+      "instruction_lines": 724,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._set_progress"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 7,
+        "call": 5
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__7__progress_snapshot",
+      "simple_name": "_progress_snapshot",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__7__progress_snapshot",
+      "address": "0x0000000100d28738",
+      "size_to_next_symbol": 2680,
+      "instruction_lines": 670,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._progress_snapshot"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 6,
+        "attribute": 2,
+        "call": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__8__json_ok",
+      "simple_name": "_json_ok",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__8__json_ok",
+      "address": "0x0000000100d291b0",
+      "size_to_next_symbol": 156,
+      "instruction_lines": 39,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._json_ok"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__9__json_err",
+      "simple_name": "_json_err",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__9__json_err",
+      "address": "0x0000000100d2924c",
+      "size_to_next_symbol": 1464,
+      "instruction_lines": 366,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._json_err"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__10__pack_dir",
+      "simple_name": "_pack_dir",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__10__pack_dir",
+      "address": "0x0000000100d29804",
+      "size_to_next_symbol": 2128,
+      "instruction_lines": 532,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._pack_dir"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 4,
+        "attribute": 1,
+        "call": 2,
+        "dict": 1,
+        "sequence": 1,
+        "string": 1,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$PACK_VERSION",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$PACK_VERSION",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__11__manifest_path",
+      "simple_name": "_manifest_path",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__11__manifest_path",
+      "address": "0x0000000100d2a16c",
+      "size_to_next_symbol": 1184,
+      "instruction_lines": 296,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._manifest_path"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__12__model_path",
+      "simple_name": "_model_path",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__12__model_path",
+      "address": "0x0000000100d2a60c",
+      "size_to_next_symbol": 1268,
+      "instruction_lines": 317,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024be2bc",
+          "cold_index": 1,
+          "size_to_next_symbol": 80
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._model_path"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$MODEL_FILENAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__12__model_path.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__12__model_path.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$MODEL_FILENAME",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__13__reid_model_path",
+      "simple_name": "_reid_model_path",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__13__reid_model_path",
+      "address": "0x0000000100d2ac18",
+      "size_to_next_symbol": 1268,
+      "instruction_lines": 317,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024be30c",
+          "cold_index": 1,
+          "size_to_next_symbol": 80
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._reid_model_path"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$REID_MODEL_FILENAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__13__reid_model_path.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__13__reid_model_path.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$REID_MODEL_FILENAME",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__14__sha256",
+      "simple_name": "_sha256",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__14__sha256",
+      "address": "0x0000000100d2b224",
+      "size_to_next_symbol": 3896,
+      "instruction_lines": 974,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024be35c",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._sha256"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 9,
+        "call": 7,
+        "attribute": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_OPEN",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$person_replacement_model_pack_route_service$$$function__14__sha256$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ITER2",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__14__sha256.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$person_replacement_model_pack_route_service$$$function__14__sha256$$$function__1_lambda",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__14__sha256$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__14__sha256$$$function__1_lambda",
+      "address": "0x0000000100d2c288",
+      "size_to_next_symbol": 1172,
+      "instruction_lines": 293,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "call": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__15__source_label",
+      "simple_name": "_source_label",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__15__source_label",
+      "address": "0x0000000100d2c71c",
+      "size_to_next_symbol": 2356,
+      "instruction_lines": 589,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._source_label"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "call": 3,
+        "string": 2,
+        "exception": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$urllib",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$urllib",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__16__download_to_file",
+      "simple_name": "_download_to_file",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__16__download_to_file",
+      "address": "0x0000000100d2d168",
+      "size_to_next_symbol": 7412,
+      "instruction_lines": 1853,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024be3fc",
+          "cold_index": 1,
+          "size_to_next_symbol": 160
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._download_to_file"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "exception": 19,
+        "call": 16,
+        "string": 5,
+        "comparison": 2,
+        "dict": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__16__download_to_file.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$urllib",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__17__read_valid_manifest",
+      "simple_name": "_read_valid_manifest",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__17__read_valid_manifest",
+      "address": "0x0000000100d2ee5c",
+      "size_to_next_symbol": 11716,
+      "instruction_lines": 2929,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._read_valid_manifest"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 24,
+        "call": 29,
+        "comparison": 19,
+        "exception": 23,
+        "string": 9,
+        "sequence": 3,
+        "filesystem": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 24
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 15
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 13
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 12
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$MODEL_FILENAME",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$MODEL_FILENAME",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$REID_MODEL_FILENAME",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$PACK_ID",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$PACK_VERSION",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$LICENSE",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$MODEL_ID",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$REID_MODEL_ID",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__18__mark_installed_progress",
+      "simple_name": "_mark_installed_progress",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__18__mark_installed_progress",
+      "address": "0x0000000100d32198",
+      "size_to_next_symbol": 2976,
+      "instruction_lines": 744,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._mark_installed_progress"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "dict": 2,
+        "call": 5,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__19__orientation_model_metadata",
+      "simple_name": "_orientation_model_metadata",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__19__orientation_model_metadata",
+      "address": "0x0000000100d32d38",
+      "size_to_next_symbol": 3304,
+      "instruction_lines": 826,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._orientation_model_metadata"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "exception": 10,
+        "call": 2,
+        "comparison": 3,
+        "sequence": 3,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 10
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_MODEL_FILENAME",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_MODEL_ID",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_MODEL_FILENAME",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_MODEL_ID",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_LABELS",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__20__status_payload",
+      "simple_name": "_status_payload",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__20__status_payload",
+      "address": "0x0000000100d33c50",
+      "size_to_next_symbol": 6308,
+      "instruction_lines": 1577,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._status_payload"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 10,
+        "call": 11,
+        "exception": 6,
+        "comparison": 1,
+        "string": 1,
+        "sequence": 2,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 11
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 10
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 5
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$PACK_VERSION",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_DETECTION_ENABLED",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$PACK_ID",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$PACK_VERSION",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_DETECTION_ENABLED",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$PACK_ID",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__21__download_from_sources",
+      "simple_name": "_download_from_sources",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__21__download_from_sources",
+      "address": "0x0000000100d356f0",
+      "size_to_next_symbol": 16540,
+      "instruction_lines": 4135,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024be49c",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._download_from_sources"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "string": 29,
+        "exception": 27,
+        "attribute": 12,
+        "call": 18,
+        "sequence": 6,
+        "filesystem": 4,
+        "subscript": 2,
+        "iteration": 3,
+        "comparison": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 21
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 21
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 13
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 12
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 9
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 3
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_OBJECT",
+          "count": 3
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_OS_PATH_FILE_EXISTS",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__21__download_from_sources.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__21__download_from_sources$$$function__1_on_chunk",
+      "simple_name": "on_chunk",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__21__download_from_sources$$$function__1_on_chunk",
+      "address": "0x0000000100d39ca8",
+      "size_to_next_symbol": 3676,
+      "instruction_lines": 919,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024be5b8",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024be5c8",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._download_from_sources.<locals>.on_chunk"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "string": 6,
+        "call": 3,
+        "exception": 3,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 6
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_INPLACE_OPERATION_ADD_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__21__download_from_sources$$$function__1_on_chunk.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__21__download_from_sources$$$function__1_on_chunk.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__21__download_from_sources$$$function__1_on_chunk.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__21__download_from_sources$$$function__1_on_chunk.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__22__install",
+      "simple_name": "_install",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__22__install",
+      "address": "0x0000000100d3ab04",
+      "size_to_next_symbol": 14920,
+      "instruction_lines": 3730,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._install"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 27,
+        "exception": 31,
+        "call": 31,
+        "filesystem": 8,
+        "iteration": 8,
+        "sequence": 6,
+        "string": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 29
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 27
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 17
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 4
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$MODEL_FILENAME",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$REID_MODEL_FILENAME",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_OS_PATH_FILE_ISDIR",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$MODEL_FILENAME",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$REID_MODEL_FILENAME",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$PACK_VERSION",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$shutil",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_DETECTION_ENABLED",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$tempfile",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$PACK_ID",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$LICENSE",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$MODEL_ID",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$REID_MODEL_ID",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__23__parse_json_body",
+      "simple_name": "_parse_json_body",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__23__parse_json_body",
+      "address": "0x0000000100d3e77c",
+      "size_to_next_symbol": 3448,
+      "instruction_lines": 862,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._parse_json_body"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 5,
+        "exception": 10,
+        "sequence": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_CAUSE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$json",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__24__resolve_image_path",
+      "simple_name": "_resolve_image_path",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__24__resolve_image_path",
+      "address": "0x0000000100d3f4f4",
+      "size_to_next_symbol": 2432,
+      "instruction_lines": 608,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._resolve_image_path"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "call": 4,
+        "exception": 4,
+        "attribute": 1,
+        "string": 1,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_FILE_ISFILE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__25__get_cv2",
+      "simple_name": "_get_cv2",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__25__get_cv2",
+      "address": "0x0000000100d3fe74",
+      "size_to_next_symbol": 1912,
+      "instruction_lines": 478,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._get_cv2"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 7,
+        "attribute": 3,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_MODULE5",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_CAUSE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__26__get_network",
+      "simple_name": "_get_network",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__26__get_network",
+      "address": "0x0000000100d405ec",
+      "size_to_next_symbol": 2216,
+      "instruction_lines": 554,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._get_network"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "call": 4,
+        "exception": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__27__get_reid_network",
+      "simple_name": "_get_reid_network",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__27__get_reid_network",
+      "address": "0x0000000100d40fac",
+      "size_to_next_symbol": 2216,
+      "instruction_lines": 554,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._get_reid_network"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "call": 4,
+        "exception": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__28__get_orientation_network",
+      "simple_name": "_get_orientation_network",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__28__get_orientation_network",
+      "address": "0x0000000100d41854",
+      "size_to_next_symbol": 2388,
+      "instruction_lines": 597,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._get_orientation_network"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "call": 5,
+        "exception": 5
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__29__read_image",
+      "simple_name": "_read_image",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__29__read_image",
+      "address": "0x0000000100d421a8",
+      "size_to_next_symbol": 2380,
+      "instruction_lines": 595,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._read_image"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "exception": 5,
+        "call": 5,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__30__normalise_bbox",
+      "simple_name": "_normalise_bbox",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__30__normalise_bbox",
+      "address": "0x0000000100d42af4",
+      "size_to_next_symbol": 5640,
+      "instruction_lines": 1410,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024be5d8",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024be5e8",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024be5f8",
+          "cold_index": 3,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024be608",
+          "cold_index": 4,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024be618",
+          "cold_index": 5,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024be628",
+          "cold_index": 6,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024be638",
+          "cold_index": 7,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024be648",
+          "cold_index": 8,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._normalise_bbox"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "call": 13,
+        "attribute": 4,
+        "exception": 3,
+        "comparison": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 8
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 8
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_FLOAT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_FLOAT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__30__normalise_bbox.cold.8",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__30__normalise_bbox.cold.7",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__30__normalise_bbox.cold.6",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__30__normalise_bbox.cold.5",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__30__normalise_bbox.cold.8",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__30__normalise_bbox.cold.7",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__30__normalise_bbox.cold.6",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__30__normalise_bbox.cold.5",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__30__normalise_bbox.cold.4",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__30__normalise_bbox.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__30__normalise_bbox.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__30__normalise_bbox.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__31__expand_detection_bbox",
+      "simple_name": "_expand_detection_bbox",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__31__expand_detection_bbox",
+      "address": "0x0000000100d440fc",
+      "size_to_next_symbol": 3904,
+      "instruction_lines": 976,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._expand_detection_bbox"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "subscript": 4,
+        "call": 5,
+        "exception": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 4
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_OBJECT",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_OBJECT",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$DETECTION_BBOX_PADDING_RATIO",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$DETECTION_BBOX_PADDING_RATIO",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__32__extract_reid_embedding",
+      "simple_name": "_extract_reid_embedding",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__32__extract_reid_embedding",
+      "address": "0x0000000100d45154",
+      "size_to_next_symbol": 16276,
+      "instruction_lines": 4069,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024be658",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024be6c0",
+          "cold_index": 2,
+          "size_to_next_symbol": 108
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._extract_reid_embedding"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 18,
+        "exception": 21,
+        "subscript": 8,
+        "call": 31,
+        "comparison": 8,
+        "sequence": 2,
+        "iteration": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 18
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 13
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 12
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 8
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 8
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_OBJECT",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 7
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_OBJECT_OBJECT",
+          "count": 6
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_OBJECT",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 4
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_FLOAT",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_OBJECT_FLOAT",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_FLOAT",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_LT_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Slice_New",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__32__extract_reid_embedding.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__32__extract_reid_embedding.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__33__resolve_person_orientation",
+      "simple_name": "_resolve_person_orientation",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__33__resolve_person_orientation",
+      "address": "0x0000000100d490e8",
+      "size_to_next_symbol": 7312,
+      "instruction_lines": 1828,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._resolve_person_orientation"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 23,
+        "attribute": 7,
+        "call": 15,
+        "subscript": 5,
+        "comparison": 7,
+        "string": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 20
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 12
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 6
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_LABELS",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 5
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_GE_NBOOL_OBJECT_OBJECT",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_CONFIDENCE_THRESHOLD",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 12
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_LABELS",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_CONFIDENCE_THRESHOLD",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_TORSO_OVERRIDE_MARGIN",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__34__classify_person_orientation",
+      "simple_name": "_classify_person_orientation",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__34__classify_person_orientation",
+      "address": "0x0000000100d4afa8",
+      "size_to_next_symbol": 19432,
+      "instruction_lines": 4858,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024be72c",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024be794",
+          "cold_index": 2,
+          "size_to_next_symbol": 108
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._classify_person_orientation"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 24,
+        "exception": 28,
+        "subscript": 14,
+        "call": 35,
+        "iteration": 14,
+        "comparison": 5,
+        "sequence": 5,
+        "string": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 24
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 16
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 13
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 11
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_OBJECT_OBJECT",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 9
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 8
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 8
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_OBJECT",
+          "count": 7
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 6
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_OBJECT",
+          "count": 5
+        },
+        {
+          "symbol": "_RICH_COMPARE_LT_NBOOL_OBJECT_LONG",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__34__classify_person_orientation.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__34__classify_person_orientation.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 13
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_TORSO_TOP_RATIO",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_TORSO_BOTTOM_RATIO",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_MODEL_ID",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__35__decode_yolox_people",
+      "simple_name": "_decode_yolox_people",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__35__decode_yolox_people",
+      "address": "0x0000000100d5009c",
+      "size_to_next_symbol": 16224,
+      "instruction_lines": 4056,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024be800",
+          "cold_index": 1,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024be86c",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._decode_yolox_people"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 23,
+        "exception": 24,
+        "subscript": 13,
+        "sequence": 9,
+        "call": 22,
+        "string": 4,
+        "iteration": 6,
+        "comparison": 6
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 23
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 15
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 15
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 9
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 5
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_OBJECT_OBJECT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_FLOORDIV_OBJECT_LONG_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__35__decode_yolox_people.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__35__decode_yolox_people.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 15
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__36__detect_people_in_image",
+      "simple_name": "_detect_people_in_image",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__36__detect_people_in_image",
+      "address": "0x0000000100d53ffc",
+      "size_to_next_symbol": 17192,
+      "instruction_lines": 4298,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._detect_people_in_image"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "call": 32,
+        "attribute": 8,
+        "exception": 25,
+        "subscript": 8,
+        "iteration": 12,
+        "string": 5,
+        "sequence": 4,
+        "dict": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 15
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 12
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 12
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_OBJECT",
+          "count": 8
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 6
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 6
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 5
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Slice_New",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$np",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_DETECTION_ENABLED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$person_replacement_model_pack_route_service$$$function__36__detect_people_in_image$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$ORIENTATION_MODEL_ID",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$MODEL_ID",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__36__detect_people_in_image$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__36__detect_people_in_image$$$function__1_lambda",
+      "address": "0x0000000100d584a0",
+      "size_to_next_symbol": 936,
+      "instruction_lines": 234,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__37__detect_people",
+      "simple_name": "_detect_people",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__37__detect_people",
+      "address": "0x0000000100d58848",
+      "size_to_next_symbol": 1904,
+      "instruction_lines": 476,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._detect_people"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 4,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__38_select_video_keyframe",
+      "simple_name": "select_video_keyframe",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__38_select_video_keyframe",
+      "address": "0x0000000100d58fb8",
+      "size_to_next_symbol": 2456,
+      "instruction_lines": 614,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService.select_video_keyframe"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "call": 4,
+        "attribute": 2,
+        "exception": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Function_New",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__38_select_video_keyframe$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__38_select_video_keyframe$$$function__1_lambda",
+      "address": "0x0000000100d59950",
+      "size_to_next_symbol": 1304,
+      "instruction_lines": 326,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__39__identify_people",
+      "simple_name": "_identify_people",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__39__identify_people",
+      "address": "0x0000000100d59e68",
+      "size_to_next_symbol": 25932,
+      "instruction_lines": 6483,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService._identify_people"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 32,
+        "subscript": 20,
+        "call": 43,
+        "string": 18,
+        "exception": 27,
+        "iteration": 27,
+        "sequence": 10,
+        "dict": 4,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 40
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 32
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 24
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 17
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 15
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 12
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 10
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 10
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 10
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 6
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 6
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 6
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 5
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 5
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$associate_person_embeddings",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$person_replacement_model_pack_route_service$$$function__39__identify_people$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$person_replacement_model_pack_route_service$$$function__39__identify_people$$$function__2_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$person_replacement_model_pack_route_service$$$function__39__identify_people$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$person_replacement_model_pack_route_service$REID_MODEL_ID",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__39__identify_people$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__39__identify_people$$$function__1_lambda",
+      "address": "0x0000000100d605b4",
+      "size_to_next_symbol": 936,
+      "instruction_lines": 234,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__39__identify_people$$$function__2_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__39__identify_people$$$function__2_lambda",
+      "address": "0x0000000100d6095c",
+      "size_to_next_symbol": 1184,
+      "instruction_lines": 296,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "call": 2,
+        "exception": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__40_handle_get",
+      "simple_name": "handle_get",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__40_handle_get",
+      "address": "0x0000000100d61584",
+      "size_to_next_symbol": 1436,
+      "instruction_lines": 359,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService.handle_get"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "comparison": 1,
+        "string": 1,
+        "attribute": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.person_replacement_model_pack_route_service",
+      "function_path": "function__41_handle_post",
+      "simple_name": "handle_post",
+      "symbol": "_impl_backend$services$person_replacement_model_pack_route_service$$$function__41_handle_post",
+      "address": "0x0000000100d61b20",
+      "size_to_next_symbol": 14744,
+      "instruction_lines": 3686,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "PersonReplacementModelPackRouteService.handle_post"
+      ],
+      "module_source_paths": [
+        "backend/services/person_replacement_model_pack_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/person-replacement/model-pack/status",
+        "/api/v2/person-replacement/detect",
+        "/api/v2/person-replacement/identify",
+        "/api/v2/person-replacement/model-pack/install"
+      ],
+      "operation_fingerprint": {
+        "attribute": 24,
+        "call": 44,
+        "exception": 23,
+        "sequence": 3,
+        "string": 10,
+        "comparison": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 24
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 18
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 14
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 10
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 9
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 7
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 6
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 5
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 5
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

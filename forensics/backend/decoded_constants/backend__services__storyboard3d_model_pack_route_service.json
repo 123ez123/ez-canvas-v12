@@ -1,0 +1,3770 @@
+{
+  "module": "backend.services.storyboard3d_model_pack_route_service",
+  "declared_count": 469,
+  "decoded_count": 469,
+  "decoded_bytes": 20452,
+  "chunk_size": 20453,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "character-"
+    ],
+    [
+      "craft"
+    ],
+    [
+      "city-"
+    ],
+    [
+      "animal-"
+    ],
+    [
+      "figurine"
+    ],
+    [
+      "vehicle"
+    ],
+    [
+      "-"
+    ],
+    [
+      "state",
+      "totalBytes",
+      "totalSources",
+      "message"
+    ],
+    [
+      "bytes"
+    ],
+    [
+      "state",
+      "downloadedBytes",
+      "percent",
+      "currentSource",
+      "completedSources",
+      "message"
+    ],
+    [
+      "totalBytes"
+    ],
+    [
+      "downloadedBytes"
+    ],
+    [
+      "totalSources"
+    ],
+    [
+      "headers"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "id",
+      "familyId",
+      "name",
+      "category",
+      "size",
+      "colorKey",
+      "format",
+      "url",
+      "sourcePack",
+      "license",
+      "keywords",
+      "tags"
+    ],
+    [
+      "packId"
+    ],
+    [
+      "version"
+    ],
+    [
+      "assets"
+    ],
+    [
+      "sourcePack"
+    ],
+    [
+      "id"
+    ],
+    [
+      "url"
+    ],
+    [
+      "path"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "key"
+    ],
+    [
+      "length"
+    ],
+    [
+      "\\",
+      "/"
+    ],
+    [
+      ".obj"
+    ],
+    [
+      "prefix",
+      "dir"
+    ],
+    [
+      "current_source",
+      "completed_sources"
+    ],
+    [
+      "state",
+      "percent",
+      "currentSource",
+      "completedSources",
+      "message"
+    ],
+    [
+      "percent",
+      "message"
+    ],
+    [
+      "ensure_ascii",
+      "indent"
+    ],
+    [
+      "ignore_errors"
+    ],
+    [
+      "state",
+      "currentSource",
+      "message"
+    ],
+    [
+      "outbound_http_transport"
+    ],
+    [
+      "椅子",
+      "餐厅",
+      "座位",
+      "chair"
+    ],
+    [
+      "椅子",
+      "客厅",
+      "座位",
+      "chair"
+    ],
+    [
+      "椅子",
+      "书房",
+      "办公室",
+      "chair"
+    ],
+    [
+      "椅子",
+      "客厅",
+      "座位",
+      "chair"
+    ],
+    [
+      "桌子",
+      "吃饭",
+      "餐厅",
+      "table"
+    ],
+    [
+      "桌子",
+      "吃饭",
+      "餐厅",
+      "table"
+    ],
+    [
+      "桌子",
+      "客厅",
+      "茶几",
+      "table"
+    ],
+    [
+      "椅子",
+      "吧台",
+      "厨房",
+      "stool"
+    ],
+    [
+      "沙发",
+      "客厅",
+      "座位",
+      "sofa"
+    ],
+    [
+      "椅子",
+      "客厅",
+      "座位",
+      "chair"
+    ],
+    [
+      "床",
+      "卧室",
+      "睡觉",
+      "bed"
+    ],
+    [
+      "床",
+      "卧室",
+      "睡觉",
+      "bed"
+    ],
+    [
+      "书架",
+      "书房",
+      "柜子",
+      "bookcase"
+    ],
+    [
+      "书",
+      "书房",
+      "桌面",
+      "books"
+    ],
+    [
+      "桌子",
+      "书房",
+      "办公室",
+      "desk"
+    ],
+    [
+      "电脑",
+      "办公室",
+      "屏幕",
+      "computer"
+    ],
+    [
+      "电脑",
+      "办公室",
+      "桌面",
+      "laptop"
+    ],
+    [
+      "冰箱",
+      "厨房",
+      "家电",
+      "fridge"
+    ],
+    [
+      "水槽",
+      "厨房",
+      "洗碗",
+      "sink"
+    ],
+    [
+      "灶台",
+      "厨房",
+      "做饭",
+      "stove"
+    ],
+    [
+      "微波炉",
+      "厨房",
+      "家电",
+      "microwave"
+    ],
+    [
+      "橱柜",
+      "厨房",
+      "柜子",
+      "cabinet"
+    ],
+    [
+      "咖啡",
+      "厨房",
+      "家电",
+      "coffee"
+    ],
+    [
+      "洗手池",
+      "浴室",
+      "卫生间",
+      "sink"
+    ],
+    [
+      "浴缸",
+      "浴室",
+      "洗澡",
+      "bathtub"
+    ],
+    [
+      "马桶",
+      "浴室",
+      "卫生间",
+      "toilet"
+    ],
+    [
+      "灯",
+      "客厅",
+      "照明",
+      "lamp"
+    ],
+    [
+      "灯",
+      "卧室",
+      "桌面",
+      "lamp"
+    ],
+    [
+      "风扇",
+      "吊顶",
+      "室内",
+      "fan"
+    ],
+    [
+      "植物",
+      "室内",
+      "装饰",
+      "plant"
+    ],
+    [
+      "植物",
+      "室内",
+      "装饰",
+      "plant"
+    ],
+    [
+      "电视",
+      "客厅",
+      "屏幕",
+      "television"
+    ],
+    [
+      "地毯",
+      "客厅",
+      "地面",
+      "rug"
+    ],
+    [
+      "墙",
+      "房间",
+      "室内",
+      "wall"
+    ],
+    [
+      "门",
+      "门框",
+      "房间",
+      "door"
+    ],
+    [
+      "碗",
+      "餐具",
+      "吃饭",
+      "bowl"
+    ],
+    [
+      "汤",
+      "碗",
+      "吃饭",
+      "soup"
+    ],
+    [
+      "盘子",
+      "餐具",
+      "吃饭",
+      "plate"
+    ],
+    [
+      "杯子",
+      "饮料",
+      "餐具",
+      "cup"
+    ],
+    [
+      "咖啡",
+      "杯子",
+      "早餐",
+      "coffee"
+    ],
+    [
+      "面包",
+      "早餐",
+      "食物",
+      "bread"
+    ],
+    [
+      "汉堡",
+      "快餐",
+      "食物",
+      "burger"
+    ],
+    [
+      "苹果",
+      "水果",
+      "食物",
+      "apple"
+    ],
+    [
+      "香蕉",
+      "水果",
+      "食物",
+      "banana"
+    ],
+    [
+      "胡萝卜",
+      "蔬菜",
+      "食物",
+      "carrot"
+    ],
+    [
+      "鸡蛋",
+      "早餐",
+      "食物",
+      "egg"
+    ],
+    [
+      "锅",
+      "厨房",
+      "做饭",
+      "pan"
+    ],
+    [
+      "刀",
+      "厨房",
+      "做饭",
+      "knife"
+    ],
+    [
+      "杯子",
+      "饮料",
+      "餐具",
+      "glass"
+    ],
+    [
+      "油",
+      "瓶子",
+      "厨房",
+      "bottle"
+    ],
+    [
+      "披萨",
+      "聚餐",
+      "食物",
+      "pizza"
+    ],
+    [
+      "地板",
+      "房间",
+      "建筑",
+      "floor"
+    ],
+    [
+      "地板",
+      "房间",
+      "建筑",
+      "floor"
+    ],
+    [
+      "墙",
+      "房间",
+      "建筑",
+      "wall"
+    ],
+    [
+      "墙",
+      "隔断",
+      "建筑",
+      "wall"
+    ],
+    [
+      "墙角",
+      "房间",
+      "建筑",
+      "wall"
+    ],
+    [
+      "门",
+      "门洞",
+      "房间",
+      "door"
+    ],
+    [
+      "窗户",
+      "墙",
+      "房间",
+      "window"
+    ],
+    [
+      "楼梯",
+      "建筑",
+      "台阶",
+      "stairs"
+    ],
+    [
+      "柱子",
+      "建筑",
+      "支撑",
+      "column"
+    ],
+    [
+      "屋顶",
+      "建筑",
+      "房屋",
+      "roof"
+    ],
+    [
+      "人物",
+      "人",
+      "角色",
+      "站立",
+      "person"
+    ],
+    [
+      "人物",
+      "人",
+      "角色",
+      "person"
+    ],
+    [
+      "狗",
+      "宠物",
+      "动物",
+      "dog"
+    ],
+    [
+      "马",
+      "动物",
+      "户外",
+      "horse"
+    ],
+    [
+      "箱子",
+      "货物",
+      "道具",
+      "crate"
+    ],
+    [
+      "方块",
+      "占位",
+      "道具",
+      "cube"
+    ],
+    [
+      "汽车",
+      "车辆",
+      "道路",
+      "car"
+    ],
+    [
+      "汽车",
+      "敞篷车",
+      "车辆",
+      "car"
+    ],
+    [
+      "车库",
+      "门",
+      "建筑",
+      "garage"
+    ],
+    [
+      "室内",
+      "家居",
+      "房间"
+    ],
+    [
+      "餐饮",
+      "吃饭",
+      "厨房"
+    ],
+    [
+      "建筑",
+      "房屋",
+      "室内"
+    ],
+    [
+      "预演",
+      "占位",
+      "通用"
+    ],
+    [
+      "自然",
+      "户外",
+      "树林",
+      "植物",
+      "岩石"
+    ],
+    [
+      "城市",
+      "道路",
+      "街道",
+      "公路",
+      "桥梁"
+    ],
+    [
+      "城市",
+      "商业",
+      "办公楼",
+      "商店",
+      "高楼"
+    ],
+    [
+      "城市",
+      "郊区",
+      "住宅",
+      "房屋",
+      "社区"
+    ],
+    [
+      "城市",
+      "工业",
+      "工厂",
+      "仓库"
+    ],
+    [
+      "汽车",
+      "车辆",
+      "交通",
+      "道路"
+    ],
+    [
+      "人物",
+      "角色",
+      "人群",
+      "占位"
+    ],
+    [
+      "动物",
+      "宠物",
+      "小动物"
+    ],
+    [
+      "奇幻",
+      "城镇",
+      "中世纪",
+      "村庄",
+      "建筑"
+    ],
+    [
+      "墓地",
+      "恐怖",
+      "亡灵",
+      "万圣节",
+      "建筑"
+    ],
+    [
+      "海盗",
+      "海洋",
+      "船只",
+      "港口",
+      "城堡"
+    ],
+    [
+      "太空",
+      "科幻",
+      "宇航员",
+      "飞船",
+      "基地"
+    ],
+    [
+      "地下城",
+      "地牢",
+      "奇幻",
+      "室内",
+      "建筑"
+    ],
+    [
+      "铁路",
+      "火车",
+      "轨道",
+      "车站",
+      "交通"
+    ],
+    [
+      ".0",
+      "source"
+    ],
+    [
+      ".0",
+      "item",
+      "model_root"
+    ],
+    [
+      ".0",
+      "token"
+    ],
+    [
+      "item"
+    ],
+    [
+      "source"
+    ],
+    [
+      "self",
+      "assets_dir_getter",
+      "download_file"
+    ],
+    [
+      "source",
+      "filename",
+      "category",
+      "name",
+      "keywords",
+      "source_dir"
+    ],
+    [
+      "self",
+      "sources",
+      "total_bytes"
+    ],
+    [
+      "source",
+      "filename",
+      "tokens",
+      "lowered"
+    ],
+    [
+      "source",
+      "member_name",
+      "core_asset",
+      "raw_filename",
+      "safe_filename",
+      "category",
+      "category_label",
+      "tokens",
+      "readable_name",
+      "translated_tokens",
+      "keywords"
+    ],
+    [
+      "cls",
+      "url",
+      "target_path",
+      "on_chunk",
+      "request",
+      "total",
+      "response",
+      "output",
+      "chunk"
+    ],
+    [
+      "self",
+      "archives",
+      "staging_dir",
+      "models_dir",
+      "installed_assets",
+      "source_id",
+      "expected_count",
+      "archive_path",
+      "output_dir",
+      "archive",
+      "model_root",
+      "members",
+      "member",
+      "member_name",
+      "asset",
+      "target",
+      "source",
+      "output",
+      "public_asset"
+    ],
+    [
+      "filename",
+      "expanded"
+    ],
+    [
+      "self",
+      "existing",
+      "sources",
+      "pack_dir",
+      "parent_dir",
+      "staging_dir",
+      "archives",
+      "archive_dir",
+      "downloaded_bytes",
+      "source_index",
+      "source",
+      "archive_path",
+      "source_downloaded",
+      "on_chunk",
+      "verify_percent",
+      "installed_assets",
+      "manifest",
+      "manifest_path",
+      "output"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "self"
+    ],
+    [
+      "self",
+      "progress",
+      "total_bytes",
+      "downloaded_bytes"
+    ],
+    [
+      "overrides",
+      "progress"
+    ],
+    [
+      "asset",
+      "source",
+      "filename",
+      "keywords"
+    ],
+    [
+      "asset"
+    ],
+    [
+      "self",
+      "manifest_path",
+      "source",
+      "manifest",
+      "assets",
+      "pack_dir",
+      "source_counts",
+      "asset_ids",
+      "required_fields",
+      "asset",
+      "source_id",
+      "asset_id",
+      "expected_url_prefix",
+      "relative_path",
+      "candidate"
+    ],
+    [
+      "filename"
+    ],
+    [
+      "self",
+      "downloaded_bytes",
+      "current_source",
+      "completed_sources",
+      "progress",
+      "total_bytes",
+      "percent"
+    ],
+    [
+      "self",
+      "updates"
+    ],
+    [
+      "path",
+      "digest",
+      "source",
+      "chunk"
+    ],
+    [
+      "self",
+      "manifest",
+      "progress"
+    ],
+    [
+      "self",
+      "handler",
+      "path"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "body",
+      "payload",
+      "exc",
+      "message"
+    ],
+    [
+      "chunk_bytes",
+      "source_id",
+      "source_downloaded",
+      "self",
+      "downloaded_bytes",
+      "source_index"
+    ],
+    [
+      "downloaded_bytes",
+      "self",
+      "source_downloaded",
+      "source_index"
+    ]
+  ],
+  "constants": [
+    "furniture",
+    "Models",
+    "Models/OBJ format",
+    "id",
+    "kenney-",
+    "-",
+    "sourcePack",
+    "archiveMember",
+    ".obj",
+    "filename",
+    "category",
+    "keywords",
+    "re",
+    "sub",
+    "([a-z0-9])([A-Z])",
+    "\\1 \\2",
+    "[^A-Za-z0-9]+",
+    "_filename_tokens",
+    "food",
+    "intersection",
+    {
+      "_type": "set",
+      "items": [
+        "mug",
+        "utensil",
+        "bowl",
+        "plate",
+        "chopstick",
+        "glass",
+        "saucer",
+        "cup"
+      ]
+    },
+    "tableware",
+    {
+      "_type": "set",
+      "items": [
+        "knife",
+        "pan",
+        "spatula",
+        "slicer",
+        "cooking",
+        "rollingpin",
+        "cutter",
+        "pot",
+        "steamer",
+        "shaker",
+        "spoon",
+        "whisk"
+      ]
+    },
+    "kitchenware",
+    "building",
+    "structure",
+    "nature",
+    "blocky-characters",
+    "character",
+    "cube-pets",
+    "animal",
+    "modular-dungeon",
+    "fantasy-town",
+    {
+      "_type": "set",
+      "items": [
+        "rock",
+        "hedge",
+        "tree"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "cart",
+        "wagon"
+      ]
+    },
+    "vehicle",
+    {
+      "_type": "set",
+      "items": [
+        "flag",
+        "banner"
+      ]
+    },
+    "decoration",
+    {
+      "_type": "set",
+      "items": [
+        "lamp",
+        "lantern"
+      ]
+    },
+    "lighting",
+    {
+      "_type": "set",
+      "items": [
+        "fountain",
+        "road",
+        "floor",
+        "fence",
+        "pillar",
+        "balcony",
+        "bridge",
+        "building",
+        "roof",
+        "gate",
+        "stairs",
+        "door",
+        "window",
+        "wall"
+      ]
+    },
+    "prop",
+    "graveyard",
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "character-"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "rock",
+        "grass",
+        "tree",
+        "pine"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "lamp",
+        "lightpost",
+        "lantern",
+        "candle",
+        "fire"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "road",
+        "fence",
+        "pillar",
+        "roof",
+        "gate",
+        "stairs",
+        "crypt",
+        "wall"
+      ]
+    },
+    "pirate",
+    {
+      "_type": "set",
+      "items": [
+        "ship",
+        "boat"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "rock",
+        "grass",
+        "palm",
+        "tree"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "mast",
+        "platform",
+        "structure",
+        "castle",
+        "tower",
+        "dock",
+        "wall"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "flag"
+      ]
+    },
+    "space",
+    {
+      "_type": "set",
+      "items": [
+        "astronaut",
+        "alien"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "craft"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "monorail",
+        "train"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "screen",
+        "machine",
+        "computer"
+      ]
+    },
+    "electronics",
+    {
+      "_type": "set",
+      "items": [
+        "rock",
+        "meteor",
+        "crater",
+        "planet"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "hangar",
+        "rail",
+        "corridor",
+        "pipe",
+        "track",
+        "platform",
+        "gate",
+        "wall"
+      ]
+    },
+    "train",
+    {
+      "_type": "set",
+      "items": [
+        "tram",
+        "wagon",
+        "train",
+        "diesel",
+        "locomotive",
+        "carriage"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "rail",
+        "railroad",
+        "track"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "city-"
+      ]
+    },
+    "car",
+    {
+      "_type": "set",
+      "items": [
+        "suv",
+        "car",
+        "sedan",
+        "police",
+        "truck",
+        "hatchback",
+        "van",
+        "taxi",
+        "ambulance"
+      ]
+    },
+    "prototype",
+    {
+      "_type": "tuple",
+      "items": [
+        "animal-"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "figurine"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "vehicle"
+      ]
+    },
+    "wheelchair",
+    {
+      "_type": "set",
+      "items": [
+        "floor",
+        "wall",
+        "column",
+        "stairs",
+        "ladder",
+        "door"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "microwave",
+        "dryer",
+        "fridge",
+        "toilet",
+        "stove",
+        "sink",
+        "washer"
+      ]
+    },
+    "appliance",
+    {
+      "_type": "set",
+      "items": [
+        "television",
+        "radio",
+        "computer",
+        "speaker",
+        "laptop"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "lamp"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "floor",
+        "doorway",
+        "paneling",
+        "window",
+        "wall"
+      ]
+    },
+    {
+      "_type": "set",
+      "items": [
+        "plant",
+        "pillow",
+        "bear",
+        "rack",
+        "mirror",
+        "trashcan",
+        "fan",
+        "box",
+        "rug",
+        "books"
+      ]
+    },
+    "[^A-Za-z0-9_-]+",
+    "strip",
+    {
+      "_type": "tuple",
+      "items": [
+        "-"
+      ]
+    },
+    "CORE_ASSET_METADATA",
+    "splitext",
+    "_safe_filename",
+    "_classify_asset",
+    "CATEGORY_LABELS",
+    " ",
+    "TOKEN_KEYWORDS_ZH",
+    "SOURCE_KEYWORDS",
+    " · ",
+    "capitalize",
+    "<genexpr>",
+    "_discovered_asset.<locals>.<genexpr>",
+    "EXPECTED_ASSET_COUNTS",
+    "values",
+    "_get_assets_dir",
+    "_download_file",
+    "threading",
+    "Lock",
+    "_install_lock",
+    "RLock",
+    "_progress_lock",
+    "_new_progress",
+    "_install_progress",
+    "state",
+    "idle",
+    "downloadedBytes",
+    "totalBytes",
+    "DOWNLOAD_BYTES",
+    "percent",
+    "currentSource",
+    "completedSources",
+    "totalSources",
+    "SOURCE_PACKAGES",
+    "message",
+    "等待下载模型包",
+    "update",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "_set_progress",
+    "downloading",
+    "正在下载模型包",
+    {
+      "_type": "tuple",
+      "items": [
+        "state",
+        "totalBytes",
+        "totalSources",
+        "message"
+      ]
+    },
+    "max",
+    {
+      "_type": "tuple",
+      "items": [
+        "bytes"
+      ]
+    },
+    "Storyboard3DModelPackRouteService._begin_install_progress.<locals>.<genexpr>",
+    "_progress_snapshot",
+    "min",
+    92,
+    "正在下载模型包：",
+    {
+      "_type": "tuple",
+      "items": [
+        "state",
+        "downloadedBytes",
+        "percent",
+        "currentSource",
+        "completedSources",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "totalBytes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "downloadedBytes"
+      ]
+    },
+    "complete",
+    100,
+    {
+      "_type": "tuple",
+      "items": [
+        "totalSources"
+      ]
+    },
+    "模型包安装完成",
+    "kind",
+    "json_ok",
+    "data",
+    "json_err",
+    "code",
+    "join",
+    "PACK_DIRNAME",
+    "v",
+    "PACK_VERSION",
+    "_pack_dir",
+    "manifest.json",
+    "urllib",
+    "request",
+    "Request",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "User-Agent": "AI-Canvas-Storyboard3D-Model-Pack/1.0"
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "headers"
+      ]
+    },
+    "outbound_http_transport",
+    "urlopen",
+    {
+      "_type": "tuple",
+      "items": [
+        60
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    "wb",
+    "response",
+    {
+      "_type": "tuple",
+      "items": [
+        262144
+      ]
+    },
+    "total",
+    "cls",
+    "_MAX_ARCHIVE_BYTES",
+    "模型包压缩文件超过安全大小限制",
+    "output",
+    "write",
+    "on_chunk",
+    "hashlib",
+    "sha256",
+    "<lambda>",
+    "Storyboard3DModelPackRouteService._sha256.<locals>.<lambda>",
+    "digest",
+    "hexdigest",
+    "source",
+    {
+      "_type": "tuple",
+      "items": [
+        1048576
+      ]
+    },
+    "familyId",
+    "size",
+    "medium",
+    "colorKey",
+    "blue",
+    "obj",
+    "url",
+    "/data/assets/",
+    "/v",
+    "/models/",
+    "license",
+    "CC0-1.0",
+    "tags",
+    {
+      "_type": "tuple",
+      "items": [
+        "id",
+        "familyId",
+        "name",
+        "category",
+        "size",
+        "colorKey",
+        "format",
+        "url",
+        "sourcePack",
+        "license",
+        "keywords",
+        "tags"
+      ]
+    },
+    "_manifest_path",
+    "utf-8",
+    "json",
+    "load",
+    "manifest",
+    {
+      "_type": "tuple",
+      "items": [
+        "packId"
+      ]
+    },
+    "PACK_ID",
+    {
+      "_type": "tuple",
+      "items": [
+        "version"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "assets"
+      ]
+    },
+    "_expected_asset_count",
+    {
+      "_type": "set",
+      "items": [
+        "path",
+        "size",
+        "tags",
+        "category",
+        "familyId",
+        "id",
+        "colorKey",
+        "keywords",
+        "name",
+        "format",
+        "sourcePack",
+        "license",
+        "url"
+      ]
+    },
+    "required_fields",
+    "issubset",
+    {
+      "_type": "tuple",
+      "items": [
+        "sourcePack"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "id"
+      ]
+    },
+    "source_counts",
+    "asset_ids",
+    {
+      "_type": "tuple",
+      "items": [
+        "url"
+      ]
+    },
+    "add",
+    {
+      "_type": "tuple",
+      "items": [
+        "path"
+      ]
+    },
+    "pack_dir",
+    "commonpath",
+    "JSONDecodeError",
+    "_read_valid_manifest",
+    "_mark_installed_progress",
+    "success",
+    "installed",
+    "packId",
+    "version",
+    "requiredVersion",
+    "downloadBytes",
+    "assetCount",
+    "installProgress",
+    "assets",
+    "self",
+    "_public_manifest_asset",
+    "models",
+    "items",
+    "models_dir",
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    "zipfile",
+    "ZipFile",
+    "SOURCE_MODEL_ROOTS",
+    "sorted",
+    "infolist",
+    "Storyboard3DModelPackRouteService._extract_selected_assets.<locals>.<lambda>",
+    {
+      "_type": "tuple",
+      "items": [
+        "key"
+      ]
+    },
+    "模型包资源数量异常：",
+    "，预期 ",
+    "，实际 ",
+    "_discovered_asset",
+    "source_id",
+    "file_size",
+    "_MAX_ASSET_BYTES",
+    "模型资源大小异常：",
+    "output_dir",
+    "模型包包含不安全路径",
+    "archive",
+    "shutil",
+    "copyfileobj",
+    {
+      "_type": "tuple",
+      "items": [
+        "length"
+      ]
+    },
+    "_public_asset",
+    "relpath",
+    "staging_dir",
+    "replace",
+    {
+      "_type": "tuple",
+      "items": [
+        "\\",
+        "/"
+      ]
+    },
+    "installed_assets",
+    "append",
+    "is_dir",
+    "model_root",
+    "endswith",
+    {
+      "_type": "tuple",
+      "items": [
+        ".obj"
+      ]
+    },
+    "Storyboard3DModelPackRouteService._extract_selected_assets.<locals>.<genexpr>",
+    "_status_payload",
+    "_begin_install_progress",
+    "tempfile",
+    "mkdtemp",
+    ".v",
+    "-install-",
+    {
+      "_type": "tuple",
+      "items": [
+        "prefix",
+        "dir"
+      ]
+    },
+    "archives",
+    "archive_dir",
+    ".zip",
+    "Storyboard3DModelPackRouteService._install.<locals>.on_chunk",
+    "_set_download_progress",
+    "downloaded_bytes",
+    {
+      "_type": "tuple",
+      "items": [
+        "current_source",
+        "completed_sources"
+      ]
+    },
+    "_download_to_file",
+    "getsize",
+    "source_downloaded",
+    4,
+    "verifying",
+    96,
+    "正在校验模型包：",
+    {
+      "_type": "tuple",
+      "items": [
+        "state",
+        "percent",
+        "currentSource",
+        "completedSources",
+        "message"
+      ]
+    },
+    "_sha256",
+    "模型包校验失败：",
+    "extracting",
+    97,
+    "正在解压模型资源",
+    "_extract_selected_assets",
+    {
+      "_type": "tuple",
+      "items": [
+        99,
+        "正在写入模型清单"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "percent",
+        "message"
+      ]
+    },
+    "rmtree",
+    "schemaVersion",
+    "attribution",
+    "Kenney (CC0); package source URLs and hashes are recorded below",
+    "sources",
+    "dump",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        2
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii",
+        "indent"
+      ]
+    },
+    "flush",
+    "fsync",
+    "fileno",
+    {
+      "_type": "tuple",
+      "items": [
+        "ignore_errors"
+      ]
+    },
+    "source_index",
+    "/api/v2/storyboard3d/model-pack/status",
+    "_json_ok",
+    "/api/v2/storyboard3d/model-pack/install",
+    "_install",
+    "payload",
+    "3D 模型包安装失败：",
+    "error",
+    {
+      "_type": "tuple",
+      "items": [
+        "state",
+        "currentSource",
+        "message"
+      ]
+    },
+    "_json_err",
+    502,
+    "origin",
+    "has_location",
+    "os",
+    "urllib.request",
+    "backend.services",
+    {
+      "_type": "tuple",
+      "items": [
+        "outbound_http_transport"
+      ]
+    },
+    "storyboard3d-kenney-cc0",
+    "3",
+    "storyboard3d-model-pack",
+    77193022,
+    {
+      "furniture": 120,
+      "food": 200,
+      "building": 79,
+      "prototype": 145,
+      "nature": 329,
+      "city-roads": 72,
+      "city-commercial": 41,
+      "city-suburban": 40,
+      "city-industrial": 25,
+      "car": 50,
+      "blocky-characters": 18,
+      "cube-pets": 24,
+      "fantasy-town": 167,
+      "graveyard": 91,
+      "pirate": 72,
+      "space": 153,
+      "modular-dungeon": 39,
+      "train": 103
+    },
+    {
+      "furniture": "Models/",
+      "food": "Models/OBJ format/",
+      "building": "Models/OBJ format/",
+      "prototype": "Models/OBJ format/",
+      "nature": "Models/OBJ format/",
+      "city-roads": "Models/OBJ format/",
+      "city-commercial": "Models/OBJ format/",
+      "city-suburban": "Models/OBJ format/",
+      "city-industrial": "Models/OBJ format/",
+      "car": "Models/OBJ format/",
+      "blocky-characters": "Models/OBJ format/",
+      "cube-pets": "Models/OBJ format/",
+      "fantasy-town": "Models/OBJ format/",
+      "graveyard": "Models/OBJ format/",
+      "pirate": "Models/OBJ format/",
+      "space": "Models/OBJ format/",
+      "modular-dungeon": "Models/OBJ format/",
+      "train": "Models/OBJ format/"
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "id": "furniture",
+          "url": "https://opengameart.org/sites/default/files/kenney_furniturePack.zip",
+          "sha256": "68afa4e6dc8a53942379fb47f1e84ec735d46b77bb1c1ceb968e245693dde067",
+          "bytes": 5580414
+        },
+        {
+          "id": "food",
+          "url": "https://opengameart.org/sites/default/files/kenney_food-kit.zip",
+          "sha256": "cdad90853682499b94c9fda2f87678b24bfd8f3264e0ed323f6b6a27fd7c6f6f",
+          "bytes": 4606270
+        },
+        {
+          "id": "building",
+          "url": "https://opengameart.org/sites/default/files/kenney_building-kit.zip",
+          "sha256": "b46e4fc873d02dad2ab2153846ede6cc242208e751b778d37f4e75bce23cb2be",
+          "bytes": 1611408
+        },
+        {
+          "id": "prototype",
+          "url": "https://opengameart.org/sites/default/files/kenney_prototype-kit.zip",
+          "sha256": "213b522fb12bcc9b9ac66c4f7581f7c74623293272212e40a70c39936ad3da95",
+          "bytes": 2961396
+        },
+        {
+          "id": "nature",
+          "url": "https://kenney.nl/media/pages/assets/nature-kit/37ac38a37b-1677698939/kenney_nature-kit.zip",
+          "sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+          "bytes": 10537521
+        },
+        {
+          "id": "city-roads",
+          "url": "https://kenney.nl/media/pages/assets/city-kit-roads/74288c9459-1741864740/kenney_city-kit-roads.zip",
+          "sha256": "2c1644a293a85d98837ef788b0cbc4b9d53dffb1280fbe9a4f927b644aaba4b0",
+          "bytes": 1716227
+        },
+        {
+          "id": "city-commercial",
+          "url": "https://kenney.nl/media/pages/assets/city-kit-commercial/a742d900eb-1753115042/kenney_city-kit-commercial_2.1.zip",
+          "sha256": "f8b09b081c2bb88bcc126e2dec1cb40fd0dad7e7e591b6c26aaefe96fb35276b",
+          "bytes": 4096974
+        },
+        {
+          "id": "city-suburban",
+          "url": "https://kenney.nl/media/pages/assets/city-kit-suburban/2c871b7af2-1745479373/kenney_city-kit-suburban_20.zip",
+          "sha256": "5869c35cf30b1c87bdb2d197b6d325eebadd2ef08ea27f04797e8e08d77a9a39",
+          "bytes": 3038740
+        },
+        {
+          "id": "city-industrial",
+          "url": "https://kenney.nl/media/pages/assets/city-kit-industrial/5fcb837741-1750838303/kenney_city-kit-industrial_1.0.zip",
+          "sha256": "99a09ff148056678c0c3b7977ad9dbce55d2f243e06fbfc7c28642accef4dd9e",
+          "bytes": 3805564
+        },
+        {
+          "id": "car",
+          "url": "https://kenney.nl/media/pages/assets/car-kit/1a312ec241-1775131960/kenney_car-kit.zip",
+          "sha256": "fac7dacac5c7874348cf19729af3ef205f3d366493edaf0a827d93f4fdf3d0c4",
+          "bytes": 4814237
+        },
+        {
+          "id": "blocky-characters",
+          "url": "https://kenney.nl/media/pages/assets/blocky-characters/8369c0cf30-1749547469/kenney_blocky-characters_20.zip",
+          "sha256": "5e123859aa0c1598342b600c6db197024a1d63eb9ec531398b310725f589887e",
+          "bytes": 2148510
+        },
+        {
+          "id": "cube-pets",
+          "url": "https://kenney.nl/media/pages/assets/cube-pets/44e58e945f-1774520254/kenney_cube-pets_1.0.zip",
+          "sha256": "b3bdc99a2ec92c687b875718c5d01e9231d2711ed0e2845f295b474bb42a1283",
+          "bytes": 2812444
+        },
+        {
+          "id": "fantasy-town",
+          "url": "https://kenney.nl/media/pages/assets/fantasy-town-kit/efe948d309-1754222374/kenney_fantasy-town-kit_2.0.zip",
+          "sha256": "1a7530c09f4d2fa2cdee259876f089334f8b1f27fa86a0c4f54ef86cdd8676ef",
+          "bytes": 3854691
+        },
+        {
+          "id": "graveyard",
+          "url": "https://kenney.nl/media/pages/assets/graveyard-kit/ba8d4b4517-1760691807/kenney_graveyard-kit_5.0.zip",
+          "sha256": "1a93613f2e5675f3310acf49ec9ef13ae7adeb756ac3b205bfb6cc9311a81062",
+          "bytes": 3623408
+        },
+        {
+          "id": "pirate",
+          "url": "https://kenney.nl/media/pages/assets/pirate-kit/e6d4bb1525-1771333093/kenney_pirate-kit.zip",
+          "sha256": "667ed2caf92954ddb98f7b7cede831fe99ab75063c26b25e23d32715bee9c943",
+          "bytes": 3154665
+        },
+        {
+          "id": "space",
+          "url": "https://kenney.nl/media/pages/assets/space-kit/20874c75ac-1677698978/kenney_space-kit.zip",
+          "sha256": "d5d7cdf2635ed5a43a9187deaf409b6f47484e402321128341d3c3698e9ef4d9",
+          "bytes": 6677531
+        },
+        {
+          "id": "modular-dungeon",
+          "url": "https://kenney.nl/media/pages/assets/modular-dungeon-kit/7bed87605b-1771926065/kenney_modular-dungeon-kit_1.0.zip",
+          "sha256": "dd0aa6776db8912283cdca60161dee6a8839bbda3558eba2ea501419eb5b4623",
+          "bytes": 6886434
+        },
+        {
+          "id": "train",
+          "url": "https://kenney.nl/media/pages/assets/train-kit/cf8521d625-1727040883/kenney_train-kit.zip",
+          "sha256": "cf50d77e8cbacbf38dd50826d4bce5392db8e4f67373d3c4e583b0ed0e474475",
+          "bytes": 5266588
+        }
+      ]
+    },
+    "_asset",
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "chair",
+        "furniture",
+        "餐椅",
+        {
+          "_type": "tuple",
+          "items": [
+            "椅子",
+            "餐厅",
+            "座位",
+            "chair"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "chairCushion",
+        "furniture",
+        "软垫椅",
+        {
+          "_type": "tuple",
+          "items": [
+            "椅子",
+            "客厅",
+            "座位",
+            "chair"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "chairDesk",
+        "furniture",
+        "办公椅",
+        {
+          "_type": "tuple",
+          "items": [
+            "椅子",
+            "书房",
+            "办公室",
+            "chair"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "chairRounded",
+        "furniture",
+        "圆背椅",
+        {
+          "_type": "tuple",
+          "items": [
+            "椅子",
+            "客厅",
+            "座位",
+            "chair"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "table",
+        "furniture",
+        "餐桌",
+        {
+          "_type": "tuple",
+          "items": [
+            "桌子",
+            "吃饭",
+            "餐厅",
+            "table"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "tableRound",
+        "furniture",
+        "圆桌",
+        {
+          "_type": "tuple",
+          "items": [
+            "桌子",
+            "吃饭",
+            "餐厅",
+            "table"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "tableCoffee",
+        "furniture",
+        "茶几",
+        {
+          "_type": "tuple",
+          "items": [
+            "桌子",
+            "客厅",
+            "茶几",
+            "table"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "stoolBar",
+        "furniture",
+        "吧台凳",
+        {
+          "_type": "tuple",
+          "items": [
+            "椅子",
+            "吧台",
+            "厨房",
+            "stool"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "loungeSofa",
+        "furniture",
+        "沙发",
+        {
+          "_type": "tuple",
+          "items": [
+            "沙发",
+            "客厅",
+            "座位",
+            "sofa"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "loungeChair",
+        "furniture",
+        "休闲椅",
+        {
+          "_type": "tuple",
+          "items": [
+            "椅子",
+            "客厅",
+            "座位",
+            "chair"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "bedDouble",
+        "furniture",
+        "双人床",
+        {
+          "_type": "tuple",
+          "items": [
+            "床",
+            "卧室",
+            "睡觉",
+            "bed"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "bedSingle",
+        "furniture",
+        "单人床",
+        {
+          "_type": "tuple",
+          "items": [
+            "床",
+            "卧室",
+            "睡觉",
+            "bed"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "bookcaseOpen",
+        "furniture",
+        "书架",
+        {
+          "_type": "tuple",
+          "items": [
+            "书架",
+            "书房",
+            "柜子",
+            "bookcase"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "books",
+        "decoration",
+        "书本",
+        {
+          "_type": "tuple",
+          "items": [
+            "书",
+            "书房",
+            "桌面",
+            "books"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "desk",
+        "furniture",
+        "书桌",
+        {
+          "_type": "tuple",
+          "items": [
+            "桌子",
+            "书房",
+            "办公室",
+            "desk"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "computerScreen",
+        "electronics",
+        "电脑显示器",
+        {
+          "_type": "tuple",
+          "items": [
+            "电脑",
+            "办公室",
+            "屏幕",
+            "computer"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "laptop",
+        "electronics",
+        "笔记本电脑",
+        {
+          "_type": "tuple",
+          "items": [
+            "电脑",
+            "办公室",
+            "桌面",
+            "laptop"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "kitchenFridge",
+        "appliance",
+        "冰箱",
+        {
+          "_type": "tuple",
+          "items": [
+            "冰箱",
+            "厨房",
+            "家电",
+            "fridge"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "kitchenSink",
+        "appliance",
+        "厨房水槽",
+        {
+          "_type": "tuple",
+          "items": [
+            "水槽",
+            "厨房",
+            "洗碗",
+            "sink"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "kitchenStove",
+        "appliance",
+        "燃气灶",
+        {
+          "_type": "tuple",
+          "items": [
+            "灶台",
+            "厨房",
+            "做饭",
+            "stove"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "kitchenMicrowave",
+        "appliance",
+        "微波炉",
+        {
+          "_type": "tuple",
+          "items": [
+            "微波炉",
+            "厨房",
+            "家电",
+            "microwave"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "kitchenCabinet",
+        "furniture",
+        "厨房地柜",
+        {
+          "_type": "tuple",
+          "items": [
+            "橱柜",
+            "厨房",
+            "柜子",
+            "cabinet"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "kitchenCoffeeMachine",
+        "appliance",
+        "咖啡机",
+        {
+          "_type": "tuple",
+          "items": [
+            "咖啡",
+            "厨房",
+            "家电",
+            "coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "bathroomSink",
+        "appliance",
+        "浴室洗手池",
+        {
+          "_type": "tuple",
+          "items": [
+            "洗手池",
+            "浴室",
+            "卫生间",
+            "sink"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "bathtub",
+        "furniture",
+        "浴缸",
+        {
+          "_type": "tuple",
+          "items": [
+            "浴缸",
+            "浴室",
+            "洗澡",
+            "bathtub"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "toilet",
+        "furniture",
+        "马桶",
+        {
+          "_type": "tuple",
+          "items": [
+            "马桶",
+            "浴室",
+            "卫生间",
+            "toilet"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "lampRoundFloor",
+        "lighting",
+        "落地灯",
+        {
+          "_type": "tuple",
+          "items": [
+            "灯",
+            "客厅",
+            "照明",
+            "lamp"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "lampRoundTable",
+        "lighting",
+        "台灯",
+        {
+          "_type": "tuple",
+          "items": [
+            "灯",
+            "卧室",
+            "桌面",
+            "lamp"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "ceilingFan",
+        "decoration",
+        "吊扇",
+        {
+          "_type": "tuple",
+          "items": [
+            "风扇",
+            "吊顶",
+            "室内",
+            "fan"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "plantSmall1",
+        "decoration",
+        "小盆栽",
+        {
+          "_type": "tuple",
+          "items": [
+            "植物",
+            "室内",
+            "装饰",
+            "plant"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "pottedPlant",
+        "decoration",
+        "盆栽",
+        {
+          "_type": "tuple",
+          "items": [
+            "植物",
+            "室内",
+            "装饰",
+            "plant"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "televisionModern",
+        "electronics",
+        "电视",
+        {
+          "_type": "tuple",
+          "items": [
+            "电视",
+            "客厅",
+            "屏幕",
+            "television"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "rugRectangle",
+        "decoration",
+        "地毯",
+        {
+          "_type": "tuple",
+          "items": [
+            "地毯",
+            "客厅",
+            "地面",
+            "rug"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "wall",
+        "structure",
+        "室内墙",
+        {
+          "_type": "tuple",
+          "items": [
+            "墙",
+            "房间",
+            "室内",
+            "wall"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "furniture",
+        "doorwayOpen",
+        "structure",
+        "开放门框",
+        {
+          "_type": "tuple",
+          "items": [
+            "门",
+            "门框",
+            "房间",
+            "door"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "bowl",
+        "tableware",
+        "碗",
+        {
+          "_type": "tuple",
+          "items": [
+            "碗",
+            "餐具",
+            "吃饭",
+            "bowl"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "bowl-soup",
+        "food",
+        "汤碗",
+        {
+          "_type": "tuple",
+          "items": [
+            "汤",
+            "碗",
+            "吃饭",
+            "soup"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "plate",
+        "tableware",
+        "盘子",
+        {
+          "_type": "tuple",
+          "items": [
+            "盘子",
+            "餐具",
+            "吃饭",
+            "plate"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "cup",
+        "tableware",
+        "杯子",
+        {
+          "_type": "tuple",
+          "items": [
+            "杯子",
+            "饮料",
+            "餐具",
+            "cup"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "cup-coffee",
+        "food",
+        "咖啡杯",
+        {
+          "_type": "tuple",
+          "items": [
+            "咖啡",
+            "杯子",
+            "早餐",
+            "coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "bread",
+        "food",
+        "面包",
+        {
+          "_type": "tuple",
+          "items": [
+            "面包",
+            "早餐",
+            "食物",
+            "bread"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "burger",
+        "food",
+        "汉堡",
+        {
+          "_type": "tuple",
+          "items": [
+            "汉堡",
+            "快餐",
+            "食物",
+            "burger"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "apple",
+        "food",
+        "苹果",
+        {
+          "_type": "tuple",
+          "items": [
+            "苹果",
+            "水果",
+            "食物",
+            "apple"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "banana",
+        "food",
+        "香蕉",
+        {
+          "_type": "tuple",
+          "items": [
+            "香蕉",
+            "水果",
+            "食物",
+            "banana"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "carrot",
+        "food",
+        "胡萝卜",
+        {
+          "_type": "tuple",
+          "items": [
+            "胡萝卜",
+            "蔬菜",
+            "食物",
+            "carrot"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "egg-cooked",
+        "food",
+        "煎蛋",
+        {
+          "_type": "tuple",
+          "items": [
+            "鸡蛋",
+            "早餐",
+            "食物",
+            "egg"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "frying-pan",
+        "kitchenware",
+        "平底锅",
+        {
+          "_type": "tuple",
+          "items": [
+            "锅",
+            "厨房",
+            "做饭",
+            "pan"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "cooking-knife",
+        "kitchenware",
+        "菜刀",
+        {
+          "_type": "tuple",
+          "items": [
+            "刀",
+            "厨房",
+            "做饭",
+            "knife"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "glass",
+        "tableware",
+        "玻璃杯",
+        {
+          "_type": "tuple",
+          "items": [
+            "杯子",
+            "饮料",
+            "餐具",
+            "glass"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "bottle-oil",
+        "food",
+        "食用油瓶",
+        {
+          "_type": "tuple",
+          "items": [
+            "油",
+            "瓶子",
+            "厨房",
+            "bottle"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "food",
+        "pizza",
+        "food",
+        "披萨",
+        {
+          "_type": "tuple",
+          "items": [
+            "披萨",
+            "聚餐",
+            "食物",
+            "pizza"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "building",
+        "floor",
+        "structure",
+        "标准地板",
+        {
+          "_type": "tuple",
+          "items": [
+            "地板",
+            "房间",
+            "建筑",
+            "floor"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "building",
+        "floor-half",
+        "structure",
+        "半块地板",
+        {
+          "_type": "tuple",
+          "items": [
+            "地板",
+            "房间",
+            "建筑",
+            "floor"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "building",
+        "wall",
+        "structure",
+        "建筑墙面",
+        {
+          "_type": "tuple",
+          "items": [
+            "墙",
+            "房间",
+            "建筑",
+            "wall"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "building",
+        "wall-half",
+        "structure",
+        "半高墙",
+        {
+          "_type": "tuple",
+          "items": [
+            "墙",
+            "隔断",
+            "建筑",
+            "wall"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "building",
+        "wall-corner",
+        "structure",
+        "转角墙",
+        {
+          "_type": "tuple",
+          "items": [
+            "墙角",
+            "房间",
+            "建筑",
+            "wall"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "building",
+        "wall-doorway-square",
+        "structure",
+        "方形门洞",
+        {
+          "_type": "tuple",
+          "items": [
+            "门",
+            "门洞",
+            "房间",
+            "door"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "building",
+        "wall-window-square",
+        "structure",
+        "方形窗墙",
+        {
+          "_type": "tuple",
+          "items": [
+            "窗户",
+            "墙",
+            "房间",
+            "window"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "building",
+        "stairs-open",
+        "structure",
+        "开放楼梯",
+        {
+          "_type": "tuple",
+          "items": [
+            "楼梯",
+            "建筑",
+            "台阶",
+            "stairs"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "building",
+        "column",
+        "structure",
+        "立柱",
+        {
+          "_type": "tuple",
+          "items": [
+            "柱子",
+            "建筑",
+            "支撑",
+            "column"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "building",
+        "roof-flat-square",
+        "structure",
+        "平屋顶",
+        {
+          "_type": "tuple",
+          "items": [
+            "屋顶",
+            "建筑",
+            "房屋",
+            "roof"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prototype",
+        "figurine",
+        "character",
+        "人物占位",
+        {
+          "_type": "tuple",
+          "items": [
+            "人物",
+            "人",
+            "角色",
+            "站立",
+            "person"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prototype",
+        "figurine-large",
+        "character",
+        "高大人物占位",
+        {
+          "_type": "tuple",
+          "items": [
+            "人物",
+            "人",
+            "角色",
+            "person"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prototype",
+        "animal-dog",
+        "animal",
+        "狗",
+        {
+          "_type": "tuple",
+          "items": [
+            "狗",
+            "宠物",
+            "动物",
+            "dog"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prototype",
+        "animal-horse",
+        "animal",
+        "马",
+        {
+          "_type": "tuple",
+          "items": [
+            "马",
+            "动物",
+            "户外",
+            "horse"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prototype",
+        "crate",
+        "prop",
+        "木箱",
+        {
+          "_type": "tuple",
+          "items": [
+            "箱子",
+            "货物",
+            "道具",
+            "crate"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prototype",
+        "shape-cube",
+        "prop",
+        "方块占位",
+        {
+          "_type": "tuple",
+          "items": [
+            "方块",
+            "占位",
+            "道具",
+            "cube"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prototype",
+        "vehicle",
+        "vehicle",
+        "汽车",
+        {
+          "_type": "tuple",
+          "items": [
+            "汽车",
+            "车辆",
+            "道路",
+            "car"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prototype",
+        "vehicle-convertible",
+        "vehicle",
+        "敞篷车",
+        {
+          "_type": "tuple",
+          "items": [
+            "汽车",
+            "敞篷车",
+            "车辆",
+            "car"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prototype",
+        "door-garage",
+        "structure",
+        "车库门",
+        {
+          "_type": "tuple",
+          "items": [
+            "车库",
+            "门",
+            "建筑",
+            "garage"
+          ]
+        }
+      ]
+    },
+    "ASSET_SELECTION",
+    {
+      "animal": "动物",
+      "appliance": "家用电器",
+      "character": "人物",
+      "decoration": "室内装饰",
+      "electronics": "电子设备",
+      "food": "食物",
+      "furniture": "家具",
+      "kitchenware": "厨具",
+      "lighting": "照明",
+      "nature": "自然环境",
+      "prop": "通用道具",
+      "structure": "建筑结构",
+      "tableware": "餐具",
+      "vehicle": "交通工具"
+    },
+    {
+      "furniture": {
+        "_type": "tuple",
+        "items": [
+          "室内",
+          "家居",
+          "房间"
+        ]
+      },
+      "food": {
+        "_type": "tuple",
+        "items": [
+          "餐饮",
+          "吃饭",
+          "厨房"
+        ]
+      },
+      "building": {
+        "_type": "tuple",
+        "items": [
+          "建筑",
+          "房屋",
+          "室内"
+        ]
+      },
+      "prototype": {
+        "_type": "tuple",
+        "items": [
+          "预演",
+          "占位",
+          "通用"
+        ]
+      },
+      "nature": {
+        "_type": "tuple",
+        "items": [
+          "自然",
+          "户外",
+          "树林",
+          "植物",
+          "岩石"
+        ]
+      },
+      "city-roads": {
+        "_type": "tuple",
+        "items": [
+          "城市",
+          "道路",
+          "街道",
+          "公路",
+          "桥梁"
+        ]
+      },
+      "city-commercial": {
+        "_type": "tuple",
+        "items": [
+          "城市",
+          "商业",
+          "办公楼",
+          "商店",
+          "高楼"
+        ]
+      },
+      "city-suburban": {
+        "_type": "tuple",
+        "items": [
+          "城市",
+          "郊区",
+          "住宅",
+          "房屋",
+          "社区"
+        ]
+      },
+      "city-industrial": {
+        "_type": "tuple",
+        "items": [
+          "城市",
+          "工业",
+          "工厂",
+          "仓库"
+        ]
+      },
+      "car": {
+        "_type": "tuple",
+        "items": [
+          "汽车",
+          "车辆",
+          "交通",
+          "道路"
+        ]
+      },
+      "blocky-characters": {
+        "_type": "tuple",
+        "items": [
+          "人物",
+          "角色",
+          "人群",
+          "占位"
+        ]
+      },
+      "cube-pets": {
+        "_type": "tuple",
+        "items": [
+          "动物",
+          "宠物",
+          "小动物"
+        ]
+      },
+      "fantasy-town": {
+        "_type": "tuple",
+        "items": [
+          "奇幻",
+          "城镇",
+          "中世纪",
+          "村庄",
+          "建筑"
+        ]
+      },
+      "graveyard": {
+        "_type": "tuple",
+        "items": [
+          "墓地",
+          "恐怖",
+          "亡灵",
+          "万圣节",
+          "建筑"
+        ]
+      },
+      "pirate": {
+        "_type": "tuple",
+        "items": [
+          "海盗",
+          "海洋",
+          "船只",
+          "港口",
+          "城堡"
+        ]
+      },
+      "space": {
+        "_type": "tuple",
+        "items": [
+          "太空",
+          "科幻",
+          "宇航员",
+          "飞船",
+          "基地"
+        ]
+      },
+      "modular-dungeon": {
+        "_type": "tuple",
+        "items": [
+          "地下城",
+          "地牢",
+          "奇幻",
+          "室内",
+          "建筑"
+        ]
+      },
+      "train": {
+        "_type": "tuple",
+        "items": [
+          "铁路",
+          "火车",
+          "轨道",
+          "车站",
+          "交通"
+        ]
+      }
+    },
+    {
+      "ambulance": "救护车",
+      "alien": "外星人",
+      "astronaut": "宇航员",
+      "boat": "船只",
+      "bridge": "桥梁",
+      "building": "建筑",
+      "bus": "公交车",
+      "cannon": "大炮",
+      "car": "汽车",
+      "castle": "城堡",
+      "cat": "猫",
+      "coffin": "棺材",
+      "corridor": "走廊",
+      "craft": "飞船",
+      "crypt": "墓穴",
+      "dog": "狗",
+      "factory": "工厂",
+      "fence": "围栏",
+      "flower": "花朵",
+      "garage": "车库",
+      "garbage": "垃圾车",
+      "grass": "草地",
+      "grave": "坟墓",
+      "gravestone": "墓碑",
+      "ghost": "幽灵",
+      "house": "房屋",
+      "industrial": "工业",
+      "lantern": "灯笼",
+      "lamp": "路灯",
+      "locomotive": "火车头",
+      "meteor": "陨石",
+      "monorail": "单轨列车",
+      "pirate": "海盗",
+      "police": "警车",
+      "railroad": "铁路",
+      "road": "道路",
+      "rock": "岩石",
+      "rocket": "火箭",
+      "shop": "商店",
+      "ship": "船只",
+      "skeleton": "骷髅",
+      "space": "太空",
+      "station": "车站",
+      "street": "街道",
+      "taxi": "出租车",
+      "train": "火车",
+      "track": "轨道",
+      "tree": "树木",
+      "truck": "卡车",
+      "tower": "塔楼",
+      "van": "面包车",
+      "vampire": "吸血鬼",
+      "warehouse": "仓库",
+      "zombie": "僵尸"
+    },
+    "backend.services.storyboard3d_model_pack_route_service",
+    "Storyboard3DModelPackRouteService",
+    "__qualname__",
+    67108864,
+    16777216,
+    {
+      "download_file": null
+    },
+    "Storyboard3DModelPackRouteService.__init__",
+    "Storyboard3DModelPackRouteService._new_progress",
+    "Storyboard3DModelPackRouteService._set_progress",
+    "Storyboard3DModelPackRouteService._progress_snapshot",
+    "Storyboard3DModelPackRouteService._begin_install_progress",
+    "Storyboard3DModelPackRouteService._set_download_progress",
+    "Storyboard3DModelPackRouteService._mark_installed_progress",
+    "Storyboard3DModelPackRouteService._json_ok",
+    "Storyboard3DModelPackRouteService._json_err",
+    "Storyboard3DModelPackRouteService._pack_dir",
+    "Storyboard3DModelPackRouteService._manifest_path",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "Storyboard3DModelPackRouteService._download_to_file",
+    "Storyboard3DModelPackRouteService._sha256",
+    "Storyboard3DModelPackRouteService._public_asset",
+    "Storyboard3DModelPackRouteService._public_manifest_asset",
+    "Storyboard3DModelPackRouteService._read_valid_manifest",
+    "Storyboard3DModelPackRouteService._status_payload",
+    "Storyboard3DModelPackRouteService._extract_selected_assets",
+    "Storyboard3DModelPackRouteService._install",
+    "handle_get",
+    "Storyboard3DModelPackRouteService.handle_get",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "hex": "",
+          "size": 0
+        }
+      ]
+    },
+    "handle_post",
+    "Storyboard3DModelPackRouteService.handle_post",
+    "backend/services/storyboard3d_model_pack_route_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "source"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "item",
+        "model_root"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "token"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "source"
+      ]
+    },
+    "<module backend.services.storyboard3d_model_pack_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "assets_dir_getter",
+        "download_file"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "source",
+        "filename",
+        "category",
+        "name",
+        "keywords",
+        "source_dir"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "sources",
+        "total_bytes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "source",
+        "filename",
+        "tokens",
+        "lowered"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "source",
+        "member_name",
+        "core_asset",
+        "raw_filename",
+        "safe_filename",
+        "category",
+        "category_label",
+        "tokens",
+        "readable_name",
+        "translated_tokens",
+        "keywords"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "url",
+        "target_path",
+        "on_chunk",
+        "request",
+        "total",
+        "response",
+        "output",
+        "chunk"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "archives",
+        "staging_dir",
+        "models_dir",
+        "installed_assets",
+        "source_id",
+        "expected_count",
+        "archive_path",
+        "output_dir",
+        "archive",
+        "model_root",
+        "members",
+        "member",
+        "member_name",
+        "asset",
+        "target",
+        "source",
+        "output",
+        "public_asset"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "filename",
+        "expanded"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "existing",
+        "sources",
+        "pack_dir",
+        "parent_dir",
+        "staging_dir",
+        "archives",
+        "archive_dir",
+        "downloaded_bytes",
+        "source_index",
+        "source",
+        "archive_path",
+        "source_downloaded",
+        "on_chunk",
+        "verify_percent",
+        "installed_assets",
+        "manifest",
+        "manifest_path",
+        "output"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "progress",
+        "total_bytes",
+        "downloaded_bytes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "overrides",
+        "progress"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "asset",
+        "source",
+        "filename",
+        "keywords"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "asset"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "manifest_path",
+        "source",
+        "manifest",
+        "assets",
+        "pack_dir",
+        "source_counts",
+        "asset_ids",
+        "required_fields",
+        "asset",
+        "source_id",
+        "asset_id",
+        "expected_url_prefix",
+        "relative_path",
+        "candidate"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "filename"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "downloaded_bytes",
+        "current_source",
+        "completed_sources",
+        "progress",
+        "total_bytes",
+        "percent"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "updates"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path",
+        "digest",
+        "source",
+        "chunk"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "manifest",
+        "progress"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "body",
+        "payload",
+        "exc",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "chunk_bytes",
+        "source_id",
+        "source_downloaded",
+        "self",
+        "downloaded_bytes",
+        "source_index"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "downloaded_bytes",
+        "self",
+        "source_downloaded",
+        "source_index"
+      ]
+    }
+  ]
+}

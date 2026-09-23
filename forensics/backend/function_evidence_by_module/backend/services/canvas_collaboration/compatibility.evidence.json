@@ -1,0 +1,17 @@
+{
+  "module": "backend.services.canvas_collaboration.compatibility",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/canvas_collaboration/compatibility.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "Application releases, room wire protocol and deployed identity API are separate.",
+      "0.7.13",
+      "<module backend.services.canvas_collaboration.compatibility>"
+    ],
+    "diagnostic_strings": [],
+    "string_count": 11
+  },
+  "functions": []
+}

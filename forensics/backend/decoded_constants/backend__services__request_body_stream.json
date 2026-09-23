@@ -1,0 +1,154 @@
+{
+  "module": "backend.services.request_body_stream",
+  "declared_count": 37,
+  "decoded_count": 37,
+  "decoded_bytes": 661,
+  "chunk_size": 662,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "Transfer-Encoding",
+      ""
+    ],
+    [
+      "prefix",
+      "suffix"
+    ],
+    [
+      "handler",
+      "output_file",
+      "max_bytes",
+      "error_prefix",
+      "chunk_bytes",
+      "limit",
+      "chunk_limit",
+      "transfer_encoding",
+      "total",
+      "size_line",
+      "chunk_size",
+      "error",
+      "trailer",
+      "remaining",
+      "chunk",
+      "content_length"
+    ]
+  ],
+  "constants": [
+    "REQUEST_BODY",
+    "strip",
+    "max",
+    "DEFAULT_STREAM_CHUNK_BYTES",
+    "headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "Transfer-Encoding",
+        ""
+      ]
+    },
+    "chunked",
+    "handler",
+    "rfile",
+    "readline",
+    "_stream_error",
+    "INCOMPLETE",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "text": ";",
+          "hex": "3b",
+          "size": 1
+        },
+        1
+      ]
+    },
+    16,
+    "INVALID_CHUNK",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "hex": "",
+          "size": 0
+        },
+        {
+          "_type": "bytes",
+          "hex": "0d0a",
+          "size": 2
+        },
+        {
+          "_type": "bytes",
+          "hex": "0a",
+          "size": 1
+        }
+      ]
+    },
+    "total",
+    "TOO_LARGE",
+    "remaining",
+    "min",
+    "chunk_limit",
+    "output_file",
+    "write",
+    {
+      "_type": "tuple",
+      "items": [
+        2
+      ]
+    },
+    {
+      "_type": "bytes",
+      "hex": "0d0a",
+      "size": 2
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Length",
+        0
+      ]
+    },
+    "INVALID_LENGTH",
+    "origin",
+    "has_location",
+    4194304,
+    "error_prefix",
+    "chunk_bytes",
+    "copy_request_body_to_file",
+    "backend/services/request_body_stream.py",
+    "<module backend.services.request_body_stream>",
+    {
+      "_type": "tuple",
+      "items": [
+        "prefix",
+        "suffix"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "handler",
+        "output_file",
+        "max_bytes",
+        "error_prefix",
+        "chunk_bytes",
+        "limit",
+        "chunk_limit",
+        "transfer_encoding",
+        "total",
+        "size_line",
+        "chunk_size",
+        "error",
+        "trailer",
+        "remaining",
+        "chunk",
+        "content_length"
+      ]
+    }
+  ]
+}

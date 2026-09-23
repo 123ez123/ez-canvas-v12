@@ -1,0 +1,247 @@
+{
+  "module": "backend.services.request_body_stream",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/request_body_stream.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "<module backend.services.request_body_stream>"
+    ],
+    "diagnostic_strings": [
+      "_stream_error",
+      "INVALID_CHUNK",
+      "INVALID_LENGTH",
+      "error_prefix",
+      "error"
+    ],
+    "string_count": 44
+  },
+  "functions": [
+    {
+      "module": "backend.services.request_body_stream",
+      "function_path": "function__1__stream_error",
+      "simple_name": "_stream_error",
+      "symbol": "_impl_backend$services$request_body_stream$$$function__1__stream_error",
+      "address": "0x0000000100dc7b84",
+      "size_to_next_symbol": 1660,
+      "instruction_lines": 415,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "prefix",
+        "suffix"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/request_body_stream.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "string": 3,
+        "exception": 2,
+        "attribute": 1,
+        "call": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.request_body_stream",
+      "function_path": "function__2_copy_request_body_to_file",
+      "simple_name": "copy_request_body_to_file",
+      "symbol": "_impl_backend$services$request_body_stream$$$function__2_copy_request_body_to_file",
+      "address": "0x0000000100dc82c0",
+      "size_to_next_symbol": 13676,
+      "instruction_lines": 3419,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bfc14",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024bfc24",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [
+        "handler",
+        "output_file",
+        "max_bytes",
+        "error_prefix",
+        "chunk_bytes",
+        "limit",
+        "chunk_limit",
+        "transfer_encoding",
+        "total",
+        "size_line",
+        "chunk_size",
+        "error",
+        "trailer",
+        "remaining",
+        "chunk",
+        "content_length"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/request_body_stream.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 14,
+        "call": 25,
+        "string": 12,
+        "exception": 38,
+        "comparison": 8,
+        "iteration": 3,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 14
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 13
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 11
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 11
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 10
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$request_body_stream$_stream_error",
+          "count": 9
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 8
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 7
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_OBJECT_OBJECT_LONG",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$request_body_stream$$$function__2_copy_request_body_to_file.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$request_body_stream$$$function__2_copy_request_body_to_file.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$request_body_stream$_stream_error",
+          "count": 9
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$request_body_stream$DEFAULT_STREAM_CHUNK_BYTES",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

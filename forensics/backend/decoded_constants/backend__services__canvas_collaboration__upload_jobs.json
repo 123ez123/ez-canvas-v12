@@ -1,0 +1,364 @@
+{
+  "module": "backend.services.canvas_collaboration.upload_jobs",
+  "declared_count": 116,
+  "decoded_count": 116,
+  "decoded_bytes": 1937,
+  "chunk_size": 1938,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "source",
+      ""
+    ],
+    [
+      "roomId",
+      "clientId"
+    ],
+    [
+      "error"
+    ],
+    [
+      "target",
+      "args",
+      "daemon",
+      "name"
+    ],
+    [
+      "offset",
+      "phase"
+    ],
+    [
+      "complete"
+    ],
+    [
+      "offset"
+    ],
+    [
+      "done",
+      "offset",
+      "size",
+      "phase",
+      "result",
+      "error"
+    ],
+    [
+      "CHUNK_BYTES",
+      "file_hash",
+      "source_mime",
+      "validate_media"
+    ],
+    [
+      "CollaborationError",
+      "require"
+    ],
+    [
+      ".0",
+      "job",
+      "connection"
+    ],
+    [
+      "self",
+      "resolve",
+      "relay",
+      "transfer"
+    ],
+    [
+      "self",
+      "connection",
+      "key",
+      "job"
+    ],
+    [
+      "self",
+      "job",
+      "path",
+      "connection",
+      "scope",
+      "stat",
+      "mime",
+      "key",
+      "metadata",
+      "result",
+      "offset",
+      "source",
+      "chunk",
+      "after",
+      "error"
+    ],
+    [
+      "self",
+      "connection",
+      "data",
+      "path",
+      "stat",
+      "stamp",
+      "scope",
+      "job_id",
+      "job",
+      "key"
+    ]
+  ],
+  "constants": [
+    "resolve",
+    "relay",
+    "transfer",
+    "threading",
+    "Lock",
+    "lock",
+    "jobs",
+    {
+      "_type": "tuple",
+      "items": [
+        "source",
+        ""
+      ]
+    },
+    "require",
+    "ASSET_MISSING",
+    "本机素材不存在",
+    404,
+    "st_size",
+    "st_mtime_ns",
+    {
+      "_type": "tuple",
+      "items": [
+        "roomId",
+        "clientId"
+      ]
+    },
+    "data",
+    {
+      "action": "assetInfo"
+    },
+    {
+      "hashes": []
+    },
+    "items",
+    "connection",
+    "scope",
+    "stamp",
+    {
+      "_type": "tuple",
+      "items": [
+        "error"
+      ]
+    },
+    "jobId",
+    "values",
+    2,
+    "UPLOAD_BUSY",
+    "请等待当前素材传输完成",
+    409,
+    "self",
+    "done",
+    "secrets",
+    "token_hex",
+    {
+      "_type": "tuple",
+      "items": [
+        16
+      ]
+    },
+    "offset",
+    "size",
+    "phase",
+    "hashing",
+    "cancel",
+    "Event",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "Thread",
+    "run",
+    "job",
+    "collaboration-upload",
+    {
+      "_type": "tuple",
+      "items": [
+        "target",
+        "args",
+        "daemon",
+        "name"
+      ]
+    },
+    "start",
+    "key",
+    "<genexpr>",
+    "UploadJobs.start.<locals>.<genexpr>",
+    "source_mime",
+    "validate_media",
+    "file_hash",
+    "is_set",
+    "HOST_OFFLINE",
+    "连接已结束",
+    410,
+    "hash",
+    "mime",
+    {
+      "action": "assetStatus"
+    },
+    "INVALID_OFFSET",
+    "素材续传位置无效",
+    "update",
+    "uploading",
+    {
+      "_type": "tuple",
+      "items": [
+        "offset",
+        "phase"
+      ]
+    },
+    "seek",
+    "source",
+    "min",
+    "CHUNK_BYTES",
+    "ASSET_CHANGED",
+    "文件正在修改，请重新共享",
+    "metadata",
+    {
+      "action": "assetPut"
+    },
+    "素材传输响应无效",
+    "result",
+    {
+      "_type": "tuple",
+      "items": [
+        "complete"
+      ]
+    },
+    "verifying",
+    {
+      "action": "assetFinalize"
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "offset"
+      ]
+    },
+    "INVALID_ASSET",
+    "房主未完成素材校验",
+    "code",
+    "MEDIA_UNAVAILABLE",
+    "message",
+    "CollaborationError",
+    "素材传输中断，正在重试",
+    "error",
+    "INVALID_UPLOAD",
+    "素材任务不存在",
+    {
+      "_type": "tuple",
+      "items": [
+        "done",
+        "offset",
+        "size",
+        "phase",
+        "result",
+        "error"
+      ]
+    },
+    "set",
+    "Local file streaming jobs. Renderer sees progress, never the original file bytes.",
+    "origin",
+    "has_location",
+    "os",
+    "assets",
+    {
+      "_type": "tuple",
+      "items": [
+        "CHUNK_BYTES",
+        "file_hash",
+        "source_mime",
+        "validate_media"
+      ]
+    },
+    "document",
+    {
+      "_type": "tuple",
+      "items": [
+        "CollaborationError",
+        "require"
+      ]
+    },
+    "backend.services.canvas_collaboration.upload_jobs",
+    "UploadJobs",
+    "__qualname__",
+    "UploadJobs.__init__",
+    "UploadJobs.start",
+    "UploadJobs.run",
+    "status",
+    "UploadJobs.status",
+    "discard",
+    "UploadJobs.discard",
+    "backend/services/canvas_collaboration/upload_jobs.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "job",
+        "connection"
+      ]
+    },
+    "<module backend.services.canvas_collaboration.upload_jobs>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "resolve",
+        "relay",
+        "transfer"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "connection",
+        "key",
+        "job"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "job",
+        "path",
+        "connection",
+        "scope",
+        "stat",
+        "mime",
+        "key",
+        "metadata",
+        "result",
+        "offset",
+        "source",
+        "chunk",
+        "after",
+        "error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "connection",
+        "data",
+        "path",
+        "stat",
+        "stamp",
+        "scope",
+        "job_id",
+        "job",
+        "key"
+      ]
+    }
+  ]
+}

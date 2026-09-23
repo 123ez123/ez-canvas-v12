@@ -1,0 +1,77 @@
+import { shouldDeferRendererDetailsOnMount, shouldDeferRendererMediaOnMount } from "../../core/rendererDeferredMedia.js";
+import { readVideoAudioDefaultEnabledFromStore, resolveVideoMutedPreference } from "./videoMuteState.js";
+import { createHoverVideoPlaybackLifecycle } from "../shared/hoverVideoPlaybackLifecycle.js";
+export function initializeVideoNodeMediaRuntimeState(_0x13d78a, _0x530cd9, _0x5e7713) {
+  _0x13d78a._multiStackWrap = null;
+  _0x13d78a._multiLayerEls = [];
+  _0x13d78a._multiErrorEls = [];
+  _0x13d78a._multiToggleBtn = null;
+  _0x13d78a._multiVideosContainer = null;
+  _0x13d78a._cachedVideoUrls = new Map();
+  _0x13d78a._cachedVideoUrlLoads = new Map();
+  _0x13d78a._videoObjectUrlLifecycleEpoch = 0;
+  _0x13d78a._videoObjectUrlsDisposed = false;
+  _0x13d78a._localPlaybackBlobToken = 0;
+  _0x13d78a._videoRenderEpoch = 0;
+  _0x13d78a._videoSourceAttachToken = 0;
+  _0x13d78a._videoSourceAttachTokens = new WeakMap();
+  _0x13d78a._localPlaybackBlobPromise = null;
+  _0x13d78a._localPlaybackBlobPromiseSource = "";
+  _0x13d78a._localPlaybackBlobFetchController = null;
+  _0x13d78a._localPlaybackObjectUrl = "";
+  _0x13d78a._localPlaybackObjectSource = "";
+  _0x13d78a._lastVideosKeyStr = null;
+  _0x13d78a._lastMainIdx = null;
+  _0x13d78a._lastIsExpanded = null;
+  _0x13d78a._expandPanel = null;
+  _0x13d78a._isMuted = resolveVideoMutedPreference(_0x530cd9, {
+    videoAudioDefaultEnabled: readVideoAudioDefaultEnabledFromStore(_0x5e7713)
+  });
+  _0x13d78a._videoClickTimer = null;
+  _0x13d78a._muteBtnEl = null;
+  _0x13d78a._muteIconMutedEl = null;
+  _0x13d78a._muteIconUnmutedEl = null;
+  _0x13d78a._centerIndicatorEl = null;
+  _0x13d78a._centerIndicatorInnerEl = null;
+  _0x13d78a._centerIndicatorTimer = null;
+  _0x13d78a._controlsEl = null;
+  _0x13d78a._playBtnEl = null;
+  _0x13d78a._timeCurrentEl = null;
+  _0x13d78a._timeTotalEl = null;
+  _0x13d78a._progressBarEl = null;
+  _0x13d78a._progressFillEl = null;
+  _0x13d78a._snapBtnEl = null;
+  _0x13d78a._progressRaf = 0;
+  _0x13d78a._progressRafVideoEl = null;
+  _0x13d78a._isProgressSeeking = false;
+  _0x13d78a._isProgressDragging = false;
+  _0x13d78a._progressDragSession = null;
+  _0x13d78a._progressSeekToken = 0;
+  _0x13d78a._isManualControl = false;
+  _0x13d78a._isHovered = false;
+  _0x13d78a._hoverManualPause = false;
+  _0x13d78a._isManualLoopPlayback = false;
+  _0x13d78a._autoPlayToken = 0;
+  _0x13d78a._hoverPlaybackResumeState = null;
+  _0x13d78a._hoverPlaybackLifecycle = createHoverVideoPlaybackLifecycle({
+    releaseMedia: () => _0x13d78a._releaseIdlePreviewHoverPlaybackMedia?.()
+  });
+  _0x13d78a._nodeInfoMetaFetchToken = 0;
+  _0x13d78a._resultMetaEnrichmentToken = 0;
+  _0x13d78a._videoThumbPending = new Set();
+  _0x13d78a._resultThumbToken = 0;
+  _0x13d78a._isExpandedPickClosing = false;
+  _0x13d78a._activeFullscreenCleanup = null;
+  _0x13d78a._activeFullscreenVideoEl = null;
+  _0x13d78a._activeFullscreenResultIdentity = "";
+  _0x13d78a._pendingFullscreenResultIdentity = "";
+  _0x13d78a._fullscreenOpenEpoch = 0;
+  _0x13d78a._rendererDetailsDeferred = shouldDeferRendererDetailsOnMount(_0x530cd9);
+  _0x13d78a._rendererMediaDeferred = shouldDeferRendererMediaOnMount(_0x530cd9);
+  _0x13d78a._rendererEagerVideoPreview = false;
+  _0x13d78a._rendererThinVideoHydration = false;
+  _0x13d78a._renderRefBarPendingWhenVisible = false;
+  _0x13d78a._deferredVideoViewRefreshPending = false;
+  _0x13d78a._deferredToolbarEl = null;
+  _0x13d78a._deferredToolbarMarkupPending = false;
+}

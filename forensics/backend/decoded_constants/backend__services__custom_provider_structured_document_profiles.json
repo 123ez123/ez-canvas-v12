@@ -1,0 +1,1587 @@
+{
+  "module": "backend.services.custom_provider_structured_document_profiles",
+  "declared_count": 304,
+  "decoded_count": 304,
+  "decoded_bytes": 9905,
+  "chunk_size": 9906,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "source"
+    ],
+    [
+      "matchedPages"
+    ],
+    [
+      "detail"
+    ],
+    [
+      "auto"
+    ],
+    [
+      "requestBody"
+    ],
+    [
+      "jsonSchema"
+    ],
+    [
+      "properties"
+    ],
+    [
+      "parameters"
+    ],
+    [
+      "name"
+    ],
+    [
+      "schema"
+    ],
+    [
+      "description"
+    ],
+    [
+      "enum"
+    ],
+    [
+      "default"
+    ],
+    [
+      "method"
+    ],
+    [
+      "path"
+    ],
+    [
+      "size_context"
+    ],
+    [
+      "route"
+    ],
+    [
+      "requestSchema"
+    ],
+    [
+      "uiMappings"
+    ],
+    [
+      "dimensionValues"
+    ],
+    [
+      "requestValue"
+    ],
+    [
+      "values"
+    ],
+    [
+      "defaultValue"
+    ],
+    [
+      "-",
+      "_"
+    ],
+    [
+      "ratio",
+      "aspect_ratio"
+    ],
+    [
+      "type"
+    ],
+    [
+      "required"
+    ],
+    [
+      "low",
+      "medium",
+      "high",
+      "auto"
+    ],
+    [
+      "enable"
+    ],
+    [
+      "responses"
+    ],
+    [
+      "code"
+    ],
+    [
+      "2"
+    ],
+    [
+      "responseExamples"
+    ],
+    [
+      "data"
+    ],
+    [
+      "response_format"
+    ],
+    [
+      "ensure_ascii"
+    ],
+    [
+      "data[].b64_json"
+    ],
+    [
+      "b64_json"
+    ],
+    [
+      "upstreamModelId"
+    ],
+    [
+      "model"
+    ],
+    [
+      "contents"
+    ],
+    [
+      "generationConfig"
+    ],
+    [
+      "imageConfig"
+    ],
+    [
+      "aspectRatio"
+    ],
+    [
+      "imageSize"
+    ],
+    [
+      "version"
+    ],
+    [
+      "kinds",
+      "modelIds",
+      "endpoint",
+      "method",
+      "requestEncoding",
+      "documentedEndpointModel"
+    ],
+    [
+      "responsePaths"
+    ],
+    [
+      "responseBase64"
+    ],
+    [
+      "operationId"
+    ],
+    [
+      "models"
+    ],
+    [
+      "kind"
+    ],
+    [
+      "endpoint"
+    ],
+    [
+      "provider"
+    ],
+    [
+      "baseUrl"
+    ],
+    [
+      "executions"
+    ],
+    [
+      "id"
+    ],
+    [
+      "documentedEndpointModel"
+    ],
+    [
+      "modelIds"
+    ],
+    [
+      "executionId"
+    ],
+    [
+      "kinds"
+    ],
+    [
+      "(?<!\\d)(\\d{2,5})\\s*[xX×]\\s*(\\d{2,5})(?!\\d)"
+    ],
+    [
+      ""
+    ],
+    [
+      ".0",
+      "value"
+    ],
+    [
+      ".0",
+      "value",
+      "values"
+    ],
+    [
+      ".0",
+      "path"
+    ],
+    [
+      ".0",
+      "name"
+    ],
+    [
+      ".0",
+      "profile",
+      "cls",
+      "kind",
+      "bundle"
+    ],
+    [
+      ".0",
+      "index",
+      "candidate",
+      "cls",
+      "model",
+      "native_gemini",
+      "route"
+    ],
+    [
+      ".0",
+      "model_id",
+      "route_match",
+      "evidence_by_model_route"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "cls",
+      "value",
+      "prefix",
+      "list_prefix",
+      "paths",
+      "item",
+      "name",
+      "child",
+      "child_path",
+      "normalized_name"
+    ],
+    [
+      "cls",
+      "page",
+      "detail",
+      "method",
+      "endpoint",
+      "route_match",
+      "request_contract",
+      "values",
+      "default_value",
+      "description",
+      "described_values",
+      "described_default",
+      "mapping"
+    ],
+    [
+      "cls",
+      "parameter",
+      "raw_schema",
+      "schema",
+      "raw_type",
+      "description"
+    ],
+    [
+      "cls",
+      "detail",
+      "description",
+      "values",
+      "marker",
+      "section",
+      "candidate_values"
+    ],
+    [
+      "cls",
+      "detail",
+      "request_body",
+      "request_encoding",
+      "properties",
+      "required",
+      "parameter",
+      "name",
+      "json_schema",
+      "raw_properties",
+      "schema",
+      "normalized_name",
+      "quality_schema"
+    ],
+    [
+      "cls",
+      "detail",
+      "paths",
+      "response",
+      "schema",
+      "example",
+      "value",
+      "request_body",
+      "response_format_text",
+      "json_schema",
+      "json_properties",
+      "parameter",
+      "base64_paths",
+      "url_paths"
+    ],
+    [
+      "cls",
+      "detail",
+      "request_body",
+      "candidates",
+      "json_schema",
+      "properties",
+      "name",
+      "schema",
+      "parameter",
+      "values",
+      "descriptions",
+      "default_value",
+      "candidate",
+      "raw_value",
+      "value",
+      "raw_default"
+    ],
+    [
+      "cls",
+      "profile",
+      "evidence",
+      "updated",
+      "request_schema",
+      "properties",
+      "size_name",
+      "size_schema",
+      "values",
+      "raw_mappings",
+      "raw_parameters",
+      "existing_mapping",
+      "item",
+      "request_value",
+      "mapping",
+      "documented_default",
+      "existing_default"
+    ],
+    [
+      "cls",
+      "bundle",
+      "profiles",
+      "executions",
+      "wire_models",
+      "profile",
+      "documented",
+      "model_id",
+      "model_key",
+      "documented_key",
+      "model",
+      "upstream",
+      "execution"
+    ],
+    [
+      "cls",
+      "value",
+      "normalized",
+      "match"
+    ],
+    [
+      "cls",
+      "bundle",
+      "document_text",
+      "documentation_url",
+      "fingerprint",
+      "profiles",
+      "compiled",
+      "summary"
+    ],
+    [
+      "cls",
+      "text",
+      "size_context",
+      "lines",
+      "values",
+      "default_value",
+      "index",
+      "line",
+      "section_lines",
+      "has_dimension",
+      "following",
+      "section",
+      "section_values",
+      "value"
+    ],
+    [
+      "cls",
+      "existing",
+      "structured",
+      "merged",
+      "existing_schema",
+      "structured_schema",
+      "name",
+      "existing_parameters",
+      "structured_parameters"
+    ],
+    [
+      "cls",
+      "page",
+      "detail",
+      "model_id",
+      "method",
+      "endpoint",
+      "route_match",
+      "request",
+      "quality_mapping",
+      "route"
+    ],
+    [
+      "cls",
+      "page",
+      "detail",
+      "selected_model_id",
+      "method",
+      "endpoint",
+      "endpoint_match",
+      "request",
+      "documented_model_id",
+      "selected_key",
+      "documented_key",
+      "request_schema",
+      "root_properties",
+      "contents",
+      "generation_config",
+      "generation_properties",
+      "image_config",
+      "image_properties",
+      "aspect_schema",
+      "aspect_values",
+      "image_size_schema",
+      "image_size_values",
+      "version",
+      "endpoint_template"
+    ],
+    [
+      "document_text",
+      "document"
+    ],
+    [
+      "cls",
+      "bundle",
+      "profiles",
+      "model",
+      "matching",
+      "kind"
+    ],
+    [
+      "cls",
+      "bundle",
+      "profiles",
+      "document_text",
+      "supplemented",
+      "models_by_id",
+      "page",
+      "profile",
+      "model_id",
+      "model",
+      "native_gemini",
+      "route",
+      "match_index"
+    ],
+    [
+      "cls",
+      "profiles",
+      "document_text",
+      "evidence_by_model_route",
+      "page",
+      "model_id",
+      "evidence",
+      "updated_profiles",
+      "profile",
+      "endpoint",
+      "route_match",
+      "model_ids"
+    ]
+  ],
+  "constants": [
+    "json",
+    "loads",
+    "JSONDecodeError",
+    {
+      "_type": "tuple",
+      "items": [
+        "source"
+      ]
+    },
+    "apifox_site_index",
+    {
+      "_type": "tuple",
+      "items": [
+        "matchedPages"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "detail"
+      ]
+    },
+    "splitlines",
+    "cls",
+    "_IMAGE_SIZE_SECTION_RE",
+    "search",
+    "_IMAGE_DIMENSION_RE",
+    81,
+    "has_dimension",
+    "_IMAGE_SIZE_SECTION_END_RE",
+    "section_lines",
+    "\n",
+    "findall",
+    "x",
+    "_AUTO_VALUE_RE",
+    "append",
+    {
+      "_type": "tuple",
+      "items": [
+        "auto"
+      ]
+    },
+    "_AUTO_DEFAULT_RE",
+    "auto",
+    "values",
+    "_MAX_ENUM_OPTIONS",
+    "default_value",
+    "strip",
+    "fullmatch",
+    "group",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        2
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "requestBody"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "jsonSchema"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "properties"
+      ]
+    },
+    "items",
+    "casefold",
+    "size",
+    "candidates",
+    {
+      "_type": "tuple",
+      "items": [
+        "parameters"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "schema"
+      ]
+    },
+    "schema",
+    "descriptions",
+    {
+      "_type": "tuple",
+      "items": [
+        "description"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "enum"
+      ]
+    },
+    "_canonical_image_size_value",
+    {
+      "_type": "tuple",
+      "items": [
+        "default"
+      ]
+    },
+    "defaultValue",
+    {
+      "_type": "tuple",
+      "items": [
+        "method"
+      ]
+    },
+    "upper",
+    "POST",
+    {
+      "_type": "tuple",
+      "items": [
+        "path"
+      ]
+    },
+    "re",
+    "/images?/(?P<route>generations|edits)/?$",
+    "IGNORECASE",
+    "_apifox_size_request_contract",
+    "_documented_image_size_values",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "size_context"
+      ]
+    },
+    "extend",
+    "_normalized_dimension_mapping",
+    "route",
+    {
+      "_type": "tuple",
+      "items": [
+        "route"
+      ]
+    },
+    "dimensionValues",
+    "requestValue",
+    "<genexpr>",
+    "CustomProviderStructuredDocumentProfiles._apifox_page_dimension_evidence.<locals>.<genexpr>",
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        "requestSchema"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        "",
+        "string"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "uiMappings"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "dimensionValues"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "requestValue"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "values"
+      ]
+    },
+    "string",
+    "enum",
+    {
+      "_type": "tuple",
+      "items": [
+        "defaultValue"
+      ]
+    },
+    "default",
+    "properties",
+    "requestSchema",
+    "parameters",
+    "uiMappings",
+    "replace",
+    {
+      "_type": "tuple",
+      "items": [
+        "-",
+        "_"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ratio",
+        "aspect_ratio"
+      ]
+    },
+    "CustomProviderStructuredDocumentProfiles._apply_structured_dimension_evidence.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "type"
+      ]
+    },
+    "(?:multiple|multi[-\\s]?image|多图|多个文件)",
+    {
+      "type": "array"
+    },
+    {
+      "items": {
+        "type": "string",
+        "format": "binary"
+      }
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "required"
+      ]
+    },
+    {
+      "minItems": 1
+    },
+    {
+      "type": "string",
+      "format": "binary"
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        "number",
+        "boolean",
+        "array",
+        "object",
+        "integer",
+        "string"
+      ]
+    },
+    "finditer",
+    "(?:quality\\s+(?:options?|choices?|values?)|质量(?:选项|取值|预设))",
+    800,
+    {
+      "_type": "tuple",
+      "items": [
+        "low",
+        "medium",
+        "high",
+        "auto"
+      ]
+    },
+    "(?<![A-Za-z])",
+    "(?![A-Za-z])",
+    "section",
+    "application/json",
+    "multipart/form-data",
+    {
+      "_type": "tuple",
+      "items": [
+        "enable"
+      ]
+    },
+    "_SAFE_PROPERTY_RE",
+    "_apifox_parameter_schema",
+    "required",
+    "_MAX_FIELDS_PER_PROFILE",
+    "_apifox_quality_schema",
+    "quality",
+    "object",
+    "[]",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        3,
+        null
+      ]
+    },
+    "paths",
+    "_apifox_example_result_paths",
+    "list_prefix",
+    {
+      "_type": "frozenset",
+      "items": [
+        "audiourl",
+        "imageurl",
+        "fileurl",
+        "image_url",
+        "video_url",
+        "videourl",
+        "b64_json",
+        "audio_url",
+        "file_url",
+        "url"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "responses"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code"
+      ]
+    },
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "2"
+      ]
+    },
+    "_collect_response_paths",
+    {
+      "_type": "tuple",
+      "items": [
+        "responseExamples"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "response_format"
+      ]
+    },
+    "response_format",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii"
+      ]
+    },
+    "response_format_text",
+    "(?<![A-Za-z])url(?![A-Za-z])",
+    "data[].url",
+    "b64_json",
+    {
+      "_type": "tuple",
+      "items": [
+        "data[].b64_json"
+      ]
+    },
+    "endswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "b64_json"
+      ]
+    },
+    "responsePaths",
+    "responseBase64",
+    "dataPaths",
+    "defaultMimeType",
+    "image/png",
+    "CustomProviderStructuredDocumentProfiles._apifox_response_contract.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "upstreamModelId"
+      ]
+    },
+    "_apifox_request_schema",
+    {
+      "uiMappings": {
+        "parameters": {
+          "quality": {
+            "role": "quality"
+          }
+        }
+      }
+    },
+    {
+      "kinds": [
+        "image"
+      ]
+    },
+    "modelIds",
+    "endpoint",
+    {
+      "method": "POST"
+    },
+    "requestEncoding",
+    "_apifox_response_contract",
+    "operationId",
+    "generations",
+    "structuredApifoxImageGeneration",
+    "structuredApifoxImageEdit",
+    "/v1(?P<version>alpha|beta)?/models/(?P<model>[A-Za-z0-9][A-Za-z0-9._-]{0,191}):generateContent",
+    "gemini",
+    {
+      "_type": "tuple",
+      "items": [
+        "model"
+      ]
+    },
+    "-",
+    {
+      "_type": "tuple",
+      "items": [
+        "contents"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "generationConfig"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "imageConfig"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "aspectRatio"
+      ]
+    },
+    "_GEMINI_NATIVE_IMAGE_ASPECT_RATIOS",
+    "1:1",
+    "aspectRatio",
+    {
+      "_type": "tuple",
+      "items": [
+        "imageSize"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "version"
+      ]
+    },
+    "/v1",
+    "/models/{model}:generateContent",
+    "kinds",
+    "image",
+    "documentedEndpointModel",
+    "method",
+    {
+      "dataPaths": [
+        "candidates[].content.parts[].inlineData.data",
+        "candidates[].content.parts[].inline_data.data"
+      ],
+      "mimeTypePaths": [
+        "candidates[].content.parts[].inlineData.mimeType",
+        "candidates[].content.parts[].inline_data.mime_type"
+      ],
+      "defaultMimeType": "image/png"
+    },
+    "structuredApifoxNativeGeminiImage",
+    {
+      "type": "object"
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "kinds",
+        "modelIds",
+        "endpoint",
+        "method",
+        "requestEncoding",
+        "documentedEndpointModel"
+      ]
+    },
+    "merged",
+    {
+      "_type": "tuple",
+      "items": [
+        "responsePaths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "responseBase64"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "operationId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "models"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "kind"
+      ]
+    },
+    "_model_upstream_id",
+    "_structured_apifox_pages",
+    "_structured_apifox_image_profile",
+    "_structured_apifox_native_gemini_profile",
+    "models_by_id",
+    "_native_gemini_endpoint_model",
+    "/images?/edits/?$",
+    "edits",
+    "supplemented",
+    "_merge_structured_apifox_profile",
+    "_profile_matches_model",
+    "model",
+    "native_gemini",
+    "/images?/",
+    "/?$",
+    {
+      "_type": "tuple",
+      "items": [
+        "endpoint"
+      ]
+    },
+    "CustomProviderStructuredDocumentProfiles._supplement_structured_apifox_image_profiles.<locals>.<genexpr>",
+    "profiles",
+    "_agent_profile_has_direct_result",
+    "kind",
+    "_agent_profile_has_async_result",
+    "bundle",
+    {
+      "_type": "tuple",
+      "items": [
+        "provider"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "baseUrl"
+      ]
+    },
+    "CustomProviderStructuredDocumentProfiles._structured_profiles_cover_bundle.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "executions"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "documentedEndpointModel"
+      ]
+    },
+    "[A-Za-z0-9][A-Za-z0-9._-]{0,191}",
+    {
+      "_type": "tuple",
+      "items": [
+        "modelIds"
+      ]
+    },
+    "documented",
+    "wire_models",
+    "executions",
+    {
+      "_type": "tuple",
+      "items": [
+        "executionId"
+      ]
+    },
+    "_supplement_structured_apifox_image_profiles",
+    "_supplement_structured_image_dimension_profiles",
+    "_structured_profiles_cover_bundle",
+    "_compile_profiles",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        20,
+        null
+      ]
+    },
+    "source",
+    "structured-document",
+    "documentationUrl",
+    "fingerprint",
+    "specVersion",
+    "apifox-extracted",
+    "ok",
+    "needsAgent",
+    "_apply_structured_wire_models",
+    "analysis",
+    {
+      "mode": "structured-document"
+    },
+    "documentFingerprint",
+    {
+      "specVersion": "apifox-extracted"
+    },
+    "_apifox_page_dimension_evidence",
+    "evidence_by_model_route",
+    "updated_profiles",
+    {
+      "_type": "tuple",
+      "items": [
+        "kinds"
+      ]
+    },
+    "_apply_structured_dimension_evidence",
+    "route_match",
+    "CustomProviderStructuredDocumentProfiles._supplement_structured_image_dimension_profiles.<locals>.<genexpr>",
+    "origin",
+    "has_location",
+    "backend.services.custom_provider_structured_document_profiles",
+    "CustomProviderStructuredDocumentProfiles",
+    "__qualname__",
+    {
+      "_type": "tuple",
+      "items": [
+        "(?<!\\d)(\\d{2,5})\\s*[xX×]\\s*(\\d{2,5})(?!\\d)"
+      ]
+    },
+    "(?:(?:popular|common|supported|available|recommended)\\s+(?:image\\s+)?(?:sizes?|dimensions?|resolutions?)|(?:sizes?|dimensions?|resolutions?)\\s+(?:options?|choices?|values?|presets?)|\\bsize\\s+(?:parameter|参数)|(?:常用|支持(?:的)?|可用|推荐|可选)(?:图像)?(?:尺寸|分辨率)|(?:尺寸|分辨率)(?:选项|取值|预设|列表))",
+    "^\\s*(?:size\\s+constraints?|quality\\s+(?:options?|choices?|values?)|request(?:\\s+body)?|responses?|errors?|尺寸(?:约束|限制)|质量(?:选项|取值)|请求体?|响应|错误)\\b",
+    "(?<![A-Za-z])auto(?![A-Za-z])",
+    "(?:auto[^\\n]{0,40}(?:default|默认)|(?:default|默认)[^\\n]{0,40}auto)",
+    "CustomProviderStructuredDocumentProfiles._structured_apifox_pages",
+    {
+      "size_context": false
+    },
+    "CustomProviderStructuredDocumentProfiles._documented_image_size_values",
+    "CustomProviderStructuredDocumentProfiles._canonical_image_size_value",
+    "CustomProviderStructuredDocumentProfiles._apifox_size_request_contract",
+    "CustomProviderStructuredDocumentProfiles._apifox_page_dimension_evidence",
+    "CustomProviderStructuredDocumentProfiles._apply_structured_dimension_evidence",
+    "CustomProviderStructuredDocumentProfiles._apifox_parameter_schema",
+    "CustomProviderStructuredDocumentProfiles._apifox_quality_schema",
+    "CustomProviderStructuredDocumentProfiles._apifox_request_schema",
+    {
+      "_type": "tuple",
+      "items": [
+        ""
+      ]
+    },
+    "CustomProviderStructuredDocumentProfiles._apifox_example_result_paths",
+    "CustomProviderStructuredDocumentProfiles._apifox_response_contract",
+    "CustomProviderStructuredDocumentProfiles._structured_apifox_image_profile",
+    "CustomProviderStructuredDocumentProfiles._structured_apifox_native_gemini_profile",
+    "CustomProviderStructuredDocumentProfiles._merge_structured_apifox_profile",
+    "CustomProviderStructuredDocumentProfiles._supplement_structured_apifox_image_profiles",
+    "CustomProviderStructuredDocumentProfiles._structured_profiles_cover_bundle",
+    "CustomProviderStructuredDocumentProfiles._apply_structured_wire_models",
+    "_compile_complete_structured_apifox_bundle",
+    "CustomProviderStructuredDocumentProfiles._compile_complete_structured_apifox_bundle",
+    "CustomProviderStructuredDocumentProfiles._supplement_structured_image_dimension_profiles",
+    "backend/services/custom_provider_structured_document_profiles.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "value",
+        "values"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "profile",
+        "cls",
+        "kind",
+        "bundle"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "index",
+        "candidate",
+        "cls",
+        "model",
+        "native_gemini",
+        "route"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "model_id",
+        "route_match",
+        "evidence_by_model_route"
+      ]
+    },
+    "<module backend.services.custom_provider_structured_document_profiles>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "value",
+        "prefix",
+        "list_prefix",
+        "paths",
+        "item",
+        "name",
+        "child",
+        "child_path",
+        "normalized_name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "page",
+        "detail",
+        "method",
+        "endpoint",
+        "route_match",
+        "request_contract",
+        "values",
+        "default_value",
+        "description",
+        "described_values",
+        "described_default",
+        "mapping"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "parameter",
+        "raw_schema",
+        "schema",
+        "raw_type",
+        "description"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "detail",
+        "description",
+        "values",
+        "marker",
+        "section",
+        "candidate_values"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "detail",
+        "request_body",
+        "request_encoding",
+        "properties",
+        "required",
+        "parameter",
+        "name",
+        "json_schema",
+        "raw_properties",
+        "schema",
+        "normalized_name",
+        "quality_schema"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "detail",
+        "paths",
+        "response",
+        "schema",
+        "example",
+        "value",
+        "request_body",
+        "response_format_text",
+        "json_schema",
+        "json_properties",
+        "parameter",
+        "base64_paths",
+        "url_paths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "detail",
+        "request_body",
+        "candidates",
+        "json_schema",
+        "properties",
+        "name",
+        "schema",
+        "parameter",
+        "values",
+        "descriptions",
+        "default_value",
+        "candidate",
+        "raw_value",
+        "value",
+        "raw_default"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profile",
+        "evidence",
+        "updated",
+        "request_schema",
+        "properties",
+        "size_name",
+        "size_schema",
+        "values",
+        "raw_mappings",
+        "raw_parameters",
+        "existing_mapping",
+        "item",
+        "request_value",
+        "mapping",
+        "documented_default",
+        "existing_default"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "bundle",
+        "profiles",
+        "executions",
+        "wire_models",
+        "profile",
+        "documented",
+        "model_id",
+        "model_key",
+        "documented_key",
+        "model",
+        "upstream",
+        "execution"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "value",
+        "normalized",
+        "match"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "bundle",
+        "document_text",
+        "documentation_url",
+        "fingerprint",
+        "profiles",
+        "compiled",
+        "summary"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "text",
+        "size_context",
+        "lines",
+        "values",
+        "default_value",
+        "index",
+        "line",
+        "section_lines",
+        "has_dimension",
+        "following",
+        "section",
+        "section_values",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "existing",
+        "structured",
+        "merged",
+        "existing_schema",
+        "structured_schema",
+        "name",
+        "existing_parameters",
+        "structured_parameters"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "page",
+        "detail",
+        "model_id",
+        "method",
+        "endpoint",
+        "route_match",
+        "request",
+        "quality_mapping",
+        "route"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "page",
+        "detail",
+        "selected_model_id",
+        "method",
+        "endpoint",
+        "endpoint_match",
+        "request",
+        "documented_model_id",
+        "selected_key",
+        "documented_key",
+        "request_schema",
+        "root_properties",
+        "contents",
+        "generation_config",
+        "generation_properties",
+        "image_config",
+        "image_properties",
+        "aspect_schema",
+        "aspect_values",
+        "image_size_schema",
+        "image_size_values",
+        "version",
+        "endpoint_template"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "document_text",
+        "document"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "bundle",
+        "profiles",
+        "model",
+        "matching",
+        "kind"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "bundle",
+        "profiles",
+        "document_text",
+        "supplemented",
+        "models_by_id",
+        "page",
+        "profile",
+        "model_id",
+        "model",
+        "native_gemini",
+        "route",
+        "match_index"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "profiles",
+        "document_text",
+        "evidence_by_model_route",
+        "page",
+        "model_id",
+        "evidence",
+        "updated_profiles",
+        "profile",
+        "endpoint",
+        "route_match",
+        "model_ids"
+      ]
+    }
+  ]
+}

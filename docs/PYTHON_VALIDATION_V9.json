@@ -1,0 +1,18 @@
+{
+  "compatServer": {
+    "files": 9,
+    "parseOk": 9,
+    "parseFailed": 0,
+    "functions": 140,
+    "classes": 5,
+    "errors": []
+  },
+  "reconstructedBehavior": {
+    "files": 21,
+    "parseOk": 21,
+    "parseFailed": 0,
+    "functions": 464,
+    "classes": 17,
+    "errors": []
+  }
+}

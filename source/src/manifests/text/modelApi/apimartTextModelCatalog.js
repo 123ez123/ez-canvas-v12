@@ -1,0 +1,61 @@
+export const apimartAdditionalTextModels = Object.freeze([{
+  model: "gpt-6-astra",
+  displayName: "GPT-6 Astra",
+  icon: "oa",
+  reasoningEffortMode: "openai"
+}, {
+  model: "claude-fable-5.1",
+  displayName: "Claude Fable 5.1"
+}, {
+  model: "claude-opus-5",
+  displayName: "Claude Opus 5"
+}, {
+  model: "gemini-3.8-flash",
+  displayName: "Gemini 3.8 Flash",
+  icon: "gemini",
+  videoInput: true
+}, {
+  model: "gemini-3.7-flash",
+  displayName: "Gemini 3.7 Flash",
+  icon: "gemini",
+  videoInput: true
+}, {
+  model: "glm-5.3",
+  displayName: "GLM-5.3",
+  mediaPolicy: "text-only",
+  structuredOutputMode: "json_object"
+}, {
+  model: "glm-5.3-flash",
+  displayName: "GLM-5.3 Flash",
+  mediaPolicy: "image-video",
+  structuredOutputMode: "json_object"
+}, {
+  model: "kimi-k3",
+  displayName: "Kimi K3",
+  icon: "moonshot",
+  mediaPolicy: "image-video",
+  mediaInputEncoding: "base64",
+  structuredOutputMode: "json_object"
+}, {
+  model: "grok-4.6",
+  displayName: "Grok 4.6"
+}, {
+  model: "minimax-m2.7",
+  displayName: "MiniMax M2.7",
+  mediaPolicy: "text-only"
+}, {
+  model: "mimo-v2.5-pro",
+  displayName: "MiMo V2.5 Pro",
+  mediaPolicy: "text-only"
+}, {
+  model: "step-3.7-flash",
+  displayName: "Step 3.7 Flash",
+  mediaPolicy: "image-video",
+  structuredOutputMode: "json_object"
+}].map((_0x328d5e, _0x132550) => Object.freeze({
+  ..._0x328d5e,
+  modelId: "apimart/" + _0x328d5e.model,
+  executionId: "apimart.model-api.text." + _0x328d5e.model.replaceAll(".", "-") + ".v1",
+  subtitle: "APIMart chat completion model API",
+  order: 90 + _0x132550
+})));

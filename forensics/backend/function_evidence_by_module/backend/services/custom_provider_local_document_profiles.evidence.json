@@ -1,0 +1,3687 @@
+{
+  "module": "backend.services.custom_provider_local_document_profiles",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/custom_provider_local_document_profiles.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "CustomProviderLocalDocumentProfiles._markdown_table_header_index.<locals>.<genexpr>",
+      "CustomProviderLocalDocumentProfiles._documented_video_duration_schema.<locals>.<genexpr>",
+      "CustomProviderLocalDocumentProfiles._local_document_video_model_capabilities.<locals>.<genexpr>",
+      "CustomProviderLocalDocumentProfiles._apply_seedance2_documented_capability.<locals>.<genexpr>",
+      "(\\d+(?:\\.\\d+)?)\\s*(?:MB|MiB)",
+      "\\n\\s*(?:GET|POST|PUT|PATCH|DELETE)\\s*(?:\\n|\\s)+/[A-Za-z0-9{}._~:/-]+",
+      "(?P<prefix>.*?)(?P<first>[A-Za-z0-9]+)(?P<rest>(?:/[A-Za-z0-9]+)+)",
+      "(?im)^\\s*(?P<label>[A-Za-z0-9][A-Za-z0-9._/-]{1,80})\\s*\\n\\s*[：:]\\s*(?:\\n|$)",
+      "data\\s*\\[[^\\]]*\\]\\s*\\.?\\s*b64_json",
+      "data[].b64_json",
+      "data\\s*\\.\\s*b64_json",
+      "data.b64_json",
+      "CustomProviderLocalDocumentProfiles._standard_image_generation_profile_from_segment.<locals>.<genexpr>",
+      "inline[_\\s.-]?data",
+      "(?<![A-Za-z0-9])(?:0\\.5K|1K|2K|4K)(?![A-Za-z0-9])",
+      "image.image_bytes",
+      "CustomProviderLocalDocumentProfiles._documented_native_gemini_image_profile.<locals>.<genexpr>",
+      "CustomProviderLocalDocumentProfiles._supplement_documented_native_gemini_image_profiles.<locals>.<genexpr>",
+      "backend.services.custom_provider_model_family",
+      "backend.services.custom_provider_local_document_profiles",
+      "CustomProviderLocalDocumentProfiles._local_document_ratio_enum",
+      "CustomProviderLocalDocumentProfiles._markdown_table_cells",
+      "CustomProviderLocalDocumentProfiles._markdown_table_header_index",
+      "CustomProviderLocalDocumentProfiles._documented_media_limit",
+      "CustomProviderLocalDocumentProfiles._documented_video_duration_schema",
+      "CustomProviderLocalDocumentProfiles._local_document_video_model_capabilities",
+      "CustomProviderLocalDocumentProfiles._documented_schema_default_is_valid",
+      "CustomProviderLocalDocumentProfiles._merge_documented_parameter_schema",
+      "CustomProviderLocalDocumentProfiles._apply_seedance2_documented_capability",
+      "CustomProviderLocalDocumentProfiles._apply_local_document_seedance2_capabilities",
+      "CustomProviderLocalDocumentProfiles._apply_local_document_ratio_enum",
+      "CustomProviderLocalDocumentProfiles._local_document_video_task_lifecycle",
+      "CustomProviderLocalDocumentProfiles._local_document_asset_upload",
+      "CustomProviderLocalDocumentProfiles._detailed_document_operation_segments",
+      "CustomProviderLocalDocumentProfiles._document_parameter_blocks",
+      "CustomProviderLocalDocumentProfiles._unique_document_values",
+      "CustomProviderLocalDocumentProfiles._document_model_label_values",
+      "CustomProviderLocalDocumentProfiles._document_parameter_text_for_model",
+      "CustomProviderLocalDocumentProfiles._standard_image_generation_profile_from_segment",
+      "CustomProviderLocalDocumentProfiles._standard_image_edit_profile_from_segment",
+      "CustomProviderLocalDocumentProfiles._documented_native_gemini_image_profile",
+      "CustomProviderLocalDocumentProfiles._looks_like_native_gemini_image_model",
+      "CustomProviderLocalDocumentProfiles._replace_or_append_documented_profile",
+      "CustomProviderLocalDocumentProfiles._supplement_documented_image_generation_profiles",
+      "CustomProviderLocalDocumentProfiles._supplement_documented_native_gemini_image_profiles",
+      "CustomProviderLocalDocumentProfiles._supplement_documented_image_edit_profiles",
+      "CustomProviderLocalDocumentProfiles._apply_document_asset_upload",
+      "CustomProviderLocalDocumentProfiles._apply_local_document_video_task_lifecycle",
+      ".0",
+      "<module backend.services.custom_provider_local_document_profiles>"
+    ],
+    "diagnostic_strings": [
+      "required",
+      "failed",
+      "error_message",
+      "error",
+      "errorPaths",
+      "failedStatuses",
+      "(?im)^\\s*(?P<name>[A-Za-z_][A-Za-z0-9_.-]{0,63})\\s*\\n\\s*(?P<type>string|integer|number|boolean|file|array|object)\\s*\\n\\s*(?P<required>是|否|required|optional|条件|conditional)\\s*(?:\\n|$)",
+      "required_markers",
+      "failed_statuses",
+      "error_paths"
+    ],
+    "string_count": 478
+  },
+  "functions": [
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__1__local_document_ratio_enum",
+      "simple_name": "_local_document_ratio_enum",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__1__local_document_ratio_enum",
+      "address": "0x0000000100979ea0",
+      "size_to_next_symbol": 7056,
+      "instruction_lines": 1764,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024ac59c",
+          "cold_index": 1,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024ac608",
+          "cold_index": 2,
+          "size_to_next_symbol": 108
+        }
+      ],
+      "co_varnames_candidate": [
+        "cls",
+        "text",
+        "richest_values",
+        "line",
+        "values",
+        "width",
+        "height",
+        "canonical"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._local_document_ratio_enum"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "string": 9,
+        "exception": 11,
+        "attribute": 4,
+        "sequence": 3,
+        "iteration": 4,
+        "call": 3,
+        "comparison": 3,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 6
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__1__local_document_ratio_enum.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__1__local_document_ratio_enum.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__2__markdown_table_cells",
+      "simple_name": "_markdown_table_cells",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__2__markdown_table_cells",
+      "address": "0x000000010097c380",
+      "size_to_next_symbol": 3000,
+      "instruction_lines": 750,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "line",
+        "text"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._markdown_table_cells"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 5,
+        "exception": 4,
+        "sequence": 2,
+        "string": 1,
+        "subscript": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__4__documented_media_limit",
+      "simple_name": "_documented_media_limit",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__4__documented_media_limit",
+      "address": "0x000000010097da50",
+      "size_to_next_symbol": 3684,
+      "instruction_lines": 921,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "value",
+        "text",
+        "values"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._documented_media_limit"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 6,
+        "dict": 2,
+        "string": 1,
+        "call": 4,
+        "iteration": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 2
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__5__documented_video_duration_schema",
+      "simple_name": "_documented_video_duration_schema",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__5__documented_video_duration_schema",
+      "address": "0x000000010097e950",
+      "size_to_next_symbol": 4476,
+      "instruction_lines": 1119,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "value",
+        "text",
+        "range_match",
+        "minimum",
+        "maximum",
+        "values",
+        "fixed_match"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._documented_video_duration_schema"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 7,
+        "call": 9,
+        "comparison": 3,
+        "attribute": 1,
+        "string": 1,
+        "iteration": 1,
+        "sequence": 2,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 10
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$custom_provider_local_document_profiles$$$function__5__documented_video_duration_schema$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__6__local_document_video_model_capabilities",
+      "simple_name": "_local_document_video_model_capabilities",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__6__local_document_video_model_capabilities",
+      "address": "0x0000000100980430",
+      "size_to_next_symbol": 18664,
+      "instruction_lines": 4666,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "text",
+        "lines",
+        "capabilities",
+        "index",
+        "headers",
+        "separator",
+        "column_indexes",
+        "row_index",
+        "cells",
+        "model_cell",
+        "model_ids",
+        "resolution_values",
+        "value",
+        "canonical",
+        "duration_schema",
+        "capability",
+        "model_id"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._local_document_video_model_capabilities"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 22,
+        "string": 20,
+        "attribute": 16,
+        "exception": 27,
+        "call": 25,
+        "iteration": 6,
+        "comparison": 9,
+        "sequence": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 21
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 19
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 19
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 16
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 13
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 13
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS3",
+          "count": 8
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 7
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_INPLACE_OPERATION_ADD_LONG_DIGIT",
+          "count": 4
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_LONG_DIGIT",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 4
+        },
+        {
+          "symbol": "_RICH_COMPARE_GE_NBOOL_OBJECT_LONG",
+          "count": 4
+        },
+        {
+          "symbol": "_RICH_COMPARE_LT_CBOOL_LONG_LONG",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$json",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__7__documented_schema_default_is_valid",
+      "simple_name": "_documented_schema_default_is_valid",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__7__documented_schema_default_is_valid",
+      "address": "0x0000000100985fd0",
+      "size_to_next_symbol": 2356,
+      "instruction_lines": 589,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "schema",
+        "value",
+        "enum_values",
+        "minimum",
+        "maximum"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._documented_schema_default_is_valid"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 3,
+        "exception": 2,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_LT_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__8__merge_documented_parameter_schema",
+      "simple_name": "_merge_documented_parameter_schema",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__8__merge_documented_parameter_schema",
+      "address": "0x0000000100986904",
+      "size_to_next_symbol": 4600,
+      "instruction_lines": 1150,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024ac794",
+          "cold_index": 1,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024ac800",
+          "cold_index": 2,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024ac86c",
+          "cold_index": 3,
+          "size_to_next_symbol": 52
+        }
+      ],
+      "co_varnames_candidate": [
+        "cls",
+        "existing",
+        "documented",
+        "preserved",
+        "merged",
+        "existing_default"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._merge_documented_parameter_schema"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 7,
+        "call": 7,
+        "sequence": 2,
+        "iteration": 3,
+        "dict": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$json",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d9c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__8__merge_documented_parameter_schema.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__8__merge_documented_parameter_schema.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__8__merge_documented_parameter_schema.cold.3",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$json",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__9__apply_seedance2_documented_capability",
+      "simple_name": "_apply_seedance2_documented_capability",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__9__apply_seedance2_documented_capability",
+      "address": "0x0000000100987afc",
+      "size_to_next_symbol": 24640,
+      "instruction_lines": 6160,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024ac8a0",
+          "cold_index": 1,
+          "size_to_next_symbol": 56
+        }
+      ],
+      "co_varnames_candidate": [
+        "cls",
+        "profile",
+        "capability",
+        "ratio_values",
+        "updated",
+        "request_schema",
+        "properties",
+        "required",
+        "resolution_values",
+        "duration_schema",
+        "ratio_property",
+        "existing_ratio",
+        "ratio_default",
+        "media_contracts",
+        "property_name",
+        "contract",
+        "aliases",
+        "existing_name",
+        "max_items",
+        "min_items",
+        "normalized_name",
+        "fixed_params",
+        "raw_ui_mappings",
+        "raw_parameters",
+        "reset_names"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._apply_seedance2_documented_capability"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 37,
+        "call": 43,
+        "sequence": 13,
+        "iteration": 25,
+        "dict": 14,
+        "string": 11,
+        "exception": 16,
+        "subscript": 7,
+        "comparison": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 37
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 20
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 17
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d90",
+          "count": 11
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 9
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 8
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 7
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 6
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 6
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592da8",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 5
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 5
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__9__apply_seedance2_documented_capability.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$json",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$custom_provider_local_document_profiles$$$function__9__apply_seedance2_documented_capability$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__10__apply_local_document_seedance2_capabilities",
+      "simple_name": "_apply_local_document_seedance2_capabilities",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__10__apply_local_document_seedance2_capabilities",
+      "address": "0x000000010098e478",
+      "size_to_next_symbol": 13712,
+      "instruction_lines": 3428,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024ac8d8",
+          "cold_index": 1,
+          "size_to_next_symbol": 212
+        }
+      ],
+      "co_varnames_candidate": [
+        "cls",
+        "profiles",
+        "document_text",
+        "documented_models",
+        "ratio_values",
+        "updated_profiles",
+        "profile",
+        "kinds",
+        "model_ids",
+        "matched_model_ids",
+        "unmatched_model_ids",
+        "model_id"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._apply_local_document_seedance2_capabilities"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "sequence": 9,
+        "iteration": 8,
+        "call": 13,
+        "exception": 18,
+        "string": 9,
+        "dict": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 7
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 6
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 6
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 6
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 5
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 5
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 5
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__10__apply_local_document_seedance2_capabilities.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__11__apply_local_document_ratio_enum",
+      "simple_name": "_apply_local_document_ratio_enum",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__11__apply_local_document_ratio_enum",
+      "address": "0x0000000100991a08",
+      "size_to_next_symbol": 15488,
+      "instruction_lines": 3872,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "profiles",
+        "document_text",
+        "ratio_values",
+        "updated_profiles",
+        "profile",
+        "kinds",
+        "request_schema",
+        "properties",
+        "ratio_property_names",
+        "updated_properties",
+        "name",
+        "raw_schema",
+        "property_schema",
+        "default_value",
+        "updated_profile",
+        "raw_ui_mappings",
+        "raw_parameters",
+        "updated_parameters",
+        "raw_mapping"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._apply_local_document_ratio_enum"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 16,
+        "call": 17,
+        "iteration": 9,
+        "exception": 14,
+        "sequence": 10,
+        "string": 7,
+        "dict": 2,
+        "subscript": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 16
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 9
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 8
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 6
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 6
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function__unpack_dict",
+          "count": 5
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 3
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__12__local_document_video_task_lifecycle",
+      "simple_name": "_local_document_video_task_lifecycle",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__12__local_document_video_task_lifecycle",
+      "address": "0x0000000100995688",
+      "size_to_next_symbol": 7812,
+      "instruction_lines": 1953,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024ac9ac",
+          "cold_index": 1,
+          "size_to_next_symbol": 64
+        }
+      ],
+      "co_varnames_candidate": [
+        "cls",
+        "text",
+        "document_text",
+        "status_endpoint_match",
+        "documented_statuses",
+        "success_statuses",
+        "failed_statuses",
+        "error_paths"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._local_document_video_task_lifecycle"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 9,
+        "exception": 11,
+        "call": 9,
+        "sequence": 7,
+        "iteration": 6,
+        "string": 5
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 9
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 9
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 6
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 3
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__12__local_document_video_task_lifecycle.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__13__local_document_asset_upload",
+      "simple_name": "_local_document_asset_upload",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__13__local_document_asset_upload",
+      "address": "0x000000010099750c",
+      "size_to_next_symbol": 12216,
+      "instruction_lines": 3054,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "text",
+        "document_text",
+        "endpoint_match",
+        "constraints_by_kind",
+        "media_patterns",
+        "asset_section",
+        "line",
+        "media_kind",
+        "pattern",
+        "size_match",
+        "is_media_limit_row",
+        "extensions",
+        "normalized_extensions"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._local_document_asset_upload"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 16,
+        "exception": 20,
+        "call": 15,
+        "subscript": 5,
+        "dict": 5,
+        "iteration": 10,
+        "sequence": 5,
+        "string": 6,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 16
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 13
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 13
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 11
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__14__detailed_document_operation_segments",
+      "simple_name": "_detailed_document_operation_segments",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__14__detailed_document_operation_segments",
+      "address": "0x000000010099a4c4",
+      "size_to_next_symbol": 7296,
+      "instruction_lines": 1824,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024ac9ec",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024ac9fc",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [
+        "document_text",
+        "endpoint",
+        "text",
+        "segments",
+        "endpoint_re",
+        "next_operation_re",
+        "match",
+        "tail",
+        "next_match",
+        "end",
+        "segment"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._detailed_document_operation_segments"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "exception": 12,
+        "call": 13,
+        "subscript": 3,
+        "string": 3,
+        "sequence": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 7
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Slice_New",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__14__detailed_document_operation_segments.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__14__detailed_document_operation_segments.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__15__document_parameter_blocks",
+      "simple_name": "_document_parameter_blocks",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__15__document_parameter_blocks",
+      "address": "0x000000010099c144",
+      "size_to_next_symbol": 6808,
+      "instruction_lines": 1702,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024aca0c",
+          "cold_index": 1,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024aca78",
+          "cold_index": 2,
+          "size_to_next_symbol": 108
+        }
+      ],
+      "co_varnames_candidate": [
+        "segment",
+        "header_re",
+        "matches",
+        "blocks",
+        "index",
+        "match",
+        "name",
+        "end"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._document_parameter_blocks"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "call": 14,
+        "string": 7,
+        "exception": 6,
+        "subscript": 2,
+        "sequence": 1,
+        "dict": 1,
+        "iteration": 3,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 6
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__15__document_parameter_blocks.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__15__document_parameter_blocks.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__17__document_model_label_values",
+      "simple_name": "_document_model_label_values",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__17__document_model_label_values",
+      "address": "0x000000010099dbdc",
+      "size_to_next_symbol": 4144,
+      "instruction_lines": 1036,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "label",
+        "normalized",
+        "values",
+        "shorthand",
+        "prefix"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._document_model_label_values"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "call": 8,
+        "sequence": 3,
+        "exception": 3,
+        "string": 3,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592da8",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d90",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function__unpack_list",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d84",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR_INFALLIBLE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__18__document_parameter_text_for_model",
+      "simple_name": "_document_parameter_text_for_model",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__18__document_parameter_text_for_model",
+      "address": "0x000000010099ec0c",
+      "size_to_next_symbol": 5848,
+      "instruction_lines": 1462,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024acae4",
+          "cold_index": 1,
+          "size_to_next_symbol": 144
+        }
+      ],
+      "co_varnames_candidate": [
+        "cls",
+        "model_id",
+        "block_text",
+        "text",
+        "normalized_model_id",
+        "label_re",
+        "matches",
+        "index",
+        "match",
+        "end"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._document_parameter_text_for_model"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 9,
+        "string": 3,
+        "exception": 5,
+        "subscript": 2,
+        "sequence": 1,
+        "iteration": 4,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__18__document_parameter_text_for_model.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__19__standard_image_generation_profile_from_segment",
+      "simple_name": "_standard_image_generation_profile_from_segment",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__19__standard_image_generation_profile_from_segment",
+      "address": "0x00000001009a02e4",
+      "size_to_next_symbol": 15292,
+      "instruction_lines": 3823,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024acb74",
+          "cold_index": 1,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024acbe0",
+          "cold_index": 2,
+          "size_to_next_symbol": 108
+        }
+      ],
+      "co_varnames_candidate": [
+        "cls",
+        "model_id",
+        "segment",
+        "blocks",
+        "model_block",
+        "prompt_block",
+        "normalized_model_id",
+        "properties",
+        "required",
+        "n_block",
+        "ui_parameters",
+        "size_block",
+        "size_text",
+        "size_values",
+        "dimension_mapping",
+        "quality_block",
+        "quality_values",
+        "base64_paths"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._standard_image_generation_profile_from_segment"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 28,
+        "call": 26,
+        "exception": 14,
+        "dict": 11,
+        "sequence": 9,
+        "string": 3,
+        "iteration": 6,
+        "subscript": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 28
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 21
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 18
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 12
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 11
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 11
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 9
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_DEEP_COPY_DICT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR_INFALLIBLE",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__19__standard_image_generation_profile_from_segment.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__19__standard_image_generation_profile_from_segment.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 11
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$custom_provider_local_document_profiles$$$function__19__standard_image_generation_profile_from_segment$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__20__standard_image_edit_profile_from_segment",
+      "simple_name": "_standard_image_edit_profile_from_segment",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__20__standard_image_edit_profile_from_segment",
+      "address": "0x00000001009a45a0",
+      "size_to_next_symbol": 20808,
+      "instruction_lines": 5202,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "model_id",
+        "segment",
+        "blocks",
+        "image_block",
+        "prompt_block",
+        "max_items_match",
+        "max_items",
+        "properties",
+        "required",
+        "ui_parameters",
+        "name",
+        "block",
+        "size_block",
+        "size_values",
+        "dimension_mapping",
+        "documented_enums",
+        "candidates",
+        "values",
+        "base64_paths"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._standard_image_edit_profile_from_segment"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 30,
+        "exception": 27,
+        "call": 30,
+        "dict": 13,
+        "string": 14,
+        "iteration": 12,
+        "subscript": 6,
+        "sequence": 7,
+        "comparison": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 30
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 28
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 19
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 15
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 15
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 12
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 10
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 9
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 8
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 7
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 4
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 15
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__21__documented_native_gemini_image_profile",
+      "simple_name": "_documented_native_gemini_image_profile",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__21__documented_native_gemini_image_profile",
+      "address": "0x00000001009a96e8",
+      "size_to_next_symbol": 12000,
+      "instruction_lines": 3000,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024acc4c",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [
+        "cls",
+        "document_text",
+        "text",
+        "endpoint_match",
+        "segment",
+        "required_markers",
+        "aspect_match",
+        "image_size_match",
+        "aspect_end",
+        "aspect_ratios",
+        "image_size_values",
+        "max_images_match",
+        "max_images"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._documented_native_gemini_image_profile"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 14,
+        "exception": 13,
+        "call": 22,
+        "subscript": 5,
+        "sequence": 4,
+        "string": 1,
+        "comparison": 1,
+        "iteration": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 36
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 14
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 13
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 11
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 9
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_LONG",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Slice_New",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__21__documented_native_gemini_image_profile.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 11
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$custom_provider_local_document_profiles$$$function__21__documented_native_gemini_image_profile$$$genexpr__2_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__22__looks_like_native_gemini_image_model",
+      "simple_name": "_looks_like_native_gemini_image_model",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__22__looks_like_native_gemini_image_model",
+      "address": "0x00000001009ad638",
+      "size_to_next_symbol": 1632,
+      "instruction_lines": 408,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "model_id",
+        "normalized"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._looks_like_native_gemini_image_model"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "call": 2,
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__23__replace_or_append_documented_profile",
+      "simple_name": "_replace_or_append_documented_profile",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__23__replace_or_append_documented_profile",
+      "address": "0x00000001009adc98",
+      "size_to_next_symbol": 7012,
+      "instruction_lines": 1753,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024acc5c",
+          "cold_index": 1,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024accc8",
+          "cold_index": 2,
+          "size_to_next_symbol": 108
+        }
+      ],
+      "co_varnames_candidate": [
+        "cls",
+        "profiles",
+        "model",
+        "documented_profile",
+        "endpoint_pattern",
+        "matching_indexes",
+        "index"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._replace_or_append_documented_profile"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "call": 7,
+        "string": 5,
+        "exception": 9,
+        "iteration": 4,
+        "sequence": 1,
+        "subscript": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__23__replace_or_append_documented_profile.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__23__replace_or_append_documented_profile.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__27__apply_document_asset_upload",
+      "simple_name": "_apply_document_asset_upload",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__27__apply_document_asset_upload",
+      "address": "0x00000001009b0078",
+      "size_to_next_symbol": 6124,
+      "instruction_lines": 1531,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "profiles",
+        "document_text",
+        "asset_upload",
+        "updated_profiles",
+        "profile",
+        "kinds"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._apply_document_asset_upload"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "string": 5,
+        "attribute": 3,
+        "call": 5,
+        "exception": 7,
+        "sequence": 3,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592da8",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__28__apply_local_document_video_task_lifecycle",
+      "simple_name": "_apply_local_document_video_task_lifecycle",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__28__apply_local_document_video_task_lifecycle",
+      "address": "0x00000001009b1864",
+      "size_to_next_symbol": 6140,
+      "instruction_lines": 1535,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "profiles",
+        "document_text",
+        "lifecycle",
+        "updated_profiles",
+        "profile",
+        "kinds"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._apply_local_document_video_task_lifecycle"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "string": 5,
+        "attribute": 3,
+        "exception": 7,
+        "sequence": 5,
+        "iteration": 2,
+        "call": 4,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function__unpack_dict",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__3__markdown_table_header_index",
+      "simple_name": "_markdown_table_header_index",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__3__markdown_table_header_index",
+      "address": "0x00000001024a80c4",
+      "size_to_next_symbol": 3476,
+      "instruction_lines": 869,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "headers",
+        "labels",
+        "normalized_labels",
+        "index",
+        "header",
+        "normalized_header"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._markdown_table_header_index"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "iteration": 5,
+        "string": 2,
+        "exception": 4,
+        "sequence": 1,
+        "call": 3,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_OUTLINED_FUNCTION_5",
+          "count": 11
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_51",
+          "count": 11
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_16",
+          "count": 11
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_43",
+          "count": 10
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_9",
+          "count": 10
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_40",
+          "count": 9
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_48",
+          "count": 7
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_8",
+          "count": 7
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_14",
+          "count": 7
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_37",
+          "count": 5
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_66",
+          "count": 4
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_49",
+          "count": 4
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_7",
+          "count": 4
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_50",
+          "count": 4
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_18",
+          "count": 4
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_38",
+          "count": 4
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_2",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_86",
+          "count": 3
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_64",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$re",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__16__unique_document_values",
+      "simple_name": "_unique_document_values",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__16__unique_document_values",
+      "address": "0x00000001024a8e58",
+      "size_to_next_symbol": 2056,
+      "instruction_lines": 514,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "values",
+        "output",
+        "value",
+        "normalized"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._unique_document_values"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "sequence": 1,
+        "iteration": 1,
+        "string": 1,
+        "attribute": 1,
+        "call": 1,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_OUTLINED_FUNCTION_40",
+          "count": 9
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_16",
+          "count": 9
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_43",
+          "count": 5
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_5",
+          "count": 5
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_30",
+          "count": 4
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_67",
+          "count": 3
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_66",
+          "count": 3
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_18",
+          "count": 3
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_38",
+          "count": 3
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_2",
+          "count": 3
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_51",
+          "count": 2
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_9",
+          "count": 2
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_49",
+          "count": 2
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_7",
+          "count": 2
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_53",
+          "count": 2
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_10",
+          "count": 2
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_103",
+          "count": 2
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_11",
+          "count": 2
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_41",
+          "count": 2
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_3",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__24__supplement_documented_image_generation_profiles",
+      "simple_name": "_supplement_documented_image_generation_profiles",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__24__supplement_documented_image_generation_profiles",
+      "address": "0x00000001024a9660",
+      "size_to_next_symbol": 3792,
+      "instruction_lines": 948,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "bundle",
+        "profiles",
+        "document_text",
+        "supplemented",
+        "generation_segments",
+        "model",
+        "upstream_model_id",
+        "documented_profile",
+        "segment"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._supplement_documented_image_generation_profiles"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "call": 3,
+        "string": 1,
+        "iteration": 1,
+        "exception": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_OUTLINED_FUNCTION_38",
+          "count": 17
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_2",
+          "count": 17
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_0",
+          "count": 16
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_41",
+          "count": 10
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_7",
+          "count": 9
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_3",
+          "count": 9
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_49",
+          "count": 8
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_16",
+          "count": 8
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_20",
+          "count": 6
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_42",
+          "count": 6
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_6",
+          "count": 6
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_53",
+          "count": 6
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_43",
+          "count": 5
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_5",
+          "count": 5
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_25",
+          "count": 5
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_40",
+          "count": 5
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_10",
+          "count": 5
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_56",
+          "count": 4
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_11",
+          "count": 4
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_48",
+          "count": 4
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$json",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__25__supplement_documented_native_gemini_image_profiles",
+      "simple_name": "_supplement_documented_native_gemini_image_profiles",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__25__supplement_documented_native_gemini_image_profiles",
+      "address": "0x00000001024aa530",
+      "size_to_next_symbol": 3836,
+      "instruction_lines": 959,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "bundle",
+        "profiles",
+        "document_text",
+        "supplemented",
+        "documented_profile",
+        "model",
+        "upstream_model_id"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._supplement_documented_native_gemini_image_profiles"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "call": 10,
+        "iteration": 3,
+        "exception": 2,
+        "string": 1,
+        "attribute": 1,
+        "sequence": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_OUTLINED_FUNCTION_0",
+          "count": 18
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_42",
+          "count": 13
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_6",
+          "count": 12
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_16",
+          "count": 11
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_38",
+          "count": 11
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_2",
+          "count": 11
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_8",
+          "count": 9
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_48",
+          "count": 8
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_40",
+          "count": 8
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_41",
+          "count": 8
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_56",
+          "count": 7
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_11",
+          "count": 7
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_3",
+          "count": 6
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_51",
+          "count": 5
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_9",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$json",
+          "count": 4
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_70",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_43",
+          "count": 4
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$json",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$custom_provider_local_document_profiles$$$function__25__supplement_documented_native_gemini_image_profiles$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_local_document_profiles",
+      "function_path": "function__26__supplement_documented_image_edit_profiles",
+      "simple_name": "_supplement_documented_image_edit_profiles",
+      "symbol": "_impl_backend$services$custom_provider_local_document_profiles$$$function__26__supplement_documented_image_edit_profiles",
+      "address": "0x00000001024ab42c",
+      "size_to_next_symbol": 3900,
+      "instruction_lines": 975,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "bundle",
+        "profiles",
+        "document_text",
+        "supplemented",
+        "edit_segments",
+        "model",
+        "upstream_model_id",
+        "profile",
+        "segment"
+      ],
+      "qualname_candidates": [
+        "CustomProviderLocalDocumentProfiles._supplement_documented_image_edit_profiles"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_local_document_profiles.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "call": 5,
+        "string": 1,
+        "iteration": 1,
+        "attribute": 1,
+        "exception": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_OUTLINED_FUNCTION_38",
+          "count": 18
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_2",
+          "count": 18
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_0",
+          "count": 17
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_41",
+          "count": 10
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_7",
+          "count": 9
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_3",
+          "count": 9
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_49",
+          "count": 8
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_16",
+          "count": 8
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_42",
+          "count": 8
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_6",
+          "count": 8
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_53",
+          "count": 8
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_10",
+          "count": 7
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_43",
+          "count": 5
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_5",
+          "count": 5
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_40",
+          "count": 5
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_20",
+          "count": 5
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_25",
+          "count": 4
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_48",
+          "count": 4
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_8",
+          "count": 4
+        },
+        {
+          "symbol": "_OUTLINED_FUNCTION_56",
+          "count": 4
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_local_document_profiles$json",
+          "count": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "files": 14,
+  "failed": [],
+  "items": [
+    {
+      "file": "forensics/backend/reconstructed_behavior_v5/backend/services/canvas_collaboration/assets.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v5/backend/services/comfyui_route_service_helpers.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v5/backend/services/dreamina_route_service.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v5/backend/services/person_replacement_identity_service.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v5/backend/services/runninghub_definition_service.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v5/backend/services/story_document_route_service.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/tools/build_cfg_v5.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/tools/build_function_evidence_v4.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/tools/build_signatures_v4.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/tools/decode_nuitka_constants.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/tools/extract_native_function_map_v4.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/tools/infer_native_arg_slots_v4.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/tools/smoke_test_behavior_v5.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/tools/split_backend_disassembly_v4.py",
+      "ok": true
+    }
+  ]
+}

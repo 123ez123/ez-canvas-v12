@@ -1,0 +1,7786 @@
+{
+  "version": "V11",
+  "serverRouteTemplates": 124,
+  "methodRouteStats": {
+    "implemented": 62,
+    "limited": 12,
+    "captured": 0,
+    "missing": 0,
+    "total": 74,
+    "contractCovered": 74,
+    "contractCoveragePercent": 100.0,
+    "implementedPercent": 83.8
+  },
+  "routeLiteralStats": {
+    "implemented": 110,
+    "limited": 88,
+    "captured": 0,
+    "missing": 0,
+    "total": 198,
+    "contractCovered": 198,
+    "contractCoveragePercent": 100.0,
+    "implementedPercent": 55.6
+  },
+  "methodRouteDetails": [
+    {
+      "method": "GET",
+      "route": "/api/config",
+      "sources": [
+        "api/configApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/config",
+          "methods": [
+            "GET"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/config",
+      "sources": [
+        "api/configApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/config",
+          "methods": [
+            "POST"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/projects",
+      "sources": [
+        "api/legacyProjectsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/projects",
+          "methods": [
+            "DELETE"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/projects",
+      "sources": [
+        "api/legacyProjectsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/projects",
+          "methods": [
+            "GET"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/projects",
+      "sources": [
+        "api/legacyProjectsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/projects",
+          "methods": [
+            "POST"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/upload",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/upload",
+          "methods": [
+            "POST"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/v2/assets",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/assets/{filename}",
+          "methods": [
+            "DELETE"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/assets",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/assets",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/assets/save",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/assets/save",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/assets/stage",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/assets/stage",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/assets/stage/discard",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/assets/stage/discard",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/assets/thumb/save",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/assets/thumb/save",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/cli-providers",
+      "sources": [
+        "api/cliProviderApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/cli-providers/{provider}/models",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/cli-providers",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/cli-providers",
+      "sources": [
+        "api/cliProviderApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/cli-providers/{provider}/login",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/cli-providers/{provider}/logout",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/cli-providers",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/cli-providers/status",
+      "sources": [
+        "api/cliProviderApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/cli-providers/status",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/desktop/diagnostics/log-event",
+      "sources": [
+        "api/rendererStartupApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/diagnostics/log-event",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/desktop/project/discard-staged-package",
+      "sources": [
+        "api/projectPackageApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/project/discard-staged-package",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/desktop/project/stage-package",
+      "sources": [
+        "api/projectPackageApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/project/stage-package",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/dreamina/login",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/dreamina/login/import",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/dreamina/login/web",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/dreamina/logout",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/dreamina/relogin",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/dreamina/status",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/grid_tiles/crop",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/grid_tiles/crop",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/images/derivatives/ensure",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/images/derivatives/ensure",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/matting/sam3/info",
+      "sources": [
+        "api/mattingApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/matting/sam3/info",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/output-files",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/output-files",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/output-files/delete",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/output-files/delete",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/output-files/video-thumbnail",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/output-files/video-thumbnail",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/person-replacement/detect",
+      "sources": [
+        "api/personReplacementModelPackApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/person-replacement/detect",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/person-replacement/identify",
+      "sources": [
+        "api/personReplacementModelPackApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/person-replacement/identify",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/v2/projects",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/projects/{filename}",
+          "methods": [
+            "DELETE"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/projects",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/projects",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/projects/{filename}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/projects/save",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/projects/save",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/runninghubwf/definition",
+      "sources": [
+        "api/runningHubDefinitionApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/runninghubwf/definition",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/runninghubwf/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/runtime/info",
+      "sources": [
+        "api/runtimeApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/runtime/info",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/save_output",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/save_output",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/save_output_from_url",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/save_output_from_url",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/update/apply",
+      "sources": [
+        "api/updateApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/update/apply",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/update/check",
+      "sources": [
+        "api/updateApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/update/check",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/update/local-preview",
+      "sources": [
+        "api/updateApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/update/local-preview",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/user",
+      "sources": [
+        "api/shortcutsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/user",
+      "sources": [
+        "api/shortcutsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/user/file-save-paths/migration/start",
+      "sources": [
+        "api/userSettingsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/user/file-save-paths/migration/status",
+      "sources": [
+        "api/userSettingsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/user/presets",
+      "sources": [
+        "api/promptPresetsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/presets",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/user/presets/delete",
+      "sources": [
+        "api/promptPresetsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/presets/delete",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/user/presets/save",
+      "sources": [
+        "api/promptPresetsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/presets/save",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/user/presets/settings",
+      "sources": [
+        "api/promptPresetsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/presets/settings",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/user/presets/settings",
+      "sources": [
+        "api/promptPresetsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/presets/settings",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/user/settings.json",
+      "sources": [
+        "api/userSettingsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/user/settings.json",
+      "sources": [
+        "api/userSettingsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/video/first_frame",
+      "sources": [
+        "api/videoThumbApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/first_frame",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/video/meta",
+      "sources": [
+        "api/videoMetaApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/meta",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/video/reverse",
+      "sources": [
+        "api/videoReverseApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/reverse",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/video/separate_audio_video",
+      "sources": [
+        "api/videoAudioSeparationApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/separate_audio_video",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/video/storyboard_frames",
+      "sources": [
+        "api/storyboardVideoFrameApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/storyboard_frames",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/v2/workflows",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/workflows/{filename}",
+          "methods": [
+            "DELETE"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/workflows",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/workflows",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/workflows/save",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/workflows/save",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/workflows/thumb/save",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/workflows/thumb/save",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/cli-providers/generate-image",
+      "sources": [
+        "api/cliProviderApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/cli-providers/generate-image",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/cli-providers/generate-text",
+      "sources": [
+        "api/cliProviderApi.js",
+        "api/cliTextStream.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/cli-providers/generate-text",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/matting/sam3/prepare",
+      "sources": [
+        "api/mattingApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/matting/sam3/prepare",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/matting/sam3/segment",
+      "sources": [
+        "api/mattingApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/matting/sam3/segment",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/matting/sam3/segment_raw",
+      "sources": [
+        "api/mattingApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/matting/sam3/segment_raw",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/proxy/apimart-upload",
+      "sources": [
+        "api/apimartUploadApi.js",
+        "api/providerConnectionTestApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/proxy/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/proxy/completions",
+      "sources": [
+        "api/providerConnectionTestApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/proxy/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/proxy/image",
+      "sources": [
+        "api/apimartPrivateAvatarApi.js",
+        "api/providerConnectionTestApi.js",
+        "api/runninghubWorkflowApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/proxy/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "route": "/api/v2/proxy/task",
+      "sources": [
+        "api/apimartPrivateAvatarApi.js",
+        "api/volcengineFileApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/proxy/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/proxy/upload",
+      "sources": [
+        "api/volcengineFileApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/proxy/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/runninghubwf/cancel",
+      "sources": [
+        "api/runninghubTaskApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/runninghubwf/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "route": "/api/v2/runninghubwf/run",
+      "sources": [
+        "api/runninghubWorkflowApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/runninghubwf/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    }
+  ],
+  "routeLiteralDetails": [
+    {
+      "route": "/api/collaboration/v1",
+      "sources": [
+        "api/canvasCollaborationApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/collaboration/v1",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/collaboration/v1/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/config",
+      "sources": [
+        "api/configApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/config",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/config",
+          "methods": [
+            "POST"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/projects",
+      "sources": [
+        "api/legacyProjectsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/projects",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/projects",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/projects",
+          "methods": [
+            "DELETE"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/upload",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/upload",
+          "methods": [
+            "POST"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/app-activity/startup",
+      "sources": [
+        "api/appActivityApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/app-activity/startup",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/assets",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/assets",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/assets/{filename}",
+          "methods": [
+            "DELETE"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/assets/resolve-files",
+      "sources": [
+        "api/deferredMediaApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/assets/{filename}",
+          "methods": [
+            "DELETE"
+          ]
+        },
+        {
+          "path": "/api/v2/assets/resolve-files",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/assets/save",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/assets/save",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/assets/{filename}",
+          "methods": [
+            "DELETE"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/assets/stage",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/assets/{filename}",
+          "methods": [
+            "DELETE"
+          ]
+        },
+        {
+          "path": "/api/v2/assets/stage",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/assets/stage/discard",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/assets/stage/discard",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/assets/thumb/save",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/assets/thumb/save",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/audio/compose",
+      "sources": [
+        "src/modules/VideoComposeController.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/audio/compose",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/audio/cut",
+      "sources": [
+        "api/localMediaTaskApi.js",
+        "src/modules/AudioClipController.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/audio/cut",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/canvas-mcp/control",
+      "sources": [
+        "api/canvasMcpApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/canvas-mcp/control",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/canvas-shortcuts",
+      "sources": [
+        "api/canvasShortcutsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/canvas-shortcuts",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/canvas-shortcuts",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/cli-providers",
+      "sources": [
+        "api/cliProviderApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/cli-providers/{provider}/models",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/cli-providers/{provider}/login",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/cli-providers/{provider}/logout",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/cli-providers",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/cli-providers/generate-image",
+      "sources": [
+        "api/cliProviderApi.js",
+        "api/openAiCliImageGenApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/cli-providers/generate-image",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/cli-providers/generate-text",
+      "sources": [
+        "api/cliProviderApi.js",
+        "api/cliTextStream.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/cli-providers/generate-text",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/cli-providers/status",
+      "sources": [
+        "api/cliProviderApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/cli-providers/status",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/collaboration/config",
+      "sources": [
+        "api/canvasCollaborationApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/collaboration/config",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/collaboration/control",
+      "sources": [
+        "api/canvasCollaborationApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/collaboration/control",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/comfyui/history",
+      "sources": [
+        "api/aiAudioApi.js",
+        "api/aiImageApi.js",
+        "api/aiVideoApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/comfyui/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/comfyui/prompt",
+      "sources": [
+        "api/adapters/ComfyUiAdapter.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/comfyui/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/comfyui/system-stats",
+      "sources": [
+        "api/providerConnectionTestApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/comfyui/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/comfyui/upload",
+      "sources": [
+        "api/comfyUiUploadApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/comfyui/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/comfyui/view",
+      "sources": [
+        "api/adapters/ComfyUiAdapter.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/comfyui/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/custom-providers",
+      "sources": [
+        "api/customProviderDiscoveryApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/custom-providers",
+          "methods": [
+            "DELETE",
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/custom-providers/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-information/read-url",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-skills/delete-installed",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-skills/install-folder",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-skills/list",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-skills/open-root",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/agent-skills/save-managed",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/cancel-update-download",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/check-for-updates",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/download-update",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/get-device-id",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/app/get-device-id",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/get-version",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/app/get-version",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/install-downloaded-update",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/app/update-state",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/app/update-state",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/asset/consume-updates",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/asset/import",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/asset/import-remote",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/clipboard/read-file-references",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/clipboard/read-image",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/clipboard/read-text",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/clipboard/read-text",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/clipboard/write-file-references",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/clipboard/write-text",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/clipboard/write-text",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/custom-ai-apps/read",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/custom-ai-apps/read",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/custom-ai-apps/write",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/custom-ai-apps/write",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/diagnostics/create-package",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/diagnostics/log-event",
+      "sources": [
+        "api/rendererStartupApi.js",
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/diagnostics/log-event",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/diagnostics/open-logs-folder",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/dialog/select-directory",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/file/import-local",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/local-asset-cleanup/scan",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/local-asset-cleanup/trash",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/local-preview",
+      "sources": [
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/media-task/cancel",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/media-task/enqueue",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/media-task/list",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/export-selected",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/open-jianying",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/save-media",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/save-media-files",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/save-text",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/node-export/save-timeline",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification-sound/list-mp3-files",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification-sound/list-system-sounds",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification-sound/open-system-sound-folder",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification-sound/play",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification/consume-generation-complete-clicks",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/notification/show-generation-complete",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/clear-recovery-snapshot",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/project/clear-recovery-snapshot",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/consume-external-open-requests",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/consume-package-progress-events",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/discard-staged-package",
+      "sources": [
+        "api/projectPackageApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/project/discard-staged-package",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/export-package",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/get-recovery-snapshot-info",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/project/get-recovery-snapshot-info",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/import-package",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/list-recent",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/project/list-recent",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/open",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/read-recovery-snapshot",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/project/read-recovery-snapshot",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/remove-recent",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/save",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/set-unsaved-state",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/stage-package",
+      "sources": [
+        "api/projectPackageApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/project/stage-package",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/project/write-recovery-snapshot",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/project/write-recovery-snapshot",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/screenshot/capture-display",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/screenshot/consume-global-capture-events",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/screenshot/get-global-shortcut-status",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/screenshot/update-global-shortcut",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/secure-settings/delete",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/secure-settings/delete",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/secure-settings/get",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/secure-settings/get",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/secure-settings/set",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/secure-settings/set",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/shell/open-external",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/shell/open-known-folder",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/shell/show-item-in-folder",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/storage-migration/complete",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/storage-migration/read",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/text-preset/acknowledge-event",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/text-preset/claim-event",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/text-preset/consume-events",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/text-preset/get-global-shortcut-status",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/text-preset/update-global-shortcut",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/web-preview/consume-events",
+      "sources": [
+        "electron/desktopHttpBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/web-preview/control-view",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/web-preview/dispose-views",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/web-preview/sync-views",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/web-preview/wait-events",
+      "sources": [
+        "electron/desktopHttpBridge.js",
+        "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/frames2video",
+      "sources": [
+        "api/dreaminaGenApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/image2image",
+      "sources": [
+        "api/aiImageApi.js",
+        "api/dreaminaGenApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/image2video",
+      "sources": [
+        "api/dreaminaGenApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/image_upscale",
+      "sources": [
+        "api/aiImageApi.js",
+        "api/dreaminaGenApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/login",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/login/import",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/login/qr",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/login/runtime",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/login/web",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/logout",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/multiframe2video",
+      "sources": [
+        "api/dreaminaGenApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/multimodal2video",
+      "sources": [
+        "api/dreaminaGenApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/query_result",
+      "sources": [
+        "api/dreaminaGenApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/relogin",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/status",
+      "sources": [
+        "api/dreaminaCliApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/text2image",
+      "sources": [
+        "api/aiImageApi.js",
+        "api/dreaminaGenApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/text2video",
+      "sources": [
+        "api/dreaminaGenApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/dreamina/video_queue/cancel",
+      "sources": [
+        "api/dreaminaGenApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/dreamina/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/grid_tiles/crop",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/grid_tiles/crop",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/heartbeat_stream",
+      "sources": [
+        "api/connectionMonitorApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/heartbeat_stream",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/images",
+      "sources": [
+        "src/utils/constants.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/images",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/images/derivatives/ensure",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/images/derivatives/ensure",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/matting/sam3/info",
+      "sources": [
+        "api/mattingApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/matting/sam3/info",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/matting/sam3/prepare",
+      "sources": [
+        "api/mattingApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/matting/sam3/prepare",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/matting/sam3/segment",
+      "sources": [
+        "api/mattingApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/matting/sam3/segment",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/matting/sam3/segment_raw",
+      "sources": [
+        "api/mattingApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/matting/sam3/segment_raw",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/model-catalog",
+      "sources": [
+        "api/modelCatalogApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/model-catalog",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/object-storage/test",
+      "sources": [
+        "api/objectStorageApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/object-storage/test",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/object-storage/upload",
+      "sources": [
+        "api/objectStorageApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/object-storage/upload",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/output-files",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/output-files",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/output-files/delete",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/output-files/delete",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/output-files/video-thumbnail",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/output-files/video-thumbnail",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/person-replacement/detect",
+      "sources": [
+        "api/personReplacementModelPackApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/person-replacement/detect",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/person-replacement/identify",
+      "sources": [
+        "api/personReplacementModelPackApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/person-replacement/identify",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/person-replacement/model-pack",
+      "sources": [
+        "api/personReplacementModelPackApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/person-replacement/model-pack",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/projects",
+      "sources": [
+        "api/projectsV2Api.js",
+        "src/utils/constants.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/projects",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/projects/{filename}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/projects/{filename}",
+          "methods": [
+            "DELETE"
+          ]
+        },
+        {
+          "path": "/api/v2/projects/{filename}",
+          "methods": [
+            "PATCH"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/projects/save",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/projects/{filename}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/projects/save",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/projects/{filename}",
+          "methods": [
+            "DELETE"
+          ]
+        },
+        {
+          "path": "/api/v2/projects/{filename}",
+          "methods": [
+            "PATCH"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/proxy",
+      "sources": [
+        "src/utils/debugRequestPreview.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/proxy/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/apimart-upload",
+      "sources": [
+        "api/apimartUploadApi.js",
+        "api/providerConnectionTestApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/proxy/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/completions",
+      "sources": [
+        "api/adapters/ModelApiManifestNormalizer.js",
+        "api/aiTextApi.js",
+        "api/providerConnectionTestApi.js",
+        "api/textEventStream.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/proxy/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/image",
+      "sources": [
+        "api/adapters/ApimartAdapter.js",
+        "api/adapters/ModelApiManifestNormalizer.js",
+        "api/adapters/PpioAdapter.js",
+        "api/adapters/RunningHubAdapter.js",
+        "api/adapters/RunningHubAudioModelApiAdapter.js",
+        "api/aiAudioApi.js",
+        "api/aiImageApi.js",
+        "api/aiTextApi.js",
+        "api/aiVideoApi.js",
+        "api/apimartPrivateAvatarApi.js",
+        "api/providerConnectionTestApi.js",
+        "api/runninghubWorkflowApi.js",
+        "api/sceneDetectionApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/proxy/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/task",
+      "sources": [
+        "api/adapters/ModelApiManifestNormalizer.js",
+        "api/aiAudioApi.js",
+        "api/aiImageApi.js",
+        "api/aiVideoApi.js",
+        "api/apimartPrivateAvatarApi.js",
+        "api/modelApiVideoContent.js",
+        "api/providerConnectionTestApi.js",
+        "api/runningHubQueueStatusApi.js",
+        "api/volcengineFileApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/proxy/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/upload",
+      "sources": [
+        "api/adapters/ModelApiManifestNormalizer.js",
+        "api/audioUploadApi.js",
+        "api/customProviderAssetUploadApi.js",
+        "api/freeImageHostApi.js",
+        "api/imageUploadApi.js",
+        "api/providerConnectionTestApi.js",
+        "api/videoUploadApi.js",
+        "api/volcengineFileApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/proxy/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/proxy/upload-local-media",
+      "sources": [
+        "api/videoUploadApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/proxy/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/runninghubwf/cancel",
+      "sources": [
+        "api/runninghubTaskApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/runninghubwf/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/runninghubwf/definition",
+      "sources": [
+        "api/runningHubDefinitionApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/runninghubwf/definition",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/runninghubwf/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/runninghubwf/query",
+      "sources": [
+        "api/aiAudioApi.js",
+        "api/aiImageApi.js",
+        "api/aiVideoApi.js",
+        "api/runninghubWorkflowApi.js",
+        "api/sceneDetectionApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/runninghubwf/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/runninghubwf/run",
+      "sources": [
+        "api/adapters/RunningHubAdapter.js",
+        "api/runninghubWorkflowApi.js",
+        "src/utils/debugRequestPreview.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/runninghubwf/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/runninghubwf/scene-detection",
+      "sources": [
+        "api/sceneDetectionApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/runninghubwf/{tail:path}",
+          "methods": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/runtime/info",
+      "sources": [
+        "api/runtimeApi.js",
+        "electron/localRuntimeKeepAlive.js",
+        "electron/main.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/runtime/info",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/save_output",
+      "sources": [
+        "api/aiAudioApi.js",
+        "api/aiVideoApi.js",
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/save_output",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/save_output_from_url",
+      "sources": [
+        "api/aiVideoApi.js",
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/save_output_from_url",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/story-workspace/assets/extract-local",
+      "sources": [
+        "api/storyAssetLocalExtractionApi.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/story-workspace/assets/extract-local",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/story-workspace/document/extract",
+      "sources": [
+        "api/storyDocumentApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/story-workspace/document/extract",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/storyboard3d/director-camera",
+      "sources": [
+        "api/directorCameraApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/storyboard3d/director-camera",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/storyboard3d/model-pack",
+      "sources": [
+        "api/storyboard3dModelPackApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/storyboard3d/model-pack",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/subscription/activate",
+      "sources": [
+        "api/subscriptionApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/subscription/activate",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/subscription/authorization/clear",
+      "sources": [
+        "api/subscriptionApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/subscription/authorization/clear",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/subscription/status",
+      "sources": [
+        "api/subscriptionApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/subscription/status",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/update/apply",
+      "sources": [
+        "api/updateApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/update/apply",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/update/check",
+      "sources": [
+        "api/updateApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/update/check",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/update/local-preview",
+      "sources": [
+        "api/updateApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/update/local-preview",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/user",
+      "sources": [
+        "api/shortcutsApi.js",
+        "src/utils/constants.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/user/asset-categories.json",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/user/file-save-paths/migration/start",
+      "sources": [
+        "api/userSettingsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/user/file-save-paths/migration/status",
+      "sources": [
+        "api/userSettingsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/user/person-replacement-workspace.json",
+      "sources": [
+        "api/personReplacementWorkspaceApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/user/presets",
+      "sources": [
+        "api/promptPresetsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/presets",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/user/presets/delete",
+      "sources": [
+        "api/promptPresetsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/presets/delete",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/user/presets/save",
+      "sources": [
+        "api/promptPresetsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/presets/save",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/user/presets/settings",
+      "sources": [
+        "api/promptPresetsApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/presets/settings",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/presets/settings",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/user/settings.json",
+      "sources": [
+        "api/userSettingsApi.js",
+        "electron/localAssetCleanupRoots.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/user/story-workspace.json",
+      "sources": [
+        "api/storyWorkspaceApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/user/workflows.json",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/user/{user_path:path}",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/video/clip_export",
+      "sources": [
+        "api/localMediaTaskApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/clip_export",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/video/compose",
+      "sources": [
+        "src/modules/VideoComposeController.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/compose",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/video/cut",
+      "sources": [
+        "src/services/videoCutService.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/cut",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/video/first_frame",
+      "sources": [
+        "api/videoThumbApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/first_frame",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/video/matting/run",
+      "sources": [
+        "api/adapters/runninghubWorkflowResolvers/index.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/matting/run",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/video/meta",
+      "sources": [
+        "api/videoMetaApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/meta",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/video/reverse",
+      "sources": [
+        "api/videoReverseApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/reverse",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/video/separate_audio_video",
+      "sources": [
+        "api/videoAudioSeparationApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/separate_audio_video",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/video/smart_clip",
+      "sources": [
+        "src/services/smartClipJobService.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/smart_clip",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/video/smart_clip/status",
+      "sources": [
+        "src/services/smartClipJobService.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/smart_clip/status",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/video/storyboard_frames",
+      "sources": [
+        "api/storyboardVideoFrameApi.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/video/storyboard_frames",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/workflows",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/workflows",
+          "methods": [
+            "GET"
+          ]
+        },
+        {
+          "path": "/api/v2/workflows/{filename}",
+          "methods": [
+            "DELETE"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/workflows/save",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/workflows/save",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/workflows/{filename}",
+          "methods": [
+            "DELETE"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/workflows/thumb/save",
+      "sources": [
+        "api/projectsV2Api.js"
+      ],
+      "level": "implemented",
+      "matched": [
+        {
+          "path": "/api/v2/workflows/thumb/save",
+          "methods": [
+            "POST"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    }
+  ]
+}

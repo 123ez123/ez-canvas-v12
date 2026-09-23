@@ -1,0 +1,305 @@
+{
+  "module": "backend.services.remote_url_guard",
+  "declared_count": 64,
+  "decoded_count": 64,
+  "decoded_bytes": 1121,
+  "chunk_size": 1122,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "[]"
+    ],
+    [
+      "."
+    ],
+    [
+      ","
+    ],
+    [
+      "",
+      "Missing apiUrl"
+    ],
+    [
+      "",
+      "Invalid apiUrl"
+    ],
+    [
+      "http",
+      "https"
+    ],
+    [
+      ".localhost"
+    ],
+    [
+      "",
+      "Blocked private/reserved apiUrl"
+    ],
+    [
+      "",
+      "Unable to resolve apiUrl host"
+    ],
+    [
+      "198.18.0.0/15"
+    ],
+    [
+      "fdfe:dcba:9876::/64"
+    ],
+    [
+      "2001::/64"
+    ],
+    [
+      ".0",
+      "part"
+    ],
+    [
+      ".0",
+      "network",
+      "ip"
+    ],
+    [
+      "value",
+      "ip"
+    ],
+    [
+      "host",
+      "text",
+      "parts"
+    ],
+    [
+      "host"
+    ],
+    [
+      "value"
+    ],
+    [
+      "raw_url",
+      "resolve_addresses",
+      "api_url",
+      "parsed",
+      "scheme",
+      "host",
+      "port",
+      "host_ip",
+      "resolver",
+      "addresses",
+      "address"
+    ],
+    [
+      "host",
+      "port",
+      "service_port",
+      "infos",
+      "addresses",
+      "info",
+      "address"
+    ]
+  ],
+  "constants": [
+    "strip",
+    {
+      "_type": "tuple",
+      "items": [
+        "[]"
+      ]
+    },
+    "rstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "."
+      ]
+    },
+    "ipaddress",
+    "ip_address",
+    {
+      "_type": "tuple",
+      "items": [
+        "%",
+        1
+      ]
+    },
+    "_parse_ip_address",
+    "is_global",
+    "PROXY_FAKE_IP_NETWORKS",
+    "ip",
+    "version",
+    "<genexpr>",
+    "is_proxy_fake_ip_address.<locals>.<genexpr>",
+    ":",
+    "_is_numeric_ipv4_literal_variant.<locals>.<genexpr>",
+    "isdigit",
+    443,
+    "socket",
+    "getaddrinfo",
+    4,
+    "addresses",
+    {
+      "_type": "tuple",
+      "items": [
+        ","
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        "Missing apiUrl"
+      ]
+    },
+    "urllib",
+    "parse",
+    "urlsplit",
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        "Invalid apiUrl"
+      ]
+    },
+    "scheme",
+    {
+      "_type": "tuple",
+      "items": [
+        "http",
+        "https"
+      ]
+    },
+    "username",
+    "password",
+    "_normalize_host",
+    "hostname",
+    "localhost",
+    "endswith",
+    {
+      "_type": "tuple",
+      "items": [
+        ".localhost"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        "Blocked private/reserved apiUrl"
+      ]
+    },
+    "port",
+    "_is_numeric_ipv4_literal_variant",
+    "resolve_host_addresses",
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        "Unable to resolve apiUrl host"
+      ]
+    },
+    "is_proxy_fake_ip_address",
+    "_is_blocked_ip_address",
+    "origin",
+    "has_location",
+    "urllib.parse",
+    "ip_network",
+    {
+      "_type": "tuple",
+      "items": [
+        "198.18.0.0/15"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "fdfe:dcba:9876::/64"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "2001::/64"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    {
+      "resolve_addresses": null
+    },
+    "normalize_remote_proxy_url",
+    "backend/services/remote_url_guard.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "part"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "network",
+        "ip"
+      ]
+    },
+    "<module backend.services.remote_url_guard>",
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "ip"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "host",
+        "text",
+        "parts"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "host"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "raw_url",
+        "resolve_addresses",
+        "api_url",
+        "parsed",
+        "scheme",
+        "host",
+        "port",
+        "host_ip",
+        "resolver",
+        "addresses",
+        "address"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "host",
+        "port",
+        "service_port",
+        "infos",
+        "addresses",
+        "info",
+        "address"
+      ]
+    }
+  ]
+}

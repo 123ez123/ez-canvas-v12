@@ -1,0 +1,335 @@
+{
+  "module": "backend.services.canvas_collaboration.host_identity",
+  "declared_count": 103,
+  "decoded_count": 103,
+  "decoded_bytes": 1677,
+  "chunk_size": 1678,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "x509"
+    ],
+    [
+      "hashes",
+      "serialization"
+    ],
+    [
+      "ec"
+    ],
+    [
+      "NameOID"
+    ],
+    [
+      "minutes"
+    ],
+    [
+      "days"
+    ],
+    [
+      "ascii"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "CREATE TABLE IF NOT EXISTS identity(id INTEGER PRIMARY KEY CHECK(id=1), value TEXT NOT NULL)"
+    ],
+    [
+      "BEGIN IMMEDIATE"
+    ],
+    [
+      "SELECT value FROM identity WHERE id=1"
+    ],
+    [
+      "version"
+    ],
+    [
+      "port"
+    ],
+    [
+      "contextmanager"
+    ],
+    [
+      "datetime",
+      "timedelta",
+      "timezone"
+    ],
+    [
+      "require"
+    ],
+    [
+      "x509",
+      "hashes",
+      "serialization",
+      "ec",
+      "NameOID",
+      "key",
+      "subject",
+      "now",
+      "cert"
+    ],
+    [
+      "data_dir",
+      "directory",
+      "path",
+      "descriptor",
+      "db",
+      "row",
+      "value"
+    ]
+  ],
+  "constants": [
+    "cryptography",
+    {
+      "_type": "tuple",
+      "items": [
+        "x509"
+      ]
+    },
+    "x509",
+    "cryptography.hazmat.primitives",
+    {
+      "_type": "tuple",
+      "items": [
+        "hashes",
+        "serialization"
+      ]
+    },
+    "hashes",
+    "serialization",
+    "cryptography.hazmat.primitives.asymmetric",
+    {
+      "_type": "tuple",
+      "items": [
+        "ec"
+      ]
+    },
+    "ec",
+    "cryptography.x509.oid",
+    {
+      "_type": "tuple",
+      "items": [
+        "NameOID"
+      ]
+    },
+    "NameOID",
+    "generate_private_key",
+    "SECP256R1",
+    "Name",
+    "NameAttribute",
+    "COMMON_NAME",
+    "SHUO Canvas room host",
+    "datetime",
+    "now",
+    "timezone",
+    "utc",
+    "CertificateBuilder",
+    "subject_name",
+    "issuer_name",
+    "public_key",
+    "serial_number",
+    "random_serial_number",
+    "not_valid_before",
+    "timedelta",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "minutes"
+      ]
+    },
+    "not_valid_after",
+    {
+      "_type": "tuple",
+      "items": [
+        36500
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "days"
+      ]
+    },
+    "sign",
+    "SHA256",
+    "version",
+    "hostId",
+    "secrets",
+    "token_hex",
+    {
+      "_type": "tuple",
+      "items": [
+        16
+      ]
+    },
+    "port",
+    "certificate",
+    "public_bytes",
+    "Encoding",
+    "PEM",
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "ascii"
+      ]
+    },
+    "privateKey",
+    "private_bytes",
+    "PrivateFormat",
+    "PKCS8",
+    "NoEncryption",
+    "join",
+    "data_dir",
+    "collaboration",
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    "host-identity.db",
+    "O_RDWR",
+    "O_CREAT",
+    384,
+    "sqlite3",
+    "connect",
+    {
+      "_type": "tuple",
+      "items": [
+        20
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    "execute",
+    {
+      "_type": "tuple",
+      "items": [
+        "CREATE TABLE IF NOT EXISTS identity(id INTEGER PRIMARY KEY CHECK(id=1), value TEXT NOT NULL)"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "BEGIN IMMEDIATE"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "SELECT value FROM identity WHERE id=1"
+      ]
+    },
+    "fetchone",
+    "json",
+    "loads",
+    "new_identity",
+    "require",
+    {
+      "_type": "tuple",
+      "items": [
+        "version"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "port"
+      ]
+    },
+    1024,
+    65535,
+    "HOST_IDENTITY_INVALID",
+    "本机协作身份记录无效，请保留数据并检查恢复记录",
+    409,
+    "INSERT OR REPLACE INTO identity VALUES(1,?)",
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "persistent_host_identity",
+    "Local persistent transport identity, separate from room documents and membership.",
+    "origin",
+    "has_location",
+    "contextlib",
+    {
+      "_type": "tuple",
+      "items": [
+        "contextmanager"
+      ]
+    },
+    "contextmanager",
+    {
+      "_type": "tuple",
+      "items": [
+        "datetime",
+        "timedelta",
+        "timezone"
+      ]
+    },
+    "os",
+    "document",
+    {
+      "_type": "tuple",
+      "items": [
+        "require"
+      ]
+    },
+    "backend/services/canvas_collaboration/host_identity.py",
+    "<module backend.services.canvas_collaboration.host_identity>",
+    {
+      "_type": "tuple",
+      "items": [
+        "x509",
+        "hashes",
+        "serialization",
+        "ec",
+        "NameOID",
+        "key",
+        "subject",
+        "now",
+        "cert"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data_dir",
+        "directory",
+        "path",
+        "descriptor",
+        "db",
+        "row",
+        "value"
+      ]
+    }
+  ]
+}

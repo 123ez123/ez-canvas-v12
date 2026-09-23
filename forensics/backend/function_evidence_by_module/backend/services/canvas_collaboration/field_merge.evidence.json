@@ -1,0 +1,156 @@
+{
+  "module": "backend.services.canvas_collaboration.field_merge",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/canvas_collaboration/field_merge.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "merge_fields.<locals>.<genexpr>",
+      "Three-way property merge. Lists and create/delete operations remain atomic.",
+      ".0",
+      "<module backend.services.canvas_collaboration.field_merge>"
+    ],
+    "diagnostic_strings": [
+      "MISSING",
+      "CollaborationError",
+      "document_errors"
+    ],
+    "string_count": 24
+  },
+  "functions": [
+    {
+      "module": "backend.services.canvas_collaboration.field_merge",
+      "function_path": "function__1_merge_fields",
+      "simple_name": "merge_fields",
+      "symbol": "_impl_backend$services$canvas_collaboration$field_merge$$$function__1_merge_fields",
+      "address": "0x00000001006bc528",
+      "size_to_next_symbol": 4944,
+      "instruction_lines": 1236,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "before",
+        "after",
+        "current",
+        "result",
+        "key",
+        "value"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_collaboration/field_merge.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 12,
+        "attribute": 4,
+        "call": 8,
+        "comparison": 3,
+        "sequence": 1,
+        "iteration": 2,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 9
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$field_merge$MISSING",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_OBJECT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$field_merge$copy",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592da8",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ALL",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$field_merge$CollaborationError",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_BITOR_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$field_merge$MISSING",
+          "count": 6
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$field_merge$copy",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$field_merge$CollaborationError",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_collaboration$field_merge$merge_fields",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "version": "V11",
+  "passed": 32,
+  "total": 32,
+  "passPercent": 100,
+  "modules": {
+    "Startup & Settings": {
+      "passedWeight": 5,
+      "totalWeight": 5,
+      "passed": 5,
+      "total": 5,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "Project & Canvas": {
+      "passedWeight": 3,
+      "totalWeight": 3,
+      "passed": 3,
+      "total": 3,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "Project Package": {
+      "passedWeight": 1,
+      "totalWeight": 1,
+      "passed": 1,
+      "total": 1,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "Assets": {
+      "passedWeight": 6,
+      "totalWeight": 6,
+      "passed": 6,
+      "total": 6,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "Story Workspace": {
+      "passedWeight": 2,
+      "totalWeight": 2,
+      "passed": 2,
+      "total": 2,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "AI Image": {
+      "passedWeight": 2,
+      "totalWeight": 2,
+      "passed": 2,
+      "total": 2,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "AI Video": {
+      "passedWeight": 1,
+      "totalWeight": 1,
+      "passed": 1,
+      "total": 1,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "Media Processing": {
+      "passedWeight": 6,
+      "totalWeight": 6,
+      "passed": 6,
+      "total": 6,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "ComfyUI Protocol": {
+      "passedWeight": 2,
+      "totalWeight": 2,
+      "passed": 2,
+      "total": 2,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "Person Replacement": {
+      "passedWeight": 2,
+      "totalWeight": 2,
+      "passed": 2,
+      "total": 2,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "Outputs": {
+      "passedWeight": 2,
+      "totalWeight": 2,
+      "passed": 2,
+      "total": 2,
+      "failures": [],
+      "scorePercent": 100
+    }
+  },
+  "results": [
+    {
+      "module": "Startup & Settings",
+      "name": "runtime-info",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 34,
+      "value": {
+        "version": "0.7.14",
+        "recoveryVersion": "V11"
+      }
+    },
+    {
+      "module": "Startup & Settings",
+      "name": "api-config-roundtrip",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 9,
+      "value": {
+        "marker": 1790146012546
+      }
+    },
+    {
+      "module": "Startup & Settings",
+      "name": "user-settings-roundtrip",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 8,
+      "value": {
+        "marker": 1790146012546,
+        "theme": "dark"
+      }
+    },
+    {
+      "module": "Startup & Settings",
+      "name": "shortcuts-roundtrip",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 4,
+      "value": {
+        "catalog": {
+          "save": "Cmd+S",
+          "undo": "Cmd+Z"
+        },
+        "revision": 11,
+        "developerMode": true
+      }
+    },
+    {
+      "module": "Startup & Settings",
+      "name": "prompt-preset-roundtrip",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 4,
+      "value": {
+        "keys": [
+          "items"
+        ]
+      }
+    },
+    {
+      "module": "Project & Canvas",
+      "name": "project-save-load-canvas",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 5,
+      "value": {
+        "filename": "V11 Workflow 1790146012546.aicanvas",
+        "nodes": 2,
+        "edges": 1
+      }
+    },
+    {
+      "module": "Project & Canvas",
+      "name": "project-list-rename-reload",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 6,
+      "value": {
+        "count": 1,
+        "rename": {
+          "success": true,
+          "filename": "V11 Renamed 1790146012546.aicanvas",
+          "name": "V11 Renamed 1790146012546",
+          "projectName": "V11 Renamed 1790146012546"
+        }
+      }
+    },
+    {
+      "module": "Project Package",
+      "name": "stage-discard-aicpkg",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 8,
+      "value": {
+        "stageId": "06ca6df78fd4481eaadf7c3ebeaf4543",
+        "sizeBytes": 7,
+        "removed": true
+      }
+    },
+    {
+      "module": "Assets",
+      "name": "asset-save-list",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 3,
+      "value": {
+        "saved": true,
+        "count": 1
+      }
+    },
+    {
+      "module": "Assets",
+      "name": "asset-categories-roundtrip",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 2,
+      "value": {
+        "categories": [
+          "character",
+          "scene"
+        ],
+        "displayNames": {
+          "character": "角色",
+          "scene": "场景"
+        },
+        "parents": {}
+      }
+    },
+    {
+      "module": "Assets",
+      "name": "asset-thumbnail",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 4,
+      "value": {
+        "success": true,
+        "url": "/thumbs/assets/asset_v11_1790146012546.png",
+        "localPath": "/tmp/shuo-v11-workflow-k5nftom_/thumbs/assets/asset_v11_1790146012546.png",
+        "filename": "asset_v11_1790146012546.png"
+      }
+    },
+    {
+      "module": "Assets",
+      "name": "image-derivatives",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 16,
+      "value": {
+        "success": true,
+        "localPath": "output/v11_fixture.png",
+        "originalLocalPath": "output/v11_fixture.png",
+        "displayLocalPath": "output/image-derivatives/8ae146dea711f4b4/display.jpg",
+        "thumbLocalPath": "output/image-derivatives/8ae146dea711f4b4/thumb.jpg",
+        "originalWidth": 640,
+        "originalHeight": 360
+      }
+    },
+    {
+      "module": "Assets",
+      "name": "grid-crop",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 5,
+      "value": {
+        "tiles": 4
+      }
+    },
+    {
+      "module": "Story Workspace",
+      "name": "workspace-roundtrip",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 4,
+      "value": {
+        "characters": 1,
+        "scenes": 1
+      }
+    },
+    {
+      "module": "Story Workspace",
+      "name": "document-txt-extract",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 4,
+      "value": {
+        "characters": 20,
+        "extension": ".txt"
+      }
+    },
+    {
+      "module": "AI Image",
+      "name": "dreamina-status",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 3,
+      "value": {
+        "loggedIn": false
+      }
+    },
+    {
+      "module": "AI Image",
+      "name": "text-to-image-submit-query",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 2,
+      "value": {
+        "submitId": "recovery-78922df74b115289",
+        "status": "success",
+        "recoveryStub": true
+      }
+    },
+    {
+      "module": "AI Video",
+      "name": "text-to-video-submit-query",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 31,
+      "value": {
+        "submitId": "local-dreamina-video-fe8aff5f357843d5977b1bfeb8cfaec3",
+        "status": "success",
+        "recoveryStub": true
+      }
+    },
+    {
+      "module": "Media Processing",
+      "name": "video-meta",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 67,
+      "value": {
+        "duration": 3,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "module": "Media Processing",
+      "name": "first-frame",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 79,
+      "value": {
+        "success": true,
+        "posterLocalPath": "output/VideoThumbs/vthumb_47cdfb4c80b7ad59e9e8c3dd1701128291b6984e.jpg",
+        "thumbLocalPath": "output/VideoThumbs/vthumb_47cdfb4c80b7ad59e9e8c3dd1701128291b6984e.jpg",
+        "posterUrl": "/output/VideoThumbs/vthumb_47cdfb4c80b7ad59e9e8c3dd1701128291b6984e.jpg",
+        "thumbUrl": "/output/VideoThumbs/vthumb_47cdfb4c80b7ad59e9e8c3dd1701128291b6984e.jpg"
+      }
+    },
+    {
+      "module": "Media Processing",
+      "name": "storyboard-frames",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 367,
+      "value": {
+        "frames": 3
+      }
+    },
+    {
+      "module": "Media Processing",
+      "name": "reverse-video",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 563,
+      "value": {
+        "localPath": "output/ReverseVideo/reverse_1790146013375_6286.mp4"
+      }
+    },
+    {
+      "module": "Media Processing",
+      "name": "separate-audio-video",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 222,
+      "value": {
+        "video": "output/SeparateVideo/video_1790146013846_6874.mp4",
+        "audio": "output/SeparateAudio/audio_1790146013846_4702.mp3"
+      }
+    },
+    {
+      "module": "Media Processing",
+      "name": "smart-clip-keyframes",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 250,
+      "value": {
+        "segments": 2,
+        "status": "ready"
+      }
+    },
+    {
+      "module": "ComfyUI Protocol",
+      "name": "connection-probe",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 19,
+      "value": {
+        "ok": true,
+        "label": "ComfyUI 本地",
+        "steps": [
+          {
+            "id": "config",
+            "ok": true
+          },
+          {
+            "id": "service",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "module": "ComfyUI Protocol",
+      "name": "prompt-history-proxy",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 4,
+      "value": {
+        "promptId": "v11-mock-prompt",
+        "history": true
+      }
+    },
+    {
+      "module": "Person Replacement",
+      "name": "workspace-roundtrip",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 3,
+      "value": {
+        "shots": 1
+      }
+    },
+    {
+      "module": "Person Replacement",
+      "name": "model-pack-status",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 2,
+      "value": {
+        "installed": false,
+        "missing": 0
+      }
+    },
+    {
+      "module": "Outputs",
+      "name": "save-binary-output",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 1,
+      "value": {
+        "success": true,
+        "filename": "output_1790146014275_524f8a97.bin",
+        "localPath": "output/output_1790146014275_524f8a97.bin",
+        "url": "/output/output_1790146014275_524f8a97.bin",
+        "sizeBytes": 5,
+        "kind": "v11-test"
+      }
+    },
+    {
+      "module": "Outputs",
+      "name": "output-list",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 2,
+      "value": {
+        "count": 3
+      }
+    },
+    {
+      "module": "Project & Canvas",
+      "name": "project-delete",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 2,
+      "value": {
+        "deleted": "V11 Renamed 1790146012546.aicanvas"
+      }
+    },
+    {
+      "module": "Assets",
+      "name": "asset-delete",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 2,
+      "value": {
+        "deleted": "asset_v11_1790146012546"
+      }
+    }
+  ],
+  "returncode": 0,
+  "telemetry": {
+    "requests": 50,
+    "statusCounts": {
+      "200": 50
+    },
+    "recoveryCodeCounts": {}
+  }
+}

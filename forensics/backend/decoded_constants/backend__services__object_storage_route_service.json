@@ -1,0 +1,1670 @@
+{
+  "module": "backend.services.object_storage_route_service",
+  "declared_count": 399,
+  "decoded_count": 399,
+  "decoded_bytes": 9704,
+  "chunk_size": 9705,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "timeout"
+    ],
+    [
+      "Content-Type",
+      ""
+    ],
+    [
+      "TypeError",
+      "ValueError"
+    ],
+    [
+      "/"
+    ],
+    [
+      "http",
+      "https"
+    ],
+    [
+      "localhost",
+      "127.0.0.1",
+      "::1"
+    ],
+    [
+      "resolve_addresses"
+    ],
+    [
+      "endpoint"
+    ],
+    [
+      "field_name",
+      "allow_loopback",
+      "resolve_hostname"
+    ],
+    [
+      "publicBaseUrl"
+    ],
+    [
+      "field_name",
+      "allow_loopback"
+    ],
+    [
+      "bucket"
+    ],
+    [
+      "region"
+    ],
+    [
+      "accessKeyId"
+    ],
+    [
+      "secretAccessKey"
+    ],
+    [
+      "sessionToken"
+    ],
+    [
+      "addressingStyle"
+    ],
+    [
+      "policy"
+    ],
+    [
+      "name",
+      "content-disposition"
+    ],
+    [
+      "header"
+    ],
+    [
+      "decode"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "\\",
+      "/"
+    ],
+    [
+      "/-_.~"
+    ],
+    [
+      "safe"
+    ],
+    [
+      "-_.~"
+    ],
+    [
+      "%Y%m%dT%H%M%SZ"
+    ],
+    [
+      "%Y%m%d"
+    ],
+    [
+      "PUT",
+      "POST"
+    ],
+    [
+      "data",
+      "headers",
+      "method"
+    ],
+    [
+      "utf-8",
+      "replace"
+    ],
+    [
+      "method",
+      "request_url",
+      "payload",
+      "content_type"
+    ],
+    [
+      "test"
+    ],
+    [
+      "method",
+      "object_key",
+      "payload",
+      "content_type",
+      "timeout"
+    ],
+    [
+      "headers",
+      "method"
+    ],
+    [
+      "method",
+      "object_key",
+      "timeout"
+    ],
+    [
+      "filename",
+      "content_type",
+      "file_bytes",
+      "timeout"
+    ],
+    [
+      "config"
+    ],
+    [
+      "filename",
+      "content_type",
+      "file_bytes",
+      "test"
+    ],
+    [
+      "BytesParser"
+    ],
+    [
+      "outbound_http_transport"
+    ],
+    [
+      "normalize_remote_proxy_url",
+      "resolve_host_addresses"
+    ],
+    [
+      "Exception"
+    ],
+    [
+      "^[A-Za-z0-9][A-Za-z0-9._-]{1,61}[A-Za-z0-9]$"
+    ],
+    [
+      ".0",
+      "name",
+      "headers"
+    ],
+    [
+      "host",
+      "port",
+      "self"
+    ],
+    [
+      "self"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "status",
+      "message",
+      "__class__"
+    ],
+    [
+      "self",
+      "read_body",
+      "max_file_bytes",
+      "open_request",
+      "resolve_host_addresses",
+      "now",
+      "uuid_hex"
+    ],
+    [
+      "self",
+      "config",
+      "filename",
+      "test",
+      "extension",
+      "filename_extension",
+      "now",
+      "segments"
+    ],
+    [
+      "self",
+      "config",
+      "object_key",
+      "endpoint",
+      "encoded_key",
+      "endpoint_path",
+      "hostname",
+      "path",
+      "encoded_bucket"
+    ],
+    [
+      "config",
+      "object_key",
+      "encoded_key"
+    ],
+    [
+      "path",
+      "raw"
+    ],
+    [
+      "handler",
+      "headers"
+    ],
+    [
+      "hostname"
+    ],
+    [
+      "self",
+      "config",
+      "object_key"
+    ],
+    [
+      "self",
+      "config",
+      "method",
+      "object_key",
+      "payload",
+      "content_type",
+      "timeout",
+      "request_url",
+      "endpoint_hostname",
+      "request",
+      "response",
+      "status",
+      "exc",
+      "excerpt",
+      "detail"
+    ],
+    [
+      "self",
+      "handler",
+      "payload",
+      "exc",
+      "config",
+      "uploaded",
+      "cleanup_ok"
+    ],
+    [
+      "self",
+      "handler",
+      "content_length",
+      "max_upload_megabytes",
+      "max_upload_message",
+      "body",
+      "exc",
+      "config",
+      "media_kind",
+      "filename",
+      "content_type",
+      "file_bytes",
+      "uploaded"
+    ],
+    [
+      "key",
+      "value"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "self",
+      "raw_config",
+      "endpoint",
+      "public_base_url",
+      "bucket",
+      "region",
+      "access_key_id",
+      "secret_access_key",
+      "session_token",
+      "addressing_style"
+    ],
+    [
+      "request",
+      "timeout",
+      "opener"
+    ],
+    [
+      "self",
+      "body",
+      "content_type",
+      "message",
+      "exc",
+      "config",
+      "media_kind",
+      "file_bytes",
+      "filename",
+      "file_content_type",
+      "part",
+      "field_name",
+      "payload",
+      "candidate_name",
+      "max_file_bytes",
+      "max_megabytes"
+    ],
+    [
+      "error",
+      "text"
+    ],
+    [
+      "cls",
+      "explicit_kind",
+      "filename",
+      "content_type",
+      "explicit",
+      "mime_kind",
+      "extension",
+      "inferred_by_extension",
+      "extension_kinds",
+      "media_kind"
+    ],
+    [
+      "self",
+      "config",
+      "method",
+      "request_url",
+      "payload",
+      "content_type",
+      "parsed",
+      "now",
+      "amz_date",
+      "date_stamp",
+      "payload_hash",
+      "headers",
+      "signed_header_names",
+      "canonical_headers",
+      "canonical_request",
+      "credential_scope",
+      "string_to_sign",
+      "date_key",
+      "region_key",
+      "service_key",
+      "signing_key",
+      "signature",
+      "authorization",
+      "request_headers",
+      "data"
+    ],
+    [
+      "self",
+      "config",
+      "filename",
+      "content_type",
+      "file_bytes",
+      "test",
+      "timeout",
+      "object_key"
+    ],
+    [
+      "self",
+      "value",
+      "field_name",
+      "allow_loopback",
+      "resolve_hostname",
+      "raw",
+      "parsed",
+      "exc",
+      "hostname",
+      "is_loopback_name",
+      "normalized",
+      "error",
+      "addresses",
+      "address",
+      "ip"
+    ],
+    [
+      "self",
+      "public_url",
+      "expected_bytes",
+      "validated_url",
+      "request",
+      "response",
+      "body",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "exc"
+    ],
+    [
+      "self",
+      "req",
+      "fp",
+      "code",
+      "msg",
+      "headers",
+      "newurl"
+    ]
+  ],
+  "constants": [
+    "status",
+    "message",
+    "outbound_http_transport",
+    "build_opener",
+    "_NoRedirectHandler",
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    "_read_body",
+    "max_file_bytes",
+    "OBJECT_STORAGE_MAX_FILE_BYTES_BY_KIND",
+    "items",
+    "min",
+    "self",
+    "max_file_bytes_by_kind",
+    "_open_no_redirect",
+    "_open_request",
+    "_default_resolve_host_addresses",
+    "_resolve_host_addresses",
+    "<lambda>",
+    "ObjectStorageRouteService.__init__.<locals>.<lambda>",
+    "_now",
+    "_uuid_hex",
+    "datetime",
+    "now",
+    "timezone",
+    "utc",
+    "uuid",
+    "uuid4",
+    "hex",
+    "kind",
+    "json_ok",
+    "data",
+    "json_err",
+    "code",
+    "headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Length",
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "TypeError",
+        "ValueError"
+      ]
+    },
+    "resolve_host_addresses",
+    "strip",
+    "rstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "urllib",
+    "parse",
+    "urlsplit",
+    "ObjectStorageError",
+    400,
+    " 格式无效。",
+    "hostname",
+    "username",
+    "password",
+    "query",
+    "fragment",
+    " 不能包含查询参数或片段。",
+    "scheme",
+    {
+      "_type": "tuple",
+      "items": [
+        "http",
+        "https"
+      ]
+    },
+    " 必须使用 HTTP 或 HTTPS。",
+    {
+      "_type": "tuple",
+      "items": [
+        "localhost",
+        "127.0.0.1",
+        "::1"
+      ]
+    },
+    "https",
+    " 必须使用 HTTPS。",
+    "normalize_remote_proxy_url",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "ObjectStorageRouteService._validate_remote_url.<locals>.<lambda>",
+    {
+      "_type": "tuple",
+      "items": [
+        "resolve_addresses"
+      ]
+    },
+    "Unable to resolve apiUrl host",
+    " 域名无法解析。",
+    "Blocked private/reserved apiUrl",
+    " 不允许访问本机或私有网络地址。",
+    "ipaddress",
+    "ip_address",
+    {
+      "_type": "tuple",
+      "items": [
+        "%",
+        1
+      ]
+    },
+    " 域名解析结果无效。",
+    "is_loopback",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "对象存储配置无效。"
+      ]
+    },
+    "_validate_remote_url",
+    {
+      "_type": "tuple",
+      "items": [
+        "endpoint"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "S3 API（Endpoint）",
+        true,
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "field_name",
+        "allow_loopback",
+        "resolve_hostname"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "publicBaseUrl"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "公开访问地址",
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "field_name",
+        "allow_loopback"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "bucket"
+      ]
+    },
+    "_BUCKET_RE",
+    "fullmatch",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "存储桶（Bucket）名称无效。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "region"
+      ]
+    },
+    "auto",
+    "re",
+    "[A-Za-z0-9._-]+",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Region 无效。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "accessKeyId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "secretAccessKey"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "sessionToken"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "访问密钥 ID（Access Key ID）无效。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "秘密访问密钥（Secret Access Key）无效。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Session Token 无效。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "addressingStyle"
+      ]
+    },
+    "_ADDRESSING_STYLES",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "对象存储地址模式无效。"
+      ]
+    },
+    "endpoint",
+    "publicBaseUrl",
+    "bucket",
+    "region",
+    "accessKeyId",
+    "secretAccessKey",
+    "sessionToken",
+    "pathPrefix",
+    "OBJECT_STORAGE_KEY_PREFIX",
+    "addressingStyle",
+    "_MEDIA_EXTENSIONS",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "对象存储媒体类型无效。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "/",
+        1
+      ]
+    },
+    "rsplit",
+    {
+      "_type": "tuple",
+      "items": [
+        ".",
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        415,
+        "对象存储上传仅支持图片、视频和音频。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        415,
+        "上传文件类型与媒体类型不一致。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        415,
+        "上传文件扩展名与媒体类型不一致。"
+      ]
+    },
+    "match",
+    "^multipart/form-data(?:;|$)",
+    "IGNORECASE",
+    {
+      "_type": "tuple",
+      "items": [
+        415,
+        "对象存储上传仅接受 multipart/form-data。"
+      ]
+    },
+    "BytesParser",
+    "policy",
+    "default",
+    {
+      "_type": "tuple",
+      "items": [
+        "policy"
+      ]
+    },
+    "parsebytes",
+    "Content-Type: ",
+    "\r\nMIME-Version: 1.0\r\n\r\n",
+    "utf-8",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "无法解析对象存储上传请求。"
+      ]
+    },
+    "is_multipart",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "上传请求缺少有效的 multipart boundary。"
+      ]
+    },
+    "image.png",
+    "application/octet-stream",
+    "iter_parts",
+    "get_content_disposition",
+    "form-data",
+    "get_param",
+    {
+      "_type": "tuple",
+      "items": [
+        "name",
+        "content-disposition"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "header"
+      ]
+    },
+    "get_payload",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "decode"
+      ]
+    },
+    "config",
+    "json",
+    "loads",
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "JSONDecodeError",
+    "mediaKind",
+    "get_filename",
+    "replace",
+    {
+      "_type": "tuple",
+      "items": [
+        "\\",
+        "/"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        255,
+        null
+      ]
+    },
+    "get_content_type",
+    "file_bytes",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "上传文件为空。"
+      ]
+    },
+    "_resolve_media_kind",
+    "media_kind",
+    "filename",
+    "file_content_type",
+    1024,
+    413,
+    "_MEDIA_LABELS",
+    "不能超过 ",
+    " MB。",
+    "_normalize_config",
+    "hashlib",
+    "sha256",
+    "hexdigest",
+    "hmac",
+    "new",
+    "encode",
+    "digest",
+    "quote",
+    "unquote",
+    {
+      "_type": "tuple",
+      "items": [
+        "/-_.~"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "safe"
+      ]
+    },
+    "virtual-hosted",
+    "port",
+    ":",
+    "netloc",
+    {
+      "_type": "tuple",
+      "items": [
+        "-_.~"
+      ]
+    },
+    "urlunsplit",
+    "astimezone",
+    "strftime",
+    {
+      "_type": "tuple",
+      "items": [
+        "%Y%m%dT%H%M%SZ"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "%Y%m%d"
+      ]
+    },
+    "_sha256_hex",
+    "host",
+    "x-amz-content-sha256",
+    "x-amz-date",
+    "content-type",
+    "x-amz-security-token",
+    "sorted",
+    "\n",
+    "_canonical_uri",
+    ";",
+    "/s3/aws4_request",
+    "AWS4-HMAC-SHA256",
+    "_hmac",
+    "AWS4",
+    "s3",
+    "aws4_request",
+    "AWS4-HMAC-SHA256 Credential=",
+    ", SignedHeaders=",
+    ", Signature=",
+    "Authorization",
+    "Host",
+    "X-Amz-Content-Sha256",
+    "X-Amz-Date",
+    "Content-Type",
+    "X-Amz-Security-Token",
+    {
+      "_type": "tuple",
+      "items": [
+        "PUT",
+        "POST"
+      ]
+    },
+    "request",
+    "Request",
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "headers",
+        "method"
+      ]
+    },
+    "<genexpr>",
+    "ObjectStorageRouteService._signed_request.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        4096
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8",
+        "replace"
+      ]
+    },
+    "sub",
+    "\\s+",
+    " ",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        500,
+        null
+      ]
+    },
+    "_build_object_request_url",
+    "对象存储请求地址",
+    "_signed_request",
+    {
+      "_type": "tuple",
+      "items": [
+        "method",
+        "request_url",
+        "payload",
+        "content_type"
+      ]
+    },
+    "getcode",
+    200,
+    "ObjectStorageRouteService._execute_signed_request.<locals>.<lambda>",
+    300,
+    502,
+    "对象存储返回 HTTP ",
+    "。",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "error",
+    "HTTPError",
+    "_read_error_excerpt",
+    "：",
+    "连接对象存储失败：",
+    "mimetypes",
+    "guess_extension",
+    "guess_type",
+    "\\.[a-z0-9]{1,10}",
+    ".bin",
+    "_connection-test",
+    "_build_object_key",
+    {
+      "_type": "tuple",
+      "items": [
+        "test"
+      ]
+    },
+    "_execute_signed_request",
+    "PUT",
+    {
+      "_type": "tuple",
+      "items": [
+        "method",
+        "object_key",
+        "payload",
+        "content_type",
+        "timeout"
+      ]
+    },
+    "key",
+    "url",
+    "_build_public_url",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "Cache-Control": "no-cache",
+          "User-Agent": "SHUO-Canvas"
+        },
+        "GET"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "headers",
+        "method"
+      ]
+    },
+    30,
+    403,
+    "文件已上传，但公开地址读取失败：HTTP 403。请允许公开读取 ",
+    " 目录，或填写可公开访问的 CDN/自定义域名。",
+    "文件已上传，但公开地址读取失败：HTTP ",
+    "文件已上传，但公开地址读取失败：",
+    "body",
+    {
+      "_type": "tuple",
+      "items": [
+        502,
+        "公开地址返回的文件内容与上传内容不一致。"
+      ]
+    },
+    "DELETE",
+    {
+      "_type": "tuple",
+      "items": [
+        "method",
+        "object_key",
+        "timeout"
+      ]
+    },
+    "_content_length",
+    "媒体文件不能超过 ",
+    "OBJECT_STORAGE_REQUEST_OVERHEAD_BYTES",
+    "REQUEST_BODY_TOO_LARGE",
+    "_parse_multipart_upload",
+    "_content_type",
+    "_upload",
+    "OBJECT_STORAGE_UPLOAD_TIMEOUT_BY_KIND",
+    {
+      "_type": "tuple",
+      "items": [
+        "filename",
+        "content_type",
+        "file_bytes",
+        "timeout"
+      ]
+    },
+    "_json_ok",
+    {
+      "success": true
+    },
+    {
+      "_type": "bytes",
+      "text": "{}",
+      "hex": "7b7d",
+      "size": 2
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "对象存储测试配置无效。"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "config"
+      ]
+    },
+    "connection-test.png",
+    "image/png",
+    "OBJECT_STORAGE_TEST_PNG",
+    {
+      "_type": "tuple",
+      "items": [
+        "filename",
+        "content_type",
+        "file_bytes",
+        "test"
+      ]
+    },
+    "_verify_public_read",
+    "_delete_best_effort",
+    "success",
+    "cleanupOk",
+    "OBJECT_STORAGE_UPLOAD_PATH",
+    "OBJECT_STORAGE_TEST_PATH",
+    "_handle_upload",
+    "_handle_test",
+    "_json_err",
+    500,
+    "对象存储请求失败：",
+    "origin",
+    "has_location",
+    "urllib.error",
+    "urllib.parse",
+    "urllib.request",
+    "email",
+    "email.parser",
+    {
+      "_type": "tuple",
+      "items": [
+        "BytesParser"
+      ]
+    },
+    "backend.services",
+    {
+      "_type": "tuple",
+      "items": [
+        "outbound_http_transport"
+      ]
+    },
+    "backend.services.remote_url_guard",
+    {
+      "_type": "tuple",
+      "items": [
+        "normalize_remote_proxy_url",
+        "resolve_host_addresses"
+      ]
+    },
+    "/api/v2/object-storage/upload",
+    "/api/v2/object-storage/test",
+    {
+      "image": 33554432,
+      "video": 134217728,
+      "audio": 67108864
+    },
+    "max",
+    "OBJECT_STORAGE_MAX_FILE_BYTES",
+    1048576,
+    "SHUO-Canvas",
+    {
+      "image": 180,
+      "video": 600,
+      "audio": 300
+    },
+    {
+      "_type": "bytes",
+      "hex": "89504e470d0a1a0a0000000d49484452000000010000000108060000001f15c4890000000d49444154789c63f8cfc0f01f00050001ff89993d1d000000004945",
+      "size": 70
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Exception"
+      ]
+    },
+    "__prepare__",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.object_storage_route_service",
+    "__qualname__",
+    "ObjectStorageError.__init__",
+    "__orig_bases__",
+    "HTTPRedirectHandler",
+    "redirect_request",
+    "_NoRedirectHandler.redirect_request",
+    "ObjectStorageRouteService",
+    {
+      "_type": "tuple",
+      "items": [
+        "^[A-Za-z0-9][A-Za-z0-9._-]{1,61}[A-Za-z0-9]$"
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        "virtual-hosted",
+        "path"
+      ]
+    },
+    {
+      "image": {
+        "_type": "frozenset",
+        "items": [
+          "webp",
+          "avif",
+          "png",
+          "jpeg",
+          "gif",
+          "bmp",
+          "jpg"
+        ]
+      },
+      "video": {
+        "_type": "frozenset",
+        "items": [
+          "m4v",
+          "avi",
+          "webm",
+          "mp4",
+          "mkv",
+          "mov"
+        ]
+      },
+      "audio": {
+        "_type": "frozenset",
+        "items": [
+          "m4a",
+          "aac",
+          "ogg",
+          "flac",
+          "wav",
+          "mp3",
+          "webm",
+          "mp4"
+        ]
+      }
+    },
+    {
+      "image": "参考图片",
+      "video": "参考视频",
+      "audio": "参考音频"
+    },
+    "open_request",
+    "uuid_hex",
+    "ObjectStorageRouteService.__init__",
+    "ObjectStorageRouteService._json_ok",
+    "ObjectStorageRouteService._json_err",
+    "ObjectStorageRouteService._content_type",
+    "ObjectStorageRouteService._content_length",
+    "ObjectStorageRouteService._default_resolve_host_addresses",
+    {
+      "allow_loopback": false,
+      "resolve_hostname": true
+    },
+    "ObjectStorageRouteService._validate_remote_url",
+    "ObjectStorageRouteService._normalize_config",
+    "ObjectStorageRouteService._resolve_media_kind",
+    "ObjectStorageRouteService._parse_multipart_upload",
+    "ObjectStorageRouteService._sha256_hex",
+    "ObjectStorageRouteService._hmac",
+    "ObjectStorageRouteService._canonical_uri",
+    "ObjectStorageRouteService._build_object_request_url",
+    {
+      "payload": {
+        "_type": "bytes",
+        "hex": "",
+        "size": 0
+      },
+      "content_type": ""
+    },
+    "ObjectStorageRouteService._signed_request",
+    "ObjectStorageRouteService._read_error_excerpt",
+    {
+      "payload": {
+        "_type": "bytes",
+        "hex": "",
+        "size": 0
+      },
+      "content_type": "",
+      "timeout": 120
+    },
+    "ObjectStorageRouteService._execute_signed_request",
+    {
+      "test": false
+    },
+    "ObjectStorageRouteService._build_object_key",
+    "ObjectStorageRouteService._build_public_url",
+    {
+      "test": false,
+      "timeout": 180
+    },
+    "ObjectStorageRouteService._upload",
+    "ObjectStorageRouteService._verify_public_read",
+    "ObjectStorageRouteService._delete_best_effort",
+    "ObjectStorageRouteService._handle_upload",
+    "ObjectStorageRouteService._handle_test",
+    "handle_post",
+    "ObjectStorageRouteService.handle_post",
+    "backend/services/object_storage_route_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "name",
+        "headers"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "host",
+        "port",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    "<module backend.services.object_storage_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "status",
+        "message",
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "read_body",
+        "max_file_bytes",
+        "open_request",
+        "resolve_host_addresses",
+        "now",
+        "uuid_hex"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "config",
+        "filename",
+        "test",
+        "extension",
+        "filename_extension",
+        "now",
+        "segments"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "config",
+        "object_key",
+        "endpoint",
+        "encoded_key",
+        "endpoint_path",
+        "hostname",
+        "path",
+        "encoded_bucket"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "config",
+        "object_key",
+        "encoded_key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path",
+        "raw"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "handler",
+        "headers"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "hostname"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "config",
+        "object_key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "config",
+        "method",
+        "object_key",
+        "payload",
+        "content_type",
+        "timeout",
+        "request_url",
+        "endpoint_hostname",
+        "request",
+        "response",
+        "status",
+        "exc",
+        "excerpt",
+        "detail"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "payload",
+        "exc",
+        "config",
+        "uploaded",
+        "cleanup_ok"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "content_length",
+        "max_upload_megabytes",
+        "max_upload_message",
+        "body",
+        "exc",
+        "config",
+        "media_kind",
+        "filename",
+        "content_type",
+        "file_bytes",
+        "uploaded"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "key",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "raw_config",
+        "endpoint",
+        "public_base_url",
+        "bucket",
+        "region",
+        "access_key_id",
+        "secret_access_key",
+        "session_token",
+        "addressing_style"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "request",
+        "timeout",
+        "opener"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "body",
+        "content_type",
+        "message",
+        "exc",
+        "config",
+        "media_kind",
+        "file_bytes",
+        "filename",
+        "file_content_type",
+        "part",
+        "field_name",
+        "payload",
+        "candidate_name",
+        "max_file_bytes",
+        "max_megabytes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "error",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "explicit_kind",
+        "filename",
+        "content_type",
+        "explicit",
+        "mime_kind",
+        "extension",
+        "inferred_by_extension",
+        "extension_kinds",
+        "media_kind"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "config",
+        "method",
+        "request_url",
+        "payload",
+        "content_type",
+        "parsed",
+        "now",
+        "amz_date",
+        "date_stamp",
+        "payload_hash",
+        "headers",
+        "signed_header_names",
+        "canonical_headers",
+        "canonical_request",
+        "credential_scope",
+        "string_to_sign",
+        "date_key",
+        "region_key",
+        "service_key",
+        "signing_key",
+        "signature",
+        "authorization",
+        "request_headers",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "config",
+        "filename",
+        "content_type",
+        "file_bytes",
+        "test",
+        "timeout",
+        "object_key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "value",
+        "field_name",
+        "allow_loopback",
+        "resolve_hostname",
+        "raw",
+        "parsed",
+        "exc",
+        "hostname",
+        "is_loopback_name",
+        "normalized",
+        "error",
+        "addresses",
+        "address",
+        "ip"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "public_url",
+        "expected_bytes",
+        "validated_url",
+        "request",
+        "response",
+        "body",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "req",
+        "fp",
+        "code",
+        "msg",
+        "headers",
+        "newurl"
+      ]
+    }
+  ]
+}

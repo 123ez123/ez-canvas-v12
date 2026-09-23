@@ -1,0 +1,1095 @@
+{
+  "module": "backend.services.subscription_client",
+  "declared_count": 227,
+  "decoded_count": 227,
+  "decoded_bytes": 5537,
+  "chunk_size": 5538,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "errno",
+      "errno"
+    ],
+    [
+      "winerror",
+      "winError"
+    ],
+    [
+      "verify_code",
+      "verifyCode"
+    ],
+    [
+      ",",
+      ":"
+    ],
+    [
+      "ensure_ascii",
+      "separators"
+    ],
+    [
+      "flush"
+    ],
+    [
+      "/"
+    ],
+    [
+      "systemTrustLoaded"
+    ],
+    [
+      "certifiBundleLoaded"
+    ],
+    [
+      "X-AIC-Install-Id",
+      ""
+    ],
+    [
+      "installId"
+    ],
+    [
+      "keep_blank_values",
+      "max_num_fields"
+    ],
+    [
+      "X-AIC-Device-Id",
+      ""
+    ],
+    [
+      "deviceId"
+    ],
+    [
+      "device_id"
+    ],
+    [
+      "ensure_ascii"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "data",
+      "method"
+    ],
+    [
+      "Accept",
+      "application/json"
+    ],
+    [
+      "Content-Type",
+      "application/json"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "utf-8",
+      "ignore"
+    ],
+    [
+      "errors"
+    ],
+    [
+      "method"
+    ],
+    [
+      "Content-Type"
+    ],
+    [
+      "data"
+    ],
+    [
+      "GET",
+      "/api/subscription/status"
+    ],
+    [
+      "query"
+    ],
+    [
+      "GET",
+      "/api/subscription/model-catalog"
+    ],
+    [
+      "query",
+      "request_headers"
+    ],
+    [
+      "POST",
+      "/api/subscription/activate"
+    ],
+    [
+      "payload"
+    ],
+    [
+      "POST",
+      "/api/app-activity/startup"
+    ],
+    [
+      "status"
+    ],
+    [
+      "subscriptionStatus"
+    ],
+    [
+      "state"
+    ],
+    [
+      "entitledModelIds"
+    ],
+    [
+      "entitled_model_ids"
+    ],
+    [
+      "outbound_http_transport"
+    ],
+    [
+      "Age",
+      "Cache-Control",
+      "ETag",
+      "Expires",
+      "Last-Modified",
+      "Vary",
+      "WWW-Authenticate"
+    ],
+    [
+      "_event"
+    ],
+    [
+      "self",
+      "api_base_url",
+      "timeout_seconds",
+      "status_active",
+      "err_required",
+      "required_message",
+      "contact_text",
+      "contact_url",
+      "contact_wechat",
+      "diagnostic_logger",
+      "tls_status"
+    ],
+    [
+      "self",
+      "event"
+    ],
+    [
+      "self",
+      "data",
+      "nested"
+    ],
+    [
+      "self",
+      "install_id",
+      "device_id"
+    ],
+    [
+      "event"
+    ],
+    [
+      "self",
+      "status_value",
+      "status"
+    ],
+    [
+      "self",
+      "method",
+      "path",
+      "query",
+      "request_headers",
+      "base_path",
+      "url",
+      "encoded",
+      "request",
+      "name",
+      "value",
+      "header_name",
+      "header_value",
+      "response",
+      "body",
+      "status",
+      "response_headers",
+      "error",
+      "headers",
+      "content_type"
+    ],
+    [
+      "self",
+      "method",
+      "path",
+      "payload",
+      "query",
+      "base_path",
+      "url",
+      "encoded",
+      "req_body",
+      "req",
+      "raw",
+      "resp",
+      "e",
+      "error",
+      "data"
+    ],
+    [
+      "error",
+      "event",
+      "reason",
+      "candidates",
+      "candidate",
+      "attr",
+      "key",
+      "value",
+      "ssl_reason",
+      "verify_message"
+    ],
+    [
+      "self",
+      "install_id",
+      "cdkey",
+      "device_id",
+      "install",
+      "device",
+      "token",
+      "payload"
+    ],
+    [
+      "self",
+      "install_id",
+      "device_id",
+      "install",
+      "device",
+      "data",
+      "payload",
+      "status_value",
+      "status",
+      "reason_code",
+      "reason_message"
+    ],
+    [
+      "self",
+      "handler",
+      "payload",
+      "fallback_install_id",
+      "header_value",
+      "device",
+      "parsed",
+      "qs",
+      "device_qs"
+    ],
+    [
+      "self",
+      "handler",
+      "payload",
+      "header_value",
+      "install",
+      "parsed",
+      "qs",
+      "install_qs"
+    ],
+    [
+      "self",
+      "provider",
+      "install_id",
+      "device_id",
+      "request_headers",
+      "provider_id",
+      "install",
+      "device"
+    ],
+    [
+      "self",
+      "install_id",
+      "device_id",
+      "install",
+      "device",
+      "query"
+    ],
+    [
+      "self",
+      "install_id",
+      "model_id",
+      "device_id",
+      "install",
+      "device",
+      "data",
+      "payload",
+      "status_value",
+      "entitled",
+      "model"
+    ],
+    [
+      "self",
+      "value",
+      "s"
+    ],
+    [
+      "self",
+      "device_id",
+      "app_version",
+      "os_name",
+      "product_code",
+      "device"
+    ],
+    [
+      "self",
+      "reason",
+      "message"
+    ]
+  ],
+  "constants": [
+    "errorType",
+    "reason",
+    "reasonType",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": [
+            "errno",
+            "errno"
+          ]
+        },
+        {
+          "_type": "tuple",
+          "items": [
+            "winerror",
+            "winError"
+          ]
+        },
+        {
+          "_type": "tuple",
+          "items": [
+            "verify_code",
+            "verifyCode"
+          ]
+        }
+      ]
+    },
+    "event",
+    "strip",
+    "re",
+    "fullmatch",
+    "[A-Z0-9_]{1,80}",
+    "sslReason",
+    "verify_message",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        160,
+        null
+      ]
+    },
+    "verifyMessage",
+    "[subscription][transport] ",
+    "json",
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        {
+          "_type": "tuple",
+          "items": [
+            ",",
+            ":"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii",
+        "separators"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "flush"
+      ]
+    },
+    "rstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "api_base_url",
+    "max",
+    5,
+    "timeout_seconds",
+    "active",
+    "status_active",
+    "SUBSCRIPTION_REQUIRED",
+    "err_required",
+    "该模型为 VIP，请先激活 CDKEY/订阅",
+    "required_message",
+    "contact_text",
+    "contact_url",
+    "contact_wechat",
+    "callable",
+    "<lambda>",
+    "SubscriptionRemoteClient.__init__.<locals>.<lambda>",
+    "diagnostic_logger",
+    "none",
+    "status_none",
+    "expired",
+    "status_expired",
+    "outbound_http_transport",
+    "get_outbound_tls_status",
+    "_emit_diagnostic",
+    "subscription.tls_context_ready",
+    "systemTrustLoaded",
+    {
+      "_type": "tuple",
+      "items": [
+        "systemTrustLoaded"
+      ]
+    },
+    "certifiBundleLoaded",
+    {
+      "_type": "tuple",
+      "items": [
+        "certifiBundleLoaded"
+      ]
+    },
+    "match",
+    "^[A-Za-z0-9._:-]+$",
+    "headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "X-AIC-Install-Id",
+        ""
+      ]
+    },
+    "normalize_install_id",
+    {
+      "_type": "tuple",
+      "items": [
+        "installId"
+      ]
+    },
+    "urllib",
+    "parse",
+    "urlparse",
+    "parse_qs",
+    "query",
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        20
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "keep_blank_values",
+        "max_num_fields"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "X-AIC-Device-Id",
+        ""
+      ]
+    },
+    "normalize_device_id",
+    {
+      "_type": "tuple",
+      "items": [
+        "deviceId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "device_id"
+      ]
+    },
+    "（",
+    "）",
+    "success",
+    "code",
+    "message",
+    "contactText",
+    "contactUrl",
+    "contactWechat",
+    "startswith",
+    "base_path",
+    "urlencode",
+    "?",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii"
+      ]
+    },
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "request",
+    "Request",
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "method"
+      ]
+    },
+    "add_header",
+    {
+      "_type": "tuple",
+      "items": [
+        "Accept",
+        "application/json"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        "application/json"
+      ]
+    },
+    "urlopen",
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "error",
+    "HTTPError",
+    "URLError",
+    {
+      "type": "subscription.remote_request_failed"
+    },
+    "method",
+    "upper",
+    "_safe_error_metadata",
+    "loads",
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8",
+        "ignore"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "errors"
+      ]
+    },
+    {
+      "type": "subscription.remote_response_invalid_json"
+    },
+    "responseBytes",
+    {
+      "_type": "tuple",
+      "items": [
+        "method"
+      ]
+    },
+    "status",
+    200,
+    500,
+    "response_headers",
+    "MODEL_CATALOG_RESPONSE_HEADERS",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type"
+      ]
+    },
+    "application/json; charset=utf-8",
+    "body",
+    "contentType",
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    "installId",
+    "deviceId",
+    "_request_json",
+    {
+      "_type": "tuple",
+      "items": [
+        "GET",
+        "/api/subscription/status"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "query"
+      ]
+    },
+    "binghuo",
+    "_request_binary",
+    "provider",
+    {
+      "_type": "tuple",
+      "items": [
+        "GET",
+        "/api/subscription/model-catalog"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "query",
+        "request_headers"
+      ]
+    },
+    "cdkey",
+    {
+      "_type": "tuple",
+      "items": [
+        "POST",
+        "/api/subscription/activate"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "payload"
+      ]
+    },
+    "appVersion",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        64,
+        null
+      ]
+    },
+    "os",
+    "other",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        32,
+        null
+      ]
+    },
+    "productCode",
+    "aicanvas",
+    {
+      "_type": "tuple",
+      "items": [
+        "POST",
+        "/api/app-activity/startup"
+      ]
+    },
+    "allowed",
+    "reasonCode",
+    "MISSING_INSTALL_ID",
+    "reasonMessage",
+    "缺少 installId",
+    "payload",
+    "fetch_subscription_status",
+    "SERVICE_UNAVAILABLE",
+    "SUBSCRIPTION_NETWORK_HELP_MESSAGE",
+    "_extract_payload_dict",
+    {
+      "_type": "tuple",
+      "items": [
+        "status"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "subscriptionStatus"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "state"
+      ]
+    },
+    "_normalize_status",
+    "ACTIVE",
+    "SUBSCRIPTION_EXPIRED",
+    "订阅已过期",
+    "NOT_ACTIVE",
+    "未激活",
+    "_fetch_status_payload",
+    {
+      "_type": "tuple",
+      "items": [
+        "entitledModelIds"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "entitled_model_ids"
+      ]
+    },
+    "origin",
+    "has_location",
+    "urllib.error",
+    "urllib.parse",
+    "urllib.request",
+    "backend.services",
+    {
+      "_type": "tuple",
+      "items": [
+        "outbound_http_transport"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Age",
+        "Cache-Control",
+        "ETag",
+        "Expires",
+        "Last-Modified",
+        "Vary",
+        "WWW-Authenticate"
+      ]
+    },
+    "授权服务不可用，请检查网络；如果当前网络无法连接授权服务器，请打开科学上网/代理后重试，或查看飞书文档《关于网络》。",
+    "_log_subscription_diagnostic",
+    "backend.services.subscription_client",
+    "SubscriptionRemoteClient",
+    "__qualname__",
+    "SubscriptionRemoteClient.__init__",
+    "SubscriptionRemoteClient._emit_diagnostic",
+    "SubscriptionRemoteClient.normalize_install_id",
+    "SubscriptionRemoteClient.normalize_device_id",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "extract_install_id_from_request",
+    "SubscriptionRemoteClient.extract_install_id_from_request",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        ""
+      ]
+    },
+    "extract_device_id_from_request",
+    "SubscriptionRemoteClient.extract_device_id_from_request",
+    "subscription_required_payload",
+    "SubscriptionRemoteClient.subscription_required_payload",
+    {
+      "payload": null,
+      "query": null
+    },
+    "SubscriptionRemoteClient._request_json",
+    {
+      "query": null,
+      "request_headers": null
+    },
+    "SubscriptionRemoteClient._request_binary",
+    "SubscriptionRemoteClient._extract_payload_dict",
+    "SubscriptionRemoteClient._normalize_status",
+    "SubscriptionRemoteClient.fetch_subscription_status",
+    {
+      "request_headers": null
+    },
+    "fetch_model_catalog",
+    "SubscriptionRemoteClient.fetch_model_catalog",
+    "activate_cdkey",
+    "SubscriptionRemoteClient.activate_cdkey",
+    {
+      "app_version": "",
+      "os_name": "other",
+      "product_code": "aicanvas"
+    },
+    "report_app_startup",
+    "SubscriptionRemoteClient.report_app_startup",
+    "evaluate_install_active",
+    "SubscriptionRemoteClient.evaluate_install_active",
+    "SubscriptionRemoteClient._fetch_status_payload",
+    "is_install_entitled_for_model",
+    "SubscriptionRemoteClient.is_install_entitled_for_model",
+    "backend/services/subscription_client.py",
+    {
+      "_type": "tuple",
+      "items": [
+        "_event"
+      ]
+    },
+    "<module backend.services.subscription_client>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "api_base_url",
+        "timeout_seconds",
+        "status_active",
+        "err_required",
+        "required_message",
+        "contact_text",
+        "contact_url",
+        "contact_wechat",
+        "diagnostic_logger",
+        "tls_status"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "event"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "nested"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "install_id",
+        "device_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "event"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "status_value",
+        "status"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "method",
+        "path",
+        "query",
+        "request_headers",
+        "base_path",
+        "url",
+        "encoded",
+        "request",
+        "name",
+        "value",
+        "header_name",
+        "header_value",
+        "response",
+        "body",
+        "status",
+        "response_headers",
+        "error",
+        "headers",
+        "content_type"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "method",
+        "path",
+        "payload",
+        "query",
+        "base_path",
+        "url",
+        "encoded",
+        "req_body",
+        "req",
+        "raw",
+        "resp",
+        "e",
+        "error",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "error",
+        "event",
+        "reason",
+        "candidates",
+        "candidate",
+        "attr",
+        "key",
+        "value",
+        "ssl_reason",
+        "verify_message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "install_id",
+        "cdkey",
+        "device_id",
+        "install",
+        "device",
+        "token",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "install_id",
+        "device_id",
+        "install",
+        "device",
+        "data",
+        "payload",
+        "status_value",
+        "status",
+        "reason_code",
+        "reason_message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "payload",
+        "fallback_install_id",
+        "header_value",
+        "device",
+        "parsed",
+        "qs",
+        "device_qs"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "payload",
+        "header_value",
+        "install",
+        "parsed",
+        "qs",
+        "install_qs"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "provider",
+        "install_id",
+        "device_id",
+        "request_headers",
+        "provider_id",
+        "install",
+        "device"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "install_id",
+        "device_id",
+        "install",
+        "device",
+        "query"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "install_id",
+        "model_id",
+        "device_id",
+        "install",
+        "device",
+        "data",
+        "payload",
+        "status_value",
+        "entitled",
+        "model"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "value",
+        "s"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "device_id",
+        "app_version",
+        "os_name",
+        "product_code",
+        "device"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "reason",
+        "message"
+      ]
+    }
+  ]
+}

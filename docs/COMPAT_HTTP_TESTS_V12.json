@@ -1,0 +1,270 @@
+{
+  "passed": 35,
+  "total": 35,
+  "tests": [
+    {
+      "name": "health",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "recovery_header",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "dreamina_status",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "comfy_prompt_validation",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "person_pack_status",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "story_txt_multipart",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "project_save_load_list",
+      "passed": true,
+      "value": "Contract Project.aicanvas"
+    },
+    {
+      "name": "project_nonempty_guard",
+      "passed": true,
+      "value": {
+        "error": "Refusing to replace a non-empty project with an empty snapshot"
+      }
+    },
+    {
+      "name": "project_rename_delete",
+      "passed": true,
+      "value": {
+        "success": true,
+        "filename": "Contract Renamed.aicanvas",
+        "name": "Contract Renamed",
+        "projectName": "Contract Renamed"
+      }
+    },
+    {
+      "name": "user_settings_roundtrip",
+      "passed": true,
+      "value": {
+        "theme": "dark",
+        "x": 7
+      }
+    },
+    {
+      "name": "user_shortcuts_roundtrip",
+      "passed": true,
+      "value": {
+        "save": "Cmd+S"
+      }
+    },
+    {
+      "name": "prompt_presets_roundtrip",
+      "passed": true,
+      "value": {
+        "settings": {
+          "defaultQuickCaptureNodeType": "note"
+        }
+      }
+    },
+    {
+      "name": "asset_save_list_delete",
+      "passed": true,
+      "value": {
+        "items": [
+          {
+            "id": "asset1",
+            "name": "Hero",
+            "category": "character",
+            "updatedAt": 1790155972577,
+            "filename": "asset1.json"
+          }
+        ],
+        "total": 1,
+        "nextOffset": null,
+        "hasMore": false
+      }
+    },
+    {
+      "name": "asset_stage_discard",
+      "passed": true,
+      "value": {
+        "stageId": "781f9f60d5834c4aa02fee96b478d41a"
+      }
+    },
+    {
+      "name": "legacy_upload",
+      "passed": true,
+      "value": {
+        "success": true,
+        "stageId": "cdf79c5d96bd48728e483d867d56c4cd",
+        "filename": "hello.txt",
+        "storedFilename": "cdf79c5d96bd48728e483d867d56c4cd-hello.txt",
+        "sizeBytes": 5,
+        "contentType": "text/plain",
+        "localPath": "data/assets/_deferred/cdf79c5d96bd48728e483d867d56c4cd-hello.txt",
+        "url": "/data/assets/_deferred/cdf79c5d96bd48728e483d867d56c4cd-hello.txt"
+      }
+    },
+    {
+      "name": "output_save_list_head_copy_delete",
+      "passed": true,
+      "value": {
+        "deleted": [
+          "output/output_1790155972709_20037a78.txt",
+          "output/output_1790155972727_0b895a35.txt"
+        ]
+      }
+    },
+    {
+      "name": "smart_clip_analysis",
+      "passed": true,
+      "value": {
+        "count": 4
+      }
+    },
+    {
+      "name": "smart_clip_keyframes",
+      "passed": true,
+      "value": {
+        "files": [
+          "smartclip_001.jpg",
+          "smartclip_002.jpg"
+        ]
+      }
+    },
+    {
+      "name": "smart_clip_video_segments",
+      "passed": true,
+      "value": {
+        "count": 2
+      }
+    },
+    {
+      "name": "smart_clip_missing_source",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "video_matting_validation",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "video_matting_safe_mode",
+      "passed": true,
+      "value": {
+        "error": "V12 safe mode blocks external video matting calls",
+        "recoveryCode": "EXTERNAL_NETWORK_DISABLED",
+        "apiUrl": "https://www.runninghub.cn",
+        "appId": "1"
+      }
+    },
+    {
+      "name": "runninghub_safe_mode",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "route_inventory_v12",
+      "passed": true,
+      "value": {
+        "routes": 144
+      }
+    },
+    {
+      "name": "v12_config_roundtrip",
+      "passed": true,
+      "value": {
+        "providers": {
+          "comfyui": {
+            "apiUrl": "http://127.0.0.1:8188"
+          }
+        },
+        "marker": "v12"
+      }
+    },
+    {
+      "name": "v12_runtime_info",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "v12_canvas_shortcuts",
+      "passed": true,
+      "value": {
+        "catalog": {
+          "save": "Cmd+S"
+        },
+        "revision": 3,
+        "developerMode": true
+      }
+    },
+    {
+      "name": "v12_subscription_recovery",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "v12_update_check",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "v12_model_catalog",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "v12_director_camera",
+      "passed": true,
+      "value": {
+        "token": true
+      }
+    },
+    {
+      "name": "v12_secure_settings",
+      "passed": true,
+      "value": {
+        "success": true,
+        "value": "secret"
+      }
+    },
+    {
+      "name": "v12_image_tools",
+      "passed": true,
+      "value": {
+        "tiles": 6,
+        "thumb": "output/image-derivatives/be170653c57bd774/thumb.jpg"
+      }
+    },
+    {
+      "name": "v12_structured_unrecovered",
+      "passed": true,
+      "value": {
+        "desktop": 501,
+        "generic": 501
+      }
+    },
+    {
+      "name": "v12_request_telemetry",
+      "passed": true,
+      "value": {
+        "items": 50
+      }
+    }
+  ],
+  "generatedAt": 1790155973.9647517,
+  "stateDirWasTemporary": true
+}

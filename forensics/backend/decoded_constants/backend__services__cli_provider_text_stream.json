@@ -1,0 +1,642 @@
+{
+  "module": "backend.services.cli_provider_text_stream",
+  "declared_count": 143,
+  "decoded_count": 143,
+  "decoded_bytes": 3308,
+  "chunk_size": 3309,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "ensure_ascii"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "maxsize"
+    ],
+    [
+      "openai-cli-stream"
+    ],
+    [
+      "cwd",
+      "env",
+      "stdin",
+      "stdout",
+      "stderr",
+      "text",
+      "encoding",
+      "errors",
+      "bufsize",
+      "creationflags"
+    ],
+    [
+      "target",
+      "args",
+      "daemon"
+    ],
+    [
+      "target",
+      "daemon"
+    ],
+    [
+      "result"
+    ],
+    [
+      "config"
+    ],
+    [
+      "turn"
+    ],
+    [
+      "id"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "OSError",
+      "ValueError"
+    ],
+    [
+      "error"
+    ],
+    [
+      "data"
+    ],
+    [
+      "process",
+      "job_dir",
+      "threads",
+      "stopped",
+      "lines",
+      "outgoing",
+      "overflow",
+      "write_failed",
+      "deadline",
+      "enqueue",
+      "read_pipe",
+      "send",
+      "write_pipe",
+      "receive",
+      "pipe",
+      "stdout",
+      "thread",
+      "writer",
+      "expected",
+      "last_heartbeat",
+      "message",
+      "result",
+      "delta",
+      "complete",
+      "exc",
+      "timeout_seconds",
+      "create_job_dir",
+      "prepare_images",
+      "protocol",
+      "popen",
+      "executable",
+      "env",
+      "creationflags",
+      "kill_process_tree",
+      "cleanup_job_dir"
+    ],
+    [
+      "cleanup_job_dir",
+      "create_job_dir",
+      "creationflags",
+      "env",
+      "executable",
+      "kill_process_tree",
+      "max_capture_chars",
+      "popen",
+      "prepare_images",
+      "protocol",
+      "timeout_seconds"
+    ],
+    [
+      "protocol",
+      "executable",
+      "popen",
+      "env",
+      "creationflags",
+      "timeout_seconds",
+      "max_capture_chars",
+      "create_job_dir",
+      "cleanup_job_dir",
+      "kill_process_tree",
+      "prepare_images",
+      "chunks",
+      "stream"
+    ],
+    [
+      "value",
+      "stopped",
+      "lines"
+    ],
+    [
+      "lines",
+      "stopped"
+    ],
+    [
+      "pipe",
+      "stdout",
+      "captured",
+      "line",
+      "stopped",
+      "max_capture_chars",
+      "overflow",
+      "enqueue"
+    ],
+    [
+      "enqueue",
+      "max_capture_chars",
+      "overflow",
+      "stopped"
+    ],
+    [
+      "line",
+      "message",
+      "deadline",
+      "overflow",
+      "write_failed",
+      "lines",
+      "send",
+      "protocol"
+    ],
+    [
+      "deadline",
+      "lines",
+      "overflow",
+      "protocol",
+      "send",
+      "write_failed"
+    ],
+    [
+      "message",
+      "outgoing"
+    ],
+    [
+      "outgoing"
+    ],
+    [
+      "message",
+      "stopped",
+      "outgoing",
+      "process",
+      "write_failed"
+    ],
+    [
+      "outgoing",
+      "process",
+      "stopped",
+      "write_failed"
+    ]
+  ],
+  "constants": [
+    "data: ",
+    "json",
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii"
+      ]
+    },
+    "\n\n",
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "chunks",
+    "create_cli_text_stream.<locals>.chunks",
+    "kind",
+    "stream",
+    "status",
+    200,
+    "threading",
+    "Event",
+    "queue",
+    "Queue",
+    {
+      "_type": "tuple",
+      "items": [
+        256
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "maxsize"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        8
+      ]
+    },
+    "timeout_seconds",
+    "time",
+    "monotonic",
+    "enqueue",
+    "create_cli_text_stream.<locals>.chunks.<locals>.enqueue",
+    "read_pipe",
+    "create_cli_text_stream.<locals>.chunks.<locals>.read_pipe",
+    "create_cli_text_stream.<locals>.chunks.<locals>.send",
+    "write_pipe",
+    "create_cli_text_stream.<locals>.chunks.<locals>.write_pipe",
+    "receive",
+    "create_cli_text_stream.<locals>.chunks.<locals>.receive",
+    {
+      "_type": "bytes",
+      "hex": "3a20636c692d73746172740a0a",
+      "size": 13
+    },
+    "create_job_dir",
+    {
+      "_type": "tuple",
+      "items": [
+        "openai-cli-stream"
+      ]
+    },
+    "prepare_images",
+    "protocol",
+    "image_paths",
+    "popen",
+    "executable",
+    "env",
+    "subprocess",
+    "PIPE",
+    "utf-8",
+    "replace",
+    "creationflags",
+    {
+      "_type": "tuple",
+      "items": [
+        "cwd",
+        "env",
+        "stdin",
+        "stdout",
+        "stderr",
+        "text",
+        "encoding",
+        "errors",
+        "bufsize",
+        "creationflags"
+      ]
+    },
+    "stdout",
+    "stderr",
+    "Thread",
+    {
+      "_type": "tuple",
+      "items": [
+        "target",
+        "args",
+        "daemon"
+      ]
+    },
+    "start",
+    "threads",
+    {
+      "_type": "tuple",
+      "items": [
+        "target",
+        "daemon"
+      ]
+    },
+    "initialize",
+    "last_heartbeat",
+    0.5,
+    {
+      "_type": "bytes",
+      "text": ": cli-pending\n\n",
+      "hex": "3a20636c692d70656e64696e670a0a",
+      "size": 15
+    },
+    "id",
+    "expected",
+    {
+      "_type": "tuple",
+      "items": [
+        "result"
+      ]
+    },
+    "OpenAI CLI 流式响应无效",
+    "adapter",
+    "model_catalog_initialized_notification",
+    {
+      "id": 1,
+      "method": "config/read",
+      "params": {
+        "includeLayers": false
+      }
+    },
+    "thread_request",
+    {
+      "_type": "tuple",
+      "items": [
+        "config"
+      ]
+    },
+    "job_dir",
+    "turn_request",
+    {
+      "_type": "tuple",
+      "items": [
+        "turn"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "id"
+      ]
+    },
+    "turn_id",
+    "consume",
+    "_frame",
+    "response.output_text.delta",
+    "delta",
+    {
+      "type": "response.completed"
+    },
+    "error",
+    "message",
+    "set",
+    "kill_process_tree",
+    "join",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    "stdin",
+    {
+      "_type": "tuple",
+      "items": [
+        "OSError",
+        "ValueError"
+      ]
+    },
+    "cleanup_job_dir",
+    "process",
+    "stopped",
+    "is_set",
+    "lines",
+    "put",
+    "value",
+    {
+      "_type": "tuple",
+      "items": [
+        0.1
+      ]
+    },
+    "Full",
+    "pipe",
+    "readline",
+    "max_capture_chars",
+    "captured",
+    "overflow",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "outgoing",
+    "put_nowait",
+    "\n",
+    "Empty",
+    "write",
+    "flush",
+    "write_failed",
+    "deadline",
+    "OpenAI CLI 回答超时，已保留收到的内容",
+    "OpenAI CLI 输出过大，已终止生成",
+    "OpenAI CLI 输入通道意外关闭",
+    {
+      "_type": "tuple",
+      "items": [
+        0.25
+      ]
+    },
+    "OpenAI CLI 流式进程提前退出，请确认 CLI 已登录且版本支持 app-server",
+    "loads",
+    "OpenAI CLI 返回了无效 JSONL",
+    "method",
+    {
+      "code": -32601,
+      "message": "Text-only client"
+    },
+    "OpenAI CLI 请求了文本通道不支持的交互",
+    {
+      "_type": "tuple",
+      "items": [
+        "error"
+      ]
+    },
+    "error_detail",
+    "Incremental CLI process transport. The response iterator owns its process.",
+    "origin",
+    "has_location",
+    {
+      "prepare_images": null
+    },
+    "create_cli_text_stream",
+    "backend/services/cli_provider_text_stream.py",
+    "<module backend.services.cli_provider_text_stream>",
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "process",
+        "job_dir",
+        "threads",
+        "stopped",
+        "lines",
+        "outgoing",
+        "overflow",
+        "write_failed",
+        "deadline",
+        "enqueue",
+        "read_pipe",
+        "send",
+        "write_pipe",
+        "receive",
+        "pipe",
+        "stdout",
+        "thread",
+        "writer",
+        "expected",
+        "last_heartbeat",
+        "message",
+        "result",
+        "delta",
+        "complete",
+        "exc",
+        "timeout_seconds",
+        "create_job_dir",
+        "prepare_images",
+        "protocol",
+        "popen",
+        "executable",
+        "env",
+        "creationflags",
+        "kill_process_tree",
+        "cleanup_job_dir"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cleanup_job_dir",
+        "create_job_dir",
+        "creationflags",
+        "env",
+        "executable",
+        "kill_process_tree",
+        "max_capture_chars",
+        "popen",
+        "prepare_images",
+        "protocol",
+        "timeout_seconds"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "protocol",
+        "executable",
+        "popen",
+        "env",
+        "creationflags",
+        "timeout_seconds",
+        "max_capture_chars",
+        "create_job_dir",
+        "cleanup_job_dir",
+        "kill_process_tree",
+        "prepare_images",
+        "chunks",
+        "stream"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "stopped",
+        "lines"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "lines",
+        "stopped"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "pipe",
+        "stdout",
+        "captured",
+        "line",
+        "stopped",
+        "max_capture_chars",
+        "overflow",
+        "enqueue"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "enqueue",
+        "max_capture_chars",
+        "overflow",
+        "stopped"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "line",
+        "message",
+        "deadline",
+        "overflow",
+        "write_failed",
+        "lines",
+        "send",
+        "protocol"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "deadline",
+        "lines",
+        "overflow",
+        "protocol",
+        "send",
+        "write_failed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "message",
+        "outgoing"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "outgoing"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "message",
+        "stopped",
+        "outgoing",
+        "process",
+        "write_failed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "outgoing",
+        "process",
+        "stopped",
+        "write_failed"
+      ]
+    }
+  ]
+}

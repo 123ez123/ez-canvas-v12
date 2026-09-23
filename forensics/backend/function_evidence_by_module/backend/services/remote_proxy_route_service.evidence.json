@@ -1,0 +1,6500 @@
+{
+  "module": "backend.services.remote_proxy_route_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/remote_proxy_route_service.py"
+    ],
+    "routes": [
+      "/api/upload/presign",
+      "/api/v2/proxy/task",
+      "/api/v2/runninghubwf/definition",
+      "/api/v2/proxy/image",
+      "/api/v2/proxy/apimart-upload",
+      "/api/v2/proxy/upload",
+      "/api/v2/proxy/upload-local-media",
+      "/api/v2/proxy/completions",
+      "/api/v2/chat",
+      "/api/v2/runninghubwf/run",
+      "/api/v2/runninghubwf/query",
+      "/api/v2/runninghubwf/cancel"
+    ],
+    "qualnames": [
+      "RemoteProxyRouteService.__init__.<locals>.<lambda>",
+      "^api\\.",
+      "https://apib.ai/api/upload/presign",
+      "RemoteProxyRouteService._iter_sse_data_lines",
+      "chat.completion",
+      "\\btask[_-]?id\\b\\s*[:=]\\s*[\"\\']?([a-zA-Z0-9._:-]+)[\"\\']?",
+      "[A-Za-z0-9][A-Za-z0-9._:-]{7,255}",
+      "RemoteProxyRouteService._extract_task_id_from_text.<locals>.<genexpr>",
+      ".",
+      "agnes-ai.com",
+      "agnes-ai.cn",
+      "Mozilla/5.0",
+      "RemoteProxyRouteService._handle_image_proxy_requests.<locals>.<genexpr>",
+      "RemoteProxyRouteService._handle_image_proxy_urllib.<locals>.<genexpr>",
+      "RemoteProxyRouteService._handle_task_proxy.<locals>.<lambda>",
+      "video.mp4",
+      "RemoteProxyRouteService._iter_local_media_multipart",
+      "upload.bin",
+      ".bin",
+      "RemoteProxyRouteService._handle_apimart_upload_proxy.<locals>.<genexpr>",
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+      "urllib.error",
+      "urllib.parse",
+      "urllib.request",
+      "backend.services",
+      "backend.services.bailian_proxy_headers",
+      "backend.services.streaming_route_response",
+      "backend.services.remote_url_guard",
+      "backend.services.runninghub_definition_service",
+      "https://uguu.se/upload",
+      "https://telegra.ph/upload",
+      "api.7tai.cc",
+      "https://api.apib.ai",
+      ".mov",
+      ".m4v",
+      ".avi",
+      ".mkv",
+      ".webm",
+      ".mpeg",
+      ".flv",
+      ".mp4",
+      ".mpg",
+      ".wmv",
+      ".m2ts",
+      ".ts",
+      ".mts",
+      "https://www.runninghub.cn",
+      "https://www.runninghub.ai",
+      "%s.__prepare__() must return a mapping, not %s",
+      "backend.services.remote_proxy_route_service",
+      "_NoRedirectHandler.redirect_request",
+      "RemoteProxyRouteService.__init__",
+      "RemoteProxyRouteService._json_ok",
+      "RemoteProxyRouteService._json_err",
+      "RemoteProxyRouteService._resolve_runninghub_base_url",
+      "RemoteProxyRouteService._should_return_task_proxy_response_header",
+      "RemoteProxyRouteService._collect_response_headers",
+      "RemoteProxyRouteService._proxy_response",
+      "RemoteProxyRouteService._parse_json_object",
+      "RemoteProxyRouteService._parse_query",
+      "RemoteProxyRouteService._extract_bearer_token",
+      "RemoteProxyRouteService._extract_proxy_api_key",
+      "RemoteProxyRouteService._normalize_runninghub_instance_type",
+      "RemoteProxyRouteService._is_public_upload_api_url",
+      "RemoteProxyRouteService._normalize_apimart_base_url",
+      "RemoteProxyRouteService._build_apimart_presign_url",
+      "RemoteProxyRouteService._requests_module",
+      "RemoteProxyRouteService._pop_request_timeout_seconds",
+      "RemoteProxyRouteService._urlopen_no_redirect",
+      "RemoteProxyRouteService._validate_proxy_api_url",
+      "RemoteProxyRouteService._read_json_request",
+      "RemoteProxyRouteService._resolve_legacy_proxy_credentials",
+      "RemoteProxyRouteService._extract_chat_completion_text_parts",
+      "RemoteProxyRouteService._normalize_chat_completion_sse_response",
+      "RemoteProxyRouteService._normalize_data_prefixed_json_text",
+      "RemoteProxyRouteService._extract_task_id_from_text",
+      "RemoteProxyRouteService._is_runninghub_query_endpoint",
+      "RemoteProxyRouteService._is_grsai_query_endpoint",
+      "RemoteProxyRouteService._is_grsai_generate_endpoint",
+      "RemoteProxyRouteService._is_agnes_video_create_endpoint",
+      "RemoteProxyRouteService._extract_runninghub_workflow_id",
+      "RemoteProxyRouteService._is_binghuo_generation_endpoint",
+      "RemoteProxyRouteService._allow_image_task_probe_short_circuit",
+      "RemoteProxyRouteService._vip_gate_denial_response",
+      "RemoteProxyRouteService._binghuo_gate_denial_response",
+      "RemoteProxyRouteService._post_json_to_remote",
+      "RemoteProxyRouteService._handle_image_proxy_requests",
+      "RemoteProxyRouteService._handle_image_proxy_urllib",
+      "RemoteProxyRouteService._handle_image_proxy",
+      "RemoteProxyRouteService._should_forward_task_proxy_header",
+      "RemoteProxyRouteService._collect_forwarded_task_headers",
+      "RemoteProxyRouteService._handle_task_proxy",
+      "RemoteProxyRouteService._handle_upload_proxy",
+      "RemoteProxyRouteService._sanitize_multipart_filename",
+      "RemoteProxyRouteService._handle_local_media_upload_proxy",
+      "RemoteProxyRouteService._parse_multipart_upload",
+      "RemoteProxyRouteService._read_apimart_upload_request",
+      "RemoteProxyRouteService._handle_apimart_official_image_upload",
+      "RemoteProxyRouteService._handle_apimart_presigned_upload",
+      "RemoteProxyRouteService._handle_apimart_upload_proxy",
+      "RemoteProxyRouteService._handle_completion_proxy",
+      "RemoteProxyRouteService._handle_chat_proxy",
+      "RemoteProxyRouteService._handle_runninghub_workflow_run",
+      "RemoteProxyRouteService._handle_runninghub_task_action",
+      "RemoteProxyRouteService.handle_get",
+      "RemoteProxyRouteService.handle_post",
+      ".0",
+      "<module backend.services.remote_proxy_route_service>"
+    ],
+    "diagnostic_strings": [
+      "JSONDecodeError",
+      "Invalid JSON",
+      "invalid APIMart api url",
+      "disableRequestTimeout",
+      "requestTimeoutMs",
+      "timeoutMs",
+      "TypeError",
+      "ValueError",
+      "MODEL_API_PROXY_MIN_TIMEOUT_SECONDS",
+      "MODEL_API_PROXY_MAX_TIMEOUT_SECONDS",
+      "timeout",
+      "Missing apiUrl or apiKey",
+      "errors",
+      "errorCode",
+      "error_code",
+      "error",
+      "errorMessage",
+      "error_message",
+      "required_model_id",
+      "required_provider_model_id",
+      "feature/binghuo_model_identity_required",
+      "HTTPError",
+      "ProxyError",
+      "MaxRetryError",
+      "ConnectionError",
+      "proxy_error_markers",
+      "Proxy error: retry loop exhausted",
+      "URLError",
+      "Proxy error: ",
+      "Missing apiUrl",
+      "MODEL_API_TASK_PROXY_POST_TIMEOUT_SECONDS",
+      "Urllib proxy error: ",
+      "Task proxy global error: ",
+      "MODEL_API_UPLOAD_PROXY_TIMEOUT_SECONDS",
+      "Upload proxy error: ",
+      "Missing localPath",
+      "Invalid multipart field",
+      "Local media resolver unavailable",
+      "Local media file not found",
+      "Invalid maxBytes",
+      "Request body too large",
+      "Local media upload request error: ",
+      "Local media upload proxy error: ",
+      "Missing multipart boundary",
+      "invalid presign response",
+      "Missing upload file",
+      "\\bHTTP\\s+(\\d{3})\\b|(\\d{3})\\s+Client Error",
+      "APIMART upload proxy error: ",
+      "_pop_request_timeout_seconds",
+      "Timeout",
+      "Missing required fields: apiUrl, apiKey, model, prompt",
+      "AI service connection failed: ",
+      "Missing apiKey or workflowId or nodeInfoList",
+      "RunningHub workflow proxy error",
+      "error_prefix",
+      "Missing apiKey or taskId",
+      "RunningHub query proxy error",
+      "RunningHub cancel proxy error",
+      "urllib.error",
+      "MODEL_API_PROXY_DEFAULT_TIMEOUT_SECONDS",
+      "RemoteProxyRouteService._pop_request_timeout_seconds",
+      "api_url_error",
+      "request_timeout",
+      "is_proxy_chain_error",
+      "raw_timeout_ms",
+      "fallback_timeout_ms",
+      "timeout_ms",
+      "timeout_seconds"
+    ],
+    "string_count": 699
+  },
+  "functions": [
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__2___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__2___init__",
+      "address": "0x0000000100d6b2a0",
+      "size_to_next_symbol": 3816,
+      "instruction_lines": 954,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "exception": 4,
+        "string": 2,
+        "call": 2,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592da8",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Function_New",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d90",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__2___init__$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__2___init__$$$function__1_lambda",
+      "address": "0x0000000100d6c33c",
+      "size_to_next_symbol": 4,
+      "instruction_lines": 1,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__3__json_ok",
+      "simple_name": "_json_ok",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__3__json_ok",
+      "address": "0x0000000100d6c430",
+      "size_to_next_symbol": 156,
+      "instruction_lines": 39,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._json_ok"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__4__json_err",
+      "simple_name": "_json_err",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__4__json_err",
+      "address": "0x0000000100d6c4cc",
+      "size_to_next_symbol": 1476,
+      "instruction_lines": 369,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._json_err"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__5__resolve_runninghub_base_url",
+      "simple_name": "_resolve_runninghub_base_url",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__5__resolve_runninghub_base_url",
+      "address": "0x0000000100d6ca90",
+      "size_to_next_symbol": 2572,
+      "instruction_lines": 643,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._resolve_runninghub_base_url"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "call": 5,
+        "exception": 4,
+        "string": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$RUNNINGHUB_PROFILE_BASE_URLS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$RUNNINGHUB_PROFILE_BASE_URLS",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__6__should_return_task_proxy_response_header",
+      "simple_name": "_should_return_task_proxy_response_header",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__6__should_return_task_proxy_response_header",
+      "address": "0x0000000100d6d81c",
+      "size_to_next_symbol": 2136,
+      "instruction_lines": 534,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._should_return_task_proxy_response_header"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 3,
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__7__collect_response_headers",
+      "simple_name": "_collect_response_headers",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__7__collect_response_headers",
+      "address": "0x0000000100d6e074",
+      "size_to_next_symbol": 3404,
+      "instruction_lines": 851,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bec2c",
+          "cold_index": 1,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024bec98",
+          "cold_index": 2,
+          "size_to_next_symbol": 108
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._collect_response_headers"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "exception": 7,
+        "string": 3,
+        "dict": 1,
+        "attribute": 1,
+        "call": 2,
+        "iteration": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 1
+        },
+        {
+          "symbol": "_HAS_ATTR_BOOL2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$RemoteProxyRouteService",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__7__collect_response_headers.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__7__collect_response_headers.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$RemoteProxyRouteService",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__8__proxy_response",
+      "simple_name": "_proxy_response",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__8__proxy_response",
+      "address": "0x0000000100d6f25c",
+      "size_to_next_symbol": 2440,
+      "instruction_lines": 610,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._proxy_response"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_BYTES1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__9__parse_json_object",
+      "simple_name": "_parse_json_object",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__9__parse_json_object",
+      "address": "0x0000000100d6fbe4",
+      "size_to_next_symbol": 2232,
+      "instruction_lines": 558,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._parse_json_object"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "exception": 10,
+        "sequence": 3,
+        "call": 3,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$RemoteProxyRouteService",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$RemoteProxyRouteService",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__10__parse_query",
+      "simple_name": "_parse_query",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__10__parse_query",
+      "address": "0x0000000100d70828",
+      "size_to_next_symbol": 2100,
+      "instruction_lines": 525,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._parse_query"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "exception": 4,
+        "string": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__11__extract_bearer_token",
+      "simple_name": "_extract_bearer_token",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__11__extract_bearer_token",
+      "address": "0x0000000100d7105c",
+      "size_to_next_symbol": 2124,
+      "instruction_lines": 531,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._extract_bearer_token"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "call": 4,
+        "exception": 2,
+        "string": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__12__extract_proxy_api_key",
+      "simple_name": "_extract_proxy_api_key",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__12__extract_proxy_api_key",
+      "address": "0x0000000100d718a8",
+      "size_to_next_symbol": 2388,
+      "instruction_lines": 597,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._extract_proxy_api_key"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "exception": 2,
+        "sequence": 1,
+        "call": 5,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__13__normalize_runninghub_instance_type",
+      "simple_name": "_normalize_runninghub_instance_type",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__13__normalize_runninghub_instance_type",
+      "address": "0x0000000100d721fc",
+      "size_to_next_symbol": 1676,
+      "instruction_lines": 419,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._normalize_runninghub_instance_type"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "call": 2,
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__14__is_public_upload_api_url",
+      "simple_name": "_is_public_upload_api_url",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__14__is_public_upload_api_url",
+      "address": "0x0000000100d72888",
+      "size_to_next_symbol": 1876,
+      "instruction_lines": 469,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bee40",
+          "cold_index": 1,
+          "size_to_next_symbol": 52
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._is_public_upload_api_url"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2,
+        "string": 1,
+        "call": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__14__is_public_upload_api_url.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__14__is_public_upload_api_url.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__15__normalize_apimart_base_url",
+      "simple_name": "_normalize_apimart_base_url",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__15__normalize_apimart_base_url",
+      "address": "0x0000000100d72fdc",
+      "size_to_next_symbol": 2016,
+      "instruction_lines": 504,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._normalize_apimart_base_url"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 5,
+        "string": 1,
+        "call": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$APIMART_DEFAULT_API_URL",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$APIMART_DEFAULT_API_URL",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__16__build_apimart_presign_url",
+      "simple_name": "_build_apimart_presign_url",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__16__build_apimart_presign_url",
+      "address": "0x0000000100d739ec",
+      "size_to_next_symbol": 4372,
+      "instruction_lines": 1093,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._build_apimart_presign_url"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "exception": 12,
+        "call": 5,
+        "string": 2,
+        "sequence": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$RemoteProxyRouteService",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$RemoteProxyRouteService",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__17__requests_module",
+      "simple_name": "_requests_module",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__17__requests_module",
+      "address": "0x0000000100d74b00",
+      "size_to_next_symbol": 980,
+      "instruction_lines": 245,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._requests_module"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$outbound_http_transport",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$outbound_http_transport",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__18__pop_request_timeout_seconds",
+      "simple_name": "_pop_request_timeout_seconds",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__18__pop_request_timeout_seconds",
+      "address": "0x0000000100d74fec",
+      "size_to_next_symbol": 3340,
+      "instruction_lines": 835,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._pop_request_timeout_seconds"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "call": 8,
+        "attribute": 4,
+        "exception": 8,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$MODEL_API_PROXY_MIN_TIMEOUT_SECONDS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$MODEL_API_PROXY_MAX_TIMEOUT_SECONDS",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$MODEL_API_PROXY_MIN_TIMEOUT_SECONDS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$MODEL_API_PROXY_MAX_TIMEOUT_SECONDS",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__19__urlopen_no_redirect",
+      "simple_name": "_urlopen_no_redirect",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__19__urlopen_no_redirect",
+      "address": "0x0000000100d75fc4",
+      "size_to_next_symbol": 1884,
+      "instruction_lines": 471,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._urlopen_no_redirect"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 4,
+        "dict": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$outbound_http_transport",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$outbound_http_transport",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__20__validate_proxy_api_url",
+      "simple_name": "_validate_proxy_api_url",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__20__validate_proxy_api_url",
+      "address": "0x0000000100d76720",
+      "size_to_next_symbol": 2452,
+      "instruction_lines": 613,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bee8c",
+          "cold_index": 1,
+          "size_to_next_symbol": 212
+        },
+        {
+          "address": "0x00000001024bef60",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024befc8",
+          "cold_index": 3,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._validate_proxy_api_url"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "sequence": 2,
+        "attribute": 1,
+        "call": 2,
+        "iteration": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__20__validate_proxy_api_url.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__20__validate_proxy_api_url.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__20__validate_proxy_api_url.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__20__validate_proxy_api_url.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__20__validate_proxy_api_url.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__20__validate_proxy_api_url.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__21__read_json_request",
+      "simple_name": "_read_json_request",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__21__read_json_request",
+      "address": "0x0000000100d770b4",
+      "size_to_next_symbol": 1232,
+      "instruction_lines": 308,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._read_json_request"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__22__resolve_legacy_proxy_credentials",
+      "simple_name": "_resolve_legacy_proxy_credentials",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__22__resolve_legacy_proxy_credentials",
+      "address": "0x0000000100d77584",
+      "size_to_next_symbol": 6012,
+      "instruction_lines": 1503,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._resolve_legacy_proxy_credentials"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 10,
+        "string": 4,
+        "call": 13,
+        "sequence": 3,
+        "exception": 2,
+        "iteration": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 10
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 6
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__23__iter_sse_data_lines",
+      "simple_name": "_iter_sse_data_lines",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__23__iter_sse_data_lines",
+      "address": "0x0000000100d78d00",
+      "size_to_next_symbol": 200,
+      "instruction_lines": 50,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._iter_sse_data_lines"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__24__extract_chat_completion_text_parts",
+      "simple_name": "_extract_chat_completion_text_parts",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__24__extract_chat_completion_text_parts",
+      "address": "0x0000000100d7a178",
+      "size_to_next_symbol": 9464,
+      "instruction_lines": 2366,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._extract_chat_completion_text_parts"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 18,
+        "string": 14,
+        "exception": 16,
+        "call": 18,
+        "sequence": 5,
+        "iteration": 5,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 18
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 12
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 12
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 12
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 12
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 8
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 2
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__25__normalize_chat_completion_sse_response",
+      "simple_name": "_normalize_chat_completion_sse_response",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__25__normalize_chat_completion_sse_response",
+      "address": "0x0000000100d7c670",
+      "size_to_next_symbol": 12144,
+      "instruction_lines": 3036,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._normalize_chat_completion_sse_response"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 15,
+        "call": 19,
+        "string": 15,
+        "exception": 19,
+        "sequence": 4,
+        "subscript": 4,
+        "iteration": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 15
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 12
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 12
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 12
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 12
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 9
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 3
+        },
+        {
+          "symbol": "_LIST_EXTEND_FROM_ITERABLE",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_UNICODE_JOIN",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__26__normalize_data_prefixed_json_text",
+      "simple_name": "_normalize_data_prefixed_json_text",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__26__normalize_data_prefixed_json_text",
+      "address": "0x0000000100d7f5e0",
+      "size_to_next_symbol": 6432,
+      "instruction_lines": 1608,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._normalize_data_prefixed_json_text"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 13,
+        "call": 14,
+        "exception": 11,
+        "string": 4,
+        "iteration": 3,
+        "sequence": 2,
+        "subscript": 2,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 13
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__27__extract_task_id_from_text",
+      "simple_name": "_extract_task_id_from_text",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__27__extract_task_id_from_text",
+      "address": "0x0000000100d80f00",
+      "size_to_next_symbol": 8512,
+      "instruction_lines": 2128,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._extract_task_id_from_text"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 16,
+        "call": 16,
+        "exception": 12,
+        "string": 4,
+        "sequence": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 16
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 6
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d9c",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$remote_proxy_route_service$$$function__27__extract_task_id_from_text$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__28__is_runninghub_query_endpoint",
+      "simple_name": "_is_runninghub_query_endpoint",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__28__is_runninghub_query_endpoint",
+      "address": "0x0000000100d839a4",
+      "size_to_next_symbol": 1552,
+      "instruction_lines": 388,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bf030",
+          "cold_index": 1,
+          "size_to_next_symbol": 52
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._is_runninghub_query_endpoint"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 3,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__28__is_runninghub_query_endpoint.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__28__is_runninghub_query_endpoint.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__29__is_grsai_query_endpoint",
+      "simple_name": "_is_grsai_query_endpoint",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__29__is_grsai_query_endpoint",
+      "address": "0x0000000100d83fb4",
+      "size_to_next_symbol": 1600,
+      "instruction_lines": 400,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._is_grsai_query_endpoint"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 4,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__30__is_grsai_generate_endpoint",
+      "simple_name": "_is_grsai_generate_endpoint",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__30__is_grsai_generate_endpoint",
+      "address": "0x0000000100d845f4",
+      "size_to_next_symbol": 1552,
+      "instruction_lines": 388,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bf064",
+          "cold_index": 1,
+          "size_to_next_symbol": 52
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._is_grsai_generate_endpoint"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 3,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__30__is_grsai_generate_endpoint.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__30__is_grsai_generate_endpoint.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__31__is_agnes_video_create_endpoint",
+      "simple_name": "_is_agnes_video_create_endpoint",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__31__is_agnes_video_create_endpoint",
+      "address": "0x0000000100d84c04",
+      "size_to_next_symbol": 4024,
+      "instruction_lines": 1006,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._is_agnes_video_create_endpoint"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 10,
+        "call": 7,
+        "string": 4,
+        "exception": 7,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_OBJECT_OBJECT_UNICODE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__32__extract_runninghub_workflow_id",
+      "simple_name": "_extract_runninghub_workflow_id",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__32__extract_runninghub_workflow_id",
+      "address": "0x0000000100d85bbc",
+      "size_to_next_symbol": 1684,
+      "instruction_lines": 421,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._extract_runninghub_workflow_id"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 4,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__33__is_binghuo_generation_endpoint",
+      "simple_name": "_is_binghuo_generation_endpoint",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__33__is_binghuo_generation_endpoint",
+      "address": "0x0000000100d86250",
+      "size_to_next_symbol": 5136,
+      "instruction_lines": 1284,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._is_binghuo_generation_endpoint"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 13,
+        "string": 5,
+        "exception": 10,
+        "call": 8,
+        "filesystem": 1,
+        "comparison": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 13
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_NORMPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$BINGHUO_GENERATION_ENDPOINTS",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__34__allow_image_task_probe_short_circuit",
+      "simple_name": "_allow_image_task_probe_short_circuit",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__34__allow_image_task_probe_short_circuit",
+      "address": "0x0000000100d87778",
+      "size_to_next_symbol": 2284,
+      "instruction_lines": 571,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._allow_image_task_probe_short_circuit"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "call": 4,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__35__vip_gate_denial_response",
+      "simple_name": "_vip_gate_denial_response",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__35__vip_gate_denial_response",
+      "address": "0x0000000100d88064",
+      "size_to_next_symbol": 2800,
+      "instruction_lines": 700,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._vip_gate_denial_response"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 2,
+        "call": 4,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function_complex_call_helper_pos_star_dict",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__36__binghuo_gate_denial_response",
+      "simple_name": "_binghuo_gate_denial_response",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__36__binghuo_gate_denial_response",
+      "address": "0x0000000100d88b54",
+      "size_to_next_symbol": 4008,
+      "instruction_lines": 1002,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._binghuo_gate_denial_response"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "call": 8,
+        "exception": 3,
+        "string": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$AIC_MODEL_CATALOG_ID_KEY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$AIC_MODEL_CATALOG_ID_KEY",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__37__post_json_to_remote",
+      "simple_name": "_post_json_to_remote",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__37__post_json_to_remote",
+      "address": "0x0000000100d89c14",
+      "size_to_next_symbol": 7924,
+      "instruction_lines": 1981,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._post_json_to_remote"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 16,
+        "exception": 21,
+        "call": 18,
+        "string": 3,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 16
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 6
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d00",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__38__handle_image_proxy_requests",
+      "simple_name": "_handle_image_proxy_requests",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__38__handle_image_proxy_requests",
+      "address": "0x0000000100d8bba0",
+      "size_to_next_symbol": 16096,
+      "instruction_lines": 4024,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._handle_image_proxy_requests"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 10,
+        "string": 11,
+        "exception": 40,
+        "call": 17,
+        "sequence": 4,
+        "dict": 3,
+        "iteration": 6,
+        "comparison": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 10
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 9
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 9
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 9
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 8
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 7
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 7
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 3
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$bailian_generation_headers",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$time",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$remote_proxy_route_service$$$function__38__handle_image_proxy_requests$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__39__handle_image_proxy_urllib",
+      "simple_name": "_handle_image_proxy_urllib",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__39__handle_image_proxy_urllib",
+      "address": "0x0000000100d90424",
+      "size_to_next_symbol": 10064,
+      "instruction_lines": 2516,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._handle_image_proxy_urllib"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 12,
+        "exception": 26,
+        "dict": 3,
+        "string": 4,
+        "sequence": 2,
+        "call": 16,
+        "iteration": 5,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 12
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$bailian_generation_headers",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$time",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__40__handle_image_proxy",
+      "simple_name": "_handle_image_proxy",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__40__handle_image_proxy",
+      "address": "0x0000000100d932b0",
+      "size_to_next_symbol": 7356,
+      "instruction_lines": 1839,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bf098",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024bf100",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._handle_image_proxy"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 9,
+        "call": 12,
+        "exception": 11,
+        "iteration": 9,
+        "sequence": 2,
+        "string": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__40__handle_image_proxy.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__40__handle_image_proxy.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$AIC_IMAGE_TASK_PROBE_CONTROL_KEY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__40__handle_image_proxy.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__40__handle_image_proxy.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$AIC_IMAGE_TASK_PROBE_CONTROL_KEY",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$AIC_MODEL_CATALOG_ID_KEY",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$SUBSCRIPTION_AUTHORIZATION_ID_KEYS",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__41__should_forward_task_proxy_header",
+      "simple_name": "_should_forward_task_proxy_header",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__41__should_forward_task_proxy_header",
+      "address": "0x0000000100d9519c",
+      "size_to_next_symbol": 2360,
+      "instruction_lines": 590,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._should_forward_task_proxy_header"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "call": 4,
+        "exception": 2,
+        "string": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__42__collect_forwarded_task_headers",
+      "simple_name": "_collect_forwarded_task_headers",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__42__collect_forwarded_task_headers",
+      "address": "0x0000000100d95ad4",
+      "size_to_next_symbol": 4112,
+      "instruction_lines": 1028,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._collect_forwarded_task_headers"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "string": 5,
+        "exception": 5,
+        "dict": 1,
+        "call": 3,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_HAS_ATTR_BOOL2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__43__handle_task_proxy",
+      "simple_name": "_handle_task_proxy",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__43__handle_task_proxy",
+      "address": "0x0000000100d96ae4",
+      "size_to_next_symbol": 18084,
+      "instruction_lines": 4521,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._handle_task_proxy"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 32,
+        "exception": 31,
+        "call": 38,
+        "string": 14,
+        "sequence": 4,
+        "iteration": 4,
+        "subscript": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 32
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 10
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 6
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 6
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 6
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$MODEL_API_TASK_PROXY_POST_TIMEOUT_SECONDS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$remote_proxy_route_service$$$function__43__handle_task_proxy$$$function__1_lambda",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__43__handle_task_proxy$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__43__handle_task_proxy$$$function__1_lambda",
+      "address": "0x0000000100d9b41c",
+      "size_to_next_symbol": 4,
+      "instruction_lines": 1,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__44__handle_upload_proxy",
+      "simple_name": "_handle_upload_proxy",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__44__handle_upload_proxy",
+      "address": "0x0000000100d9b420",
+      "size_to_next_symbol": 10412,
+      "instruction_lines": 2603,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._handle_upload_proxy"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 22,
+        "call": 26,
+        "exception": 15,
+        "iteration": 4,
+        "sequence": 3,
+        "string": 4,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 22
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$MODEL_API_UPLOAD_PROXY_TIMEOUT_SECONDS",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__45__sanitize_multipart_filename",
+      "simple_name": "_sanitize_multipart_filename",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__45__sanitize_multipart_filename",
+      "address": "0x0000000100d9dde4",
+      "size_to_next_symbol": 2572,
+      "instruction_lines": 643,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._sanitize_multipart_filename"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 5,
+        "exception": 2,
+        "string": 1,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_BASENAME",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__46__iter_local_media_multipart",
+      "simple_name": "_iter_local_media_multipart",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__46__iter_local_media_multipart",
+      "address": "0x0000000100d9e7f0",
+      "size_to_next_symbol": 380,
+      "instruction_lines": 95,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._iter_local_media_multipart"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__47__handle_local_media_upload_proxy",
+      "simple_name": "_handle_local_media_upload_proxy",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__47__handle_local_media_upload_proxy",
+      "address": "0x0000000100d9fcb8",
+      "size_to_next_symbol": 21876,
+      "instruction_lines": 5469,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._handle_local_media_upload_proxy"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 37,
+        "call": 59,
+        "exception": 26,
+        "string": 21,
+        "sequence": 8,
+        "subscript": 4,
+        "iteration": 8,
+        "comparison": 5,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 37
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 14
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 10
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 9
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 8
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 8
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 6
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 4
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 4
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$LOCAL_MEDIA_UPLOAD_REQUEST_MAX_BYTES",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$LOCAL_VIDEO_EXTENSIONS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$mimetypes",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$time",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$random",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$MODEL_API_UPLOAD_PROXY_TIMEOUT_SECONDS",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__48__parse_multipart_upload",
+      "simple_name": "_parse_multipart_upload",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__48__parse_multipart_upload",
+      "address": "0x0000000100da568c",
+      "size_to_next_symbol": 13320,
+      "instruction_lines": 3330,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._parse_multipart_upload"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 22,
+        "exception": 15,
+        "call": 30,
+        "string": 15,
+        "comparison": 7,
+        "subscript": 4,
+        "sequence": 2,
+        "iteration": 2,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 22
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 11
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 8
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 7
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$RemoteProxyRouteService",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Slice_New",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 7
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$RemoteProxyRouteService",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$APIMART_DEFAULT_API_URL",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__49__read_apimart_upload_request",
+      "simple_name": "_read_apimart_upload_request",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__49__read_apimart_upload_request",
+      "address": "0x0000000100da8a94",
+      "size_to_next_symbol": 3416,
+      "instruction_lines": 854,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._read_apimart_upload_request"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 6,
+        "exception": 3,
+        "subscript": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 7
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$APIMART_DEFAULT_API_URL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_BYTES1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$APIMART_DEFAULT_API_URL",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__50__handle_apimart_official_image_upload",
+      "simple_name": "_handle_apimart_official_image_upload",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__50__handle_apimart_official_image_upload",
+      "address": "0x0000000100da97ec",
+      "size_to_next_symbol": 12568,
+      "instruction_lines": 3142,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._handle_apimart_official_image_upload"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 20,
+        "sequence": 8,
+        "string": 11,
+        "exception": 21,
+        "subscript": 5,
+        "call": 18
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 20
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 8
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 7
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 6
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$random",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__51__handle_apimart_presigned_upload",
+      "simple_name": "_handle_apimart_presigned_upload",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__51__handle_apimart_presigned_upload",
+      "address": "0x0000000100dac904",
+      "size_to_next_symbol": 12448,
+      "instruction_lines": 3112,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._handle_apimart_presigned_upload"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 17,
+        "subscript": 9,
+        "call": 29,
+        "exception": 17,
+        "string": 7,
+        "sequence": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 17
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 15
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 9
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 9
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__52__handle_apimart_upload_proxy",
+      "simple_name": "_handle_apimart_upload_proxy",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__52__handle_apimart_upload_proxy",
+      "address": "0x0000000100daf9a4",
+      "size_to_next_symbol": 8388,
+      "instruction_lines": 2097,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bf168",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024bf1d0",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._handle_apimart_upload_proxy"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 9,
+        "subscript": 12,
+        "call": 16,
+        "exception": 8,
+        "iteration": 7,
+        "comparison": 1,
+        "string": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 11
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 9
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__52__handle_apimart_upload_proxy.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__52__handle_apimart_upload_proxy.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$mimetypes",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$re",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$remote_proxy_route_service$$$function__52__handle_apimart_upload_proxy$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__53__handle_completion_proxy",
+      "simple_name": "_handle_completion_proxy",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__53__handle_completion_proxy",
+      "address": "0x0000000100db2114",
+      "size_to_next_symbol": 18212,
+      "instruction_lines": 4553,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bf238",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024bf2a0",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._handle_completion_proxy"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 44,
+        "exception": 41,
+        "call": 43,
+        "sequence": 5,
+        "string": 11,
+        "iteration": 7,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 44
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 9
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 9
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 7
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 7
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__53__handle_completion_proxy.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__53__handle_completion_proxy.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$create_event_stream_response",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__54__handle_chat_proxy",
+      "simple_name": "_handle_chat_proxy",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__54__handle_chat_proxy",
+      "address": "0x0000000100db6950",
+      "size_to_next_symbol": 12644,
+      "instruction_lines": 3161,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bf308",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024bf370",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._handle_chat_proxy"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 22,
+        "exception": 24,
+        "call": 28,
+        "iteration": 7,
+        "sequence": 4,
+        "string": 6,
+        "subscript": 4,
+        "comparison": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 22
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 6
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 3
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__54__handle_chat_proxy.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__54__handle_chat_proxy.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$json",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$urllib",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__55__handle_runninghub_workflow_run",
+      "simple_name": "_handle_runninghub_workflow_run",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__55__handle_runninghub_workflow_run",
+      "address": "0x0000000100db9ab4",
+      "size_to_next_symbol": 6476,
+      "instruction_lines": 1619,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bf3d8",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024bf440",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._handle_runninghub_workflow_run"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "call": 13,
+        "exception": 2,
+        "sequence": 2,
+        "string": 3,
+        "dict": 2,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_DICT_POP3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__55__handle_runninghub_workflow_run.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__55__handle_runninghub_workflow_run.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__55__handle_runninghub_workflow_run.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__55__handle_runninghub_workflow_run.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__56__handle_runninghub_task_action",
+      "simple_name": "_handle_runninghub_task_action",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__56__handle_runninghub_task_action",
+      "address": "0x0000000100dbb400",
+      "size_to_next_symbol": 3848,
+      "instruction_lines": 962,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bf4a8",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024bf510",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService._handle_runninghub_task_action"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 8,
+        "exception": 2,
+        "string": 3,
+        "iteration": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__56__handle_runninghub_task_action.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__56__handle_runninghub_task_action.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__56__handle_runninghub_task_action.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__56__handle_runninghub_task_action.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__57_handle_get",
+      "simple_name": "handle_get",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__57_handle_get",
+      "address": "0x0000000100dbc308",
+      "size_to_next_symbol": 1436,
+      "instruction_lines": 359,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService.handle_get"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "comparison": 1,
+        "string": 1,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.remote_proxy_route_service",
+      "function_path": "function__58_handle_post",
+      "simple_name": "handle_post",
+      "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__58_handle_post",
+      "address": "0x0000000100dbc8a4",
+      "size_to_next_symbol": 4564,
+      "instruction_lines": 1141,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024bf578",
+          "cold_index": 1,
+          "size_to_next_symbol": 104
+        },
+        {
+          "address": "0x00000001024bf5e0",
+          "cold_index": 2,
+          "size_to_next_symbol": 104
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "RemoteProxyRouteService.handle_post"
+      ],
+      "module_source_paths": [
+        "backend/services/remote_proxy_route_service.py"
+      ],
+      "module_routes": [
+        "/api/upload/presign",
+        "/api/v2/proxy/task",
+        "/api/v2/runninghubwf/definition",
+        "/api/v2/proxy/image",
+        "/api/v2/proxy/apimart-upload",
+        "/api/v2/proxy/upload",
+        "/api/v2/proxy/upload-local-media",
+        "/api/v2/proxy/completions",
+        "/api/v2/chat",
+        "/api/v2/runninghubwf/run",
+        "/api/v2/runninghubwf/query",
+        "/api/v2/runninghubwf/cancel"
+      ],
+      "operation_fingerprint": {
+        "comparison": 11,
+        "string": 11,
+        "call": 13,
+        "attribute": 5,
+        "exception": 4,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 8
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$fetch_runninghub_definition",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$RUNNINGHUB_PROFILE_BASE_URLS",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__58_handle_post.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__58_handle_post.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__58_handle_post.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$remote_proxy_route_service$$$function__58_handle_post.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$fetch_runninghub_definition",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$remote_proxy_route_service$RUNNINGHUB_PROFILE_BASE_URLS",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

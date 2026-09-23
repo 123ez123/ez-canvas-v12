@@ -1,0 +1,237 @@
+{
+  "module": "backend.services.canvas_collaboration.edit_leases",
+  "declared_count": 71,
+  "decoded_count": 71,
+  "decoded_bytes": 1291,
+  "chunk_size": 1292,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "nodeIds"
+    ],
+    [
+      "editId"
+    ],
+    [
+      "actorId"
+    ],
+    [
+      "clientId"
+    ],
+    [
+      "require",
+      "valid_id"
+    ],
+    [
+      ".0",
+      "key"
+    ],
+    [
+      "lease",
+      "actor",
+      "client",
+      "edit_id"
+    ],
+    [
+      "actor",
+      "client",
+      "edit_id"
+    ],
+    [
+      "service",
+      "room",
+      "actor",
+      "client",
+      "editing",
+      "role",
+      "now",
+      "locks",
+      "key",
+      "lease"
+    ],
+    [
+      "service",
+      "db",
+      "room",
+      "actor",
+      "client",
+      "member",
+      "entry",
+      "data",
+      "ids",
+      "edit_id",
+      "locks",
+      "owned",
+      "person",
+      "key",
+      "nodes",
+      "now",
+      "lease",
+      "job"
+    ]
+  ],
+  "constants": [
+    {
+      "_type": "tuple",
+      "items": [
+        "nodeIds"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "editId"
+      ]
+    },
+    "require",
+    "valid_id",
+    "INVALID_REQUEST",
+    "编辑请求无效",
+    "leases",
+    "setdefault",
+    "<lambda>",
+    "update_edit_lease.<locals>.<lambda>",
+    "action",
+    "endEdit",
+    "presence",
+    "actorId",
+    "revision",
+    "geometryRevision",
+    "owned",
+    "locks",
+    "pop",
+    "live_presence",
+    "role",
+    "viewer",
+    "ROLE_FORBIDDEN",
+    "只读成员不能编辑",
+    403,
+    "json",
+    "loads",
+    "document",
+    "nodes",
+    "clock",
+    "INVALID_DOCUMENT",
+    "节点尚未同步或已删除",
+    {
+      "_type": "tuple",
+      "items": [
+        "expiresAt",
+        0
+      ]
+    },
+    "NODE_BUSY",
+    "节点正在被其他成员编辑",
+    409,
+    "db",
+    "execute",
+    "SELECT actor,client FROM jobs WHERE room=? AND node=? AND status='running'",
+    "room",
+    "fetchone",
+    "actor",
+    "client",
+    "TASK_BUSY",
+    "节点正在生成",
+    "clientId",
+    "editId",
+    "edit_id",
+    "expiresAt",
+    "now",
+    10,
+    "documentRevision",
+    "<genexpr>",
+    "update_edit_lease.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "actorId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "clientId"
+      ]
+    },
+    "items",
+    "editing",
+    "Short-lived, atomic editing reservations; selection never grants ownership.",
+    "origin",
+    "has_location",
+    {
+      "_type": "tuple",
+      "items": [
+        "require",
+        "valid_id"
+      ]
+    },
+    "update_edit_lease",
+    "renew_edit_leases",
+    "backend/services/canvas_collaboration/edit_leases.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "lease",
+        "actor",
+        "client",
+        "edit_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "actor",
+        "client",
+        "edit_id"
+      ]
+    },
+    "<module backend.services.canvas_collaboration.edit_leases>",
+    {
+      "_type": "tuple",
+      "items": [
+        "service",
+        "room",
+        "actor",
+        "client",
+        "editing",
+        "role",
+        "now",
+        "locks",
+        "key",
+        "lease"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "service",
+        "db",
+        "room",
+        "actor",
+        "client",
+        "member",
+        "entry",
+        "data",
+        "ids",
+        "edit_id",
+        "locks",
+        "owned",
+        "person",
+        "key",
+        "nodes",
+        "now",
+        "lease",
+        "job"
+      ]
+    }
+  ]
+}

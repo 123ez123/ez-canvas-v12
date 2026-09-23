@@ -1,0 +1,57 @@
+MODULE: backend.services.canvas_collaboration.events
+CHUNK_SIZE: 803
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_collaboration/events.py
+
+CONSTANT STRINGS:
+threading
+Condition
+condition
+graph
+presence
+closed
+positions
+beginEdit
+endEdit
+pop
+copy
+events
+open
+assetGet
+assetPut
+commentRead
+reviewRead
+observe
+snapshotPart
+assetInfo
+sync
+assetStatus
+notify_all
+wait_for
+<lambda>
+RoomEvents.wait.<locals>.<lambda>
+?aself
+cursor
+Bounded room notification state; waiting never holds the room transaction lock.
+origin
+has_location
+backend.services.canvas_collaboration.events
+RoomEvents
+__qualname__
+RoomEvents.__init__
+RoomEvents.read
+publish
+RoomEvents.publish
+wait
+RoomEvents.wait
+RoomEvents.close
+backend/services/canvas_collaboration/events.py
+self
+<module backend.services.canvas_collaboration.events>
+action
+client
+payload
+timeout

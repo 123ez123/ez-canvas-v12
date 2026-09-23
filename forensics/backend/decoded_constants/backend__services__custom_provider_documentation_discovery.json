@@ -1,0 +1,1521 @@
+{
+  "module": "backend.services.custom_provider_documentation_discovery",
+  "declared_count": 358,
+  "decoded_count": 358,
+  "decoded_bytes": 8769,
+  "chunk_size": 8770,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "convert_charrefs"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "text"
+    ],
+    [
+      "openapi"
+    ],
+    [
+      "swagger"
+    ],
+    [
+      "paths"
+    ],
+    [
+      "swagger-ui",
+      "redoc-container",
+      "<redoc",
+      "rapidoc",
+      "@scalar/api-reference",
+      "apifox.com/docs-site"
+    ],
+    [
+      "href"
+    ],
+    [
+      "http",
+      "https"
+    ],
+    [
+      "url"
+    ],
+    [
+      "/"
+    ],
+    [
+      "name"
+    ],
+    [
+      "contentType"
+    ],
+    [
+      ".-_~"
+    ],
+    [
+      "safe"
+    ],
+    [
+      "success"
+    ],
+    [
+      "data"
+    ],
+    [
+      "upstreamModelId"
+    ],
+    [
+      "displayName"
+    ],
+    [
+      "modelId"
+    ],
+    [
+      ".apifox.cn"
+    ],
+    [
+      ".apifox.com"
+    ],
+    [
+      "api"
+    ],
+    [
+      "id"
+    ],
+    [
+      "method"
+    ],
+    [
+      "path"
+    ],
+    [
+      "status"
+    ],
+    [
+      "children"
+    ],
+    [
+      "breadcrumb"
+    ],
+    [
+      "kind"
+    ],
+    [
+      "default"
+    ],
+    [
+      "x-apifox-"
+    ],
+    [
+      "bool",
+      "int",
+      "float"
+    ],
+    [
+      "id",
+      "name",
+      "description",
+      "method",
+      "path",
+      "requestBody",
+      "parameters",
+      "auth",
+      "responses",
+      "responseExamples",
+      "codeSamples"
+    ],
+    [
+      ""
+    ],
+    [
+      "versionSettings"
+    ],
+    [
+      "branchId"
+    ],
+    [
+      "isDefaultVersion"
+    ],
+    [
+      "model"
+    ],
+    [
+      "candidates"
+    ],
+    [
+      "models"
+    ],
+    [
+      "key"
+    ],
+    [
+      "projectId"
+    ],
+    [
+      ",",
+      ":"
+    ],
+    [
+      "ensure_ascii",
+      "separators"
+    ],
+    [
+      "document_contracts"
+    ],
+    [
+      "HTMLParser"
+    ],
+    [
+      ".0",
+      "suffix",
+      "points",
+      "path"
+    ],
+    [
+      ".0",
+      "part"
+    ],
+    [
+      "cls",
+      "flattened",
+      "visit"
+    ],
+    [
+      ".0",
+      "item"
+    ],
+    [
+      ".0",
+      "marker",
+      "lowered"
+    ],
+    [
+      ".0",
+      "path",
+      "match",
+      "cls"
+    ],
+    [
+      ".0",
+      "candidate",
+      "self",
+      "model"
+    ],
+    [
+      ".0",
+      "group"
+    ],
+    [
+      ".0",
+      "path",
+      "homepage_url"
+    ],
+    [
+      ".0",
+      "candidate"
+    ],
+    [
+      "item",
+      "self",
+      "model"
+    ],
+    [
+      "model",
+      "self"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "__class__"
+    ],
+    [
+      "cls",
+      "url",
+      "parsed",
+      "host"
+    ],
+    [
+      "cls",
+      "candidate",
+      "model",
+      "kind",
+      "path"
+    ],
+    [
+      "documentation_url",
+      "page_id",
+      "parsed",
+      "origin",
+      "parts",
+      "prefix_parts",
+      "part",
+      "prefix"
+    ],
+    [
+      "cls",
+      "detail",
+      "fields"
+    ],
+    [
+      "cls",
+      "value",
+      "depth"
+    ],
+    [
+      "cls",
+      "fetched",
+      "homepage_url",
+      "text",
+      "parser",
+      "candidates",
+      "seen",
+      "link",
+      "href",
+      "label",
+      "candidate",
+      "parsed"
+    ],
+    [
+      "cls",
+      "nodes",
+      "flattened",
+      "visit"
+    ],
+    [
+      "fetched",
+      "payload"
+    ],
+    [
+      "self",
+      "documentation_url",
+      "fetched",
+      "parsed",
+      "host",
+      "domain_data",
+      "api_base",
+      "candidate_base",
+      "domain_url",
+      "candidate_data",
+      "online_id",
+      "versions",
+      "version",
+      "branch_id",
+      "tree_url",
+      "tree_data"
+    ],
+    [
+      "cls",
+      "url",
+      "fetched",
+      "parsed",
+      "host",
+      "text"
+    ],
+    [
+      "cls",
+      "fetched",
+      "text",
+      "document",
+      "lowered",
+      "title_match"
+    ],
+    [
+      "value",
+      "raw"
+    ],
+    [
+      "cls",
+      "paths"
+    ],
+    [
+      "model",
+      "custom_provider"
+    ],
+    [
+      "cls",
+      "text",
+      "content_type",
+      "raw",
+      "parser"
+    ],
+    [
+      "self",
+      "bundle",
+      "documentation_url",
+      "fetched",
+      "site_index",
+      "api_base",
+      "domain_data",
+      "online_id",
+      "branch_id",
+      "candidates",
+      "selected_models",
+      "selected_matches",
+      "selected_candidate_groups",
+      "model",
+      "upstream_id",
+      "ranked",
+      "eligible",
+      "best_score",
+      "matched",
+      "best",
+      "selected_candidates",
+      "max_group_size",
+      "page_index",
+      "group",
+      "detail_urls",
+      "_upstream_id",
+      "candidate",
+      "page_id",
+      "cache_key",
+      "detail_by_id",
+      "matched_pages",
+      "payload",
+      "truncated",
+      "matched_page",
+      "candidate_text",
+      "serialized"
+    ],
+    [
+      "cls",
+      "local_document",
+      "raw_name",
+      "name",
+      "extension",
+      "text",
+      "content_type"
+    ],
+    [
+      "cls",
+      "candidate",
+      "model",
+      "upstream_id",
+      "target",
+      "name",
+      "breadcrumb",
+      "score",
+      "kind",
+      "path",
+      "operation_scores",
+      "endpoint_score"
+    ],
+    [
+      "self",
+      "base_url",
+      "raw_url",
+      "parsed",
+      "homepage_url",
+      "homepage",
+      "candidates",
+      "base_openapi_url",
+      "seen",
+      "candidate",
+      "trusted_link",
+      "fetched"
+    ],
+    [
+      "self",
+      "documentation_url",
+      "url",
+      "fetched",
+      "final_url",
+      "paths",
+      "document",
+      "apifox_index"
+    ],
+    [
+      "self",
+      "data"
+    ],
+    [
+      "self",
+      "data",
+      "text"
+    ],
+    [
+      "self",
+      "tag"
+    ],
+    [
+      "self",
+      "tag",
+      "attrs",
+      "href"
+    ],
+    [
+      "self",
+      "tag",
+      "attrs"
+    ],
+    [
+      "items",
+      "parents",
+      "node",
+      "name",
+      "breadcrumb",
+      "api",
+      "flattened",
+      "cls",
+      "visit"
+    ]
+  ],
+  "constants": [
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "convert_charrefs"
+      ]
+    },
+    "_ignored_depth",
+    "parts",
+    "_IGNORED_TAGS",
+    "re",
+    "sub",
+    "\\s+",
+    " ",
+    "strip",
+    "append",
+    "links",
+    "_active_link",
+    "a",
+    "href",
+    "text",
+    "hashlib",
+    "sha256",
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "hexdigest",
+    "html",
+    "search",
+    "<\\s*(?:html|body|main|article)\\b",
+    "IGNORECASE",
+    "_VisibleTextParser",
+    "feed",
+    "\n",
+    "unescape",
+    "raw",
+    "[ \\t]+",
+    "\\n{3,}",
+    "\n\n",
+    "_MAX_AGENT_TEXT_CHARS",
+    {
+      "_type": "tuple",
+      "items": [
+        "text"
+      ]
+    },
+    "json",
+    "loads",
+    "JSONDecodeError",
+    {
+      "_type": "tuple",
+      "items": [
+        "openapi"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "swagger"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "paths"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        200000,
+        null
+      ]
+    },
+    "(?:^|\\n)\\s*(?:openapi|swagger)\\s*:",
+    {
+      "_type": "tuple",
+      "items": [
+        "swagger-ui",
+        "redoc-container",
+        "<redoc",
+        "rapidoc",
+        "@scalar/api-reference",
+        "apifox.com/docs-site"
+      ]
+    },
+    "<title[^>]*>(.*?)</title>",
+    "DOTALL",
+    "_DOCUMENTATION_LINK_RE",
+    "group",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    "lowered",
+    "<genexpr>",
+    "CustomProviderDocumentationDiscovery._looks_like_documentation_response.<locals>.<genexpr>",
+    "_DocumentationLinkParser",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        200,
+        null
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "href"
+      ]
+    },
+    "cls",
+    "urllib",
+    "parse",
+    "urljoin",
+    "homepage_url",
+    "urlsplit",
+    "scheme",
+    {
+      "_type": "tuple",
+      "items": [
+        "http",
+        "https"
+      ]
+    },
+    "hostname",
+    "urlunsplit",
+    "netloc",
+    "query",
+    "seen",
+    "add",
+    "candidates",
+    "_fetch_document",
+    "_AUTO_DISCOVERY_TIMEOUT_SECONDS",
+    "error",
+    "URLError",
+    "_looks_like_documentation_response",
+    {
+      "_type": "tuple",
+      "items": [
+        "url"
+      ]
+    },
+    "_documentation_links_from_homepage",
+    "rstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "openapi.json",
+    "extend",
+    "_AUTO_DOCUMENTATION_PATHS",
+    "self",
+    "lstrip",
+    "CustomProviderDocumentationDiscovery.discover_documentation_url.<locals>.<genexpr>",
+    "documentationDocument must be an object",
+    "[\\x00-\\x1f]+",
+    {
+      "_type": "tuple",
+      "items": [
+        "name"
+      ]
+    },
+    "[\\\\/]",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        255,
+        null
+      ]
+    },
+    "Local API documentation is missing a file name",
+    "rsplit",
+    {
+      "_type": "tuple",
+      "items": [
+        ".",
+        1
+      ]
+    },
+    "_LOCAL_DOCUMENT_EXTENSIONS",
+    "Unsupported local API documentation file type",
+    "Local API documentation text is required",
+    "_MAX_DOCUMENT_BYTES",
+    "Local API documentation is too large",
+    {
+      "_type": "tuple",
+      "items": [
+        "contentType"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        160,
+        null
+      ]
+    },
+    "url",
+    "local-document://",
+    "quote",
+    {
+      "_type": "tuple",
+      "items": [
+        ".-_~"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "safe"
+      ]
+    },
+    "contentType",
+    {
+      "_type": "tuple",
+      "items": [
+        "success"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    "extensions",
+    "customProvider",
+    {
+      "_type": "tuple",
+      "items": [
+        "upstreamModelId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "displayName"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "modelId"
+      ]
+    },
+    "casefold",
+    "([a-z])(?=\\d)",
+    "\\1 ",
+    "(?<=\\d)([a-z])",
+    " \\1",
+    "[^a-z0-9]+",
+    "endswith",
+    {
+      "_type": "tuple",
+      "items": [
+        ".apifox.cn"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".apifox.com"
+      ]
+    },
+    "cdn.apifox.com/docs-site/",
+    "https://api.apifox.com",
+    "https://api.apifox.cn",
+    "visit",
+    "CustomProviderDocumentationDiscovery._flatten_apifox_tree.<locals>.visit",
+    "flattened",
+    "_MAX_APIFOX_TREE_NODES",
+    "parents",
+    {
+      "_type": "tuple",
+      "items": [
+        "api"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "id"
+      ]
+    },
+    "id",
+    "method",
+    {
+      "_type": "tuple",
+      "items": [
+        "method"
+      ]
+    },
+    "upper",
+    {
+      "_type": "tuple",
+      "items": [
+        "path"
+      ]
+    },
+    "status",
+    {
+      "_type": "tuple",
+      "items": [
+        "status"
+      ]
+    },
+    "breadcrumb",
+    " > ",
+    {
+      "_type": "tuple",
+      "items": [
+        "children"
+      ]
+    },
+    "CustomProviderDocumentationDiscovery._flatten_apifox_tree.<locals>.visit.<locals>.<genexpr>",
+    "_model_upstream_id",
+    "_match_text",
+    {
+      "_type": "tuple",
+      "items": [
+        "breadcrumb"
+      ]
+    },
+    140,
+    130,
+    "(?:^| )",
+    "escape",
+    "(?: |$)",
+    105,
+    80,
+    {
+      "_type": "tuple",
+      "items": [
+        "kind"
+      ]
+    },
+    "_OPERATION_HINTS",
+    "max",
+    {
+      "_type": "tuple",
+      "items": [
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "default"
+      ]
+    },
+    "min",
+    40,
+    2,
+    " copy ",
+    25,
+    "POST",
+    20,
+    "CustomProviderDocumentationDiscovery._score_apifox_candidate.<locals>.<genexpr>",
+    "CustomProviderDocumentationDiscovery._apifox_operation_priority.<locals>.<genexpr>",
+    "://",
+    "fullmatch",
+    "(?:doc|api)-\\d+",
+    "prefix_parts",
+    "/api-",
+    "_MAX_APIFOX_DETAIL_DEPTH",
+    "_MAX_APIFOX_DETAIL_STRING_CHARS",
+    "…[truncated]",
+    "_MAX_APIFOX_DETAIL_LIST_ITEMS",
+    "_compact_apifox_value",
+    "depth",
+    "items",
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "x-apifox-"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "bool",
+        "int",
+        "float"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "id",
+        "name",
+        "description",
+        "method",
+        "path",
+        "requestBody",
+        "parameters",
+        "auth",
+        "responses",
+        "responseExamples",
+        "codeSamples"
+      ]
+    },
+    "_looks_like_apifox_document",
+    "_apifox_api_bases",
+    "/api/v1/published-projects/domains/",
+    "host",
+    {
+      "_type": "tuple",
+      "items": [
+        ""
+      ]
+    },
+    "_json_response_data",
+    "_DEFAULT_TIMEOUT_SECONDS",
+    {
+      "_type": "tuple",
+      "items": [
+        "versionSettings"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "branchId"
+      ]
+    },
+    "/api/v1/published-projects/",
+    "/http-api-tree?branchId=",
+    "&includeDataSchema=false",
+    "apiBase",
+    "domainData",
+    "onlineId",
+    "branchId",
+    "_flatten_apifox_tree",
+    {
+      "_type": "tuple",
+      "items": [
+        "isDefaultVersion"
+      ]
+    },
+    "CustomProviderDocumentationDiscovery._load_apifox_site_index.<locals>.<genexpr>",
+    "_DOCUMENTED_MODEL_PATH_RE",
+    "finditer",
+    {
+      "_type": "tuple",
+      "items": [
+        "model"
+      ]
+    },
+    "CustomProviderDocumentationDiscovery._model_ids_from_documented_paths.<locals>.<genexpr>",
+    "paths",
+    "_load_apifox_site_index",
+    {
+      "_type": "tuple",
+      "items": [
+        "candidates"
+      ]
+    },
+    "_plain_document_text",
+    "_model_ids_from_documented_paths",
+    "document_contracts",
+    "CustomProviderDocumentationDiscovery.discover_model_ids.<locals>.<genexpr>",
+    "model",
+    {
+      "_type": "tuple",
+      "items": [
+        "models"
+      ]
+    },
+    "sorted",
+    "<lambda>",
+    "CustomProviderDocumentationDiscovery._prepare_apifox_agent_document.<locals>.<lambda>",
+    {
+      "_type": "tuple",
+      "items": [
+        "key"
+      ]
+    },
+    "best_score",
+    "_MAX_APIFOX_MATCHED_PAGES_PER_MODEL",
+    "selected_matches",
+    "upstreamModelId",
+    "kind",
+    "matched",
+    "not_matched_in_site_tree",
+    "matchedLabel",
+    "pageUrl",
+    "_apifox_page_url",
+    "documentation_url",
+    "matchedPageCount",
+    "selected_candidate_groups",
+    "selected_candidates",
+    "_MAX_APIFOX_MATCHED_PAGES",
+    "detail_urls",
+    "/http-apis/",
+    "?branchId=",
+    "_fetch_apifox_detail_documents",
+    "matched_pages",
+    "detail",
+    "_compact_apifox_detail",
+    "detail_by_id",
+    "source",
+    "apifox_site_index",
+    "documentationEntryUrl",
+    "projectId",
+    {
+      "_type": "tuple",
+      "items": [
+        "projectId"
+      ]
+    },
+    "selectedModelMatches",
+    "matchedPages",
+    "payload",
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        {
+          "_type": "tuple",
+          "items": [
+            ",",
+            ":"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii",
+        "separators"
+      ]
+    },
+    "pop",
+    "truncated",
+    "matchedPagesTruncated",
+    "matchedModels",
+    "totalModels",
+    "_score_apifox_candidate",
+    "CustomProviderDocumentationDiscovery._prepare_apifox_agent_document.<locals>.<genexpr>",
+    "_apifox_operation_priority",
+    "origin",
+    "has_location",
+    "backend.services.custom_provider_video_contracts",
+    {
+      "_type": "tuple",
+      "items": [
+        "document_contracts"
+      ]
+    },
+    "urllib.error",
+    "urllib.parse",
+    "html.parser",
+    {
+      "_type": "tuple",
+      "items": [
+        "HTMLParser"
+      ]
+    },
+    "HTMLParser",
+    "__prepare__",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.custom_provider_documentation_discovery",
+    "__qualname__",
+    {
+      "_type": "set",
+      "items": [
+        "svg",
+        "script",
+        "style",
+        "noscript"
+      ]
+    },
+    "_VisibleTextParser.__init__",
+    "handle_starttag",
+    "_VisibleTextParser.handle_starttag",
+    "handle_endtag",
+    "_VisibleTextParser.handle_endtag",
+    "handle_data",
+    "_VisibleTextParser.handle_data",
+    "__orig_bases__",
+    "_DocumentationLinkParser.__init__",
+    "_DocumentationLinkParser.handle_starttag",
+    "_DocumentationLinkParser.handle_endtag",
+    "_DocumentationLinkParser.handle_data",
+    "CustomProviderDocumentationDiscovery",
+    "_fingerprint",
+    "CustomProviderDocumentationDiscovery._fingerprint",
+    "CustomProviderDocumentationDiscovery._plain_document_text",
+    "CustomProviderDocumentationDiscovery._looks_like_documentation_response",
+    "CustomProviderDocumentationDiscovery._documentation_links_from_homepage",
+    "discover_documentation_url",
+    "CustomProviderDocumentationDiscovery.discover_documentation_url",
+    "_prepare_local_document",
+    "CustomProviderDocumentationDiscovery._prepare_local_document",
+    "CustomProviderDocumentationDiscovery._json_response_data",
+    "CustomProviderDocumentationDiscovery._model_upstream_id",
+    "CustomProviderDocumentationDiscovery._match_text",
+    "CustomProviderDocumentationDiscovery._looks_like_apifox_document",
+    "CustomProviderDocumentationDiscovery._apifox_api_bases",
+    "CustomProviderDocumentationDiscovery._flatten_apifox_tree",
+    "CustomProviderDocumentationDiscovery._score_apifox_candidate",
+    "CustomProviderDocumentationDiscovery._apifox_operation_priority",
+    "CustomProviderDocumentationDiscovery._apifox_page_url",
+    "CustomProviderDocumentationDiscovery._compact_apifox_value",
+    "CustomProviderDocumentationDiscovery._compact_apifox_detail",
+    "CustomProviderDocumentationDiscovery._load_apifox_site_index",
+    "CustomProviderDocumentationDiscovery._model_ids_from_documented_paths",
+    "discover_model_ids",
+    "CustomProviderDocumentationDiscovery.discover_model_ids",
+    "_prepare_apifox_agent_document",
+    "CustomProviderDocumentationDiscovery._prepare_apifox_agent_document",
+    "backend/services/custom_provider_documentation_discovery.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "suffix",
+        "points",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "part"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "flattened",
+        "visit"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "marker",
+        "lowered"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "path",
+        "match",
+        "cls"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "candidate",
+        "self",
+        "model"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "group"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "path",
+        "homepage_url"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "candidate"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "item",
+        "self",
+        "model"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "model",
+        "self"
+      ]
+    },
+    "<module backend.services.custom_provider_documentation_discovery>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "url",
+        "parsed",
+        "host"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "candidate",
+        "model",
+        "kind",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "documentation_url",
+        "page_id",
+        "parsed",
+        "origin",
+        "parts",
+        "prefix_parts",
+        "part",
+        "prefix"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "detail",
+        "fields"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "value",
+        "depth"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "fetched",
+        "homepage_url",
+        "text",
+        "parser",
+        "candidates",
+        "seen",
+        "link",
+        "href",
+        "label",
+        "candidate",
+        "parsed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "nodes",
+        "flattened",
+        "visit"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "fetched",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "documentation_url",
+        "fetched",
+        "parsed",
+        "host",
+        "domain_data",
+        "api_base",
+        "candidate_base",
+        "domain_url",
+        "candidate_data",
+        "online_id",
+        "versions",
+        "version",
+        "branch_id",
+        "tree_url",
+        "tree_data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "url",
+        "fetched",
+        "parsed",
+        "host",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "fetched",
+        "text",
+        "document",
+        "lowered",
+        "title_match"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "raw"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "paths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "model",
+        "custom_provider"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "text",
+        "content_type",
+        "raw",
+        "parser"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "bundle",
+        "documentation_url",
+        "fetched",
+        "site_index",
+        "api_base",
+        "domain_data",
+        "online_id",
+        "branch_id",
+        "candidates",
+        "selected_models",
+        "selected_matches",
+        "selected_candidate_groups",
+        "model",
+        "upstream_id",
+        "ranked",
+        "eligible",
+        "best_score",
+        "matched",
+        "best",
+        "selected_candidates",
+        "max_group_size",
+        "page_index",
+        "group",
+        "detail_urls",
+        "_upstream_id",
+        "candidate",
+        "page_id",
+        "cache_key",
+        "detail_by_id",
+        "matched_pages",
+        "payload",
+        "truncated",
+        "matched_page",
+        "candidate_text",
+        "serialized"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "local_document",
+        "raw_name",
+        "name",
+        "extension",
+        "text",
+        "content_type"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "candidate",
+        "model",
+        "upstream_id",
+        "target",
+        "name",
+        "breadcrumb",
+        "score",
+        "kind",
+        "path",
+        "operation_scores",
+        "endpoint_score"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "base_url",
+        "raw_url",
+        "parsed",
+        "homepage_url",
+        "homepage",
+        "candidates",
+        "base_openapi_url",
+        "seen",
+        "candidate",
+        "trusted_link",
+        "fetched"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "documentation_url",
+        "url",
+        "fetched",
+        "final_url",
+        "paths",
+        "document",
+        "apifox_index"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "tag"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "tag",
+        "attrs",
+        "href"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "tag",
+        "attrs"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "items",
+        "parents",
+        "node",
+        "name",
+        "breadcrumb",
+        "api",
+        "flattened",
+        "cls",
+        "visit"
+      ]
+    }
+  ]
+}

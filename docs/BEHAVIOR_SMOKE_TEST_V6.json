@@ -1,0 +1,58 @@
+[
+  {
+    "name": "comfy_local_base",
+    "ok": true
+  },
+  {
+    "name": "comfy_public_block",
+    "ok": true
+  },
+  {
+    "name": "fps_ratio",
+    "ok": true
+  },
+  {
+    "name": "storyboard_equal",
+    "ok": true
+  },
+  {
+    "name": "ffmpeg_cut_command",
+    "ok": true
+  },
+  {
+    "name": "bbox_expand",
+    "ok": true
+  },
+  {
+    "name": "progress_shape",
+    "ok": true
+  },
+  {
+    "name": "dreamina_json_extract",
+    "ok": true
+  },
+  {
+    "name": "dreamina_status",
+    "ok": true
+  },
+  {
+    "name": "dreamina_outputs",
+    "ok": true
+  },
+  {
+    "name": "dreamina_inline_image",
+    "ok": true
+  },
+  {
+    "name": "room_digest",
+    "ok": true
+  },
+  {
+    "name": "room_rpc",
+    "ok": true
+  },
+  {
+    "name": "room_local_asset",
+    "ok": true
+  }
+]

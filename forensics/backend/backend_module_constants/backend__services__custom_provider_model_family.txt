@@ -1,0 +1,41 @@
+MODULE: backend.services.custom_provider_model_family
+CHUNK_SIZE: 671
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/custom_provider_model_family.py
+
+CONSTANT STRINGS:
+strip
+casefold
+_SEEDANCE2_EXACT_MODEL_IDS
+SEEDANCE2_CUSTOM_PROVIDER_FAMILY
+_SEEDANCE2_CANONICAL_MODEL_RE
+fullmatch
+classify_custom_provider_model_family
+origin
+has_location
+re
+seedance2
+sd-933
+gz-sd4k
+gz-sd1080p
+wanneng1.1
+sdvip1080p
+quanneng2.0
+gz-sd720p
+b-quannengship2.0
+gz-sd480p
+sdquan-2-miao
+doubaofast
+sdvip720p
+sd2-vip720p-fast
+sd2-vip720p
+^(?:sd2\.0|seedance-2\.0)-(?:480p(?:-fast)?|720p(?:-fast|-drama)?|1080p)$
+IGNORECASE
+is_seedance2_custom_provider_model
+backend/services/custom_provider_model_family.py
+<module backend.services.custom_provider_model_family>
+model_id
+normalized

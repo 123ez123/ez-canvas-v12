@@ -1,0 +1,1126 @@
+{
+  "module": "backend.services.comfyui_route_service",
+  "declared_count": 241,
+  "decoded_count": 241,
+  "decoded_bytes": 4973,
+  "chunk_size": 4974,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "[]"
+    ],
+    [
+      "."
+    ],
+    [
+      "int",
+      "float"
+    ],
+    [
+      "1",
+      "true",
+      "yes",
+      "on"
+    ],
+    [
+      "bytes",
+      "bytearray"
+    ],
+    [
+      "keep_blank_values",
+      "max_num_fields"
+    ],
+    [
+      "/"
+    ],
+    [
+      "http",
+      "https"
+    ],
+    [
+      "localhost"
+    ],
+    [
+      ".localhost"
+    ],
+    [
+      "json",
+      "headers",
+      "timeout",
+      "allow_redirects"
+    ],
+    [
+      "Content-Type",
+      "application/json; charset=utf-8"
+    ],
+    [
+      "content_type"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "data",
+      "method"
+    ],
+    [
+      "Content-Type",
+      "application/json"
+    ],
+    [
+      "User-Agent",
+      "AI-CanvasPro"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "headers",
+      "timeout",
+      "allow_redirects"
+    ],
+    [
+      "GET"
+    ],
+    [
+      "method"
+    ],
+    [
+      "allowCloudBaseUrl"
+    ],
+    [
+      "baseUrl"
+    ],
+    [
+      "allow_cloud"
+    ],
+    [
+      "prompt"
+    ],
+    [
+      "clientId"
+    ],
+    [
+      "client_id"
+    ],
+    [
+      "promptId"
+    ],
+    [
+      "prompt_id"
+    ],
+    [
+      ""
+    ],
+    [
+      "safe"
+    ],
+    [
+      "max_num_fields"
+    ],
+    [
+      "filename"
+    ],
+    [
+      "type"
+    ],
+    [
+      "subfolder"
+    ],
+    [
+      "query",
+      "timeout"
+    ],
+    [
+      "Content-Type",
+      ""
+    ],
+    [
+      "data",
+      "headers",
+      "timeout",
+      "allow_redirects"
+    ],
+    [
+      "post"
+    ],
+    [
+      "outbound_http_transport"
+    ],
+    [
+      "is_proxy_fake_ip_address"
+    ],
+    [
+      ".0",
+      "part"
+    ],
+    [
+      "self",
+      "read_body",
+      "resolve_host_addresses",
+      "requests_module_getter"
+    ],
+    [
+      "self",
+      "base_url",
+      "path",
+      "query",
+      "timeout",
+      "url",
+      "requests",
+      "resp",
+      "req",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "post",
+      "data",
+      "error",
+      "base_value",
+      "allow_cloud",
+      "prompt_id",
+      "query",
+      "base_url",
+      "base_error"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "allow_cloud",
+      "base_url",
+      "base_error",
+      "prompt",
+      "client_id",
+      "payload"
+    ],
+    [
+      "self",
+      "handler",
+      "query",
+      "allow_cloud",
+      "base_url",
+      "base_error"
+    ],
+    [
+      "self",
+      "handler",
+      "query",
+      "allow_cloud",
+      "base_url",
+      "base_error",
+      "content_type",
+      "body",
+      "url",
+      "requests",
+      "resp",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "query",
+      "allow_cloud",
+      "base_url",
+      "base_error",
+      "filename",
+      "remote_query"
+    ],
+    [
+      "value",
+      "ip"
+    ],
+    [
+      "host",
+      "text",
+      "parts"
+    ],
+    [
+      "value"
+    ],
+    [
+      "base_url",
+      "path",
+      "query",
+      "clean_path",
+      "parsed",
+      "base_path",
+      "final_path"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "self",
+      "raw_url",
+      "allow_cloud",
+      "base_url",
+      "parsed",
+      "scheme",
+      "host",
+      "port",
+      "host_ip",
+      "resolver",
+      "addresses",
+      "address",
+      "path"
+    ],
+    [
+      "host"
+    ],
+    [
+      "body",
+      "data"
+    ],
+    [
+      "raw_path",
+      "max_num_fields",
+      "parsed"
+    ],
+    [
+      "self",
+      "base_url",
+      "path",
+      "payload",
+      "timeout",
+      "url",
+      "requests",
+      "resp",
+      "body",
+      "req",
+      "exc"
+    ],
+    [
+      "status",
+      "body",
+      "content_type",
+      "payload"
+    ],
+    [
+      "self",
+      "module"
+    ],
+    [
+      "host",
+      "port",
+      "socket",
+      "service_port",
+      "infos",
+      "addresses",
+      "info",
+      "address"
+    ],
+    [
+      "self",
+      "handler",
+      "path"
+    ]
+  ],
+  "constants": [
+    "strip",
+    {
+      "_type": "tuple",
+      "items": [
+        "[]"
+      ]
+    },
+    "rstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "."
+      ]
+    },
+    "ipaddress",
+    "ip_address",
+    {
+      "_type": "tuple",
+      "items": [
+        "%",
+        1
+      ]
+    },
+    "_parse_ip_address",
+    "is_proxy_fake_ip_address",
+    "is_loopback",
+    "is_private",
+    "is_global",
+    ":",
+    "<genexpr>",
+    "_is_numeric_ipv4_literal_variant.<locals>.<genexpr>",
+    "isdigit",
+    {
+      "_type": "tuple",
+      "items": [
+        "int",
+        "float"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "1",
+        "true",
+        "yes",
+        "on"
+      ]
+    },
+    "_read_body",
+    "_resolve_host_addresses",
+    "_requests_module_getter",
+    "kind",
+    "json_ok",
+    "data",
+    "json_err",
+    "code",
+    "message",
+    {
+      "_type": "tuple",
+      "items": [
+        "bytes",
+        "bytearray"
+      ]
+    },
+    "binary",
+    "status",
+    "body",
+    "contentType",
+    "application/json; charset=utf-8",
+    "json",
+    "loads",
+    {
+      "_type": "bytes",
+      "text": "{}",
+      "hex": "7b7d",
+      "size": 2
+    },
+    "ComfyUiRouteService",
+    "_json_err",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid JSON"
+      ]
+    },
+    "urllib",
+    "parse",
+    "urlparse",
+    "parse_qs",
+    "query",
+    {
+      "_type": "tuple",
+      "items": [
+        "keep_blank_values",
+        "max_num_fields"
+      ]
+    },
+    "socket",
+    80,
+    "getaddrinfo",
+    4,
+    "addresses",
+    "DEFAULT_COMFYUI_BASE_URL",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "urlsplit",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid ComfyUI baseUrl"
+      ]
+    },
+    "fragment",
+    "urlunsplit",
+    "scheme",
+    "netloc",
+    "parsed",
+    {
+      "_type": "tuple",
+      "items": [
+        "http",
+        "https"
+      ]
+    },
+    "username",
+    "password",
+    "_normalize_host",
+    "hostname",
+    "port",
+    {
+      "_type": "tuple",
+      "items": [
+        "localhost"
+      ]
+    },
+    "endswith",
+    {
+      "_type": "tuple",
+      "items": [
+        ".localhost"
+      ]
+    },
+    "_is_allowed_comfyui_address",
+    "_is_public_comfyui_address",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Blocked non-local ComfyUI baseUrl"
+      ]
+    },
+    "_is_numeric_ipv4_literal_variant",
+    "_resolve_host_addresses_default",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Unable to resolve ComfyUI baseUrl host"
+      ]
+    },
+    "outbound_http_transport",
+    "get_requests_client",
+    "lstrip",
+    "_join_url",
+    "_requests_module",
+    "post",
+    {
+      "Content-Type": "application/json",
+      "User-Agent": "AI-CanvasPro"
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "json",
+        "headers",
+        "timeout",
+        "allow_redirects"
+      ]
+    },
+    "_proxy_response",
+    "status_code",
+    "content",
+    "headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        "application/json; charset=utf-8"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "content_type"
+      ]
+    },
+    "dumps",
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "request",
+    "Request",
+    "POST",
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "method"
+      ]
+    },
+    "add_header",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        "application/json"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "User-Agent",
+        "AI-CanvasPro"
+      ]
+    },
+    "urlopen",
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    200,
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "error",
+    "HTTPError",
+    500,
+    "ComfyUI request error: ",
+    {
+      "User-Agent": "AI-CanvasPro"
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "headers",
+        "timeout",
+        "allow_redirects"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "GET"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "method"
+      ]
+    },
+    "_parse_json_object",
+    "_is_truthy",
+    {
+      "_type": "tuple",
+      "items": [
+        "allowCloudBaseUrl"
+      ]
+    },
+    "_normalize_base_url",
+    {
+      "_type": "tuple",
+      "items": [
+        "baseUrl"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "allow_cloud"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prompt"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing ComfyUI prompt"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "clientId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "client_id"
+      ]
+    },
+    "prompt",
+    "client_id",
+    "_post_json",
+    "/prompt",
+    {
+      "_type": "tuple",
+      "items": [
+        "promptId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "prompt_id"
+      ]
+    },
+    "_parse_query",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing ComfyUI promptId"
+      ]
+    },
+    "_get_remote",
+    "/history/",
+    "quote",
+    {
+      "_type": "tuple",
+      "items": [
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "safe"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        60
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        20
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "max_num_fields"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "filename"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing ComfyUI filename"
+      ]
+    },
+    "urlencode",
+    "filename",
+    {
+      "_type": "tuple",
+      "items": [
+        "type"
+      ]
+    },
+    "output",
+    {
+      "_type": "tuple",
+      "items": [
+        "subfolder"
+      ]
+    },
+    "subfolder",
+    "/view",
+    120,
+    {
+      "_type": "tuple",
+      "items": [
+        "query",
+        "timeout"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        10
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        ""
+      ]
+    },
+    "/upload/image",
+    "Content-Type",
+    "Content-Length",
+    "User-Agent",
+    "AI-CanvasPro",
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "headers",
+        "timeout",
+        "allow_redirects"
+      ]
+    },
+    "ComfyUI upload error: ",
+    "/system_stats",
+    {
+      "_type": "tuple",
+      "items": [
+        30
+      ]
+    },
+    "/queue",
+    "/api/v2/comfyui/history",
+    "_handle_history",
+    "/api/v2/comfyui/view",
+    "_handle_view",
+    "/api/v2/comfyui/system-stats",
+    "_handle_system_stats",
+    "/api/v2/comfyui/queue",
+    "_handle_queue",
+    "/api/v2/comfyui/prompt",
+    "_handle_prompt",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "post"
+      ]
+    },
+    "/api/v2/comfyui/upload",
+    "_handle_upload",
+    "origin",
+    "has_location",
+    "urllib.error",
+    "urllib.parse",
+    "urllib.request",
+    "backend.services",
+    {
+      "_type": "tuple",
+      "items": [
+        "outbound_http_transport"
+      ]
+    },
+    "backend.services.remote_url_guard",
+    {
+      "_type": "tuple",
+      "items": [
+        "is_proxy_fake_ip_address"
+      ]
+    },
+    "http://127.0.0.1:8188",
+    "backend.services.comfyui_route_service",
+    "__qualname__",
+    {
+      "resolve_host_addresses": null,
+      "requests_module_getter": null
+    },
+    "ComfyUiRouteService.__init__",
+    "_json_ok",
+    "ComfyUiRouteService._json_ok",
+    "ComfyUiRouteService._json_err",
+    {
+      "content_type": "application/json; charset=utf-8"
+    },
+    "ComfyUiRouteService._proxy_response",
+    "ComfyUiRouteService._parse_json_object",
+    {
+      "max_num_fields": 20
+    },
+    "ComfyUiRouteService._parse_query",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "ComfyUiRouteService._resolve_host_addresses_default",
+    {
+      "allow_cloud": false
+    },
+    "ComfyUiRouteService._normalize_base_url",
+    "ComfyUiRouteService._requests_module",
+    "ComfyUiRouteService._join_url",
+    {
+      "timeout": 900
+    },
+    "ComfyUiRouteService._post_json",
+    {
+      "query": "",
+      "timeout": 900
+    },
+    "ComfyUiRouteService._get_remote",
+    "ComfyUiRouteService._handle_prompt",
+    {
+      "post": false
+    },
+    "ComfyUiRouteService._handle_history",
+    "ComfyUiRouteService._handle_view",
+    "ComfyUiRouteService._handle_upload",
+    "ComfyUiRouteService._handle_system_stats",
+    "ComfyUiRouteService._handle_queue",
+    "handle_get",
+    "ComfyUiRouteService.handle_get",
+    "handle_post",
+    "ComfyUiRouteService.handle_post",
+    "backend/services/comfyui_route_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "part"
+      ]
+    },
+    "<module backend.services.comfyui_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "read_body",
+        "resolve_host_addresses",
+        "requests_module_getter"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "base_url",
+        "path",
+        "query",
+        "timeout",
+        "url",
+        "requests",
+        "resp",
+        "req",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "post",
+        "data",
+        "error",
+        "base_value",
+        "allow_cloud",
+        "prompt_id",
+        "query",
+        "base_url",
+        "base_error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "allow_cloud",
+        "base_url",
+        "base_error",
+        "prompt",
+        "client_id",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "query",
+        "allow_cloud",
+        "base_url",
+        "base_error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "query",
+        "allow_cloud",
+        "base_url",
+        "base_error",
+        "content_type",
+        "body",
+        "url",
+        "requests",
+        "resp",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "query",
+        "allow_cloud",
+        "base_url",
+        "base_error",
+        "filename",
+        "remote_query"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "ip"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "host",
+        "text",
+        "parts"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "base_url",
+        "path",
+        "query",
+        "clean_path",
+        "parsed",
+        "base_path",
+        "final_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "raw_url",
+        "allow_cloud",
+        "base_url",
+        "parsed",
+        "scheme",
+        "host",
+        "port",
+        "host_ip",
+        "resolver",
+        "addresses",
+        "address",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "host"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "body",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "raw_path",
+        "max_num_fields",
+        "parsed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "base_url",
+        "path",
+        "payload",
+        "timeout",
+        "url",
+        "requests",
+        "resp",
+        "body",
+        "req",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "body",
+        "content_type",
+        "payload"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "module"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "host",
+        "port",
+        "socket",
+        "service_port",
+        "infos",
+        "addresses",
+        "info",
+        "address"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path"
+      ]
+    }
+  ]
+}

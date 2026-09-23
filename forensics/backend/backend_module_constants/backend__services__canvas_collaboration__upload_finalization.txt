@@ -1,0 +1,52 @@
+MODULE: backend.services.canvas_collaboration.upload_finalization
+CHUNK_SIZE: 865
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_collaboration/upload_finalization.py
+
+CONSTANT STRINGS:
+hash
+size
+mime
+require
+re
+fullmatch
+[a-f0-9]{64}
+MAX_ASSET_BYTES
+MIMES
+INVALID_ASSET
+join
+.part
+getsize
+file_hash
+remove
+aASSET_HASH_MISMATCH
+st_size
+st_mtime_ns
+ASSET_CHANGED
+replace
+execute
+INSERT OR REPLACE INTO assets VALUES(?,?,?,?)
+roomId
+complete
+offset
+Hash large completed uploads outside room transactions, then commit atomically.
+origin
+has_location
+os
+assets
+document
+prepare_upload
+commit_upload
+backend/services/canvas_collaboration/upload_finalization.py
+<module backend.services.canvas_collaboration.upload_finalization>
+db
+directory
+data
+prepared
+path
+mtime
+stat
+key

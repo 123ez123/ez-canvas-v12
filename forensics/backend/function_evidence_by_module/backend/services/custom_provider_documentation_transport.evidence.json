@@ -1,0 +1,448 @@
+{
+  "module": "backend.services.custom_provider_documentation_transport",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/custom_provider_documentation_transport.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "application/json, application/yaml, text/yaml, text/plain, text/html;q=0.8",
+      "concurrent.futures",
+      "urllib.error",
+      "urllib.request",
+      "backend.services",
+      "backend.services.remote_url_guard",
+      "%s.__prepare__() must return a mapping, not %s",
+      "backend.services.custom_provider_documentation_transport",
+      "_NoRedirectHandler.redirect_request",
+      "CustomProviderDocumentationTransport._fetch_remote_document",
+      "CustomProviderDocumentationTransport._prepare_remote_document_snapshot",
+      "CustomProviderDocumentationTransport._fetch_apifox_detail_documents",
+      "<module backend.services.custom_provider_documentation_transport>"
+    ],
+    "diagnostic_strings": [
+      "timeout",
+      "API documentation is too large",
+      "error",
+      "HTTPError",
+      "errors",
+      "Prepared API documentation text is required",
+      "Prepared API documentation is too large",
+      "_DEFAULT_TIMEOUT_SECONDS",
+      "URLError",
+      "urllib.error"
+    ],
+    "string_count": 118
+  },
+  "functions": [
+    {
+      "module": "backend.services.custom_provider_documentation_transport",
+      "function_path": "function__2__fetch_remote_document",
+      "simple_name": "_fetch_remote_document",
+      "symbol": "_impl_backend$services$custom_provider_documentation_transport$$$function__2__fetch_remote_document",
+      "address": "0x0000000100960b48",
+      "size_to_next_symbol": 11916,
+      "instruction_lines": 2979,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a73a0",
+          "cold_index": 1,
+          "size_to_next_symbol": 172
+        },
+        {
+          "address": "0x00000001024a744c",
+          "cold_index": 2,
+          "size_to_next_symbol": 128
+        },
+        {
+          "address": "0x00000001024a74cc",
+          "cold_index": 3,
+          "size_to_next_symbol": 124
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CustomProviderDocumentationTransport._fetch_remote_document"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_documentation_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 24,
+        "call": 24,
+        "exception": 29,
+        "string": 6,
+        "iteration": 2,
+        "dict": 1,
+        "comparison": 4,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 24
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 6
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 6
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_documentation_transport$re",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_documentation_transport$$$function__2__fetch_remote_document.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_documentation_transport$$$function__2__fetch_remote_document.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_documentation_transport$$$function__2__fetch_remote_document.cold.2",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_documentation_transport$re",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_documentation_transport$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_documentation_transport$outbound_http_transport",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_documentation_transport$_NoRedirectHandler",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_documentation_transport",
+      "function_path": "function__3__prepare_remote_document_snapshot",
+      "simple_name": "_prepare_remote_document_snapshot",
+      "symbol": "_impl_backend$services$custom_provider_documentation_transport$$$function__3__prepare_remote_document_snapshot",
+      "address": "0x00000001009643f4",
+      "size_to_next_symbol": 5288,
+      "instruction_lines": 1322,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CustomProviderDocumentationTransport._prepare_remote_document_snapshot"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_documentation_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 12,
+        "call": 17,
+        "exception": 7,
+        "string": 5,
+        "comparison": 3,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 12
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_LONG_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.custom_provider_documentation_transport",
+      "function_path": "function__4__fetch_apifox_detail_documents",
+      "simple_name": "_fetch_apifox_detail_documents",
+      "symbol": "_impl_backend$services$custom_provider_documentation_transport$$$function__4__fetch_apifox_detail_documents",
+      "address": "0x0000000100965b04",
+      "size_to_next_symbol": 8476,
+      "instruction_lines": 2119,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024a7678",
+          "cold_index": 1,
+          "size_to_next_symbol": 172
+        },
+        {
+          "address": "0x00000001024a7724",
+          "cold_index": 2,
+          "size_to_next_symbol": 24
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "CustomProviderDocumentationTransport._fetch_apifox_detail_documents"
+      ],
+      "module_source_paths": [
+        "backend/services/custom_provider_documentation_transport.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "exception": 19,
+        "string": 4,
+        "dict": 3,
+        "call": 11,
+        "iteration": 8,
+        "subscript": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_documentation_transport$$$function__4__fetch_apifox_detail_documents.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_documentation_transport$$$function__4__fetch_apifox_detail_documents.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_documentation_transport$as_completed",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_documentation_transport$urllib",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

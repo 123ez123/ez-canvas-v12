@@ -1,0 +1,47 @@
+{
+  "passed": 5,
+  "total": 5,
+  "results": [
+    {
+      "name": "frontend:dreamina-status",
+      "passed": true,
+      "value": {
+        "loggedIn": false,
+        "hasRuntime": true
+      }
+    },
+    {
+      "name": "frontend:dreamina-runtime",
+      "passed": true,
+      "value": {
+        "phase": "idle"
+      }
+    },
+    {
+      "name": "frontend:person-model-status",
+      "passed": true,
+      "value": {
+        "packId": "person-replacement-model-pack",
+        "installed": false,
+        "modelCount": 3
+      }
+    },
+    {
+      "name": "frontend:dreamina-submit-text2image",
+      "passed": true,
+      "value": {
+        "submitId": "recovery-c5dea745c0227d03",
+        "status": "submitted",
+        "recoveryStub": true
+      }
+    },
+    {
+      "name": "frontend:dreamina-query",
+      "passed": true,
+      "value": {
+        "submitId": "recovery-0c50782cdcb3b9b0",
+        "genStatus": "success"
+      }
+    }
+  ]
+}

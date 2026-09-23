@@ -1,0 +1,776 @@
+{
+  "module": "backend.services.http_route_dispatcher",
+  "declared_count": 166,
+  "decoded_count": 166,
+  "decoded_bytes": 6931,
+  "chunk_size": 6932,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "read_body"
+    ],
+    [
+      "materialize"
+    ],
+    [
+      "keep_blank_values",
+      "max_num_fields"
+    ],
+    [
+      "Content-Type",
+      "text/event-stream"
+    ],
+    [
+      "Cache-Control",
+      "no-cache"
+    ],
+    [
+      "Connection",
+      "keep-alive"
+    ],
+    [
+      "max_num_fields"
+    ],
+    [
+      "default"
+    ],
+    [
+      "force",
+      "include_current"
+    ],
+    [
+      "/api/v2/assets/thumb/save",
+      "/api/v2/workflows/thumb/save",
+      "/api/v2/user/presets/save",
+      "/api/v2/user/presets/delete",
+      "/api/v2/user/presets/settings"
+    ],
+    [
+      "/api/config",
+      "/api/v2/config/custom-ai"
+    ],
+    [
+      "/api/v2/custom-providers/discover",
+      "/api/v2/custom-providers/build-manifest-draft",
+      "/api/v2/custom-providers/analyze-documentation",
+      "/api/v2/custom-providers/validate-manifest-draft",
+      "/api/v2/custom-providers/save-manifest-bundle"
+    ],
+    [
+      "/api/v2/projects/save",
+      "/api/v2/assets/save",
+      "/api/v2/workflows/save"
+    ],
+    [
+      "/api/v2/user/"
+    ],
+    [
+      "/api/v2/dreamina/"
+    ],
+    [
+      "/api/v2/cli-providers/"
+    ],
+    [
+      "/api/v2/projects/"
+    ],
+    [
+      "outbound_http_transport"
+    ],
+    [
+      "ObjectStorageRouteService"
+    ],
+    [
+      "DirectorCameraRouteService"
+    ],
+    [
+      "CanvasMcpRouteService"
+    ],
+    [
+      "CollaborationControlService"
+    ],
+    [
+      "1",
+      "true",
+      "yes",
+      "on"
+    ],
+    [
+      "path",
+      "media"
+    ],
+    [
+      "media"
+    ],
+    [
+      "self",
+      "local_version",
+      "is_dev_build",
+      "is_advanced_mode",
+      "config_route_service_getter",
+      "custom_provider_discovery_route_service_getter",
+      "json_file_route_service_getter",
+      "library_file_route_service_getter",
+      "media_file_route_service_getter",
+      "local_media_processing_route_service_getter",
+      "remote_proxy_route_service_getter",
+      "comfyui_route_service_getter",
+      "dreamina_route_service_getter",
+      "smart_clip_route_service_getter",
+      "video_matting_route_service_getter",
+      "update_service_getter",
+      "json_ok",
+      "json_err",
+      "send_route_response",
+      "read_body",
+      "desktop_bridge_route_service_getter",
+      "story_document_route_service_getter",
+      "storyboard3d_model_pack_route_service_getter",
+      "person_replacement_model_pack_route_service_getter",
+      "cli_provider_route_service_getter",
+      "app_activity_route_service_getter",
+      "story_asset_local_extraction_route_service_getter",
+      "subscription_route_service_getter",
+      "object_storage_route_service_getter",
+      "canvas_shortcuts_route_service_getter",
+      "collaboration_options",
+      "canvas_mcp_options",
+      "media"
+    ],
+    [
+      "self",
+      "handler"
+    ],
+    [
+      "self",
+      "handler",
+      "exc"
+    ],
+    [
+      "self",
+      "handler",
+      "query",
+      "info"
+    ],
+    [
+      "cls",
+      "raw_path",
+      "max_num_fields",
+      "parsed"
+    ],
+    [
+      "cls",
+      "query",
+      "key",
+      "default",
+      "raw"
+    ],
+    [
+      "self"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "custom_provider_delete_response",
+      "json_file_delete_response"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "subscription_route_service",
+      "subscription_response",
+      "storyboard3d_model_pack_service",
+      "model_pack_response",
+      "person_replacement_model_pack_service",
+      "shortcuts_service",
+      "response",
+      "config_get_response",
+      "custom_provider_get_response",
+      "json_file_get_response",
+      "library_file_get_response",
+      "dreamina_get_response",
+      "cli_provider_route_service",
+      "cli_provider_get_response",
+      "media_file_get_response",
+      "smart_clip_get_response",
+      "comfyui_get_response",
+      "remote_proxy_get_response"
+    ],
+    [
+      "self",
+      "handler",
+      "path"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "json_file_patch_response"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "app_activity_route_service",
+      "app_activity_response",
+      "subscription_route_service",
+      "subscription_response",
+      "storyboard3d_model_pack_service",
+      "model_pack_response",
+      "person_replacement_model_pack_service",
+      "library_file_post_paths",
+      "library_file_post_response",
+      "shortcuts_service",
+      "response",
+      "config_post_response",
+      "custom_provider_post_paths",
+      "custom_provider_post_response",
+      "json_file_post_response",
+      "desktop_bridge_route_service",
+      "desktop_bridge_post_response",
+      "dreamina_post_response",
+      "cli_provider_route_service",
+      "cli_provider_post_response",
+      "story_document_route_service",
+      "story_document_post_response",
+      "story_asset_local_extraction_route_service",
+      "story_asset_local_extraction_response",
+      "object_storage_route_service",
+      "object_storage_response",
+      "media_file_post_response",
+      "local_media_post_response",
+      "smart_clip_post_response",
+      "video_matting_post_response",
+      "comfyui_post_response",
+      "remote_proxy_post_response"
+    ]
+  ],
+  "constants": [
+    "local_version",
+    "_is_dev_build",
+    "_is_advanced_mode",
+    "_get_config_route_service",
+    "<lambda>",
+    "HttpRouteDispatcher.__init__.<locals>.<lambda>",
+    "_get_canvas_shortcuts_route_service",
+    "_get_custom_provider_discovery_route_service",
+    "_get_json_file_route_service",
+    "_get_library_file_route_service",
+    "_get_media_file_route_service",
+    "_get_desktop_bridge_route_service",
+    "_get_story_document_route_service",
+    "_get_storyboard3d_model_pack_route_service",
+    "_get_person_replacement_model_pack_route_service",
+    "_get_cli_provider_route_service",
+    "_get_app_activity_route_service",
+    "_get_story_asset_local_extraction_route_service",
+    "_get_subscription_route_service",
+    "_get_object_storage_route_service",
+    "_get_local_media_processing_route_service",
+    "_get_remote_proxy_route_service",
+    "_get_comfyui_route_service",
+    "_get_dreamina_route_service",
+    "_get_smart_clip_route_service",
+    "_get_video_matting_route_service",
+    "_get_update_service",
+    "_json_ok",
+    "_json_err",
+    "_send_route_response",
+    "_read_body",
+    "DirectorCameraRouteService",
+    "_director_camera",
+    "CanvasMcpRouteService",
+    "_canvas_mcp",
+    "_collaboration",
+    "CollaborationControlService",
+    "read_body",
+    "resolve_local_source",
+    "media",
+    "materialize",
+    "deferred_source_resolver",
+    "ObjectStorageRouteService",
+    {
+      "_type": "tuple",
+      "items": [
+        "read_body"
+      ]
+    },
+    "resolve_local_virtual_path",
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "materialize"
+      ]
+    },
+    "urllib",
+    "parse",
+    "urlparse",
+    "parse_qs",
+    "query",
+    {
+      "_type": "tuple",
+      "items": [
+        "keep_blank_values",
+        "max_num_fields"
+      ]
+    },
+    "strip",
+    "_TRUE_VALUES",
+    "success",
+    "isDevBuild",
+    "isAdvancedMode",
+    "localVersion",
+    "outboundTls",
+    "outbound_http_transport",
+    "get_outbound_tls_status",
+    "send_response",
+    {
+      "_type": "tuple",
+      "items": [
+        200
+      ]
+    },
+    "send_header",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        "text/event-stream"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Cache-Control",
+        "no-cache"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Connection",
+        "keep-alive"
+      ]
+    },
+    "end_headers",
+    "handler",
+    "wfile",
+    "write",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "hex": "646174613a2070696e670a0a",
+          "size": 12
+        }
+      ]
+    },
+    "flush",
+    "time",
+    "sleep",
+    {
+      "_type": "tuple",
+      "items": [
+        5
+      ]
+    },
+    "_parse_query",
+    {
+      "_type": "tuple",
+      "items": [
+        10
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "max_num_fields"
+      ]
+    },
+    "check_for_updates",
+    "_parse_query_flag",
+    "force",
+    {
+      "_type": "tuple",
+      "items": [
+        "default"
+      ]
+    },
+    "includeCurrent",
+    {
+      "_type": "tuple",
+      "items": [
+        "force",
+        "include_current"
+      ]
+    },
+    "hasUpdate",
+    "build_local_update_preview",
+    "apply_hot_update",
+    "subprocess",
+    "TimeoutExpired",
+    504,
+    "git pull 超时，请检查网络",
+    500,
+    "handle_get",
+    "/api/v2/runtime/info",
+    "_runtime_info_payload",
+    "/api/v2/heartbeat_stream",
+    "_handle_heartbeat_stream",
+    "/api/v2/update/check",
+    "_handle_update_check",
+    "/api/v2/update/local-preview",
+    "_handle_update_local_preview",
+    "PATH",
+    "handle_post",
+    {
+      "_type": "tuple",
+      "items": [
+        "/api/v2/assets/thumb/save",
+        "/api/v2/workflows/thumb/save",
+        "/api/v2/user/presets/save",
+        "/api/v2/user/presets/delete",
+        "/api/v2/user/presets/settings"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "/api/config",
+        "/api/v2/config/custom-ai"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "/api/v2/custom-providers/discover",
+        "/api/v2/custom-providers/build-manifest-draft",
+        "/api/v2/custom-providers/analyze-documentation",
+        "/api/v2/custom-providers/validate-manifest-draft",
+        "/api/v2/custom-providers/save-manifest-bundle"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "/api/v2/projects/save",
+        "/api/v2/assets/save",
+        "/api/v2/workflows/save"
+      ]
+    },
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "/api/v2/user/"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "/api/v2/dreamina/"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "/api/v2/cli-providers/"
+      ]
+    },
+    "/api/v2/update/apply",
+    "_handle_update_apply",
+    "handle_delete",
+    "handle_patch",
+    {
+      "_type": "tuple",
+      "items": [
+        "/api/v2/projects/"
+      ]
+    },
+    "origin",
+    "has_location",
+    "urllib.parse",
+    {
+      "_type": "tuple",
+      "items": [
+        "outbound_http_transport"
+      ]
+    },
+    "object_storage_route_service",
+    {
+      "_type": "tuple",
+      "items": [
+        "ObjectStorageRouteService"
+      ]
+    },
+    "director_camera_route_service",
+    {
+      "_type": "tuple",
+      "items": [
+        "DirectorCameraRouteService"
+      ]
+    },
+    "canvas_mcp_route_service",
+    {
+      "_type": "tuple",
+      "items": [
+        "CanvasMcpRouteService"
+      ]
+    },
+    "canvas_collaboration.control_service",
+    {
+      "_type": "tuple",
+      "items": [
+        "CollaborationControlService"
+      ]
+    },
+    "backend.services.http_route_dispatcher",
+    "HttpRouteDispatcher",
+    "__qualname__",
+    {
+      "_type": "tuple",
+      "items": [
+        "1",
+        "true",
+        "yes",
+        "on"
+      ]
+    },
+    {
+      "desktop_bridge_route_service_getter": null,
+      "story_document_route_service_getter": null,
+      "storyboard3d_model_pack_route_service_getter": null,
+      "person_replacement_model_pack_route_service_getter": null,
+      "cli_provider_route_service_getter": null,
+      "app_activity_route_service_getter": null,
+      "story_asset_local_extraction_route_service_getter": null,
+      "subscription_route_service_getter": null,
+      "object_storage_route_service_getter": null,
+      "canvas_shortcuts_route_service_getter": null,
+      "collaboration_options": null,
+      "canvas_mcp_options": null
+    },
+    "HttpRouteDispatcher.__init__",
+    "HttpRouteDispatcher._parse_query",
+    {
+      "default": false
+    },
+    "HttpRouteDispatcher._parse_query_flag",
+    "HttpRouteDispatcher._runtime_info_payload",
+    "HttpRouteDispatcher._handle_heartbeat_stream",
+    "HttpRouteDispatcher._handle_update_check",
+    "HttpRouteDispatcher._handle_update_local_preview",
+    "HttpRouteDispatcher._handle_update_apply",
+    "handle_head",
+    "HttpRouteDispatcher.handle_head",
+    "HttpRouteDispatcher.handle_get",
+    "HttpRouteDispatcher.handle_post",
+    "HttpRouteDispatcher.handle_delete",
+    "HttpRouteDispatcher.handle_patch",
+    "backend/services/http_route_dispatcher.py",
+    {
+      "_type": "tuple",
+      "items": [
+        "path",
+        "media"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "media"
+      ]
+    },
+    "<module backend.services.http_route_dispatcher>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "local_version",
+        "is_dev_build",
+        "is_advanced_mode",
+        "config_route_service_getter",
+        "custom_provider_discovery_route_service_getter",
+        "json_file_route_service_getter",
+        "library_file_route_service_getter",
+        "media_file_route_service_getter",
+        "local_media_processing_route_service_getter",
+        "remote_proxy_route_service_getter",
+        "comfyui_route_service_getter",
+        "dreamina_route_service_getter",
+        "smart_clip_route_service_getter",
+        "video_matting_route_service_getter",
+        "update_service_getter",
+        "json_ok",
+        "json_err",
+        "send_route_response",
+        "read_body",
+        "desktop_bridge_route_service_getter",
+        "story_document_route_service_getter",
+        "storyboard3d_model_pack_route_service_getter",
+        "person_replacement_model_pack_route_service_getter",
+        "cli_provider_route_service_getter",
+        "app_activity_route_service_getter",
+        "story_asset_local_extraction_route_service_getter",
+        "subscription_route_service_getter",
+        "object_storage_route_service_getter",
+        "canvas_shortcuts_route_service_getter",
+        "collaboration_options",
+        "canvas_mcp_options",
+        "media"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "query",
+        "info"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "raw_path",
+        "max_num_fields",
+        "parsed"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "query",
+        "key",
+        "default",
+        "raw"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "custom_provider_delete_response",
+        "json_file_delete_response"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "subscription_route_service",
+        "subscription_response",
+        "storyboard3d_model_pack_service",
+        "model_pack_response",
+        "person_replacement_model_pack_service",
+        "shortcuts_service",
+        "response",
+        "config_get_response",
+        "custom_provider_get_response",
+        "json_file_get_response",
+        "library_file_get_response",
+        "dreamina_get_response",
+        "cli_provider_route_service",
+        "cli_provider_get_response",
+        "media_file_get_response",
+        "smart_clip_get_response",
+        "comfyui_get_response",
+        "remote_proxy_get_response"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "json_file_patch_response"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "app_activity_route_service",
+        "app_activity_response",
+        "subscription_route_service",
+        "subscription_response",
+        "storyboard3d_model_pack_service",
+        "model_pack_response",
+        "person_replacement_model_pack_service",
+        "library_file_post_paths",
+        "library_file_post_response",
+        "shortcuts_service",
+        "response",
+        "config_post_response",
+        "custom_provider_post_paths",
+        "custom_provider_post_response",
+        "json_file_post_response",
+        "desktop_bridge_route_service",
+        "desktop_bridge_post_response",
+        "dreamina_post_response",
+        "cli_provider_route_service",
+        "cli_provider_post_response",
+        "story_document_route_service",
+        "story_document_post_response",
+        "story_asset_local_extraction_route_service",
+        "story_asset_local_extraction_response",
+        "object_storage_route_service",
+        "object_storage_response",
+        "media_file_post_response",
+        "local_media_post_response",
+        "smart_clip_post_response",
+        "video_matting_post_response",
+        "comfyui_post_response",
+        "remote_proxy_post_response"
+      ]
+    }
+  ]
+}

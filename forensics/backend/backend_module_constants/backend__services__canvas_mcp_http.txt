@@ -1,0 +1,146 @@
+MODULE: backend.services.canvas_mcp_http
+CHUNK_SIZE: 2765
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_mcp_http.py
+
+CONSTANT STRINGS:
+BaseHTTPRequestHandler
+__prepare__
+Handler
+__getitem__
+%s.__prepare__() must return a mapping, not %s
+<metaclass>
+backend.services.canvas_mcp_http
+start_mcp_server.<locals>.Handler
+__qualname__
+log_message
+start_mcp_server.<locals>.Handler.log_message
+nareply
+start_mcp_server.<locals>.Handler.reply
+authenticated
+start_mcp_server.<locals>.Handler.authenticated
+do_GET
+start_mcp_server.<locals>.Handler.do_GET
+do_DELETE
+do_POST
+start_mcp_server.<locals>.Handler.do_POST
+__orig_bases__
+ThreadingHTTPServer
+127.0.0.1
+daemon_threads
+threading
+Thread
+serve_forever
+canvas-mcp
+target
+name
+daemon
+start
+json
+dumps
+ensure_ascii
+allow_nan
+encode
+utf-8
+send_response
+send_header
+Content-Type
+application/json; charset=utf-8
+Content-Length
+Cache-Control
+no-store
+Connection
+close
+end_headers
+wfile
+write
+BrokenPipeError
+ConnectionResetError
+/mcp
+127.0.0.1:
+server
+server_port
+headers
+Host
+Origin
+error
+Only local MCP clients are accepted
+Authorization
+aremoveprefix
+Bearer 
+broker
+authorize
+connection
+settimeout
+0aMAX_BYTES
+Transfer-Encoding
+w;uapplication/json
+loads
+rfile
+jsonrpc
+2.0
+method
+Invalid JSON-RPC request
+id
+int
+str
+Invalid request id
+params
+Invalid params
+initialize
+protocolVersion
+PROTOCOL_VERSIONS
+capabilities
+tools
+listChanged
+aserverInfo
+version
+shuo-canvas
+1.0.0
+instructions
+Operate only the connected canvas. First read canvas_graph_getCanvasSummary; discover model parameters with canvas_models. Each tool call needs a unique requestKey; reuse it for transport retries. Pending receipts are not completion. Query canvas_request_status, and generation status separately. Never infer success from submission.
+ping
+tools/list
+list_tools
+tools/call
+call
+arguments
+ValueError
+PermissionError
+tool_result
+errorCode
+MCP_REQUEST_REJECTED
+message
+code
+Method not found
+result
+TypeError
+TimeoutError
+request_id
+Authenticated loopback Streamable HTTP MCP transport (JSON response mode).
+origin
+has_location
+http.server
+canvas_mcp_broker
+MAX_BYTES
+2025-11-25
+2025-06-18
+2025-03-26
+2024-11-05
+port
+start_mcp_server
+backend/services/canvas_mcp_http.py
+<module backend.services.canvas_mcp_http>
+__class__
+self
+expected_host
+token
+exc
+length
+_args
+status
+value
+body

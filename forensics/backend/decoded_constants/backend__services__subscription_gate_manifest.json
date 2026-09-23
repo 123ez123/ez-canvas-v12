@@ -1,0 +1,529 @@
+{
+  "module": "backend.services.subscription_gate_manifest",
+  "declared_count": 120,
+  "decoded_count": 120,
+  "decoded_bytes": 2636,
+  "chunk_size": 2637,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "list",
+      "tuple"
+    ],
+    [
+      "start"
+    ],
+    [
+      "value"
+    ],
+    [
+      "deleteWhen"
+    ],
+    [
+      "r",
+      "utf-8"
+    ],
+    [
+      "encoding"
+    ],
+    [
+      "schemaVersion"
+    ],
+    [
+      "modelId"
+    ],
+    [
+      "key"
+    ],
+    [
+      "workflowId"
+    ],
+    [
+      "additionalWorkflowIds"
+    ],
+    [
+      "displayName"
+    ],
+    [
+      "aliases"
+    ],
+    [
+      "legacyAliases"
+    ],
+    [
+      "providers"
+    ],
+    [
+      "lowercase"
+    ],
+    [
+      "modelPrefixes"
+    ],
+    [
+      "allowAnyActiveSubscription"
+    ],
+    [
+      "gates"
+    ],
+    [
+      "canonicalExcludes"
+    ],
+    [
+      "runninghub/"
+    ],
+    [
+      "Path"
+    ],
+    [
+      "AIC_APP_ROOT",
+      ""
+    ],
+    [
+      ".0",
+      "index",
+      "item"
+    ],
+    [
+      ".0",
+      "item"
+    ],
+    [
+      "aliases",
+      "item",
+      "model_id",
+      "workflow_id",
+      "additional_workflow_id",
+      "alias",
+      "alias_text"
+    ],
+    [
+      "rules",
+      "item",
+      "model_id",
+      "prefix",
+      "prefix_text"
+    ],
+    [
+      "value",
+      "index",
+      "out",
+      "alias_index",
+      "item",
+      "alias_value",
+      "delete_when"
+    ],
+    [
+      "data"
+    ],
+    [
+      "file",
+      "data"
+    ],
+    [
+      "data",
+      "raw_gates",
+      "manifests"
+    ],
+    [
+      "item",
+      "index",
+      "model_id"
+    ],
+    [
+      "workflow_id",
+      "value"
+    ],
+    [
+      "value",
+      "lowercase",
+      "out",
+      "item",
+      "text"
+    ],
+    [
+      "workflow_ids",
+      "item",
+      "workflow_id"
+    ],
+    [
+      "key",
+      "target_key",
+      "item"
+    ],
+    [
+      "value",
+      "model_id",
+      "mapped",
+      "prefix",
+      "target_model_id"
+    ]
+  ],
+  "constants": [
+    "strip",
+    "runninghub/",
+    {
+      "_type": "tuple",
+      "items": [
+        "list",
+        "tuple"
+      ]
+    },
+    "out",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "start"
+      ]
+    },
+    "subscription gate entry #",
+    " legacyAlias #",
+    " must be an object",
+    {
+      "_type": "tuple",
+      "items": [
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "deleteWhen"
+      ]
+    },
+    " missing value or deleteWhen",
+    "value",
+    "deleteWhen",
+    "_SUBSCRIPTION_GATE_MANIFEST_PATH",
+    {
+      "_type": "tuple",
+      "items": [
+        "r",
+        "utf-8"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "encoding"
+      ]
+    },
+    "json",
+    "load",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "data",
+    "subscription gate manifest must be a JSON object",
+    {
+      "_type": "tuple",
+      "items": [
+        "schemaVersion"
+      ]
+    },
+    "1.0",
+    "unsupported subscription gate manifest schemaVersion",
+    {
+      "_type": "tuple",
+      "items": [
+        "modelId"
+      ]
+    },
+    " missing modelId",
+    "key",
+    {
+      "_type": "tuple",
+      "items": [
+        "key"
+      ]
+    },
+    "modelId",
+    "workflowId",
+    {
+      "_type": "tuple",
+      "items": [
+        "workflowId"
+      ]
+    },
+    "additionalWorkflowIds",
+    "_string_tuple",
+    {
+      "_type": "tuple",
+      "items": [
+        "additionalWorkflowIds"
+      ]
+    },
+    "displayName",
+    {
+      "_type": "tuple",
+      "items": [
+        "displayName"
+      ]
+    },
+    "aliases",
+    {
+      "_type": "tuple",
+      "items": [
+        "aliases"
+      ]
+    },
+    "legacyAliases",
+    "_legacy_alias_tuple",
+    {
+      "_type": "tuple",
+      "items": [
+        "legacyAliases"
+      ]
+    },
+    "providers",
+    {
+      "_type": "tuple",
+      "items": [
+        "providers"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "lowercase"
+      ]
+    },
+    "modelPrefixes",
+    {
+      "_type": "tuple",
+      "items": [
+        "modelPrefixes"
+      ]
+    },
+    "allowAnyActiveSubscription",
+    {
+      "_type": "tuple",
+      "items": [
+        "allowAnyActiveSubscription"
+      ]
+    },
+    "_load_subscription_gate_document",
+    {
+      "_type": "tuple",
+      "items": [
+        "gates"
+      ]
+    },
+    "subscription gate manifest gates must be an array",
+    "subscription gate manifest gates must not be empty",
+    "_normalize_gate_entry",
+    "<genexpr>",
+    "_load_subscription_gate_manifests.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "canonicalExcludes"
+      ]
+    },
+    "SUBSCRIPTION_GATE_MANIFESTS",
+    "iter_subscription_gate_manifests.<locals>.<genexpr>",
+    "get_subscription_gate_model_ids.<locals>.<genexpr>",
+    "Missing subscription gate manifest entry: ",
+    "get_subscription_gate_active_only_model_ids.<locals>.<genexpr>",
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "runninghub/"
+      ]
+    },
+    "workflow_ids",
+    "add",
+    "update",
+    "_runninghub_model_id",
+    "model_id",
+    "rules",
+    "append",
+    "SUBSCRIPTION_GATE_CANONICAL_EXCLUDES",
+    "_SUBSCRIPTION_GATE_ALIAS_MAP",
+    "_SUBSCRIPTION_GATE_PREFIX_RULES",
+    "origin",
+    "has_location",
+    "os",
+    "pathlib",
+    {
+      "_type": "tuple",
+      "items": [
+        "Path"
+      ]
+    },
+    "Path",
+    "environ",
+    {
+      "_type": "tuple",
+      "items": [
+        "AIC_APP_ROOT",
+        ""
+      ]
+    },
+    "resolve",
+    "parents",
+    2,
+    "_APPLICATION_ROOT",
+    "src",
+    "manifests",
+    "subscription",
+    "subscriptionGateManifest.json",
+    {
+      "lowercase": false
+    },
+    "_load_subscription_gate_manifests",
+    "_load_canonical_excludes",
+    "get_subscription_gate_manifest_path",
+    "iter_subscription_gate_manifests",
+    "get_subscription_gate_model_ids",
+    "get_subscription_gate_model_id_by_key",
+    "get_subscription_gate_model_name_map",
+    "get_subscription_gate_active_only_model_ids",
+    "get_runninghub_subscription_workflow_ids",
+    "_build_alias_map",
+    "_build_prefix_rules",
+    "normalize_subscription_gate_model_id",
+    "backend/services/subscription_gate_manifest.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "index",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "item"
+      ]
+    },
+    "<module backend.services.subscription_gate_manifest>",
+    {
+      "_type": "tuple",
+      "items": [
+        "aliases",
+        "item",
+        "model_id",
+        "workflow_id",
+        "additional_workflow_id",
+        "alias",
+        "alias_text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "rules",
+        "item",
+        "model_id",
+        "prefix",
+        "prefix_text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "index",
+        "out",
+        "alias_index",
+        "item",
+        "alias_value",
+        "delete_when"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "file",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "raw_gates",
+        "manifests"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "item",
+        "index",
+        "model_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "workflow_id",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "lowercase",
+        "out",
+        "item",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "workflow_ids",
+        "item",
+        "workflow_id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "key",
+        "target_key",
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "model_id",
+        "mapped",
+        "prefix",
+        "target_model_id"
+      ]
+    }
+  ]
+}

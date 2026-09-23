@@ -1,0 +1,212 @@
+{
+  "module": "backend.services.canvas_collaboration.snapshots",
+  "declared_count": 62,
+  "decoded_count": 62,
+  "decoded_bytes": 1036,
+  "chunk_size": 1037,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      ",",
+      ":"
+    ],
+    [
+      "ensure_ascii",
+      "separators"
+    ],
+    [
+      "snapshotId"
+    ],
+    [
+      "clientId"
+    ],
+    [
+      "roomId"
+    ],
+    [
+      "page"
+    ],
+    [
+      "require"
+    ],
+    [
+      ".0",
+      "value"
+    ],
+    [
+      "self"
+    ],
+    [
+      "self",
+      "actor",
+      "client",
+      "room",
+      "revision",
+      "graph",
+      "text",
+      "pages",
+      "key"
+    ],
+    [
+      "self",
+      "actor",
+      "data",
+      "entry",
+      "index"
+    ]
+  ],
+  "constants": [
+    "threading",
+    "Lock",
+    "entries",
+    "lock",
+    "json",
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        {
+          "_type": "tuple",
+          "items": [
+            ",",
+            ":"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii",
+        "separators"
+      ]
+    },
+    131072,
+    "items",
+    "expires",
+    "time",
+    "monotonic",
+    "owner",
+    "require",
+    "SNAPSHOT_BUSY",
+    "同时加入的成员较多，请稍后重试",
+    429,
+    "values",
+    67108864,
+    "正在传输其他画布快照，请稍后重试",
+    "secrets",
+    "token_hex",
+    {
+      "_type": "tuple",
+      "items": [
+        16
+      ]
+    },
+    "pages",
+    90,
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "id",
+    "key",
+    "revision",
+    "nodes",
+    "<genexpr>",
+    "RoomSnapshots.create.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "snapshotId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "clientId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "roomId"
+      ]
+    },
+    "SNAPSHOT_EXPIRED",
+    "画布快照已过期，请重新加入",
+    409,
+    {
+      "_type": "tuple",
+      "items": [
+        "page"
+      ]
+    },
+    "INVALID_REQUEST",
+    "画布分片无效",
+    "page",
+    "text",
+    "Immutable, expiring document pages. Graph dependencies are never omitted.",
+    "origin",
+    "has_location",
+    "document",
+    {
+      "_type": "tuple",
+      "items": [
+        "require"
+      ]
+    },
+    "backend.services.canvas_collaboration.snapshots",
+    "RoomSnapshots",
+    "__qualname__",
+    "RoomSnapshots.__init__",
+    "create",
+    "RoomSnapshots.create",
+    "RoomSnapshots.read",
+    "backend/services/canvas_collaboration/snapshots.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "value"
+      ]
+    },
+    "<module backend.services.canvas_collaboration.snapshots>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "actor",
+        "client",
+        "room",
+        "revision",
+        "graph",
+        "text",
+        "pages",
+        "key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "actor",
+        "data",
+        "entry",
+        "index"
+      ]
+    }
+  ]
+}

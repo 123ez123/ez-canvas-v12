@@ -1,0 +1,111 @@
+import { normalizeStoryboard3DShotAnimation, upsertStoryboard3DCameraKeyframe, upsertStoryboard3DObjectKeyframe } from "./shotAnimation.js";
+export const DIRECTOR_CAMERA_MOTIONS = Object.freeze([["orbit", "环绕"], ["arc", "半弧"], ["push", "推进"], ["pull", "拉远"], ["crane", "升降"], ["slide", "横移"], ["spiral", "螺旋上升"]]);
+export function applyDirectorCameraMotion(_0x4281ee, {
+  camera: _0x5d7751,
+  preset: _0x4b9c02,
+  duration = 3,
+  amount = 3,
+  append = false,
+  start: _0x40dd34
+} = {}) {
+  if (!DIRECTOR_CAMERA_MOTIONS.some(([_0x1c920e]) => _0x1c920e === _0x4b9c02)) {
+    throw new Error("请选择运镜预设。");
+  }
+  let storyboard3DShotAnimation = normalizeStoryboard3DShotAnimation(_0x4281ee, {
+    camera: _0x5d7751
+  });
+  const _0x1ab451 = append ? storyboard3DShotAnimation.cameraKeyframes.at(-1).time : Math.max(0, Number(_0x40dd34) || 0);
+  const camera = append ? storyboard3DShotAnimation.cameraKeyframes.at(-1).camera : _0x5d7751 || storyboard3DShotAnimation.cameraKeyframes[0].camera;
+  const _0x2f71d5 = Math.max(0.1, Math.min(3600 - _0x1ab451, Number(duration) || 3));
+  if (_0x1ab451 + _0x2f71d5 > 3600) {
+    throw new Error("运镜已达到镜头时长上限。");
+  }
+  const _0x2ce99c = Math.max(0.1, Math.min(100, Number(amount) || 3));
+  const _0x5ce5ca = camera.position.map((_0x564ee0, _0x53b22b) => _0x564ee0 - camera.target[_0x53b22b]);
+  const _0x257c11 = Math.max(0.01, Math.hypot(_0x5ce5ca[0], _0x5ce5ca[2]));
+  const _0x351cc3 = ["orbit", "arc", "spiral"].includes(_0x4b9c02) ? 48 : 1;
+  if (!append) {
+    storyboard3DShotAnimation.cameraKeyframes = _0x40dd34 == null ? [] : storyboard3DShotAnimation.cameraKeyframes.filter(_0x45f47f => _0x45f47f.time < _0x1ab451 || _0x45f47f.time > _0x1ab451 + _0x2f71d5);
+  }
+  for (let _0x5ea694 = 0; _0x5ea694 <= _0x351cc3; _0x5ea694 += 1) {
+    const _0x5240c6 = _0x5ea694 / _0x351cc3;
+    const _0x51a0e8 = structuredClone(camera);
+    if (["orbit", "arc", "spiral"].includes(_0x4b9c02)) {
+      const _0x23e064 = _0x5240c6 * Math.PI * (_0x4b9c02 === "arc" ? 1 : 2);
+      _0x51a0e8.position[0] = camera.target[0] + _0x5ce5ca[0] * Math.cos(_0x23e064) + _0x5ce5ca[2] * Math.sin(_0x23e064);
+      _0x51a0e8.position[2] = camera.target[2] - _0x5ce5ca[0] * Math.sin(_0x23e064) + _0x5ce5ca[2] * Math.cos(_0x23e064);
+      if (_0x4b9c02 === "spiral") {
+        _0x51a0e8.position[1] += _0x5240c6 * _0x2ce99c;
+      }
+    } else if (_0x4b9c02 === "push" || _0x4b9c02 === "pull") {
+      const _0x357736 = Math.max(0.01, Math.hypot(..._0x5ce5ca));
+      const _0x2dd67c = _0x4b9c02 === "push" ? -Math.min(_0x2ce99c, _0x357736 * 0.9) : _0x2ce99c;
+      _0x51a0e8.position = camera.position.map((_0xcf3541, _0x9034c3) => _0xcf3541 + _0x5ce5ca[_0x9034c3] / _0x357736 * _0x2dd67c * _0x5240c6);
+    } else {
+      const _0x159d16 = _0x4b9c02 === "crane" ? [0, _0x2ce99c * _0x5240c6, 0] : [_0x5ce5ca[2] / _0x257c11 * _0x2ce99c * _0x5240c6, 0, -_0x5ce5ca[0] / _0x257c11 * _0x2ce99c * _0x5240c6];
+      _0x51a0e8.position = camera.position.map((_0x13d3e6, _0x4e25de) => _0x13d3e6 + _0x159d16[_0x4e25de]);
+      _0x51a0e8.target = camera.target.map((_0x2b6d8e, _0x4a48a0) => _0x2b6d8e + _0x159d16[_0x4a48a0]);
+    }
+    storyboard3DShotAnimation = upsertStoryboard3DCameraKeyframe(storyboard3DShotAnimation, {
+      camera: _0x51a0e8,
+      time: _0x1ab451 + _0x2f71d5 * _0x5240c6,
+      easing: "linear"
+    });
+  }
+  return normalizeStoryboard3DShotAnimation(storyboard3DShotAnimation);
+}
+export function applyDirectorObjectPath(_0x20a91e, {
+  object: _0x57e1e5,
+  points: _0x266c9e,
+  start = 0,
+  duration = 3,
+  orient = true
+} = {}) {
+  if (!_0x57e1e5 || _0x57e1e5.locked) {
+    throw new Error("请先选择一个未锁定的角色或物体。");
+  }
+  const _0x5a2fb8 = (_0x266c9e || []).filter(_0x5b67e3 => Array.isArray(_0x5b67e3) && _0x5b67e3.length === 3 && _0x5b67e3.every(Number.isFinite));
+  if (_0x5a2fb8.length < 2) {
+    throw new Error("走位至少需要两个路径点。");
+  }
+  const _0x29ae68 = _0x5a2fb8.map((_0xa9fc, _0xf3792c) => _0xf3792c ? Math.hypot(..._0xa9fc.map((_0x1ee091, _0x21e564) => _0x1ee091 - _0x5a2fb8[_0xf3792c - 1][_0x21e564])) : 0);
+  const _0x35efbb = _0x29ae68.reduce((_0x38c588, _0x49b638) => _0x38c588 + _0x49b638, 0);
+  if (_0x35efbb < 0.001) {
+    throw new Error("路径点之间需要有距离。");
+  }
+  const _0x59074e = Math.max(0, Math.min(3599.9, Number(start) || 0));
+  const _0x6cd872 = Math.max(0.1, Math.min(3600 - _0x59074e, Number(duration) || 3));
+  let storyboard3DShotAnimation = normalizeStoryboard3DShotAnimation(_0x20a91e);
+  const _0x2b486c = storyboard3DShotAnimation.objectTracks.find(_0x4696d5 => _0x4696d5.objectId === _0x57e1e5.id);
+  for (const _0x14201b of ["positionKeyframes", ...(orient ? ["rotationKeyframes"] : [])]) {
+    if (_0x2b486c) {
+      _0x2b486c[_0x14201b] = _0x2b486c[_0x14201b].filter(_0x28ed12 => _0x28ed12.time < _0x59074e || _0x28ed12.time > _0x59074e + _0x6cd872);
+    }
+  }
+  let _0x51d5c1 = 0;
+  _0x5a2fb8.forEach((_0x3dbf7a, _0x9db3f2) => {
+    _0x51d5c1 += _0x29ae68[_0x9db3f2];
+    const _0x1dfa62 = _0x59074e + _0x6cd872 * _0x51d5c1 / _0x35efbb;
+    storyboard3DShotAnimation = upsertStoryboard3DObjectKeyframe(storyboard3DShotAnimation, {
+      objectId: _0x57e1e5.id,
+      property: "position",
+      time: _0x1dfa62,
+      value: _0x3dbf7a,
+      easing: "linear"
+    });
+    if (orient) {
+      const _0x31cc05 = _0x9db3f2 === _0x5a2fb8.length - 1 ? _0x5a2fb8[_0x9db3f2 - 1] : _0x3dbf7a;
+      const _0x2e561e = _0x9db3f2 === _0x5a2fb8.length - 1 ? _0x3dbf7a : _0x5a2fb8[_0x9db3f2 + 1];
+      const _0x2f6a3c = [..._0x57e1e5.transform.rotation];
+      _0x2f6a3c[1] = Math.atan2(_0x2e561e[0] - _0x31cc05[0], _0x2e561e[2] - _0x31cc05[2]);
+      storyboard3DShotAnimation = upsertStoryboard3DObjectKeyframe(storyboard3DShotAnimation, {
+        objectId: _0x57e1e5.id,
+        property: "rotation",
+        time: _0x1dfa62,
+        value: _0x2f6a3c,
+        easing: "linear"
+      });
+    }
+  });
+  return storyboard3DShotAnimation;
+}

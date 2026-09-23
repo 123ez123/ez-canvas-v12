@@ -1,0 +1,15 @@
+{
+  "module": "backend.services",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/__init__.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "<module backend.services>"
+    ],
+    "diagnostic_strings": [],
+    "string_count": 12
+  },
+  "functions": []
+}

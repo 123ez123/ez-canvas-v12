@@ -1,0 +1,1417 @@
+{
+  "module": "backend.services.smart_clip_route_service",
+  "declared_count": 347,
+  "decoded_count": 347,
+  "decoded_bytes": 8000,
+  "chunk_size": 8001,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "open_video"
+    ],
+    [
+      "SceneManager"
+    ],
+    [
+      "ContentDetector"
+    ],
+    [
+      "createdAt"
+    ],
+    [
+      "/"
+    ],
+    [
+      ".."
+    ],
+    [
+      "../"
+    ],
+    [
+      "..\\"
+    ],
+    [
+      "stdout",
+      "stderr",
+      "startupinfo"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "timeout",
+      "startupinfo"
+    ],
+    [
+      "utf-8",
+      "ignore"
+    ],
+    [
+      "errors"
+    ],
+    [
+      "streams"
+    ],
+    [
+      "width"
+    ],
+    [
+      "height"
+    ],
+    [
+      "preserveWholeVideo"
+    ],
+    [
+      "keyframeSelectionPolicy"
+    ],
+    [
+      "status",
+      "stage",
+      "error",
+      "progress"
+    ],
+    [
+      "mode"
+    ],
+    [
+      "stable",
+      "balanced",
+      "sensitive"
+    ],
+    [
+      "unlimitedSegments"
+    ],
+    [
+      "allow_unlimited"
+    ],
+    [
+      "maxSegmentDurationSec"
+    ],
+    [
+      "resultType"
+    ],
+    [
+      "status",
+      "stage",
+      "progress"
+    ],
+    [
+      "duration_sec",
+      "black_intervals",
+      "min_scene_sec",
+      "debounce_sec",
+      "strip_black",
+      "max_segments",
+      "max_segment_duration_sec"
+    ],
+    [
+      "status",
+      "stage",
+      "progress",
+      "error",
+      "outputMode"
+    ],
+    [
+      "status",
+      "stage",
+      "progress",
+      "total",
+      "segments",
+      "outputMode"
+    ],
+    [
+      "stage",
+      "progress",
+      "total",
+      "outputMode"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "video_path",
+      "start_sec",
+      "end_sec",
+      "output_path",
+      "output_fps",
+      "preserve_whole_video",
+      "on_progress"
+    ],
+    [
+      "keyframeIndex"
+    ],
+    [
+      "keyframeTimeSec"
+    ],
+    [
+      "status",
+      "stage",
+      "error"
+    ],
+    [
+      "personDetection"
+    ],
+    [
+      "personFound"
+    ],
+    [
+      "selectionScore"
+    ],
+    [
+      "stage",
+      "progress",
+      "doneCount",
+      "total",
+      "outputMode"
+    ],
+    [
+      "status",
+      "stage",
+      "progress",
+      "segments",
+      "outputMode"
+    ],
+    [
+      "keep_blank_values",
+      "max_num_fields"
+    ],
+    [
+      "jobId"
+    ],
+    [
+      "options"
+    ],
+    [
+      "src"
+    ],
+    [
+      "target",
+      "args",
+      "daemon"
+    ],
+    [
+      "SMART_CLIP_DEFAULT_FPS",
+      "SMART_CLIP_DEFAULT_OUTPUT_MODE",
+      "SMART_CLIP_DEFAULT_SEGMENTS",
+      "SMART_CLIP_OUTPUT_MODE_ANALYSIS",
+      "SMART_CLIP_OUTPUT_MODE_KEYFRAMES",
+      "SmartClipSegmentPlanner",
+      "normalize_smart_clip_fps",
+      "normalize_smart_clip_max_segment_duration",
+      "normalize_smart_clip_max_segments",
+      "normalize_smart_clip_output_mode"
+    ],
+    [
+      "fraction",
+      "self",
+      "job_id",
+      "index",
+      "total",
+      "output_mode"
+    ],
+    [
+      "index",
+      "job_id",
+      "output_mode",
+      "self",
+      "total"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "output_dir_getter",
+      "resolve_local_virtual_path",
+      "read_body",
+      "path_exists",
+      "ffmpeg_getter",
+      "ffprobe_getter",
+      "segment_planner",
+      "thread_factory",
+      "time_fn",
+      "randint_fn",
+      "person_keyframe_selector_getter",
+      "scene_dependency_checker"
+    ],
+    [
+      "self"
+    ],
+    [
+      "self",
+      "path",
+      "startupinfo",
+      "returncode",
+      "stdout",
+      "_",
+      "text"
+    ],
+    [
+      "self",
+      "path",
+      "startupinfo",
+      "returncode",
+      "stdout",
+      "_",
+      "data",
+      "streams",
+      "stream",
+      "width",
+      "height"
+    ],
+    [
+      "self",
+      "handler",
+      "data",
+      "error",
+      "options",
+      "local_src",
+      "src_error",
+      "output_mode",
+      "job_id",
+      "created_at",
+      "thread"
+    ],
+    [
+      "self",
+      "handler",
+      "parsed",
+      "query",
+      "job_id",
+      "job",
+      "result"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "self",
+      "ts"
+    ],
+    [
+      "body",
+      "data"
+    ],
+    [
+      "_unused_open_video",
+      "_unused_scene_manager",
+      "_unused_detector"
+    ],
+    [
+      "self",
+      "job_id",
+      "local_src",
+      "options",
+      "opt",
+      "preserve_whole_video",
+      "keyframe_selection_policy",
+      "exc",
+      "raw_mode",
+      "mode_map",
+      "mode",
+      "max_segments",
+      "output_fps",
+      "max_segment_duration_sec",
+      "output_mode",
+      "output_keyframes",
+      "output_analysis",
+      "black_luma_thr",
+      "min_black_sec",
+      "startupinfo",
+      "duration_sec",
+      "segments",
+      "black_intervals",
+      "profiles",
+      "chain",
+      "key",
+      "profile",
+      "adaptive_boundaries",
+      "detected_duration",
+      "normalized_segments",
+      "out_dir_name",
+      "out_dir",
+      "out_segments",
+      "total",
+      "index",
+      "segment",
+      "start",
+      "end",
+      "duration",
+      "ms_start",
+      "ms_end",
+      "filename",
+      "out_path",
+      "person_selection",
+      "person_selection_error",
+      "selector",
+      "keyframe_index",
+      "keyframe_time_sec",
+      "cmd",
+      "returncode",
+      "_stdout",
+      "stderr",
+      "error_text",
+      "rel",
+      "segment_result",
+      "width",
+      "height",
+      "person_detection",
+      "progress"
+    ],
+    [
+      "self",
+      "cmd",
+      "timeout",
+      "startupinfo",
+      "process",
+      "returncode_stdout_stderr",
+      "stdout",
+      "stderr"
+    ],
+    [
+      "startupinfo"
+    ],
+    [
+      "self",
+      "job_id",
+      "kwargs",
+      "job",
+      "key",
+      "value"
+    ],
+    [
+      "self",
+      "src_path",
+      "src",
+      "safe_src",
+      "norm_src",
+      "local_src"
+    ],
+    [
+      "self",
+      "max_age_sec",
+      "now",
+      "expired",
+      "job_id",
+      "job",
+      "created"
+    ],
+    [
+      "self",
+      "handler",
+      "path"
+    ]
+  ],
+  "constants": [
+    "_get_output_dir",
+    "_resolve_local_virtual_path",
+    "_read_body",
+    "_path_exists",
+    "_get_ffmpeg",
+    "_get_ffprobe",
+    "SmartClipSegmentPlanner",
+    "_segment_planner",
+    "_thread_factory",
+    "_time",
+    "_randint",
+    "<lambda>",
+    "SmartClipRouteService.__init__.<locals>.<lambda>",
+    "_get_person_keyframe_selector",
+    "_require_scene_dependencies",
+    "_check_scene_dependencies",
+    "_jobs",
+    "threading",
+    "Lock",
+    "_lock",
+    "kind",
+    "json_ok",
+    "data",
+    "json_err",
+    "code",
+    "message",
+    "json",
+    "loads",
+    {
+      "_type": "bytes",
+      "text": "{}",
+      "hex": "7b7d",
+      "size": 2
+    },
+    "SmartClipRouteService",
+    "_json_err",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid JSON"
+      ]
+    },
+    "ffmpeg",
+    "ffprobe",
+    "scenedetect",
+    {
+      "_type": "tuple",
+      "items": [
+        "open_video"
+      ]
+    },
+    "open_video",
+    {
+      "_type": "tuple",
+      "items": [
+        "SceneManager"
+      ]
+    },
+    "SceneManager",
+    "scenedetect.detectors",
+    {
+      "_type": "tuple",
+      "items": [
+        "ContentDetector"
+      ]
+    },
+    "ContentDetector",
+    1000,
+    "smartclip_",
+    {
+      "_type": "tuple",
+      "items": [
+        1000,
+        9999
+      ]
+    },
+    "items",
+    {
+      "_type": "tuple",
+      "items": [
+        "createdAt"
+      ]
+    },
+    "now",
+    "expired",
+    "self",
+    "pop",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "job",
+    "strip",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing src"
+      ]
+    },
+    "lstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        ".."
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "../"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "..\\"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid src path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        404,
+        "Source video not found"
+      ]
+    },
+    "subprocess",
+    "Popen",
+    "PIPE",
+    {
+      "_type": "tuple",
+      "items": [
+        "stdout",
+        "stderr",
+        "startupinfo"
+      ]
+    },
+    "communicate",
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    "TimeoutExpired",
+    "kill",
+    "returncode",
+    "_run_process",
+    "_ffprobe",
+    "-v",
+    "error",
+    "-show_entries",
+    "format=duration",
+    "-of",
+    "default=nw=1:nk=1",
+    20,
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout",
+        "startupinfo"
+      ]
+    },
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8",
+        "ignore"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "errors"
+      ]
+    },
+    "-select_streams",
+    "v:0",
+    "stream=width,height",
+    {
+      "_type": "tuple",
+      "items": [
+        0,
+        0
+      ]
+    },
+    "{}",
+    {
+      "_type": "tuple",
+      "items": [
+        "streams"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "width"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "height"
+      ]
+    },
+    "max",
+    {
+      "_type": "tuple",
+      "items": [
+        "preserveWholeVideo"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "keyframeSelectionPolicy"
+      ]
+    },
+    "person",
+    "leading",
+    "_update",
+    "import",
+    "缺少依赖 scenedetect/opencv: ",
+    "。请在 venv 中执行 pip install -r requirements.txt",
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "stage",
+        "error",
+        "progress"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "mode"
+      ]
+    },
+    "stable",
+    {
+      "stable": "stable",
+      "balanced": "balanced",
+      "sensitive": "sensitive"
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "stable",
+        "balanced",
+        "sensitive"
+      ]
+    },
+    "normalize_smart_clip_max_segments",
+    "maxSegments",
+    "SMART_CLIP_DEFAULT_SEGMENTS",
+    {
+      "_type": "tuple",
+      "items": [
+        "unlimitedSegments"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "allow_unlimited"
+      ]
+    },
+    "normalize_smart_clip_fps",
+    "fps",
+    "frameRate",
+    "SMART_CLIP_DEFAULT_FPS",
+    "normalize_smart_clip_max_segment_duration",
+    {
+      "_type": "tuple",
+      "items": [
+        "maxSegmentDurationSec"
+      ]
+    },
+    "normalize_smart_clip_output_mode",
+    "outputMode",
+    "outputType",
+    {
+      "_type": "tuple",
+      "items": [
+        "resultType"
+      ]
+    },
+    "SMART_CLIP_OUTPUT_MODE_KEYFRAMES",
+    "SMART_CLIP_OUTPUT_MODE_ANALYSIS",
+    {
+      "_type": "tuple",
+      "items": [
+        "blackLuma",
+        16.0
+      ]
+    },
+    16.0,
+    "min",
+    60.0,
+    {
+      "_type": "tuple",
+      "items": [
+        "minBlackSec",
+        0.5
+      ]
+    },
+    0.5,
+    0.1,
+    10.0,
+    {
+      "_type": "tuple",
+      "items": [
+        "running",
+        "detect",
+        0.01
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "stage",
+        "progress"
+      ]
+    },
+    "_startupinfo",
+    "_ffprobe_duration_sec",
+    "detect_black_intervals",
+    {
+      "stable": {
+        "adaptive_threshold": 4.0,
+        "min_content_val": 27.0,
+        "min_scene_sec": 1.0,
+        "debounce_sec": 0.3,
+        "strip_black": true
+      },
+      "balanced": {
+        "adaptive_threshold": 3.0,
+        "min_content_val": 23.0,
+        "min_scene_sec": 0.6,
+        "debounce_sec": 0.2,
+        "strip_black": true
+      },
+      "sensitive": {
+        "adaptive_threshold": 2.0,
+        "min_content_val": 18.0,
+        "min_scene_sec": 0.25,
+        "debounce_sec": 0.1,
+        "strip_black": false
+      }
+    },
+    "balanced",
+    "sensitive",
+    "run_detect_adaptive_boundaries",
+    "local_src",
+    "duration_sec",
+    "adaptive_threshold",
+    "min_content_val",
+    "min_scene_sec",
+    "postprocess_segments",
+    "black_intervals",
+    "debounce_sec",
+    "strip_black",
+    "max_segments",
+    "max_segment_duration_sec",
+    {
+      "_type": "tuple",
+      "items": [
+        "duration_sec",
+        "black_intervals",
+        "min_scene_sec",
+        "debounce_sec",
+        "strip_black",
+        "max_segments",
+        "max_segment_duration_sec"
+      ]
+    },
+    "segments",
+    "probe",
+    "无法读取视频有效时长，请确认视频文件完整且包含可解码的视频流",
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "stage",
+        "progress",
+        "error",
+        "outputMode"
+      ]
+    },
+    "index",
+    "start",
+    "duration",
+    "done",
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "stage",
+        "progress",
+        "total",
+        "segments",
+        "outputMode"
+      ]
+    },
+    "frame",
+    "cut",
+    0.05,
+    {
+      "_type": "tuple",
+      "items": [
+        "stage",
+        "progress",
+        "total",
+        "outputMode"
+      ]
+    },
+    "SceneKeyframes",
+    "SceneCuts",
+    "join",
+    "_output_dir",
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    0.01,
+    "round",
+    "scene_",
+    "03d",
+    ".jpg",
+    "-",
+    ".mp4",
+    "out_dir",
+    "callable",
+    "人物关键帧选择器不可用",
+    "output_fps",
+    "preserve_whole_video",
+    "SmartClipRouteService._run_job.<locals>.<lambda>",
+    {
+      "_type": "tuple",
+      "items": [
+        "video_path",
+        "start_sec",
+        "end_sec",
+        "output_path",
+        "output_fps",
+        "preserve_whole_video",
+        "on_progress"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "keyframeIndex"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "keyframeTimeSec"
+      ]
+    },
+    "_ffmpeg",
+    "-y",
+    "-ss",
+    "-i",
+    "-frames:v",
+    "1",
+    "-q:v",
+    "2",
+    "-t",
+    "-c:v",
+    "libx264",
+    "-preset",
+    "fast",
+    "-c:a",
+    "aac",
+    "-r",
+    "cmd",
+    300,
+    "startupinfo",
+    "job_id",
+    "FFmpeg process timeout",
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "stage",
+        "error"
+      ]
+    },
+    "FFmpeg processing failed: ",
+    "unknown error",
+    "output/",
+    "localPath",
+    "url",
+    "_ffprobe_video_size",
+    "fileName",
+    "image",
+    "keyframeIndex",
+    "keyframe_index",
+    "keyframeTimeSec",
+    "keyframe_time_sec",
+    "width",
+    "height",
+    "person_selection",
+    {
+      "_type": "tuple",
+      "items": [
+        "personDetection"
+      ]
+    },
+    "keyframeSelectionPolicy",
+    "personFound",
+    {
+      "_type": "tuple",
+      "items": [
+        "personFound"
+      ]
+    },
+    "selectionScore",
+    {
+      "_type": "tuple",
+      "items": [
+        "selectionScore"
+      ]
+    },
+    "personDetection",
+    {
+      "frame": {},
+      "people": []
+    },
+    "person_selection_error",
+    "leading-fallback",
+    "keyframeSelectionError",
+    "out_segments",
+    0.95,
+    "total",
+    0.999,
+    "output_mode",
+    {
+      "_type": "tuple",
+      "items": [
+        "stage",
+        "progress",
+        "doneCount",
+        "total",
+        "outputMode"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "status",
+        "stage",
+        "progress",
+        "segments",
+        "outputMode"
+      ]
+    },
+    "urllib",
+    "parse",
+    "urlparse",
+    "parse_qs",
+    "query",
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        10
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "keep_blank_values",
+        "max_num_fields"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "jobId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing jobId"
+      ]
+    },
+    "cleanup",
+    "result",
+    {
+      "_type": "tuple",
+      "items": [
+        404,
+        "Job not found"
+      ]
+    },
+    "_json_ok",
+    "_parse_json_object",
+    {
+      "_type": "tuple",
+      "items": [
+        "options"
+      ]
+    },
+    "_validate_src_path",
+    {
+      "_type": "tuple",
+      "items": [
+        "src"
+      ]
+    },
+    "_new_job_id",
+    "success",
+    "jobId",
+    "status",
+    "running",
+    "stage",
+    "queued",
+    "progress",
+    "createdAt",
+    "_run_job",
+    {
+      "_type": "tuple",
+      "items": [
+        "target",
+        "args",
+        "daemon"
+      ]
+    },
+    "/api/v2/video/smart_clip/status",
+    "_handle_status",
+    "rstrip",
+    "/api/v2/video/smart_clip",
+    "_handle_start",
+    "origin",
+    "has_location",
+    "os",
+    "random",
+    "time",
+    "urllib.parse",
+    "smart_clip_segment_planner",
+    {
+      "_type": "tuple",
+      "items": [
+        "SMART_CLIP_DEFAULT_FPS",
+        "SMART_CLIP_DEFAULT_OUTPUT_MODE",
+        "SMART_CLIP_DEFAULT_SEGMENTS",
+        "SMART_CLIP_OUTPUT_MODE_ANALYSIS",
+        "SMART_CLIP_OUTPUT_MODE_KEYFRAMES",
+        "SmartClipSegmentPlanner",
+        "normalize_smart_clip_fps",
+        "normalize_smart_clip_max_segment_duration",
+        "normalize_smart_clip_max_segments",
+        "normalize_smart_clip_output_mode"
+      ]
+    },
+    "SMART_CLIP_DEFAULT_OUTPUT_MODE",
+    "backend.services.smart_clip_route_service",
+    "__qualname__",
+    "path_exists",
+    "ffmpeg_getter",
+    "SmartClipRouteService.<lambda>",
+    "ffprobe_getter",
+    "segment_planner",
+    "thread_factory",
+    "Thread",
+    "time_fn",
+    "randint_fn",
+    "randint",
+    "person_keyframe_selector_getter",
+    "scene_dependency_checker",
+    "SmartClipRouteService.__init__",
+    "SmartClipRouteService._json_ok",
+    "SmartClipRouteService._json_err",
+    "SmartClipRouteService._parse_json_object",
+    "SmartClipRouteService._startupinfo",
+    "SmartClipRouteService._output_dir",
+    "SmartClipRouteService._ffmpeg",
+    "SmartClipRouteService._ffprobe",
+    "SmartClipRouteService._require_scene_dependencies",
+    "SmartClipRouteService._new_job_id",
+    {
+      "_type": "tuple",
+      "items": [
+        7200
+      ]
+    },
+    "SmartClipRouteService.cleanup",
+    "SmartClipRouteService._update",
+    "SmartClipRouteService._validate_src_path",
+    "SmartClipRouteService._run_process",
+    "SmartClipRouteService._ffprobe_duration_sec",
+    "SmartClipRouteService._ffprobe_video_size",
+    "SmartClipRouteService._run_job",
+    "SmartClipRouteService._handle_status",
+    "SmartClipRouteService._handle_start",
+    "handle_get",
+    "SmartClipRouteService.handle_get",
+    "handle_post",
+    "SmartClipRouteService.handle_post",
+    "backend/services/smart_clip_route_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        "fraction",
+        "self",
+        "job_id",
+        "index",
+        "total",
+        "output_mode"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "index",
+        "job_id",
+        "output_mode",
+        "self",
+        "total"
+      ]
+    },
+    "<module backend.services.smart_clip_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "output_dir_getter",
+        "resolve_local_virtual_path",
+        "read_body",
+        "path_exists",
+        "ffmpeg_getter",
+        "ffprobe_getter",
+        "segment_planner",
+        "thread_factory",
+        "time_fn",
+        "randint_fn",
+        "person_keyframe_selector_getter",
+        "scene_dependency_checker"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "startupinfo",
+        "returncode",
+        "stdout",
+        "_",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "startupinfo",
+        "returncode",
+        "stdout",
+        "_",
+        "data",
+        "streams",
+        "stream",
+        "width",
+        "height"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "data",
+        "error",
+        "options",
+        "local_src",
+        "src_error",
+        "output_mode",
+        "job_id",
+        "created_at",
+        "thread"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "parsed",
+        "query",
+        "job_id",
+        "job",
+        "result"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "ts"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "body",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "_unused_open_video",
+        "_unused_scene_manager",
+        "_unused_detector"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "job_id",
+        "local_src",
+        "options",
+        "opt",
+        "preserve_whole_video",
+        "keyframe_selection_policy",
+        "exc",
+        "raw_mode",
+        "mode_map",
+        "mode",
+        "max_segments",
+        "output_fps",
+        "max_segment_duration_sec",
+        "output_mode",
+        "output_keyframes",
+        "output_analysis",
+        "black_luma_thr",
+        "min_black_sec",
+        "startupinfo",
+        "duration_sec",
+        "segments",
+        "black_intervals",
+        "profiles",
+        "chain",
+        "key",
+        "profile",
+        "adaptive_boundaries",
+        "detected_duration",
+        "normalized_segments",
+        "out_dir_name",
+        "out_dir",
+        "out_segments",
+        "total",
+        "index",
+        "segment",
+        "start",
+        "end",
+        "duration",
+        "ms_start",
+        "ms_end",
+        "filename",
+        "out_path",
+        "person_selection",
+        "person_selection_error",
+        "selector",
+        "keyframe_index",
+        "keyframe_time_sec",
+        "cmd",
+        "returncode",
+        "_stdout",
+        "stderr",
+        "error_text",
+        "rel",
+        "segment_result",
+        "width",
+        "height",
+        "person_detection",
+        "progress"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "cmd",
+        "timeout",
+        "startupinfo",
+        "process",
+        "returncode_stdout_stderr",
+        "stdout",
+        "stderr"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "startupinfo"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "job_id",
+        "kwargs",
+        "job",
+        "key",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "src_path",
+        "src",
+        "safe_src",
+        "norm_src",
+        "local_src"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "max_age_sec",
+        "now",
+        "expired",
+        "job_id",
+        "job",
+        "created"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path"
+      ]
+    }
+  ]
+}

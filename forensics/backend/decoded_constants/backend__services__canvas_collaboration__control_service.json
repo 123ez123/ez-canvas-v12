@@ -1,0 +1,1043 @@
+{
+  "module": "backend.services.canvas_collaboration.control_service",
+  "declared_count": 279,
+  "decoded_count": 279,
+  "decoded_bytes": 5614,
+  "chunk_size": 5615,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "local_asset",
+      "is_host"
+    ],
+    [
+      "hosting"
+    ],
+    [
+      "presence",
+      "events",
+      "graph",
+      "media"
+    ],
+    [
+      "bind_host",
+      "replace_port"
+    ],
+    [
+      "hosting",
+      "ticket",
+      "connection_id"
+    ],
+    [
+      "hostId"
+    ],
+    [
+      "protocol"
+    ],
+    [
+      "documentSchema"
+    ],
+    [
+      "connection_id"
+    ],
+    [
+      "binary"
+    ],
+    [
+      "clientId"
+    ],
+    [
+      "action"
+    ],
+    [
+      "timeout",
+      "transport",
+      "binary"
+    ],
+    [
+      "roomId"
+    ],
+    [
+      "source",
+      ""
+    ],
+    [
+      "/"
+    ],
+    [
+      "data/assets/_hosted/",
+      "data/assets/_deferred/"
+    ],
+    [
+      "path"
+    ],
+    [
+      "Origin"
+    ],
+    [
+      "Content-Type",
+      ""
+    ],
+    [
+      "application/json"
+    ],
+    [
+      "identityToken",
+      ""
+    ],
+    [
+      "connectionId"
+    ],
+    [
+      "replacePort"
+    ],
+    [
+      "connection_id",
+      "replace_port"
+    ],
+    [
+      "endpoint"
+    ],
+    [
+      "payload"
+    ],
+    [
+      "jobId"
+    ],
+    [
+      "INVALID_REQUEST",
+      "不支持的本地协作操作"
+    ],
+    [
+      "ValueError",
+      "TypeError",
+      "KeyError"
+    ],
+    [
+      "AuthorityClient"
+    ],
+    [
+      "CollaborationError",
+      "PROTOCOL",
+      "VERSION",
+      "require",
+      "valid_id"
+    ],
+    [
+      "CanvasHost"
+    ],
+    [
+      "PinnedTransport",
+      "pinned_request",
+      "validate_endpoint"
+    ],
+    [
+      "CollaborationService"
+    ],
+    [
+      "CollaborationMediaGateway"
+    ],
+    [
+      "UploadJobs"
+    ],
+    [
+      "_path"
+    ],
+    [
+      "connection",
+      "self"
+    ],
+    [
+      "self"
+    ],
+    [
+      "room",
+      "key",
+      "self"
+    ],
+    [
+      "source",
+      "self"
+    ],
+    [
+      "self",
+      "data_dir",
+      "authority_url",
+      "read_body",
+      "bind_host",
+      "owner_timeout",
+      "resolve_local_source"
+    ],
+    [
+      "self",
+      "connection_id",
+      "key"
+    ],
+    [
+      "self",
+      "now",
+      "key",
+      "connection"
+    ],
+    [
+      "self",
+      "endpoint",
+      "identity_token",
+      "hosting",
+      "ticket",
+      "connection_id",
+      "key",
+      "authority",
+      "proof",
+      "identity"
+    ],
+    [
+      "self",
+      "host",
+      "key",
+      "connection",
+      "_",
+      "transport"
+    ],
+    [
+      "self",
+      "connection",
+      "_",
+      "transport",
+      "key"
+    ],
+    [
+      "self",
+      "endpoint",
+      "identity_token",
+      "connection_id",
+      "key",
+      "info",
+      "result"
+    ],
+    [
+      "self",
+      "connection_id",
+      "connection",
+      "_",
+      "transport"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "origin",
+      "raw",
+      "data",
+      "action",
+      "result",
+      "error"
+    ],
+    [
+      "self",
+      "identity_token",
+      "client_id",
+      "authority",
+      "host_id",
+      "proof",
+      "identity",
+      "rooms"
+    ],
+    [
+      "self",
+      "connection_id",
+      "data",
+      "connection",
+      "host",
+      "path",
+      "physical"
+    ],
+    [
+      "self",
+      "connection_id",
+      "payload",
+      "binary",
+      "connection",
+      "action",
+      "lane",
+      "lane_lock",
+      "transport"
+    ],
+    [
+      "self",
+      "identity_token",
+      "connection_id",
+      "replace_port",
+      "key",
+      "host",
+      "result"
+    ],
+    [
+      "self",
+      "connection_id",
+      "payload",
+      "chunk"
+    ]
+  ],
+  "constants": [
+    "data_dir",
+    "authority_url",
+    "read_body",
+    "bind_host",
+    "owner_timeout",
+    "authority",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        {}
+      ]
+    },
+    "host",
+    "connections",
+    "cancelled_connections",
+    "threading",
+    "RLock",
+    "lock",
+    "timer",
+    "resolve_local_source",
+    "CollaborationMediaGateway",
+    "relay",
+    "transfer_asset",
+    "<lambda>",
+    "CollaborationControlService.__init__.<locals>.<lambda>",
+    {
+      "_type": "tuple",
+      "items": [
+        "local_asset",
+        "is_host"
+      ]
+    },
+    "media",
+    "UploadJobs",
+    "uploads",
+    "atexit",
+    "CollaborationService",
+    "local_asset",
+    "self",
+    {
+      "_type": "tuple",
+      "items": [
+        "hosting"
+      ]
+    },
+    "materialize",
+    "AuthorityClient",
+    "secrets",
+    "token_urlsafe",
+    {
+      "_type": "tuple",
+      "items": [
+        32
+      ]
+    },
+    "require",
+    "valid_id",
+    "INVALID_CLIENT",
+    "协作连接身份无效",
+    "items",
+    "time",
+    "monotonic",
+    "CONNECTION_CLOSED",
+    "此协作连接已取消",
+    410,
+    "CONNECTION_BUSY",
+    "此协作连接已存在",
+    409,
+    "_available_connection_id",
+    "validate_endpoint",
+    "get_authority",
+    "ticket",
+    "hostId",
+    "verify",
+    "CONNECTION_LIMIT",
+    "请先结束已有协作连接",
+    "endpoint",
+    "identity",
+    "proof",
+    "actorId",
+    "hosting",
+    "presenceLock",
+    "proofLock",
+    "lastActivity",
+    {
+      "_type": "tuple",
+      "items": [
+        "presence",
+        "events",
+        "graph",
+        "media"
+      ]
+    },
+    "Lock",
+    "PinnedTransport",
+    "lanes",
+    "connectionId",
+    "HOST_BUSY",
+    "本机已有开房，请先结束现有协作",
+    "CanvasHost",
+    {
+      "_type": "tuple",
+      "items": [
+        "bind_host",
+        "replace_port"
+      ]
+    },
+    "_connection",
+    "descriptor",
+    "own_ticket",
+    {
+      "_type": "tuple",
+      "items": [
+        "hosting",
+        "ticket",
+        "connection_id"
+      ]
+    },
+    "_watch",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "pinned_request",
+    "/api/collaboration/v1/info",
+    {
+      "_type": "tuple",
+      "items": [
+        "hostId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "protocol"
+      ]
+    },
+    "PROTOCOL",
+    {
+      "_type": "tuple",
+      "items": [
+        "documentSchema"
+      ]
+    },
+    "VERSION",
+    "VERSION_MISMATCH",
+    "双方协作协议或文档格式不兼容，请更新画布并索取新邀请",
+    426,
+    "key",
+    {
+      "_type": "tuple",
+      "items": [
+        "connection_id"
+      ]
+    },
+    "host_id",
+    "token_hex",
+    {
+      "_type": "tuple",
+      "items": [
+        16
+      ]
+    },
+    "rpc",
+    "actor",
+    "action",
+    "rooms",
+    "clientId",
+    {
+      "_type": "tuple",
+      "items": [
+        "binary"
+      ]
+    },
+    "HOST_OFFLINE",
+    "连接已结束，请重新开房或加入",
+    "closed",
+    "房主已停止开房",
+    "last_owner_activity",
+    {
+      "_type": "tuple",
+      "items": [
+        "clientId"
+      ]
+    },
+    "协作客户端身份无效",
+    {
+      "_type": "tuple",
+      "items": [
+        "action"
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        "events",
+        "presence"
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        "assetInfo",
+        "assetGet",
+        "assetPut"
+      ]
+    },
+    "graph",
+    "connection",
+    "expiresAt",
+    90,
+    "/api/collaboration/v1/asset",
+    "/api/collaboration/v1/rpc",
+    "presence",
+    3,
+    20,
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout",
+        "transport",
+        "binary"
+      ]
+    },
+    "disconnect",
+    300,
+    "pop",
+    "values",
+    "discard",
+    "_stop_host",
+    {
+      "disconnected": true
+    },
+    "ROOM_FORBIDDEN",
+    "只能登记房主本机素材",
+    403,
+    "assetInfo",
+    "roomId",
+    {
+      "_type": "tuple",
+      "items": [
+        "roomId"
+      ]
+    },
+    "hashes",
+    {
+      "_type": "tuple",
+      "items": [
+        "source",
+        ""
+      ]
+    },
+    "lstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": [
+            "data/assets/_hosted/",
+            "data/assets/_deferred/"
+          ]
+        }
+      ]
+    },
+    "info",
+    {
+      "_type": "tuple",
+      "items": [
+        "path"
+      ]
+    },
+    "INVALID_ASSET",
+    "请先读取其他联机画布的素材",
+    "register_local_asset",
+    "cancel",
+    "Timer",
+    5,
+    "_check_owner",
+    "daemon",
+    "start",
+    "now",
+    "clear",
+    "bindings",
+    "PATH",
+    "ipaddress",
+    "ip_address",
+    "client_address",
+    "is_loopback",
+    "LOCAL_ONLY",
+    "仅本机可以管理协作连接",
+    "headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "Origin"
+      ]
+    },
+    "null",
+    "urllib",
+    "parse",
+    "urlsplit",
+    "hostname",
+    {
+      "_type": "frozenset",
+      "items": [
+        "localhost",
+        "127.0.0.1",
+        "::1"
+      ]
+    },
+    "不允许此网页管理协作",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "application/json"
+      ]
+    },
+    "INVALID_REQUEST",
+    "需要 JSON 请求",
+    415,
+    "REQUEST_LIMIT",
+    "协作请求过大",
+    413,
+    "json",
+    "loads",
+    "请求无效",
+    {
+      "_type": "frozenset",
+      "items": [
+        "start",
+        "connect"
+      ]
+    },
+    "画布界面与本机服务版本不兼容，请完整更新并重启画布",
+    {
+      "_type": "tuple",
+      "items": [
+        "identityToken",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "connectionId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "replacePort"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "connection_id",
+        "replace_port"
+      ]
+    },
+    "connect",
+    {
+      "_type": "tuple",
+      "items": [
+        "endpoint"
+      ]
+    },
+    "list",
+    "list_rooms",
+    {
+      "_type": "tuple",
+      "items": [
+        "payload"
+      ]
+    },
+    "registerAsset",
+    "register_asset",
+    "startUpload",
+    "uploadStatus",
+    "status",
+    {
+      "_type": "tuple",
+      "items": [
+        "jobId"
+      ]
+    },
+    "bindMedia",
+    "bind",
+    "CollaborationError",
+    {
+      "_type": "tuple",
+      "items": [
+        "INVALID_REQUEST",
+        "不支持的本地协作操作"
+      ]
+    },
+    "kind",
+    "json_ok",
+    "data",
+    {
+      "success": true
+    },
+    "success",
+    "code",
+    "message",
+    "details",
+    {
+      "_type": "tuple",
+      "items": [
+        "ValueError",
+        "TypeError",
+        "KeyError"
+      ]
+    },
+    {
+      "kind": "json_ok",
+      "data": {
+        "success": false,
+        "code": "INVALID_REQUEST",
+        "message": "协作请求格式无效"
+      }
+    },
+    {
+      "kind": "json_ok",
+      "data": {
+        "success": false,
+        "code": "HOST_UNAVAILABLE",
+        "message": "本机开房失败，请检查运行环境和端口权限"
+      }
+    },
+    "Loopback control/proxy. Peers reach only CanvasHost, never the main local API.",
+    "origin",
+    "has_location",
+    "urllib.parse",
+    "authority_client",
+    {
+      "_type": "tuple",
+      "items": [
+        "AuthorityClient"
+      ]
+    },
+    "document",
+    {
+      "_type": "tuple",
+      "items": [
+        "CollaborationError",
+        "PROTOCOL",
+        "VERSION",
+        "require",
+        "valid_id"
+      ]
+    },
+    "host_server",
+    {
+      "_type": "tuple",
+      "items": [
+        "CanvasHost"
+      ]
+    },
+    "network",
+    {
+      "_type": "tuple",
+      "items": [
+        "PinnedTransport",
+        "pinned_request",
+        "validate_endpoint"
+      ]
+    },
+    "room_service",
+    {
+      "_type": "tuple",
+      "items": [
+        "CollaborationService"
+      ]
+    },
+    "media_gateway",
+    {
+      "_type": "tuple",
+      "items": [
+        "CollaborationMediaGateway"
+      ]
+    },
+    "upload_jobs",
+    {
+      "_type": "tuple",
+      "items": [
+        "UploadJobs"
+      ]
+    },
+    "backend.services.canvas_collaboration.control_service",
+    "CollaborationControlService",
+    "__qualname__",
+    "/api/v2/collaboration/control",
+    "0.0.0.0",
+    180,
+    "CollaborationControlService.<lambda>",
+    "CollaborationControlService.__init__",
+    "CollaborationControlService.get_authority",
+    "CollaborationControlService._available_connection_id",
+    {
+      "hosting": false,
+      "ticket": null,
+      "connection_id": null
+    },
+    "CollaborationControlService._connection",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    {
+      "replace_port": false
+    },
+    "CollaborationControlService.start",
+    "CollaborationControlService.connect",
+    "CollaborationControlService.list_rooms",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "bytes",
+          "hex": "",
+          "size": 0
+        }
+      ]
+    },
+    "CollaborationControlService.transfer_asset",
+    {
+      "binary": null
+    },
+    "CollaborationControlService.relay",
+    "CollaborationControlService.disconnect",
+    "CollaborationControlService.register_asset",
+    "CollaborationControlService._watch",
+    "CollaborationControlService._check_owner",
+    "CollaborationControlService._stop_host",
+    "CollaborationControlService.close",
+    "handle_post",
+    "CollaborationControlService.handle_post",
+    "backend/services/canvas_collaboration/control_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        "_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "connection",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "room",
+        "key",
+        "self"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "source",
+        "self"
+      ]
+    },
+    "<module backend.services.canvas_collaboration.control_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data_dir",
+        "authority_url",
+        "read_body",
+        "bind_host",
+        "owner_timeout",
+        "resolve_local_source"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "connection_id",
+        "key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "now",
+        "key",
+        "connection"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "endpoint",
+        "identity_token",
+        "hosting",
+        "ticket",
+        "connection_id",
+        "key",
+        "authority",
+        "proof",
+        "identity"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "host",
+        "key",
+        "connection",
+        "_",
+        "transport"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "connection",
+        "_",
+        "transport",
+        "key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "endpoint",
+        "identity_token",
+        "connection_id",
+        "key",
+        "info",
+        "result"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "connection_id",
+        "connection",
+        "_",
+        "transport"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "origin",
+        "raw",
+        "data",
+        "action",
+        "result",
+        "error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "identity_token",
+        "client_id",
+        "authority",
+        "host_id",
+        "proof",
+        "identity",
+        "rooms"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "connection_id",
+        "data",
+        "connection",
+        "host",
+        "path",
+        "physical"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "connection_id",
+        "payload",
+        "binary",
+        "connection",
+        "action",
+        "lane",
+        "lane_lock",
+        "transport"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "identity_token",
+        "connection_id",
+        "replace_port",
+        "key",
+        "host",
+        "result"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "connection_id",
+        "payload",
+        "chunk"
+      ]
+    }
+  ]
+}

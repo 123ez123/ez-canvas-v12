@@ -1,0 +1,23 @@
+# Forensic signature reconstruction from shipped Nuitka binary.
+# NOT the original source. Types/default values were not recovered.
+
+# native 0x000000010065c138 | locals: 
+def source_mime(path): ...
+
+# native 0x000000010065ce14 | locals: 
+def validate_media(size, mime): ...
+
+# native 0x000000010065d804 | locals: hasher, source, block
+def file_hash(path): ...
+
+# native 0x000000010065f178 | locals: record, stat
+def asset_source(db, directory, room, key): ...
+
+# native 0x0000000100660190 | locals: stat, mime
+def describe_source(path): ...
+
+# native 0x0000000100660e28 | locals: stat, mime, previous, key, after, occupied
+def register_source(db, room, path, prepared): ...
+
+# native 0x0000000100662a18 | locals: room, key, action, target, partial, record, offset, source, length, chunk, size, mime, current, occupied, output
+def transfer_asset(db, directory, data): ...

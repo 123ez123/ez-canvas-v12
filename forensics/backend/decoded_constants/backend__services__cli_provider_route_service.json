@@ -1,0 +1,214 @@
+{
+  "module": "backend.services.cli_provider_route_service",
+  "declared_count": 60,
+  "decoded_count": 60,
+  "decoded_bytes": 1101,
+  "chunk_size": 1102,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "",
+      ""
+    ],
+    [
+      "/"
+    ],
+    [
+      "stream"
+    ],
+    [
+      "login",
+      "logout"
+    ],
+    [
+      "self",
+      "service"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "cls",
+      "body",
+      "data"
+    ],
+    [
+      "cls",
+      "path",
+      "prefix",
+      "parts"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "exc",
+      "provider",
+      "action"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "body",
+      "data",
+      "error",
+      "result",
+      "exc",
+      "provider",
+      "action"
+    ]
+  ],
+  "constants": [
+    "service",
+    "kind",
+    "json_ok",
+    "data",
+    "json_err",
+    "code",
+    "message",
+    "json",
+    "loads",
+    "JSONDecodeError",
+    "_json_err",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid JSON"
+      ]
+    },
+    "_BASE_PATH",
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        ""
+      ]
+    },
+    "strip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "/status",
+    "_json_ok",
+    "get_statuses",
+    500,
+    "_provider_action",
+    "models",
+    "get_models",
+    400,
+    504,
+    "/generate-text",
+    "_parse_json_object",
+    "generate_text",
+    {
+      "_type": "tuple",
+      "items": [
+        "stream"
+      ]
+    },
+    "/generate-image",
+    "generate_image",
+    {
+      "_type": "tuple",
+      "items": [
+        "login",
+        "logout"
+      ]
+    },
+    "login",
+    "start_login",
+    "logout",
+    "origin",
+    "has_location",
+    "backend.services.cli_provider_route_service",
+    "CliProviderRouteService",
+    "__qualname__",
+    "/api/v2/cli-providers",
+    "CliProviderRouteService.__init__",
+    "CliProviderRouteService._json_ok",
+    "CliProviderRouteService._json_err",
+    "CliProviderRouteService._parse_json_object",
+    "CliProviderRouteService._provider_action",
+    "handle_get",
+    "CliProviderRouteService.handle_get",
+    "handle_post",
+    "CliProviderRouteService.handle_post",
+    "backend/services/cli_provider_route_service.py",
+    "<module backend.services.cli_provider_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "service"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "body",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "path",
+        "prefix",
+        "parts"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "exc",
+        "provider",
+        "action"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "body",
+        "data",
+        "error",
+        "result",
+        "exc",
+        "provider",
+        "action"
+      ]
+    }
+  ]
+}

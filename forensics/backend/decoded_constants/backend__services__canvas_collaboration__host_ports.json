@@ -1,0 +1,320 @@
+{
+  "module": "backend.services.canvas_collaboration.host_ports",
+  "declared_count": 77,
+  "decoded_count": 77,
+  "decoded_bytes": 1553,
+  "chunk_size": 1554,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "SystemRoot",
+      "C:\\Windows"
+    ],
+    [
+      "timeout",
+      "creationflags"
+    ],
+    [
+      "oem",
+      "replace"
+    ],
+    [
+      "errors"
+    ],
+    [
+      "net.inet.ip.portrange.first",
+      "net.inet.ip.portrange.last"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "CollaborationError"
+    ],
+    [
+      ".0",
+      "key"
+    ],
+    [
+      ".0",
+      "owner"
+    ],
+    [
+      "server_type",
+      "handler",
+      "bind_host",
+      "saved_port",
+      "replace_port",
+      "error",
+      "port"
+    ],
+    [
+      "exclude",
+      "low",
+      "high",
+      "ports"
+    ],
+    [
+      "output",
+      "values",
+      "start",
+      "count",
+      "source"
+    ],
+    [
+      "port",
+      "owners",
+      "pids",
+      "line",
+      "fields",
+      "row",
+      "label",
+      "message",
+      "error"
+    ],
+    [
+      "tool",
+      "arguments",
+      "executable"
+    ]
+  ],
+  "constants": [
+    "join",
+    "environ",
+    {
+      "_type": "tuple",
+      "items": [
+        "SystemRoot",
+        "C:\\Windows"
+      ]
+    },
+    "System32",
+    ".exe",
+    "subprocess",
+    "check_output",
+    3,
+    "CREATE_NO_WINDOW",
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout",
+        "creationflags"
+      ]
+    },
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "oem",
+        "replace"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "errors"
+      ]
+    },
+    "/proc/sys/net/ipv4/ip_local_port_range",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "net.inet.ip.portrange.first",
+        "net.inet.ip.portrange.last"
+      ]
+    },
+    "/usr/sbin/sysctl",
+    "-n",
+    {
+      "_type": "tuple",
+      "items": [
+        3
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    "<genexpr>",
+    "dynamic_port_range.<locals>.<genexpr>",
+    "dynamic_port_range",
+    "SubprocessError",
+    "CollaborationError",
+    {
+      "_type": "tuple",
+      "items": [
+        "HOST_PORT_UNAVAILABLE",
+        "无法读取系统动态端口范围，请重试；原邀请保留",
+        503
+      ]
+    },
+    {
+      "_type": "range",
+      "items": [
+        20000,
+        30000,
+        1
+      ]
+    },
+    "random",
+    "SystemRandom",
+    "shuffle",
+    "、",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        3,
+        null
+      ]
+    },
+    "协作端口 ",
+    " 不可用",
+    "，当前占用：",
+    "，可能被占用或受系统限制",
+    "HOST_PORT_BUSY",
+    "；可重试或更换端口，原邀请保留",
+    409,
+    "port",
+    "owners",
+    "details",
+    "（PID ",
+    "pid",
+    "）",
+    "port_conflict.<locals>.<genexpr>",
+    "port_conflict",
+    "candidate_ports",
+    "server_type",
+    "bind_host",
+    "handler",
+    "errno",
+    {
+      "_type": "frozenset",
+      "items": [
+        10048,
+        98,
+        13,
+        48,
+        10013
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "HOST_PORT_UNAVAILABLE",
+        "没有可用的协作端口，请检查端口权限后重试；原邀请保留",
+        503
+      ]
+    },
+    "Stable host ports and best-effort local conflict diagnostics; never stop peers.",
+    "origin",
+    "has_location",
+    "csv",
+    "io",
+    "os",
+    "re",
+    "sys",
+    "document",
+    {
+      "_type": "tuple",
+      "items": [
+        "CollaborationError"
+      ]
+    },
+    "system_output",
+    {
+      "_type": "tuple",
+      "items": [
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        false
+      ]
+    },
+    "bind_host_server",
+    "backend/services/canvas_collaboration/host_ports.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "owner"
+      ]
+    },
+    "<module backend.services.canvas_collaboration.host_ports>",
+    {
+      "_type": "tuple",
+      "items": [
+        "server_type",
+        "handler",
+        "bind_host",
+        "saved_port",
+        "replace_port",
+        "error",
+        "port"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exclude",
+        "low",
+        "high",
+        "ports"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "output",
+        "values",
+        "start",
+        "count",
+        "source"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "port",
+        "owners",
+        "pids",
+        "line",
+        "fields",
+        "row",
+        "label",
+        "message",
+        "error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "tool",
+        "arguments",
+        "executable"
+      ]
+    }
+  ]
+}

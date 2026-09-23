@@ -1,0 +1,439 @@
+{
+  "module": "backend.services.custom_provider_documentation_transport",
+  "declared_count": 111,
+  "decoded_count": 111,
+  "decoded_bytes": 2708,
+  "chunk_size": 2709,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "resolve_addresses"
+    ],
+    [
+      "apiUrl",
+      "documentationUrl"
+    ],
+    [
+      "method",
+      "headers"
+    ],
+    [
+      "timeout"
+    ],
+    [
+      "Content-Length"
+    ],
+    [
+      "Content-Type"
+    ],
+    [
+      "\"'"
+    ],
+    [
+      "replace"
+    ],
+    [
+      "errors"
+    ],
+    [
+      "utf-8",
+      "replace"
+    ],
+    [
+      "text"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "url"
+    ],
+    [
+      "source"
+    ],
+    [
+      "",
+      "apifox_site_index"
+    ],
+    [
+      "fingerprint"
+    ],
+    [
+      "contentType"
+    ],
+    [
+      "max_workers"
+    ],
+    [
+      "ThreadPoolExecutor",
+      "as_completed"
+    ],
+    [
+      "outbound_http_transport"
+    ],
+    [
+      "normalize_remote_proxy_url"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "detail_urls",
+      "detail_by_id",
+      "max_workers",
+      "executor",
+      "future_keys",
+      "future",
+      "cache_key"
+    ],
+    [
+      "self",
+      "url",
+      "timeout",
+      "normalized",
+      "error",
+      "request",
+      "opener",
+      "response",
+      "length",
+      "raw",
+      "content_type",
+      "exc",
+      "charset_match",
+      "charset",
+      "text"
+    ],
+    [
+      "cls",
+      "prepared_document",
+      "documentation_url",
+      "text",
+      "url",
+      "expected_url",
+      "source",
+      "fingerprint"
+    ],
+    [
+      "self",
+      "req",
+      "fp",
+      "code",
+      "msg",
+      "headers",
+      "newurl"
+    ]
+  ],
+  "constants": [
+    "normalize_remote_proxy_url",
+    "strip",
+    "_resolve_host_addresses",
+    {
+      "_type": "tuple",
+      "items": [
+        "resolve_addresses"
+      ]
+    },
+    "replace",
+    {
+      "_type": "tuple",
+      "items": [
+        "apiUrl",
+        "documentationUrl"
+      ]
+    },
+    "urllib",
+    "request",
+    "Request",
+    {
+      "_type": "tuple",
+      "items": [
+        "GET",
+        {
+          "Accept": "application/json, application/yaml, text/yaml, text/plain, text/html;q=0.8",
+          "User-Agent": "AI-CanvasPro/CustomProviderDocumentation"
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "method",
+        "headers"
+      ]
+    },
+    "outbound_http_transport",
+    "build_opener",
+    "_NoRedirectHandler",
+    {
+      "_type": "tuple",
+      "items": [
+        "timeout"
+      ]
+    },
+    "headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Length"
+      ]
+    },
+    "_MAX_DOCUMENT_BYTES",
+    "API documentation is too large",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "error",
+    "HTTPError",
+    "code",
+    300,
+    400,
+    "API documentation redirects are not allowed; use the final URL",
+    "documentation endpoint returned HTTP ",
+    "re",
+    "search",
+    "charset=([^;\\s]+)",
+    "content_type",
+    "IGNORECASE",
+    "group",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "\"'"
+      ]
+    },
+    "utf-8",
+    "raw",
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "replace"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "errors"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8",
+        "replace"
+      ]
+    },
+    "url",
+    "contentType",
+    "text",
+    "preparedDocument must be an object",
+    {
+      "_type": "tuple",
+      "items": [
+        "text"
+      ]
+    },
+    "Prepared API documentation text is required",
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "Prepared API documentation is too large",
+    {
+      "_type": "tuple",
+      "items": [
+        "url"
+      ]
+    },
+    "Prepared API documentation URL does not match documentationUrl",
+    {
+      "_type": "tuple",
+      "items": [
+        "source"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "",
+        "apifox_site_index"
+      ]
+    },
+    "Unsupported prepared API documentation source",
+    {
+      "_type": "tuple",
+      "items": [
+        "fingerprint"
+      ]
+    },
+    "_fingerprint",
+    "Prepared API documentation fingerprint does not match its text",
+    {
+      "_type": "tuple",
+      "items": [
+        "contentType"
+      ]
+    },
+    "text/plain",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        160,
+        null
+      ]
+    },
+    "min",
+    "_APIFOX_DETAIL_FETCH_CONCURRENCY",
+    "ThreadPoolExecutor",
+    {
+      "_type": "tuple",
+      "items": [
+        "max_workers"
+      ]
+    },
+    "items",
+    "executor",
+    "submit",
+    "self",
+    "_fetch_document",
+    "_DEFAULT_TIMEOUT_SECONDS",
+    "as_completed",
+    "_json_response_data",
+    "result",
+    "detail_by_id",
+    "URLError",
+    "origin",
+    "has_location",
+    "concurrent.futures",
+    {
+      "_type": "tuple",
+      "items": [
+        "ThreadPoolExecutor",
+        "as_completed"
+      ]
+    },
+    "urllib.error",
+    "urllib.request",
+    "backend.services",
+    {
+      "_type": "tuple",
+      "items": [
+        "outbound_http_transport"
+      ]
+    },
+    "backend.services.remote_url_guard",
+    {
+      "_type": "tuple",
+      "items": [
+        "normalize_remote_proxy_url"
+      ]
+    },
+    "HTTPRedirectHandler",
+    "__prepare__",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.custom_provider_documentation_transport",
+    "__qualname__",
+    "redirect_request",
+    "_NoRedirectHandler.redirect_request",
+    "__orig_bases__",
+    "CustomProviderDocumentationTransport",
+    "_fetch_remote_document",
+    "CustomProviderDocumentationTransport._fetch_remote_document",
+    "_prepare_remote_document_snapshot",
+    "CustomProviderDocumentationTransport._prepare_remote_document_snapshot",
+    "_fetch_apifox_detail_documents",
+    "CustomProviderDocumentationTransport._fetch_apifox_detail_documents",
+    "backend/services/custom_provider_documentation_transport.py",
+    "<module backend.services.custom_provider_documentation_transport>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "detail_urls",
+        "detail_by_id",
+        "max_workers",
+        "executor",
+        "future_keys",
+        "future",
+        "cache_key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "url",
+        "timeout",
+        "normalized",
+        "error",
+        "request",
+        "opener",
+        "response",
+        "length",
+        "raw",
+        "content_type",
+        "exc",
+        "charset_match",
+        "charset",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "prepared_document",
+        "documentation_url",
+        "text",
+        "url",
+        "expected_url",
+        "source",
+        "fingerprint"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "req",
+        "fp",
+        "code",
+        "msg",
+        "headers",
+        "newurl"
+      ]
+    }
+  ]
+}

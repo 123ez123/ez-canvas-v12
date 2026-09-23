@@ -1,0 +1,58 @@
+MODULE: backend.services.custom_provider_media_contract
+CHUNK_SIZE: 858
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/custom_provider_media_contract.py
+
+CONSTANT STRINGS:
+image
+strip
+video
+audio
+<genexpr>
+safe_asset_input_kinds.<locals>.<genexpr>
+formFields
+items
+model
+purpose
+Shared declarative media field vocabulary and upload form constants.
+origin
+has_location
+image_url
+image_urls
+images
+input_image
+input_images
+reference_image
+reference_images
+first_frame_image
+last_frame_image
+inputImages
+video_url
+video_urls
+videos
+input_video
+input_videos
+reference_video
+reference_videos
+inputVideos
+audio_url
+audio_urls
+audios
+input_audio
+input_audios
+reference_audio
+reference_audios
+inputAudios
+MEDIA_PROPERTIES
+safe_asset_input_kinds
+asset_form_fields
+backend/services/custom_provider_media_contract.py
+.0
+value
+<module backend.services.custom_provider_media_contract>
+upload
+fields
+values

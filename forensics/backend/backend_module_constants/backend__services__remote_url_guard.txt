@@ -1,0 +1,75 @@
+MODULE: backend.services.remote_url_guard
+CHUNK_SIZE: 1122
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/remote_url_guard.py
+
+CONSTANT STRINGS:
+strip
+[]
+rstrip
+.aipaddress
+ip_address
+_parse_ip_address
+is_global
+PROXY_FAKE_IP_NETWORKS
+ip
+version
+<genexpr>
+is_proxy_fake_ip_address.<locals>.<genexpr>
+w:u_is_numeric_ipv4_literal_variant.<locals>.<genexpr>
+isdigit
+socket
+getaddrinfo
+addresses
+uMissing apiUrl
+urllib
+parse
+urlsplit
+uInvalid apiUrl
+scheme
+http
+https
+username
+password
+_normalize_host
+hostname
+localhost
+endswith
+.localhost
+uBlocked private/reserved apiUrl
+port
+_is_numeric_ipv4_literal_variant
+resolve_host_addresses
+uUnable to resolve apiUrl host
+is_proxy_fake_ip_address
+_is_blocked_ip_address
+origin
+has_location
+urllib.parse
+ip_network
+198.18.0.0/15
+fdfe:dcba:9876::/64
+2001::/64
+resolve_addresses
+nanormalize_remote_proxy_url
+backend/services/remote_url_guard.py
+.0
+part
+network
+<module backend.services.remote_url_guard>
+value
+host
+text
+parts
+raw_url
+api_url
+parsed
+host_ip
+resolver
+address
+service_port
+infos
+info

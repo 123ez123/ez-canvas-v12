@@ -1,0 +1,72 @@
+MODULE: backend.services.canvas_collaboration.edit_leases
+CHUNK_SIZE: 1292
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_collaboration/edit_leases.py
+
+CONSTANT STRINGS:
+nodeIds
+editId
+require
+valid_id
+INVALID_REQUEST
+leases
+setdefault
+<lambda>
+update_edit_lease.<locals>.<lambda>
+action
+endEdit
+presence
+actorId
+revision
+geometryRevision
+owned
+locks
+pop
+live_presence
+role
+viewer
+ROLE_FORBIDDEN
+json
+loads
+document
+nodes
+clock
+INVALID_DOCUMENT
+expiresAt
+NODE_BUSY
+db
+execute
+SELECT actor,client FROM jobs WHERE room=? AND node=? AND status='running'
+room
+fetchone
+actor
+client
+TASK_BUSY
+clientId
+edit_id
+now
+documentRevision
+<genexpr>
+update_edit_lease.<locals>.<genexpr>
+items
+editing
+Short-lived, atomic editing reservations; selection never grants ownership.
+origin
+has_location
+update_edit_lease
+renew_edit_leases
+backend/services/canvas_collaboration/edit_leases.py
+.0
+key
+lease
+<module backend.services.canvas_collaboration.edit_leases>
+service
+member
+entry
+data
+ids
+person
+job

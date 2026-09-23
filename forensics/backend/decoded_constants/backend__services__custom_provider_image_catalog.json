@@ -1,0 +1,574 @@
+{
+  "module": "backend.services.custom_provider_image_catalog",
+  "declared_count": 163,
+  "decoded_count": 163,
+  "decoded_bytes": 2689,
+  "chunk_size": 2690,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "convert_charrefs"
+    ],
+    [
+      "td",
+      "th"
+    ],
+    [
+      "公开 model",
+      "model",
+      "模型",
+      "模型 id",
+      "model id"
+    ],
+    [
+      "model"
+    ],
+    [
+      "capabilities"
+    ],
+    [
+      "aspect_ratio"
+    ],
+    [
+      "size_by_ratio"
+    ],
+    [
+      "images"
+    ],
+    [
+      "quality"
+    ],
+    [
+      "resolution"
+    ],
+    [
+      "text",
+      ""
+    ],
+    [
+      "/images/generations",
+      "/images/edits",
+      "multipart",
+      "data[].url",
+      "data[].b64_json"
+    ],
+    [
+      "/"
+    ],
+    [
+      "endpoint",
+      "requestEncoding"
+    ],
+    [
+      "image"
+    ],
+    [
+      "baseUrl",
+      ""
+    ],
+    [
+      "sort_keys"
+    ],
+    [
+      "kind"
+    ],
+    [
+      "HTMLParser"
+    ],
+    [
+      ".0",
+      "model",
+      "service",
+      "ids"
+    ],
+    [
+      ".0",
+      "ratio",
+      "sizes"
+    ],
+    [
+      ".0",
+      "v"
+    ],
+    [
+      ".0",
+      "marker",
+      "text"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "__class__"
+    ],
+    [
+      "service",
+      "bundle",
+      "catalog",
+      "url",
+      "profiles",
+      "ids",
+      "compiled",
+      "summary"
+    ],
+    [
+      "text",
+      "parser",
+      "names",
+      "table",
+      "header",
+      "row"
+    ],
+    [
+      "self",
+      "text"
+    ],
+    [
+      "self",
+      "tag"
+    ],
+    [
+      "self",
+      "tag",
+      "attrs"
+    ],
+    [
+      "payload",
+      "rows",
+      "entries",
+      "row",
+      "name",
+      "caps",
+      "ratios",
+      "sizes",
+      "quality",
+      "resolution"
+    ],
+    [
+      "catalog",
+      "base_url",
+      "text",
+      "prefix",
+      "profiles",
+      "entry",
+      "properties",
+      "profile",
+      "edit"
+    ]
+  ],
+  "constants": [
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "convert_charrefs"
+      ]
+    },
+    "tables",
+    "table",
+    "row",
+    "cell",
+    "tr",
+    {
+      "_type": "tuple",
+      "items": [
+        "td",
+        "th"
+      ]
+    },
+    "append",
+    "/images/generations",
+    "_ModelTableParser",
+    "feed",
+    "strip",
+    "casefold",
+    {
+      "_type": "tuple",
+      "items": [
+        "公开 model",
+        "model",
+        "模型",
+        "模型 id",
+        "model id"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        1,
+        null,
+        null
+      ]
+    },
+    "re",
+    "fullmatch",
+    "[^\\s<>]{1,192}",
+    "names",
+    "data",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        500,
+        null
+      ]
+    },
+    "id",
+    {
+      "_type": "tuple",
+      "items": [
+        "model"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "capabilities"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "aspect_ratio"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "size_by_ratio"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "images"
+      ]
+    },
+    "images",
+    64,
+    {
+      "_type": "tuple",
+      "items": [
+        "quality"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "resolution"
+      ]
+    },
+    "entries",
+    "model",
+    "ratios",
+    "sizes",
+    "quality",
+    "resolution",
+    "[1-9]\\d?:[1-9]\\d?",
+    "[1-9]\\d{1,4}x[1-9]\\d{1,4}",
+    "<genexpr>",
+    "image_capabilities.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "text",
+        ""
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "/images/generations",
+        "/images/edits",
+        "multipart",
+        "data[].url",
+        "data[].b64_json"
+      ]
+    },
+    "urllib",
+    "parse",
+    "urlsplit",
+    "rstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "imageEntries",
+    "prompt",
+    {
+      "type": "string"
+    },
+    "aspect_ratio",
+    "string",
+    "enum",
+    "default",
+    "size",
+    "values",
+    "modelIds",
+    "kinds",
+    "image",
+    "method",
+    "POST",
+    "endpoint",
+    "prefix",
+    "requestEncoding",
+    "application/json",
+    "requestSchema",
+    "object",
+    "required",
+    "properties",
+    "fixedParams",
+    {
+      "n": 1
+    },
+    "responsePaths",
+    "data[].url",
+    "responseBase64",
+    {
+      "dataPaths": [
+        "data[].b64_json"
+      ],
+      "defaultMimeType": "image/png"
+    },
+    "uiMappings",
+    "parameters",
+    "role",
+    "dimension",
+    "dimensionValues",
+    "imageSize",
+    "aspectRatio",
+    "requestValue",
+    "profiles",
+    "json",
+    "loads",
+    "dumps",
+    "update",
+    "/images/edits",
+    "multipart/form-data",
+    {
+      "_type": "tuple",
+      "items": [
+        "endpoint",
+        "requestEncoding"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "image"
+      ]
+    },
+    "array",
+    "items",
+    {
+      "type": "string",
+      "format": "binary"
+    },
+    "minItems",
+    "maxItems",
+    "text",
+    "image_profiles.<locals>.<genexpr>",
+    "image_profiles",
+    "provider",
+    {
+      "_type": "tuple",
+      "items": [
+        "baseUrl",
+        ""
+      ]
+    },
+    "models",
+    "_compile_profiles",
+    "source",
+    "model-capabilities",
+    "documentationUrl",
+    "fingerprint",
+    "_fingerprint",
+    {
+      "_type": "tuple",
+      "items": [
+        "sort_keys"
+      ]
+    },
+    "specVersion",
+    "image-capabilities",
+    "ok",
+    "needsAgent",
+    "bundle",
+    "analysis",
+    {
+      "mode": "model-capabilities"
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "kind"
+      ]
+    },
+    "service",
+    "_model_upstream_id",
+    "ids",
+    "compile_image_catalog.<locals>.<genexpr>",
+    "Image model tables and explicit per-model /models capabilities.",
+    "origin",
+    "has_location",
+    "urllib.parse",
+    "html.parser",
+    {
+      "_type": "tuple",
+      "items": [
+        "HTMLParser"
+      ]
+    },
+    "HTMLParser",
+    "__prepare__",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.custom_provider_image_catalog",
+    "__qualname__",
+    "_ModelTableParser.__init__",
+    "handle_starttag",
+    "_ModelTableParser.handle_starttag",
+    "handle_data",
+    "_ModelTableParser.handle_data",
+    "handle_endtag",
+    "_ModelTableParser.handle_endtag",
+    "__orig_bases__",
+    "documented_image_models",
+    "image_capabilities",
+    "compile_image_catalog",
+    "backend/services/custom_provider_image_catalog.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "model",
+        "service",
+        "ids"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "ratio",
+        "sizes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "v"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "marker",
+        "text"
+      ]
+    },
+    "<module backend.services.custom_provider_image_catalog>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "service",
+        "bundle",
+        "catalog",
+        "url",
+        "profiles",
+        "ids",
+        "compiled",
+        "summary"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "text",
+        "parser",
+        "names",
+        "table",
+        "header",
+        "row"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "tag"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "tag",
+        "attrs"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "payload",
+        "rows",
+        "entries",
+        "row",
+        "name",
+        "caps",
+        "ratios",
+        "sizes",
+        "quality",
+        "resolution"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "catalog",
+        "base_url",
+        "text",
+        "prefix",
+        "profiles",
+        "entry",
+        "properties",
+        "profile",
+        "edit"
+      ]
+    }
+  ]
+}

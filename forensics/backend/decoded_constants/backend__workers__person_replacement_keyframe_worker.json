@@ -1,0 +1,526 @@
+{
+  "module": "backend.workers.person_replacement_keyframe_worker",
+  "declared_count": 128,
+  "decoded_count": 128,
+  "decoded_bytes": 2577,
+  "chunk_size": 2578,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "TypeError",
+      "ValueError"
+    ],
+    [
+      "bbox"
+    ],
+    [
+      "confidence"
+    ],
+    [
+      "x"
+    ],
+    [
+      "y"
+    ],
+    [
+      "width"
+    ],
+    [
+      "height"
+    ],
+    [
+      "detection"
+    ],
+    [
+      "people"
+    ],
+    [
+      "sharpness"
+    ],
+    [
+      "interpolation"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "target_interval_sec",
+      "max_samples",
+      "leading_offset_sec"
+    ],
+    [
+      "timeSec"
+    ],
+    [
+      "personFound"
+    ],
+    [
+      "selectionScore"
+    ],
+    [
+      ".0",
+      "person"
+    ],
+    [
+      ".0",
+      "existing",
+      "candidate"
+    ],
+    [
+      "candidate",
+      "value",
+      "detection",
+      "people",
+      "visibility",
+      "people_bonus",
+      "sharpness"
+    ],
+    [
+      "value",
+      "fallback",
+      "number"
+    ],
+    [
+      "frame",
+      "cv2_module",
+      "gray",
+      "height",
+      "width",
+      "max_edge",
+      "scale",
+      "variance"
+    ],
+    [
+      "person",
+      "value",
+      "bbox",
+      "confidence",
+      "x",
+      "y",
+      "width",
+      "height",
+      "area_quality",
+      "edge_margin",
+      "edge_quality"
+    ],
+    [
+      "frame",
+      "output_path",
+      "cv2_module",
+      "parent",
+      "encode_options",
+      "success",
+      "encoded"
+    ],
+    [
+      "start_sec",
+      "end_sec",
+      "target_interval_sec",
+      "max_samples",
+      "leading_offset_sec",
+      "start",
+      "end",
+      "duration",
+      "sample_cap",
+      "interval",
+      "last_safe_time",
+      "leading_time",
+      "evenly_spaced_count",
+      "sample_times",
+      "index",
+      "candidate"
+    ],
+    [
+      "candidates",
+      "normalized",
+      "best",
+      "best_score",
+      "candidate",
+      "score",
+      "selected"
+    ],
+    [
+      "video_path",
+      "start_sec",
+      "end_sec",
+      "output_path",
+      "output_fps",
+      "cv2_module",
+      "detect_people",
+      "max_samples",
+      "target_interval_sec",
+      "on_progress",
+      "capture",
+      "start",
+      "end",
+      "fps",
+      "sample_times",
+      "candidates",
+      "index",
+      "timestamp",
+      "readable",
+      "frame",
+      "selected"
+    ]
+  ],
+  "constants": [
+    {
+      "_type": "tuple",
+      "items": [
+        "TypeError",
+        "ValueError"
+      ]
+    },
+    "math",
+    "isfinite",
+    "max",
+    "_finite_number",
+    1e-06,
+    0.1,
+    0.75,
+    "min",
+    0.001,
+    0.01,
+    "ceil",
+    "start",
+    0.5,
+    "duration",
+    "sample_times",
+    "append",
+    "sorted",
+    "candidate",
+    0.0001,
+    "<genexpr>",
+    "build_person_keyframe_sample_times.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "bbox"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "confidence"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "x"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "y"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "width"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "height"
+      ]
+    },
+    "sqrt",
+    0.18,
+    0.04,
+    0.68,
+    0.24,
+    0.08,
+    {
+      "_type": "tuple",
+      "items": [
+        "detection"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "people"
+      ]
+    },
+    0.02,
+    {
+      "_type": "tuple",
+      "items": [
+        "sharpness"
+      ]
+    },
+    0.9,
+    "_person_visibility_score",
+    "_candidate_score.<locals>.<genexpr>",
+    "人物关键帧候选为空",
+    "_candidate_score",
+    "best",
+    "best_score",
+    "personFound",
+    "selectionScore",
+    "cvtColor",
+    "COLOR_BGR2GRAY",
+    "shape",
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        2,
+        null
+      ]
+    },
+    640,
+    640.0,
+    "resize",
+    "round",
+    "INTER_AREA",
+    {
+      "_type": "tuple",
+      "items": [
+        "interpolation"
+      ]
+    },
+    "Laplacian",
+    "gray",
+    "CV_64F",
+    "var",
+    200.0,
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    "IMWRITE_JPEG_QUALITY",
+    92,
+    "imencode",
+    ".jpg",
+    "人物关键帧编码失败",
+    "tofile",
+    "callable",
+    "人物检测函数不可用",
+    "VideoCapture",
+    "isOpened",
+    "无法读取人物关键帧源视频",
+    24.0,
+    "build_person_keyframe_sample_times",
+    {
+      "_type": "tuple",
+      "items": [
+        "target_interval_sec",
+        "max_samples",
+        "leading_offset_sec"
+      ]
+    },
+    "capture",
+    "set",
+    "cv2_module",
+    "CAP_PROP_POS_MSEC",
+    1000.0,
+    "candidates",
+    "timeSec",
+    "frame",
+    "sharpness",
+    "_frame_sharpness",
+    "detection",
+    "detect_people",
+    "on_progress",
+    "release",
+    "select_best_person_keyframe_candidate",
+    "_write_jpeg",
+    {
+      "_type": "tuple",
+      "items": [
+        "timeSec"
+      ]
+    },
+    "keyframeIndex",
+    "keyframeTimeSec",
+    {
+      "_type": "tuple",
+      "items": [
+        "personFound"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "selectionScore"
+      ]
+    },
+    "personDetection",
+    {
+      "frame": {},
+      "people": []
+    },
+    "origin",
+    "has_location",
+    "os",
+    "PERSON_KEYFRAME_TARGET_INTERVAL_SEC",
+    48,
+    "PERSON_KEYFRAME_MAX_SAMPLES_PER_SHOT",
+    96,
+    "PERSON_KEYFRAME_MAX_SAMPLES_WHOLE_VIDEO",
+    {
+      "_type": "tuple",
+      "items": [
+        0.0
+      ]
+    },
+    "target_interval_sec",
+    "max_samples",
+    "leading_offset_sec",
+    0.041666666666666664,
+    "select_person_keyframe",
+    "backend/workers/person_replacement_keyframe_worker.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "person"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "existing",
+        "candidate"
+      ]
+    },
+    "<module backend.workers.person_replacement_keyframe_worker>",
+    {
+      "_type": "tuple",
+      "items": [
+        "candidate",
+        "value",
+        "detection",
+        "people",
+        "visibility",
+        "people_bonus",
+        "sharpness"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "fallback",
+        "number"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "frame",
+        "cv2_module",
+        "gray",
+        "height",
+        "width",
+        "max_edge",
+        "scale",
+        "variance"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "person",
+        "value",
+        "bbox",
+        "confidence",
+        "x",
+        "y",
+        "width",
+        "height",
+        "area_quality",
+        "edge_margin",
+        "edge_quality"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "frame",
+        "output_path",
+        "cv2_module",
+        "parent",
+        "encode_options",
+        "success",
+        "encoded"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "start_sec",
+        "end_sec",
+        "target_interval_sec",
+        "max_samples",
+        "leading_offset_sec",
+        "start",
+        "end",
+        "duration",
+        "sample_cap",
+        "interval",
+        "last_safe_time",
+        "leading_time",
+        "evenly_spaced_count",
+        "sample_times",
+        "index",
+        "candidate"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "candidates",
+        "normalized",
+        "best",
+        "best_score",
+        "candidate",
+        "score",
+        "selected"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "video_path",
+        "start_sec",
+        "end_sec",
+        "output_path",
+        "output_fps",
+        "cv2_module",
+        "detect_people",
+        "max_samples",
+        "target_interval_sec",
+        "on_progress",
+        "capture",
+        "start",
+        "end",
+        "fps",
+        "sample_times",
+        "candidates",
+        "index",
+        "timestamp",
+        "readable",
+        "frame",
+        "selected"
+      ]
+    }
+  ]
+}

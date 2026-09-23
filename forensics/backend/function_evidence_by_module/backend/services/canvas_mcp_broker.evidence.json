@@ -1,0 +1,1451 @@
+{
+  "module": "backend.services.canvas_mcp_broker",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/canvas_mcp_broker.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "Canvas MCP is reconnecting. Keep the canvas app open and retry shortly.",
+      "CanvasMcpBroker.poll.<locals>.<genexpr>",
+      "Read an earlier request receipt. Pending does not mean failed. Never resubmit an uncertain generation; query its requestId.",
+      "This request belongs to an earlier canvas session. Inspect that canvas; do not replay the operation here.",
+      "This request predates the current session. Inspect the original canvas before issuing a new operation.",
+      "Session closed; execution may already have started. Inspect the original canvas before retrying.",
+      "CanvasMcpBroker.call.<locals>.<genexpr>",
+      "Call canvas_request_status with requestId; do not submit a new operation.",
+      "Session-scoped canvas command mailbox; never executes canvas business logic.",
+      "backend.services.canvas_mcp_broker",
+      "CanvasMcpBroker.__init__",
+      "CanvasMcpBroker._active",
+      "CanvasMcpBroker.authorize",
+      "CanvasMcpBroker.enable",
+      "CanvasMcpBroker._renderer",
+      "CanvasMcpBroker.disable",
+      "CanvasMcpBroker.poll",
+      "CanvasMcpBroker.complete",
+      "CanvasMcpBroker.list_tools",
+      "CanvasMcpBroker.call",
+      "CanvasMcpBroker._receipt",
+      ".0",
+      "<module backend.services.canvas_mcp_broker>"
+    ],
+    "diagnostic_strings": [
+      "isError",
+      "Invalid canvas MCP token",
+      "Invalid renderer identity",
+      "Invalid canvas tool catalog",
+      "Invalid tool",
+      "Invalid or duplicate tool name",
+      "Invalid tool schema",
+      "Read an earlier request receipt. Pending does not mean failed. Never resubmit an uncertain generation; query its requestId.",
+      "required",
+      "errorCode",
+      "error"
+    ],
+    "string_count": 156
+  },
+  "functions": [
+    {
+      "module": "backend.services.canvas_mcp_broker",
+      "function_path": "function__1_bounded_json",
+      "simple_name": "bounded_json",
+      "symbol": "_impl_backend$services$canvas_mcp_broker$$$function__1_bounded_json",
+      "address": "0x000000010076624c",
+      "size_to_next_symbol": 1904,
+      "instruction_lines": 476,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "token",
+        "session"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_broker.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 5,
+        "call": 3,
+        "dict": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$json",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_LONG_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_broker",
+      "function_path": "function__2_tool_result",
+      "simple_name": "tool_result",
+      "symbol": "_impl_backend$services$canvas_mcp_broker$$$function__2_tool_result",
+      "address": "0x0000000100766ae0",
+      "size_to_next_symbol": 1492,
+      "instruction_lines": 373,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "value",
+        "error"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_broker.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "attribute": 1,
+        "call": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$json",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_broker",
+      "function_path": "function__3___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$canvas_mcp_broker$$$function__3___init__",
+      "address": "0x00000001007670b4",
+      "size_to_next_symbol": 2376,
+      "instruction_lines": 594,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "__class__"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpBroker.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_broker.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 9,
+        "exception": 5,
+        "call": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$threading",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$secrets",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592da8",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$threading",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$secrets",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_broker",
+      "function_path": "function__4__active",
+      "simple_name": "_active",
+      "symbol": "_impl_backend$services$canvas_mcp_broker$$$function__4__active",
+      "address": "0x0000000100767c44",
+      "size_to_next_symbol": 1820,
+      "instruction_lines": 455,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "clock",
+        "lease_seconds",
+        "wait_seconds",
+        "reserve_request"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpBroker._active"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_broker.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 3,
+        "call": 2,
+        "subscript": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.canvas_mcp_broker",
+      "function_path": "function__5_authorize",
+      "simple_name": "authorize",
+      "symbol": "_impl_backend$services$canvas_mcp_broker$$$function__5_authorize",
+      "address": "0x0000000100768688",
+      "size_to_next_symbol": 3352,
+      "instruction_lines": 838,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "owner",
+        "session_id",
+        "session"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpBroker.authorize"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_broker.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 9,
+        "attribute": 2,
+        "subscript": 2,
+        "call": 7
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$hmac",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$hmac",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_broker",
+      "function_path": "function__6_enable",
+      "simple_name": "enable",
+      "symbol": "_impl_backend$services$canvas_mcp_broker$$$function__6_enable",
+      "address": "0x0000000100769890",
+      "size_to_next_symbol": 9988,
+      "instruction_lines": 2497,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "owner",
+        "binding",
+        "tools",
+        "allow_generation",
+        "catalog",
+        "tool",
+        "name"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpBroker.enable"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_broker.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 17,
+        "call": 19,
+        "dict": 6,
+        "subscript": 5,
+        "exception": 17,
+        "comparison": 10,
+        "iteration": 4,
+        "string": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 16
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 11
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 6
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 4
+        },
+        {
+          "symbol": "_RICH_COMPARE_GE_CBOOL_LONG_DIGIT",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_LE_CBOOL_LONG_DIGIT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$copy",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$bounded_json",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$secrets",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_broker",
+      "function_path": "function__7__renderer",
+      "simple_name": "_renderer",
+      "symbol": "_impl_backend$services$canvas_mcp_broker$$$function__7__renderer",
+      "address": "0x000000010076c5f4",
+      "size_to_next_symbol": 1592,
+      "instruction_lines": 398,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "request",
+        "payload"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpBroker._renderer"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_broker.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 2,
+        "comparison": 2,
+        "exception": 3,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.canvas_mcp_broker",
+      "function_path": "function__8_disable",
+      "simple_name": "disable",
+      "symbol": "_impl_backend$services$canvas_mcp_broker$$$function__8_disable",
+      "address": "0x000000010076cc2c",
+      "size_to_next_symbol": 3984,
+      "instruction_lines": 996,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "owner",
+        "session_id",
+        "request_id",
+        "result",
+        "session",
+        "request"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpBroker.disable"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_broker.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "exception": 7,
+        "subscript": 3,
+        "comparison": 2,
+        "call": 6,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.canvas_mcp_broker",
+      "function_path": "function__9_poll",
+      "simple_name": "poll",
+      "symbol": "_impl_backend$services$canvas_mcp_broker$$$function__9_poll",
+      "address": "0x000000010076dbbc",
+      "size_to_next_symbol": 7200,
+      "instruction_lines": 1800,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "owner",
+        "session_id",
+        "binding",
+        "wait_seconds",
+        "session",
+        "deadline",
+        "queued",
+        "remaining"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpBroker.poll"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_broker.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "subscript": 5,
+        "exception": 12,
+        "call": 15,
+        "iteration": 4,
+        "string": 2,
+        "comparison": 2,
+        "dict": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$time",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 2
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$time",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$canvas_mcp_broker$$$function__9_poll$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_broker",
+      "function_path": "function__10_complete",
+      "simple_name": "complete",
+      "symbol": "_impl_backend$services$canvas_mcp_broker$$$function__10_complete",
+      "address": "0x00000001007701bc",
+      "size_to_next_symbol": 4812,
+      "instruction_lines": 1203,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "token",
+        "name",
+        "arguments",
+        "session",
+        "request",
+        "args",
+        "key",
+        "fingerprint",
+        "previous",
+        "deadline",
+        "remaining"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpBroker.complete"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_broker.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 12,
+        "subscript": 4,
+        "exception": 11,
+        "comparison": 3,
+        "string": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$bounded_json",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$bounded_json",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$copy",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_broker",
+      "function_path": "function__11_list_tools",
+      "simple_name": "list_tools",
+      "symbol": "_impl_backend$services$canvas_mcp_broker$$$function__11_list_tools",
+      "address": "0x0000000100771488",
+      "size_to_next_symbol": 3740,
+      "instruction_lines": 935,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "token",
+        "tools"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpBroker.list_tools"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_broker.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "exception": 8,
+        "call": 8,
+        "subscript": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$copy",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "_DEEP_COPY_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$copy",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_broker",
+      "function_path": "function__12_call",
+      "simple_name": "call",
+      "symbol": "_impl_backend$services$canvas_mcp_broker$$$function__12_call",
+      "address": "0x0000000100772324",
+      "size_to_next_symbol": 12440,
+      "instruction_lines": 3110,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "value"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpBroker.call"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_broker.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 17,
+        "call": 33,
+        "exception": 27,
+        "subscript": 10,
+        "comparison": 9,
+        "dict": 4,
+        "string": 5,
+        "sequence": 1,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 17
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 12
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 10
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 8
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 8
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 8
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 8
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_GE_CBOOL_LONG_DIGIT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_DICT_GET_ITEM_WITH_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$tool_result",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$time",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$bounded_json",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$copy",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$json",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$canvas_mcp_broker$$$function__12_call$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$secrets",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.canvas_mcp_broker",
+      "function_path": "function__13__receipt",
+      "simple_name": "_receipt",
+      "symbol": "_impl_backend$services$canvas_mcp_broker$$$function__13__receipt",
+      "address": "0x0000000100775bc4",
+      "size_to_next_symbol": 2088,
+      "instruction_lines": 522,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "session"
+      ],
+      "qualname_candidates": [
+        "CanvasMcpBroker._receipt"
+      ],
+      "module_source_paths": [
+        "backend/services/canvas_mcp_broker.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "subscript": 5,
+        "attribute": 2,
+        "call": 3,
+        "exception": 3,
+        "comparison": 1,
+        "string": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$tool_result",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$canvas_mcp_broker$tool_result",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

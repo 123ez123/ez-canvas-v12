@@ -1,0 +1,172 @@
+{
+  "module": "backend.services.custom_provider_catalog",
+  "declared_count": 43,
+  "decoded_count": 43,
+  "decoded_bytes": 1059,
+  "chunk_size": 1060,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "/"
+    ],
+    [
+      "RuntimeError",
+      "ValueError",
+      "OSError"
+    ],
+    [
+      "image-capabilities-unavailable"
+    ],
+    [
+      "documented_image_models",
+      "image_capabilities"
+    ],
+    [
+      "load_video_catalog"
+    ],
+    [
+      "collect_catalog_documents"
+    ],
+    [
+      ".0",
+      "entry"
+    ],
+    [
+      "catalog",
+      "video_available",
+      "entries",
+      "name",
+      "entry"
+    ],
+    [
+      "service",
+      "documentation_url",
+      "base_url",
+      "api_key",
+      "fetch_models",
+      "model_payloads",
+      "document",
+      "warnings",
+      "catalog",
+      "payloads",
+      "entries",
+      "payload"
+    ]
+  ],
+  "constants": [
+    "collect_catalog_documents",
+    "load_video_catalog",
+    "documentationUrl",
+    "warnings",
+    "documented_image_models",
+    "text",
+    "imageModels",
+    "imageEntries",
+    "rstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    "/models",
+    15,
+    {
+      "_type": "tuple",
+      "items": [
+        "RuntimeError",
+        "ValueError",
+        "OSError"
+      ]
+    },
+    "append",
+    {
+      "_type": "tuple",
+      "items": [
+        "image-capabilities-unavailable"
+      ]
+    },
+    "entries",
+    "image_capabilities",
+    "model",
+    "<genexpr>",
+    "load_provider_catalog.<locals>.<genexpr>",
+    "available",
+    "kind",
+    "video",
+    "live",
+    "setdefault",
+    "image",
+    "Compose model-discovery sources without conflating execution protocols.",
+    "origin",
+    "has_location",
+    "backend.services.custom_provider_image_catalog",
+    {
+      "_type": "tuple",
+      "items": [
+        "documented_image_models",
+        "image_capabilities"
+      ]
+    },
+    "backend.services.custom_provider_video_contracts",
+    {
+      "_type": "tuple",
+      "items": [
+        "load_video_catalog"
+      ]
+    },
+    "backend.services.custom_provider_catalog_documents",
+    {
+      "_type": "tuple",
+      "items": [
+        "collect_catalog_documents"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "load_provider_catalog",
+    "catalog_candidates",
+    "backend/services/custom_provider_catalog.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "entry"
+      ]
+    },
+    "<module backend.services.custom_provider_catalog>",
+    {
+      "_type": "tuple",
+      "items": [
+        "catalog",
+        "video_available",
+        "entries",
+        "name",
+        "entry"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "service",
+        "documentation_url",
+        "base_url",
+        "api_key",
+        "fetch_models",
+        "model_payloads",
+        "document",
+        "warnings",
+        "catalog",
+        "payloads",
+        "entries",
+        "payload"
+      ]
+    }
+  ]
+}

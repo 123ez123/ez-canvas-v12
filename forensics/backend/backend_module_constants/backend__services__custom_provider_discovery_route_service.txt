@@ -1,0 +1,1153 @@
+MODULE: backend.services.custom_provider_discovery_route_service
+CHUNK_SIZE: 33317
+
+ROUTES:
+/api/v2/custom-providers/analyze-documentation
+/api/v2/custom-providers/build-manifest-draft
+/api/v2/custom-providers/discover
+/api/v2/custom-providers/manifest-bundles
+/api/v2/custom-providers/manifest-bundles/
+/api/v2/custom-providers/save-manifest-bundle
+/api/v2/custom-providers/validate-manifest-draft
+
+SOURCE_PATHS:
+backend/services/custom_provider_discovery_route_service.py
+
+CONSTANT STRINGS:
+_get_manifest_bundle_file
+_fetch_models_from_remote
+_fetch_models
+_resolve_host_addresses
+CustomProviderDocumentationService
+resolve_host_addresses
+_documentation_service
+kind
+json_ok
+data
+json_err
+code
+message
+json
+loads
+JSONDecodeError
+_json_err
+Invalid JSON
+re
+sub
+[^a-z0-9_-]+
+strip
+_-
+:nlPnarstrip
+/astartswith
+//
+https:
+match
+^[a-z][a-z0-9+.-]*://
+IGNORECASE
+https://
+urllib
+parse
+unquote
+urlsplit
+raw
+TypeError
+ValueError
+_GEMINI_NATIVE_MODEL_ENDPOINT_RE
+search
+group
+model
+/models/[^/]+:(?:generateContent|streamGenerateContent)$
+/models$
+/chat/completions$
+/responses$
+/images/(?:generations|edits)$
+/(?:videos(?:/generations)?|video-contracts)$
+/audio/(?:speech|transcriptions|translations)$
+/embeddings$
+changed
+tail_patterns
+next_path
+flags
+_clean_base_url_tail
+_VERSIONED_BASE_PATH_RE
+/v1
+Missing baseUrl
+Invalid baseUrl
+query
+fragment
+netloc
+hostname
+.a_OPENAI_COMPATIBLE_HOST_ALIASES
+port
+w:a_ensure_openai_version_path
+urlunsplit
+scheme
+normalize_remote_proxy_url
+resolve_addresses
+replace
+apiUrl
+baseUrl
+lstrip
+_join_url
+models
+start
+beta
+alpha
+v1
+v1beta
+/models
+_GEMINI_NATIVE_MODELS_PATH_RE
+parse_qsl
+keep_blank_values
+append
+urlencode
+key
+<genexpr>
+CustomProviderDiscoveryRouteService._append_query_parameter.<locals>.<genexpr>
+_is_gemini_native_models_url
+fetch_once
+CustomProviderDiscoveryRouteService._fetch_models_from_remote.<locals>.fetch_once
+_append_query_parameter
+models endpoint returned HTTP 
+u: 
+request
+Request
+GET
+method
+add_header
+Accept
+application/json
+User-Agent
+AI-CanvasPro/CustomProviderDiscovery
+api_key
+Authorization
+Bearer 
+is_gemini_native
+X-Goog-Api-Key
+outbound_http_transport
+urlopen
+timeout
+decode
+utf-8
+errors
+nnnaerror
+HTTPError
+{}
+ThreadPoolExecutor
+max
+max_workers
+executor
+submit
+self
+pending
+settle_deadline
+time
+monotonic
+wait
+FIRST_COMPLETED
+return_when
+success
+result
+outcomes
+failure
+values
+_MODEL_DISCOVERY_SETTLE_SECONDS
+cancel
+shutdown
+cancel_futures
+nafailures
+CustomProviderDiscoveryRouteService._fetch_model_payloads.<locals>.<genexpr>
+_MODEL_LIST_KEYS
+payload
+candidates
+cls
+_collect_model_entry_lists
+depth
+_MODEL_ID_KEYS
+item
+models/
+upstream_id
+seen
+add
+entries
+upstreamModelId
+classify_custom_provider_model_family
+video
+?ufamily:
+_KIND_RULES
+name:
+unknown
+?L
+_extract_model_entries
+_classify_model_kind
+confidence
+evidence
+capabilityStatus
+_CAPABILITY_STATUS_UNVERIFIED
+capabilitySource
+_CAPABILITY_SOURCE_MODEL_LIST
+[^a-z0-9]+
+w-amodel
+str
+int
+float
+bool
+list
+dict
+_is_plain_json_value
+u must contain plain JSON data
+_UNSAFE_TOKEN_RE
+u contains unsafe token
+_collect_unsafe_tokens
+[w]aitems
+extend
+u must be an object
+obj
+u missing required field: 
+.model-api.
+_slug
+.v1
+_execution_id
+providerId
+groups
+sorted
+<lambda>
+CustomProviderDiscoveryRouteService._allocate_execution_ids.<locals>.<lambda>
+base_id
+hashlib
+sha256
+encode
+hexdigest
+rsplit
+execution_id
+allocated_ids
+digest_length
+modelId
+casefold
+id
+type
+label
+defaultValue
+placement
+messages
+textarea
+Messages
+aadvanced
+min
+step
+temperature
+slider
+Temperature
+?l
+?aadvanced
+maxTokens
+stepper
+Max tokens
+advanced
+stream
+toggle
+Stream
+labels
+value
+imageSize
+segmented
+Quality
+resolution
+options
+_ui_options
+aspectRatio
+Ratio
+displayRole
+Auto
+adaptive
+batchSize
+Batch
+batch
+xaselectedLabel
+gpt-image
+gptimage
+gpt_image_2
+z-image
+zimage
+z_image_turbo
+qwen
+image
+qwen_image
+seedream
+5alite
+seedream_5_lite
+4-5
+4-50
+45
+seedream_4_5
+seedream_4
+nano-banana
+nanobanana
+gemini
+nano_banana_2
+wan
+wanx
+wan_image
+_CUSTOM_IMAGE_RATIO_SEEDREAM
+_CUSTOM_IMAGE_RATIO_WIDE
+_CUSTOM_IMAGE_RATIO_BASIC
+_apimart_profile_ratio_values
+_image_size_field
+1K
+2K
+4K
+_image_ratio_field
+_image_batch_field
+auto
+3K
+_custom_image_ui_template_profile
+_apimart_image_profile_fields
+_image_base_fields
+1:1
+16:9
+9:16
+4:3
+3:4
+Image size
+1024x1024
+1024
+1536
+1536x1536
+2048
+2048x2048
+quality
+select
+standard
+Standard
+HD
+hd
+prompt
+Prompt
+referenceImages
+image input
+Reference images
+referenceVideos
+video input
+Reference videos
+referenceAudios
+audio input
+Reference audios
+Aspect ratio
+duration
+Duration
+Resolution
+720p
+720P
+1080P
+1080p
+generateAudio
+Generate audio
+watermark
+Watermark
+allowedKinds
+minByKind
+maxByKind
+text
+audio
+ppastatus
+source
+profile
+openai-compatible-
+u-minimal
+/chat/completions
+/images/generations
+/videos/generations
+/audio/speech
+capability
+size
+ratios
+uiSchema
+ui_schema
+fields
+_image_batch_max_for_template
+modelField
+messagesField
+path
+from
+input
+resultPaths
+choices[].message.content
+choices[].delta.content
+output
+data[].url
+results[].url
+result.images[].url
+url
+result.videos[].url
+video_url
+audio_url
+_output_type_for_kind
+outputType
+textFields
+content
+paths
+_response_mapping_for_kind
+u endpoint is required
+u endpoint must be relative or under provider baseUrl
+http
+https
+u://
+u uiSchema must be an object
+u uiSchema.fields must be an array
+u uiSchema.fields[
+_required_errors
+_SUPPORTED_UI_CONTROL_TYPES
+u unsupported uiSchema control type: 
+u missing required field: defaultValue
+u requires non-empty options
+inputSlots
+u inputSlots must be an object
+u inputSlots.allowedKinds contains an unsupported kind
+u inputSlots.
+u contains an unsupported kind: 
+l@u must be an integer between 0 and 64
+min_by_kind
+max_by_kind
+u inputSlots.minByKind.
+u must not exceed maxByKind.
+CustomProviderDiscoveryRouteService._validate_input_slots.<locals>.<genexpr>
+u bodyMapping entry must be an object
+_ALLOWED_BODY_MAPPING_SOURCES
+u unsupported bodyMapping source: 
+<empty>
+constant
+u bodyMapping entry missing path
+transform
+name
+_SAFE_MODEL_API_TRANSFORMS
+u unsupported bodyMapping transform: 
+<invalid>
+when
+u bodyMapping when must be an object
+_SUPPORTED_CONDITION_KEYS
+u unsupported bodyMapping condition
+CustomProviderDiscoveryRouteService._validate_body_mapping_entry.<locals>.<genexpr>
+_ALLOWED_TEXT_BODY_MAPPING_KEYS
+u unsupported bodyMapping key: 
+u bodyMapping.
+u must be a string
+u bodyMapping must not be empty
+_validate_body_mapping_entry
+u bodyMapping must be an object or array
+u responseMapping must be an object
+taskIdPath
+statusPath
+response_mapping
+_SAFE_RESPONSE_PATH_RE
+fullmatch
+u responseMapping.
+u must be a safe path
+errorPaths
+base64Paths
+base64MimeTypePaths
+u must be an array
+u contains an unsafe path
+base64DefaultMimeType
+image/[a-z0-9.+-]{1,64}
+u responseMapping.base64DefaultMimeType must be an image MIME type
+u responseMapping.base64MimeTypePaths requires base64Paths
+CustomProviderDiscoveryRouteService._validate_response_mapping.<locals>.<genexpr>
+_REQUEST_ENCODINGS
+u unsupported requestEncoding: 
+u extensions.inputRoutes must be an object with at most 3 routes
+u extensions.inputRoutes.
+u uses an unsupported input kind
+endpoint
+bodyMapping
+responseMapping
+upper
+POST
+u method must be POST
+_validate_endpoint
+provider_base_url
+_validate_request_encoding
+requestEncoding
+_validate_body_mapping
+_validate_response_mapping
+_validate_result
+extensions
+u extensions must be an object
+errorRules
+u extensions contains unsupported fields: 
+u, 
+_validate_error_rules
+u extensions.errorRules must be an array of at most 12 rules
+u extensions.errorRules[
+_ERROR_RULE_ALLOWED_KEYS
+u contains unsupported fields: 
+phase
+any
+_ERROR_RULE_ALLOWED_PHASES
+.phase is unsupported
+_ERROR_RULE_ALLOWED_TYPES
+.type is unsupported
+retryable
+.retryable must be a boolean
+httpStatuses
+.httpStatuses contains an invalid status
+messageIncludesAny
+.messageIncludesAny contains an invalid matcher
+u requires an HTTP status or message matcher
+userMessage
+hint
+rule
+u must be a short string
+CustomProviderDiscoveryRouteService._validate_error_rules.<locals>.<genexpr>
+u extensions.taskPolling.transportErrorPolicy must be an object
+retryableStatuses
+terminalStatuses
+maxConsecutiveErrors
+surfaceLastError
+u extensions.taskPolling.transportErrorPolicy contains unsupported fields: 
+u extensions.taskPolling.transportErrorPolicy.maxConsecutiveErrors must be an integer between 1 and 10
+policy
+u extensions.taskPolling.transportErrorPolicy.
+u contains an invalid status
+normalized_statuses
+intersection
+u extensions.taskPolling.transportErrorPolicy statuses must not overlap
+u extensions.taskPolling.transportErrorPolicy.surfaceLastError must be a boolean
+CustomProviderDiscoveryRouteService._validate_transport_error_policy.<locals>.<genexpr>
+_validate_input_routes
+inputRoutes
+bodyResolver
+endpointResolver
+customProviderGeminiImage
+u extensions.bodyResolver is unsupported
+customProviderGeminiImageEndpoint
+u extensions.endpointResolver is unsupported
+u custom provider bodyResolver and endpointResolver must be paired
+u custom provider Gemini resolvers require image kind
+/v1(?:alpha|beta)?/models/\{model\}:generateContent
+u custom provider Gemini endpoint template is invalid
+taskPolling
+u extensions.taskPolling must be an object
+urlTemplate
+{baseUrl}/
+count
+{baseUrl}
+{taskId}
+w}u extensions.taskPolling.urlTemplate must use {baseUrl} and {taskId}
+task-id
+u extensions.taskPolling.urlTemplate
+..
+u extensions.taskPolling.urlTemplate must not contain path traversal
+u extensions.taskPolling.method must be GET
+mode
+task-proxy
+_TASK_POLLING_ALLOWED_MODES
+u extensions.taskPolling unsupported mode: 
+headersMode
+bearer
+_TASK_POLLING_ALLOWED_HEADERS_MODES
+u extensions.taskPolling unsupported headersMode: 
+pollIntervalMs
+u extensions.taskPolling.pollIntervalMs must be a number
+_MIN_TASK_POLL_INTERVAL_MS
+_MAX_TASK_POLL_INTERVAL_MS
+u extensions.taskPolling.pollIntervalMs must be between 
+u and 
+maxWaitMs
+u extensions.taskPolling.maxWaitMs must be a number
+_MIN_TASK_MAX_WAIT_MS
+_MAX_TASK_MAX_WAIT_MS
+u extensions.taskPolling.maxWaitMs must be between 
+waitUntilTerminal
+u extensions.taskPolling.waitUntilTerminal must be a boolean
+successStatuses
+failedStatuses
+task_polling
+u extensions.taskPolling.
+u must be a non-empty array
+u contains an unsafe status
+_validate_transport_error_policy
+transportErrorPolicy
+_SAFE_TASK_STATUS_RE
+CustomProviderDiscoveryRouteService._validate_execution_extensions.<locals>.<genexpr>
+u result must be an object
+imagePaths
+videoPaths
+audioPaths
+u result missing outputType or result paths
+CustomProviderDiscoveryRouteService._validate_result.<locals>.<genexpr>
+bundle
+bundle must be an object
+sourceId
+executions
+bundle models must be an array
+bundle executions must be an array
+provider
+execution[
+schemaVersion
+adapterType
+modelApi
+u adapterType must be modelApi
+_MANIFEST_SUPPORTED_KINDS
+u unsupported kind: 
+_validate_execution_extensions
+execution_by_id
+duplicate execution id: 
+model[
+executionId
+displayName
+seen_model_ids
+duplicate modelId: 
+_validate_ui_schema
+_validate_input_slots
+u references unknown executionId: 
+execution
+w u does not match execution 
+dumps
+_parse_json_object
+_normalize_bundle_for_validation
+_validate_manifest_bundle
+_json_ok
+ok
+customProvider
+status
+documented
+verified
+_is_documented_or_verified_custom_provider_model
+custom_provider
+stored-bundle-migration
+_minimal_capability_profile
+pop
+adapterProfile
+imageUiTemplate
+ratioPolicy
+na_default_ui_fields
+_input_slots_for_kind
+Custom OpenAI-compatible model API (unverified minimal profile)
+description
+_body_mapping_for_kind
+endpointMode
+chat-completion
+_migrate_stored_model
+_migrate_stored_text_execution
+_migrate_stored_execution
+verified_execution_ids
+_migrate_stored_bundle
+_manifest_bundle_file
+version
+items
+utf-8-sig
+load
+_migrate_stored_bundle_item
+makedirs
+exist_ok
+.tmp
+dump
+ensure_ascii
+indent
+flush
+fsync
+fileno
+kinds
+model_ids
+display_name
+execution_ids
+createdAt
+_bundle_provider_id
+mixed
+modelIds
+executionIds
+enabled
+updatedAt
+_read_bundle_store
+u; 
+next_items
+_bundle_item_summary
+previous
+_write_bundle_store
+/api/v2/custom-providers/manifest-bundles/
+:l*nna_source_id_from_delete_path
+Missing sourceId
+Manifest bundle not found
+removed
+CP
+[^A-Za-z0-9]
+naljust
+Pabadge
+_custom_provider_menu_badge
+modelFamily
+order
+subtitle
+title
+icon
+oa
+textMenu
+iconKind
+customProviderBadge
+imageMenu
+role
+customProviderModel
+videoMenu
+audioMenu
+_model_id
+_custom_provider_extensions
+1.0
+async
+cancellable
+_endpoint_for_kind
+headers
+Content-Type
+_result_for_kind
+_normalize_provider_id
+Missing providerId
+models must be an array
+_plain_text
+documentationUrl
+unsupported
+reason
+unsupported kind: 
+provider_id
+accepted
+_allocate_execution_ids
+_build_model_manifest
+provider_name
+_build_execution_manifest
+custom-provider:
+protocol
+_PROTOCOL
+documentationDocument
+agentAnalysis
+preparedDocument
+discover_documentation_url
+callable
+URLError
+Automatic API documentation discovery failed; enter documentationUrl or choose a local document
+_handle_build_manifest_draft
+Failed to build manifest draft
+apiKey
+load_provider_catalog
+aapiKey
+video_catalog
+local_document
+prepared_document
+analyze_bundle
+Documentation analysis failed: 
+analysis
+documentationAutoDetected
+_model_id_from_native_gemini_endpoint
+_normalize_base_url
+Missing apiKey
+_model_discovery_urls
+_fetch_model_payloads
+_DEFAULT_TIMEOUT_SECONDS
+catalog_candidates
+Model discovery failed: 
+merged_model_ids
+discover_model_ids
+_classify_models
+video-contracts
+model-capabilities
+update
+live
+documentation
+available
+unconfirmed
+discoverySource
+availability
+warnings
+/api/v2/custom-providers/manifest-bundles
+_handle_list_manifest_bundles
+/api/v2/custom-providers/discover
+_handle_discover
+/api/v2/custom-providers/build-manifest-draft
+/api/v2/custom-providers/analyze-documentation
+_handle_analyze_documentation
+/api/v2/custom-providers/validate-manifest-draft
+_handle_validate_manifest_draft
+/api/v2/custom-providers/save-manifest-bundle
+_handle_save_manifest_bundle
+_handle_delete_manifest_bundle
+origin
+has_location
+concurrent.futures
+os
+backend.services.custom_provider_catalog
+urllib.error
+urllib.parse
+urllib.request
+backend.services
+backend.services.custom_provider_documentation_service
+backend.services.custom_provider_model_family
+backend.services.remote_url_guard
+backend.services.custom_provider_discovery_route_service
+CustomProviderDiscoveryRouteService
+__qualname__
+openai-compatible
+unverified
+model-list
+inputImages
+param
+inputVideos
+inputAudios
+streamField
+inputField
+promptField
+maxTokensField
+temperatureField
+inputImageField
+in
+notIn
+equals
+falsy
+truthy
+exists
+notEquals
+providerRatioSize
+customProviderOpenAiImageSize
+customProviderDocumentedValueMap
+integerParam
+stringParam
+numberParam
+first
+second
+customProviderDimensionMap
+booleanParam
+multipart/form-data
+poll
+MODEL_UNAVAILABLE
+FORBIDDEN
+CONTENT_FILTERED
+TASK_FAILED
+NETWORK_ERROR
+INSUFFICIENT_BALANCE
+INVALID_PARAMS
+SERVICE_UNAVAILABLE
+RATE_LIMIT
+AUTH_ERROR
+UNKNOWN
+TIMEOUT
+SERVER_ERROR
+^[A-Za-z0-9_.\[\]-]{1,160}$
+^[A-Za-z][A-Za-z0-9_-]{0,63}$
+u\b(?:function|eval)\b|=>|javascript:|<\s*script
+3:2
+2:3
+5:4
+4:5
+2:1
+1:2
+21:9
+9:21
+3:1
+1:3
+model_id
+model_name
+modelName
+model_code
+modelCode
+model_list
+modelList
+quickrouter.ai
+www.quickrouter.ai
+api.quickrouter.ai
+/(?:openai/)?v\d+(?:alpha|beta)?$
+/v\d+(?:alpha|beta)/models$
+/models/(?P<model>[A-Za-z0-9][A-Za-z0-9._-]{0,191}):(?:generateContent|streamGenerateContent)$
+embedding
+embeddings
+text-embedding
+embed
+bge
+e5-
+qwen-image
+img
+dall-e
+dalle
+flux
+sdxl
+stable-diffusion
+midjourney
+ideogram
+recraft
+hidream
+jimeng
+kolors
+cogview
+veo
+seedance
+sora
+kling
+runway
+pika
+luma
+hailuo
+minimax-video
+video-01
+vidu
+wan2
+hunyuan-video
+pixverse
+jimeng-video
+speech
+tts
+voice
+asr
+whisper
+music
+sound
+suno
+stable-audio
+cosyvoice
+fish-speech
+elevenlabs
+gpt
+chat
+claude
+deepseek
+llama
+kimi
+glm
+doubao
+moonshot
+mistral
+hunyuan
+ernie
+fetch_models
+documentation_service
+nnnuCustomProviderDiscoveryRouteService.__init__
+CustomProviderDiscoveryRouteService._json_ok
+CustomProviderDiscoveryRouteService._json_err
+CustomProviderDiscoveryRouteService._parse_json_object
+CustomProviderDiscoveryRouteService._normalize_provider_id
+CustomProviderDiscoveryRouteService._model_id_from_native_gemini_endpoint
+CustomProviderDiscoveryRouteService._clean_base_url_tail
+CustomProviderDiscoveryRouteService._ensure_openai_version_path
+CustomProviderDiscoveryRouteService._normalize_base_url
+CustomProviderDiscoveryRouteService._join_url
+CustomProviderDiscoveryRouteService._model_discovery_urls
+CustomProviderDiscoveryRouteService._is_gemini_native_models_url
+CustomProviderDiscoveryRouteService._append_query_parameter
+CustomProviderDiscoveryRouteService._fetch_models_from_remote
+CustomProviderDiscoveryRouteService._fetch_model_payloads
+CustomProviderDiscoveryRouteService._collect_model_entry_lists
+CustomProviderDiscoveryRouteService._extract_model_entries
+CustomProviderDiscoveryRouteService._classify_model_kind
+CustomProviderDiscoveryRouteService._classify_models
+CustomProviderDiscoveryRouteService._slug
+uCustomProviderDiscoveryRouteService._plain_text
+CustomProviderDiscoveryRouteService._is_plain_json_value
+CustomProviderDiscoveryRouteService._collect_unsafe_tokens
+_is_plain_object
+CustomProviderDiscoveryRouteService._is_plain_object
+CustomProviderDiscoveryRouteService._required_errors
+CustomProviderDiscoveryRouteService._model_id
+CustomProviderDiscoveryRouteService._execution_id
+CustomProviderDiscoveryRouteService._allocate_execution_ids
+_text_ui_fields
+CustomProviderDiscoveryRouteService._text_ui_fields
+CustomProviderDiscoveryRouteService._image_base_fields
+CustomProviderDiscoveryRouteService._ui_options
+CustomProviderDiscoveryRouteService._image_size_field
+CustomProviderDiscoveryRouteService._image_ratio_field
+CustomProviderDiscoveryRouteService._image_batch_field
+CustomProviderDiscoveryRouteService._custom_image_ui_template_profile
+CustomProviderDiscoveryRouteService._apimart_profile_ratio_values
+CustomProviderDiscoveryRouteService._apimart_image_profile_fields
+_image_ui_fields
+CustomProviderDiscoveryRouteService._image_ui_fields
+_video_ui_fields
+CustomProviderDiscoveryRouteService._video_ui_fields
+_audio_ui_fields
+CustomProviderDiscoveryRouteService._audio_ui_fields
+CustomProviderDiscoveryRouteService._default_ui_fields
+CustomProviderDiscoveryRouteService._input_slots_for_kind
+CustomProviderDiscoveryRouteService._minimal_capability_profile
+CustomProviderDiscoveryRouteService._output_type_for_kind
+CustomProviderDiscoveryRouteService._endpoint_for_kind
+_custom_image_ratio_policy
+CustomProviderDiscoveryRouteService._custom_image_ratio_policy
+CustomProviderDiscoveryRouteService._image_batch_max_for_template
+_normalize_image_batch_ui_field
+CustomProviderDiscoveryRouteService._normalize_image_batch_ui_field
+CustomProviderDiscoveryRouteService._body_mapping_for_kind
+CustomProviderDiscoveryRouteService._response_mapping_for_kind
+CustomProviderDiscoveryRouteService._result_for_kind
+CustomProviderDiscoveryRouteService._validate_endpoint
+CustomProviderDiscoveryRouteService._validate_ui_schema
+CustomProviderDiscoveryRouteService._validate_input_slots
+CustomProviderDiscoveryRouteService._validate_body_mapping_entry
+CustomProviderDiscoveryRouteService._validate_body_mapping
+CustomProviderDiscoveryRouteService._validate_response_mapping
+CustomProviderDiscoveryRouteService._validate_request_encoding
+CustomProviderDiscoveryRouteService._validate_input_routes
+CustomProviderDiscoveryRouteService._validate_error_rules
+CustomProviderDiscoveryRouteService._validate_transport_error_policy
+CustomProviderDiscoveryRouteService._validate_execution_extensions
+CustomProviderDiscoveryRouteService._validate_result
+CustomProviderDiscoveryRouteService._normalize_bundle_for_validation
+CustomProviderDiscoveryRouteService._validate_manifest_bundle
+CustomProviderDiscoveryRouteService._handle_validate_manifest_draft
+CustomProviderDiscoveryRouteService._manifest_bundle_file
+CustomProviderDiscoveryRouteService._is_documented_or_verified_custom_provider_model
+CustomProviderDiscoveryRouteService._migrate_stored_model
+CustomProviderDiscoveryRouteService._migrate_stored_execution
+CustomProviderDiscoveryRouteService._migrate_stored_text_execution
+CustomProviderDiscoveryRouteService._migrate_stored_bundle
+CustomProviderDiscoveryRouteService._migrate_stored_bundle_item
+CustomProviderDiscoveryRouteService._read_bundle_store
+CustomProviderDiscoveryRouteService._write_bundle_store
+CustomProviderDiscoveryRouteService._bundle_provider_id
+nuCustomProviderDiscoveryRouteService._bundle_item_summary
+CustomProviderDiscoveryRouteService._handle_list_manifest_bundles
+CustomProviderDiscoveryRouteService._handle_save_manifest_bundle
+CustomProviderDiscoveryRouteService._source_id_from_delete_path
+CustomProviderDiscoveryRouteService._handle_delete_manifest_bundle
+CustomProviderDiscoveryRouteService._custom_provider_menu_badge
+CustomProviderDiscoveryRouteService._custom_provider_extensions
+nuCustomProviderDiscoveryRouteService._build_model_manifest
+CustomProviderDiscoveryRouteService._build_execution_manifest
+CustomProviderDiscoveryRouteService._handle_build_manifest_draft
+CustomProviderDiscoveryRouteService._handle_analyze_documentation
+CustomProviderDiscoveryRouteService._handle_discover
+handle_get
+CustomProviderDiscoveryRouteService.handle_get
+handle_post
+CustomProviderDiscoveryRouteService.handle_post
+handle_delete
+CustomProviderDiscoveryRouteService.handle_delete
+backend/services/custom_provider_discovery_route_service.py
+.0
+item_key
+_item_value
+_value
+candidate
+<module backend.services.custom_provider_discovery_route_service>
+__class__
+manifest_bundle_file_getter
+reserved_base_ids
+index
+digest
+stem
+ratio_values
+parsed
+upstream_model_id
+manifest
+now
+source_id
+created_at
+model_family
+rules
+token
+entry
+pattern
+stripped
+key_text
+normalized
+compact
+common_menu
+ascii_chars
+clean_path
+urls
+ordered_urls
+future_urls
+remaining_settle
+completed
+future
+exc
+payloads
+failures
+outcome
+retry_url
+body
+error
+documentation_url
+documentation_document
+agent_analysis
+documentation_auto_detected
+base_url
+resolver
+draft_result
+analysis_args
+analysis_kwargs
+analyzed
+analyzed_bundle
+compiled
+store
+raw_base_url
+endpoint_model_id
+models_urls
+catalog
+documented_model_ids
+next_item
+max_value
+ui_template
+default_value
+profile_fields
+migrated
+previous_capability
+capability_source
+normalized_kind
+primary_url
+base_path
+version_match
+matched_version
+root_path
+alternate_version
+alternate_path
+alternate_url
+host_alias
+normalized_path
+batch_field
+field
+fallback
+file
+output_type
+slug
+prefix
+body_mapping
+raw_transform
+transforms
+transform_name
+endpoint_text
+parsed_endpoint
+normalized_base
+parsed_base
+endpoint_origin
+base_origin
+endpoint_path
+error_rules
+rule_label
+unknown_keys
+error_type
+statuses
+matchers
+body_resolver
+endpoint_resolver
+url_template
+expanded_url
+parsed_url
+headers_mode
+poll_interval_ms
+max_wait_ms
+input_routes
+input_kind
+route
+route_label
+route_extensions
+unsupported_extensions
+input_slots
+allowed_kinds
+field_name
+counts
+minimum
+maximum
+provider_info
+request_encoding
+default_mime_type
+allowed_keys
+max_errors
+field_label
+field_type
+tmp_path
+request_url
+response
+handler

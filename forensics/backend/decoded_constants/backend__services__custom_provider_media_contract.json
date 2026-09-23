@@ -1,0 +1,193 @@
+{
+  "module": "backend.services.custom_provider_media_contract",
+  "declared_count": 26,
+  "decoded_count": 26,
+  "decoded_bytes": 857,
+  "chunk_size": 858,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "formFields"
+    ],
+    [
+      "model",
+      "purpose"
+    ],
+    [
+      "image",
+      "image_url",
+      "image_urls",
+      "images",
+      "input_image",
+      "input_images",
+      "reference_image",
+      "reference_images",
+      "first_frame_image",
+      "last_frame_image"
+    ],
+    [
+      "inputImages",
+      "image"
+    ],
+    [
+      "video",
+      "video_url",
+      "video_urls",
+      "videos",
+      "input_video",
+      "input_videos",
+      "reference_video",
+      "reference_videos"
+    ],
+    [
+      "inputVideos",
+      "video"
+    ],
+    [
+      "audio",
+      "audio_url",
+      "audio_urls",
+      "audios",
+      "input_audio",
+      "input_audios",
+      "reference_audio",
+      "reference_audios"
+    ],
+    [
+      "inputAudios",
+      "audio"
+    ],
+    [
+      ".0",
+      "value"
+    ],
+    [
+      "upload",
+      "fields"
+    ],
+    [
+      "values"
+    ]
+  ],
+  "constants": [
+    "image",
+    "strip",
+    {
+      "_type": "frozenset",
+      "items": [
+        "audio",
+        "image",
+        "video"
+      ]
+    },
+    "<genexpr>",
+    "safe_asset_input_kinds.<locals>.<genexpr>",
+    {
+      "_type": "tuple",
+      "items": [
+        "formFields"
+      ]
+    },
+    "formFields",
+    "items",
+    {
+      "_type": "tuple",
+      "items": [
+        "model",
+        "purpose"
+      ]
+    },
+    "Shared declarative media field vocabulary and upload form constants.",
+    "origin",
+    "has_location",
+    {
+      "_type": "tuple",
+      "items": [
+        "image",
+        "image_url",
+        "image_urls",
+        "images",
+        "input_image",
+        "input_images",
+        "reference_image",
+        "reference_images",
+        "first_frame_image",
+        "last_frame_image"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "inputImages",
+        "image"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "video",
+        "video_url",
+        "video_urls",
+        "videos",
+        "input_video",
+        "input_videos",
+        "reference_video",
+        "reference_videos"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "inputVideos",
+        "video"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "audio",
+        "audio_url",
+        "audio_urls",
+        "audios",
+        "input_audio",
+        "input_audios",
+        "reference_audio",
+        "reference_audios"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "inputAudios",
+        "audio"
+      ]
+    },
+    "MEDIA_PROPERTIES",
+    "safe_asset_input_kinds",
+    "asset_form_fields",
+    "backend/services/custom_provider_media_contract.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "value"
+      ]
+    },
+    "<module backend.services.custom_provider_media_contract>",
+    {
+      "_type": "tuple",
+      "items": [
+        "upload",
+        "fields"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "values"
+      ]
+    }
+  ]
+}

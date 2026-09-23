@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+from __future__ import annotations
+import json, os, shutil, socket, subprocess, sys, tempfile, time
+from pathlib import Path
+HERE=Path(__file__).resolve().parent; ROOT=HERE.parent; DOCS=ROOT/'docs'
+STATE=Path(tempfile.mkdtemp(prefix='shuo-v11-workflow-'))
+
+def wait_port(port=8777,timeout=15):
+    end=time.time()+timeout
+    while time.time()<end:
+        try:
+            with socket.create_connection(('127.0.0.1',port),timeout=.25): return True
+        except OSError: time.sleep(.1)
+    return False
+
+def create_fixtures():
+    out=STATE/'output'; out.mkdir(parents=True,exist_ok=True)
+    # Real image fixture for derivative/grid workflows.
+    from PIL import Image, ImageDraw
+    img=Image.new('RGB',(640,360),'white'); d=ImageDraw.Draw(img)
+    d.rectangle((0,0,319,179),fill=(220,80,80)); d.rectangle((320,0,639,179),fill=(80,160,220)); d.rectangle((0,180,319,359),fill=(100,190,110)); d.rectangle((320,180,639,359),fill=(210,180,70))
+    d.text((20,20),'SHUO V11',fill='black'); img.save(out/'v11_fixture.png')
+    cmd=['ffmpeg','-y','-f','lavfi','-i','testsrc2=size=640x360:rate=24','-f','lavfi','-i','sine=frequency=880:sample_rate=48000','-t','3','-c:v','libx264','-pix_fmt','yuv420p','-c:a','aac','-shortest',str(out/'v11_fixture.mp4')]
+    cp=subprocess.run(cmd,capture_output=True,text=True)
+    if cp.returncode: raise RuntimeError('ffmpeg fixture failed: '+cp.stderr[-2000:])
+
+def main():
+    create_fixtures()
+    env=os.environ.copy(); env['SHUO_V11_STATE_DIR']=str(STATE)
+    proc=subprocess.Popen([sys.executable,'-m','uvicorn','app:app','--host','127.0.0.1','--port','8777','--log-level','error'],cwd=HERE,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+    comfy=subprocess.Popen([sys.executable,'-m','uvicorn','mock_comfyui_v11:app','--host','127.0.0.1','--port','8188','--log-level','error'],cwd=HERE,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+    try:
+        if not wait_port():
+            out,err=proc.communicate(timeout=2); raise RuntimeError('V11 server did not start: '+err[-3000:])
+        if not wait_port(8188): raise RuntimeError('Mock ComfyUI did not start')
+        cp=subprocess.run(['node',str(HERE/'workflow_replay_v11.mjs')],cwd=ROOT,capture_output=True,text=True,timeout=180)
+        try: result=json.loads(cp.stdout)
+        except Exception: result={'version':'V11','passed':0,'total':0,'parseError':True,'stdout':cp.stdout,'stderr':cp.stderr,'returncode':cp.returncode}
+        result['returncode']=cp.returncode
+        # Capture backend request telemetry from state for workflow evidence.
+        tele=STATE/'recovery-v11'/'request-telemetry.jsonl'
+        if tele.exists():
+            lines=[json.loads(x) for x in tele.read_text(encoding='utf-8').splitlines() if x.strip()]
+            result['telemetry']={'requests':len(lines),'statusCounts':{},'recoveryCodeCounts':{}}
+            for row in lines:
+                s=str(row.get('status','')); result['telemetry']['statusCounts'][s]=result['telemetry']['statusCounts'].get(s,0)+1
+                code=str(row.get('recoveryCode') or '')
+                if code: result['telemetry']['recoveryCodeCounts'][code]=result['telemetry']['recoveryCodeCounts'].get(code,0)+1
+        DOCS.mkdir(exist_ok=True)
+        (DOCS/'WORKFLOW_REPLAY_V11.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
+        print(json.dumps(result,ensure_ascii=False,indent=2))
+        return cp.returncode
+    finally:
+        proc.terminate(); comfy.terminate()
+        try: proc.wait(timeout=3)
+        except subprocess.TimeoutExpired: proc.kill()
+        try: comfy.wait(timeout=3)
+        except subprocess.TimeoutExpired: comfy.kill()
+        shutil.rmtree(STATE,ignore_errors=True)
+if __name__=='__main__': raise SystemExit(main())

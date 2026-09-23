@@ -1,0 +1,728 @@
+{
+  "module": "backend.services.cli_provider_text_stream",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/cli_provider_text_stream.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "create_cli_text_stream.<locals>.chunks",
+      "create_cli_text_stream.<locals>.chunks.<locals>.enqueue",
+      "create_cli_text_stream.<locals>.chunks.<locals>.read_pipe",
+      "create_cli_text_stream.<locals>.chunks.<locals>.send",
+      "create_cli_text_stream.<locals>.chunks.<locals>.write_pipe",
+      "create_cli_text_stream.<locals>.chunks.<locals>.receive",
+      "response.output_text.delta",
+      "response.completed",
+      "Incremental CLI process transport. The response iterator owns its process.",
+      "<module backend.services.cli_provider_text_stream>"
+    ],
+    "diagnostic_strings": [
+      "timeout_seconds",
+      "errors",
+      "error",
+      "timeout",
+      "OSError",
+      "ValueError",
+      "write_failed",
+      "error_detail"
+    ],
+    "string_count": 133
+  },
+  "functions": [
+    {
+      "module": "backend.services.cli_provider_text_stream",
+      "function_path": "function__1__frame",
+      "simple_name": "_frame",
+      "symbol": "_impl_backend$services$cli_provider_text_stream$$$function__1__frame",
+      "address": "0x00000001007dce38",
+      "size_to_next_symbol": 1412,
+      "instruction_lines": 353,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/cli_provider_text_stream.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 3,
+        "call": 2,
+        "string": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_provider_text_stream$json",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_UNICODE_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_provider_text_stream$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.cli_provider_text_stream",
+      "function_path": "function__2_create_cli_text_stream",
+      "simple_name": "create_cli_text_stream",
+      "symbol": "_impl_backend$services$cli_provider_text_stream$$$function__2_create_cli_text_stream",
+      "address": "0x00000001007dd4e0",
+      "size_to_next_symbol": 2912,
+      "instruction_lines": 728,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/cli_provider_text_stream.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "call": 1,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 11
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Function_New",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_provider_text_stream",
+      "function_path": "function__2_create_cli_text_stream$$$function__1_chunks",
+      "simple_name": "chunks",
+      "symbol": "_impl_backend$services$cli_provider_text_stream$$$function__2_create_cli_text_stream$$$function__1_chunks",
+      "address": "0x00000001007de040",
+      "size_to_next_symbol": 296,
+      "instruction_lines": 74,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "create_cli_text_stream.<locals>.chunks"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_provider_text_stream.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_provider_text_stream",
+      "function_path": "function__2_create_cli_text_stream$$$function__1_chunks$$$genobj__1_chunks$$$function__1_enqueue",
+      "simple_name": "enqueue",
+      "symbol": "_impl_backend$services$cli_provider_text_stream$$$function__2_create_cli_text_stream$$$function__1_chunks$$$genobj__1_chunks$$$function__1_enqueue",
+      "address": "0x00000001007e70b8",
+      "size_to_next_symbol": 2796,
+      "instruction_lines": 699,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "create_cli_text_stream.<locals>.chunks.<locals>.enqueue"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_provider_text_stream.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 7,
+        "attribute": 2,
+        "string": 3,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_provider_text_stream$queue",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_provider_text_stream$queue",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.cli_provider_text_stream",
+      "function_path": "function__2_create_cli_text_stream$$$function__1_chunks$$$genobj__1_chunks$$$function__2_read_pipe",
+      "simple_name": "read_pipe",
+      "symbol": "_impl_backend$services$cli_provider_text_stream$$$function__2_create_cli_text_stream$$$function__1_chunks$$$genobj__1_chunks$$$function__2_read_pipe",
+      "address": "0x00000001007e7ba4",
+      "size_to_next_symbol": 5868,
+      "instruction_lines": 1467,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "create_cli_text_stream.<locals>.chunks.<locals>.read_pipe"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_provider_text_stream.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "string": 9,
+        "exception": 7,
+        "call": 6,
+        "attribute": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 9
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_INPLACE_OPERATION_ADD_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_provider_text_stream",
+      "function_path": "function__2_create_cli_text_stream$$$function__1_chunks$$$genobj__1_chunks$$$function__3_send",
+      "simple_name": "send",
+      "symbol": "_impl_backend$services$cli_provider_text_stream$$$function__2_create_cli_text_stream$$$function__1_chunks$$$genobj__1_chunks$$$function__3_send",
+      "address": "0x00000001007e9290",
+      "size_to_next_symbol": 1664,
+      "instruction_lines": 416,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249e6b8",
+          "cold_index": 1,
+          "size_to_next_symbol": 56
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "create_cli_text_stream.<locals>.chunks.<locals>.send"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_provider_text_stream.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2,
+        "call": 2,
+        "string": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_provider_text_stream$json",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$cli_provider_text_stream$$$function__2_create_cli_text_stream$$$function__1_chunks$$$genobj__1_chunks$$$function__3_send.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$cli_provider_text_stream$$$function__2_create_cli_text_stream$$$function__1_chunks$$$genobj__1_chunks$$$function__3_send.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_provider_text_stream$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.cli_provider_text_stream",
+      "function_path": "function__2_create_cli_text_stream$$$function__1_chunks$$$genobj__1_chunks$$$function__4_write_pipe",
+      "simple_name": "write_pipe",
+      "symbol": "_impl_backend$services$cli_provider_text_stream$$$function__2_create_cli_text_stream$$$function__1_chunks$$$genobj__1_chunks$$$function__4_write_pipe",
+      "address": "0x00000001007e9910",
+      "size_to_next_symbol": 4056,
+      "instruction_lines": 1014,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "create_cli_text_stream.<locals>.chunks.<locals>.write_pipe"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_provider_text_stream.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 13,
+        "string": 5,
+        "attribute": 4,
+        "call": 5
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_provider_text_stream$queue",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_provider_text_stream$queue",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.cli_provider_text_stream",
+      "function_path": "function__2_create_cli_text_stream$$$function__1_chunks$$$genobj__1_chunks$$$function__5_receive",
+      "simple_name": "receive",
+      "symbol": "_impl_backend$services$cli_provider_text_stream$$$function__2_create_cli_text_stream$$$function__1_chunks$$$genobj__1_chunks$$$function__5_receive",
+      "address": "0x00000001007ea8e8",
+      "size_to_next_symbol": 5176,
+      "instruction_lines": 1294,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "create_cli_text_stream.<locals>.chunks.<locals>.receive"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_provider_text_stream.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "call": 15,
+        "string": 7,
+        "exception": 19,
+        "attribute": 4,
+        "subscript": 2,
+        "comparison": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 9
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 7
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 7
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_provider_text_stream$time",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_provider_text_stream$json",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_provider_text_stream$time",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_provider_text_stream$json",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$cli_provider_text_stream$queue",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,769 @@
+{
+  "module": "backend.services.cli_providers.codex_text_stream_protocol",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/cli_providers/codex_text_stream_protocol.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "features.",
+      "You are a text assistant. Answer the user's request directly. Do not use tools.",
+      "Respond directly to the user.",
+      "CodexTextStreamProtocol.turn_request.<locals>.<genexpr>",
+      "Return (text delta, completed); reasoning and commentary stay private.",
+      "Codex app-server JSONL protocol for an isolated, ephemeral text turn.",
+      "collections.abc",
+      "backend.services.cli_providers.codex_text_stream_protocol",
+      "CodexTextStreamProtocol.__init__",
+      "CodexTextStreamProtocol.args",
+      "CodexTextStreamProtocol.initialize",
+      "CodexTextStreamProtocol.thread_request",
+      "CodexTextStreamProtocol.turn_request",
+      "CodexTextStreamProtocol.consume",
+      "CodexTextStreamProtocol.error_detail",
+      ".0",
+      "<module backend.services.cli_providers.codex_text_stream_protocol>"
+    ],
+    "diagnostic_strings": [
+      "error",
+      "error_detail",
+      "CodexTextStreamProtocol.error_detail"
+    ],
+    "string_count": 133
+  },
+  "functions": [
+    {
+      "module": "backend.services.cli_providers.codex_text_stream_protocol",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$cli_providers$codex_text_stream_protocol$$$function__1___init__",
+      "address": "0x000000010080d0b0",
+      "size_to_next_symbol": 3832,
+      "instruction_lines": 958,
+      "cold_blocks": [
+        {
+          "address": "0x000000010249fabc",
+          "cold_index": 1,
+          "size_to_next_symbol": 132
+        },
+        {
+          "address": "0x000000010249fb40",
+          "cold_index": 2,
+          "size_to_next_symbol": 128
+        }
+      ],
+      "co_varnames_candidate": [
+        "self",
+        "adapter",
+        "prompt",
+        "system_prompt",
+        "params",
+        "schema"
+      ],
+      "qualname_candidates": [
+        "CodexTextStreamProtocol.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_text_stream_protocol.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 15,
+        "call": 4,
+        "exception": 2,
+        "sequence": 2,
+        "iteration": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$cli_providers$codex_text_stream_protocol$$$function__1___init__.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$cli_providers$codex_text_stream_protocol$$$function__1___init__.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$cli_providers$codex_text_stream_protocol$$$function__1___init__.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$cli_providers$codex_text_stream_protocol$$$function__1___init__.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_text_stream_protocol",
+      "function_path": "function__2_args",
+      "simple_name": "args",
+      "symbol": "_impl_backend$services$cli_providers$codex_text_stream_protocol$$$function__2_args",
+      "address": "0x000000010080e280",
+      "size_to_next_symbol": 2724,
+      "instruction_lines": 681,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "args",
+        "feature"
+      ],
+      "qualname_candidates": [
+        "CodexTextStreamProtocol.args"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_text_stream_protocol.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 4,
+        "string": 3,
+        "sequence": 3,
+        "attribute": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST2",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_EXTEND_FROM_ITERABLE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_text_stream_protocol",
+      "function_path": "function__3_initialize",
+      "simple_name": "initialize",
+      "symbol": "_impl_backend$services$cli_providers$codex_text_stream_protocol$$$function__3_initialize",
+      "address": "0x000000010080eeec",
+      "size_to_next_symbol": 1296,
+      "instruction_lines": 324,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "request"
+      ],
+      "qualname_candidates": [
+        "CodexTextStreamProtocol.initialize"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_text_stream_protocol.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 1,
+        "dict": 1,
+        "subscript": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_text_stream_protocol",
+      "function_path": "function__4_thread_request",
+      "simple_name": "thread_request",
+      "symbol": "_impl_backend$services$cli_providers$codex_text_stream_protocol$$$function__4_thread_request",
+      "address": "0x000000010080f788",
+      "size_to_next_symbol": 4100,
+      "instruction_lines": 1025,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "config",
+        "cwd",
+        "servers",
+        "overrides"
+      ],
+      "qualname_candidates": [
+        "CodexTextStreamProtocol.thread_request"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_text_stream_protocol.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "dict": 8,
+        "attribute": 4,
+        "iteration": 3,
+        "exception": 4,
+        "call": 1,
+        "string": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 12
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 6
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_DEEP_COPY_DICT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function__unpack_dict",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_text_stream_protocol",
+      "function_path": "function__5_turn_request",
+      "simple_name": "turn_request",
+      "symbol": "_impl_backend$services$cli_providers$codex_text_stream_protocol$$$function__5_turn_request",
+      "address": "0x000000010081084c",
+      "size_to_next_symbol": 3772,
+      "instruction_lines": 943,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "result"
+      ],
+      "qualname_candidates": [
+        "CodexTextStreamProtocol.turn_request"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_text_stream_protocol.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "dict": 3,
+        "sequence": 3,
+        "call": 3,
+        "exception": 3,
+        "string": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 10
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 9
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$cli_providers$codex_text_stream_protocol$$$function__5_turn_request$$$genexpr__1_genexpr",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function__unpack_list",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function__unpack_dict",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$cli_providers$codex_text_stream_protocol$$$function__5_turn_request$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.cli_providers.codex_text_stream_protocol",
+      "function_path": "function__6_consume",
+      "simple_name": "consume",
+      "symbol": "_impl_backend$services$cli_providers$codex_text_stream_protocol$$$function__6_consume",
+      "address": "0x0000000100811ecc",
+      "size_to_next_symbol": 11900,
+      "instruction_lines": 2975,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "message",
+        "params",
+        "method",
+        "turn",
+        "item",
+        "item_id",
+        "state",
+        "final",
+        "delta"
+      ],
+      "qualname_candidates": [
+        "CodexTextStreamProtocol.consume"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_text_stream_protocol.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 35,
+        "call": 26,
+        "subscript": 10,
+        "comparison": 11,
+        "string": 10,
+        "exception": 6,
+        "dict": 5,
+        "sequence": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 33
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 16
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 15
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 7
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 7
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 6
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 2
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.cli_providers.codex_text_stream_protocol",
+      "function_path": "function__7_error_detail",
+      "simple_name": "error_detail",
+      "symbol": "_impl_backend$services$cli_providers$codex_text_stream_protocol$$$function__7_error_detail",
+      "address": "0x0000000100814d48",
+      "size_to_next_symbol": 1852,
+      "instruction_lines": 463,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "error",
+        "detail"
+      ],
+      "qualname_candidates": [
+        "CodexTextStreamProtocol.error_detail"
+      ],
+      "module_source_paths": [
+        "backend/services/cli_providers/codex_text_stream_protocol.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "dict": 1,
+        "attribute": 1,
+        "call": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

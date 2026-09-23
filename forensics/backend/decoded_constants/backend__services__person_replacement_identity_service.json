@@ -1,0 +1,712 @@
+{
+  "module": "backend.services.person_replacement_identity_service",
+  "declared_count": 174,
+  "decoded_count": 174,
+  "decoded_bytes": 3772,
+  "chunk_size": 3773,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "dtype"
+    ],
+    [
+      "axis"
+    ],
+    [
+      "sourceId"
+    ],
+    [
+      "shotId"
+    ],
+    [
+      "personId"
+    ],
+    [
+      "embedding"
+    ],
+    [
+      "key"
+    ],
+    [
+      "list"
+    ],
+    [
+      "weak_link"
+    ],
+    [
+      "auto_threshold",
+      "review_threshold",
+      "max_shot_gap"
+    ],
+    [
+      "auto_threshold",
+      "review_threshold"
+    ],
+    [
+      "reverse"
+    ],
+    [
+      "defaultdict"
+    ],
+    [
+      ".0",
+      "index",
+      "combined_centroid",
+      "tracklets"
+    ],
+    [
+      ".0",
+      "identity"
+    ],
+    [
+      ".0",
+      "sample"
+    ],
+    [
+      "item"
+    ],
+    [
+      "cluster"
+    ],
+    [
+      "assignment"
+    ],
+    [
+      "self",
+      "size"
+    ],
+    [
+      "tracklet",
+      "sample",
+      "weak_link"
+    ],
+    [
+      "samples",
+      "auto_threshold",
+      "review_threshold",
+      "max_shot_gap",
+      "by_source",
+      "sample",
+      "tracklets",
+      "_",
+      "source_samples",
+      "by_shot",
+      "active",
+      "shot_key",
+      "shot_index",
+      "detections",
+      "unmatched_tracklets",
+      "unmatched_detections",
+      "threshold",
+      "weak_link",
+      "candidates",
+      "tracklet_index",
+      "detection_index",
+      "similarity",
+      "tracklet"
+    ],
+    [
+      "samples"
+    ],
+    [
+      "value",
+      "minimum",
+      "maximum"
+    ],
+    [
+      "tracklets",
+      "auto_threshold",
+      "review_threshold",
+      "disjoint",
+      "members",
+      "shot_keys",
+      "weak_components",
+      "candidates",
+      "left",
+      "right",
+      "similarity",
+      "left_root",
+      "right_root",
+      "combined_indices",
+      "combined_samples",
+      "combined_centroid",
+      "minimum_tracklet_similarity",
+      "new_root",
+      "removed_root",
+      "clusters",
+      "root",
+      "tracklet_indices",
+      "samples"
+    ],
+    [
+      "samples",
+      "normalised",
+      "embedding_size",
+      "position",
+      "raw",
+      "shot_id",
+      "person_id",
+      "embedding"
+    ],
+    [
+      "sample"
+    ],
+    [
+      "left",
+      "right"
+    ],
+    [
+      "value",
+      "vector",
+      "norm"
+    ],
+    [
+      "samples",
+      "auto_threshold",
+      "review_threshold",
+      "ambiguity_margin",
+      "max_shot_gap",
+      "normalised",
+      "tracklets",
+      "clusters",
+      "identity_ids",
+      "identities",
+      "assignments",
+      "index",
+      "cluster",
+      "identity_id",
+      "centroid",
+      "member_similarities",
+      "cohesion",
+      "external_scores",
+      "nearest_external",
+      "ambiguous_identity_ids",
+      "minimum_quality",
+      "quality",
+      "cohesion_score",
+      "margin_score",
+      "confidence",
+      "review_required",
+      "first_sample",
+      "sample",
+      "similarity"
+    ],
+    [
+      "self",
+      "index"
+    ],
+    [
+      "self",
+      "left",
+      "right",
+      "left_root",
+      "right_root",
+      "keep",
+      "merge"
+    ]
+  ],
+  "constants": [
+    "max",
+    "min",
+    "np",
+    "asarray",
+    "float32",
+    {
+      "_type": "tuple",
+      "items": [
+        "dtype"
+      ]
+    },
+    "reshape",
+    {
+      "_type": "tuple",
+      "items": [
+        -1
+      ]
+    },
+    "linalg",
+    "norm",
+    "size",
+    "isfinite",
+    1e-08,
+    "人物特征向量无效",
+    "_clamp",
+    "dot",
+    "_unit_vector",
+    "mean",
+    "embedding",
+    {
+      "_type": "tuple",
+      "items": [
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "axis"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "sourceOrder",
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "sourceId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "shotIndex",
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "shotTimeSec",
+        0.0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "personIndex",
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "shotId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "personId"
+      ]
+    },
+    "strip",
+    {
+      "_type": "tuple",
+      "items": [
+        "embedding"
+      ]
+    },
+    "embedding_size",
+    "人物特征向量维度不一致",
+    "normalised",
+    "shotId",
+    "personId",
+    "sourceId",
+    "sourceOrder",
+    "shotIndex",
+    "shotTimeSec",
+    "personIndex",
+    "detectionConfidence",
+    {
+      "_type": "tuple",
+      "items": [
+        "detectionConfidence",
+        0.0
+      ]
+    },
+    "cropQuality",
+    {
+      "_type": "tuple",
+      "items": [
+        "cropQuality",
+        0.0
+      ]
+    },
+    "sorted",
+    "_sample_sort_key",
+    {
+      "_type": "tuple",
+      "items": [
+        "key"
+      ]
+    },
+    "samples",
+    "append",
+    "shotKeys",
+    "add",
+    "_centroid",
+    "centroid",
+    "lastShotIndex",
+    "weakLink",
+    "defaultdict",
+    {
+      "_type": "tuple",
+      "items": [
+        "list"
+      ]
+    },
+    "items",
+    "<lambda>",
+    "_build_tracklets.<locals>.<lambda>",
+    "active",
+    "shot_index",
+    "auto_threshold",
+    "review_threshold",
+    "unmatched_tracklets",
+    "unmatched_detections",
+    "_similarity",
+    "tracklet_index",
+    "candidates",
+    "_append_to_tracklet",
+    "weak_link",
+    {
+      "_type": "tuple",
+      "items": [
+        "weak_link"
+      ]
+    },
+    "linkSimilarities",
+    "remove",
+    "tracklets",
+    2,
+    "self",
+    "index",
+    "find",
+    "_DisjointSet",
+    "left",
+    "_cluster_tracklets.<locals>.<lambda>",
+    "disjoint",
+    "shot_keys",
+    "members",
+    "union",
+    "weak_components",
+    "pop",
+    "clusters",
+    "trackletCount",
+    "combined_centroid",
+    "<genexpr>",
+    "_cluster_tracklets.<locals>.<genexpr>",
+    0.5,
+    0.99,
+    0.4,
+    0.01,
+    0.25,
+    8,
+    "_normalise_samples",
+    "_build_tracklets",
+    {
+      "_type": "tuple",
+      "items": [
+        "auto_threshold",
+        "review_threshold",
+        "max_shot_gap"
+      ]
+    },
+    "_cluster_tracklets",
+    {
+      "_type": "tuple",
+      "items": [
+        "auto_threshold",
+        "review_threshold"
+      ]
+    },
+    "source-character-",
+    "sort",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "reverse"
+      ]
+    },
+    "cohesion",
+    "ambiguity_margin",
+    1e-06,
+    0.55,
+    0.2,
+    0.35,
+    "identities",
+    "id",
+    "原人物",
+    "confidence",
+    "reviewRequired",
+    "memberCount",
+    "exemplarShotId",
+    "exemplarPersonId",
+    "ambiguousIdentityIds",
+    "assignments",
+    "identityId",
+    "identity_id",
+    "label",
+    "identityConfidence",
+    "matchSimilarity",
+    "review_required",
+    "ambiguous_identity_ids",
+    "associate_person_embeddings.<locals>.<lambda>",
+    "stats",
+    "sampleCount",
+    "identityCount",
+    "reviewCount",
+    "Associate per-frame OSNet embeddings without returning or persisting embeddings.",
+    "associate_person_embeddings.<locals>.<genexpr>",
+    2.0,
+    "origin",
+    "has_location",
+    "collections",
+    {
+      "_type": "tuple",
+      "items": [
+        "defaultdict"
+      ]
+    },
+    "numpy",
+    {
+      "_type": "tuple",
+      "items": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "weak_link": false
+    },
+    "backend.services.person_replacement_identity_service",
+    "__qualname__",
+    "_DisjointSet.__init__",
+    "_DisjointSet.find",
+    "_DisjointSet.union",
+    {
+      "auto_threshold": 0.78,
+      "review_threshold": 0.68,
+      "ambiguity_margin": 0.06,
+      "max_shot_gap": 2
+    },
+    "associate_person_embeddings",
+    "backend/services/person_replacement_identity_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "index",
+        "combined_centroid",
+        "tracklets"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "identity"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "sample"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "item"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cluster"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "assignment"
+      ]
+    },
+    "<module backend.services.person_replacement_identity_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "size"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "tracklet",
+        "sample",
+        "weak_link"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "samples",
+        "auto_threshold",
+        "review_threshold",
+        "max_shot_gap",
+        "by_source",
+        "sample",
+        "tracklets",
+        "_",
+        "source_samples",
+        "by_shot",
+        "active",
+        "shot_key",
+        "shot_index",
+        "detections",
+        "unmatched_tracklets",
+        "unmatched_detections",
+        "threshold",
+        "weak_link",
+        "candidates",
+        "tracklet_index",
+        "detection_index",
+        "similarity",
+        "tracklet"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "samples"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "minimum",
+        "maximum"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "tracklets",
+        "auto_threshold",
+        "review_threshold",
+        "disjoint",
+        "members",
+        "shot_keys",
+        "weak_components",
+        "candidates",
+        "left",
+        "right",
+        "similarity",
+        "left_root",
+        "right_root",
+        "combined_indices",
+        "combined_samples",
+        "combined_centroid",
+        "minimum_tracklet_similarity",
+        "new_root",
+        "removed_root",
+        "clusters",
+        "root",
+        "tracklet_indices",
+        "samples"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "samples",
+        "normalised",
+        "embedding_size",
+        "position",
+        "raw",
+        "shot_id",
+        "person_id",
+        "embedding"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "sample"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "left",
+        "right"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "vector",
+        "norm"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "samples",
+        "auto_threshold",
+        "review_threshold",
+        "ambiguity_margin",
+        "max_shot_gap",
+        "normalised",
+        "tracklets",
+        "clusters",
+        "identity_ids",
+        "identities",
+        "assignments",
+        "index",
+        "cluster",
+        "identity_id",
+        "centroid",
+        "member_similarities",
+        "cohesion",
+        "external_scores",
+        "nearest_external",
+        "ambiguous_identity_ids",
+        "minimum_quality",
+        "quality",
+        "cohesion_score",
+        "margin_score",
+        "confidence",
+        "review_required",
+        "first_sample",
+        "sample",
+        "similarity"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "index"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "left",
+        "right",
+        "left_root",
+        "right_root",
+        "keep",
+        "merge"
+      ]
+    }
+  ]
+}

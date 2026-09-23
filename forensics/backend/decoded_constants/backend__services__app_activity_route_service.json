@@ -1,0 +1,241 @@
+{
+  "module": "backend.services.app_activity_route_service",
+  "declared_count": 62,
+  "decoded_count": 62,
+  "decoded_bytes": 1315,
+  "chunk_size": 1316,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "Content-Length",
+      "0"
+    ],
+    [
+      "TypeError",
+      "ValueError"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "deviceId"
+    ],
+    [
+      "appVersion"
+    ],
+    [
+      "os"
+    ],
+    [
+      "app_version",
+      "os_name",
+      "product_code"
+    ],
+    [
+      "self",
+      "read_body",
+      "remote_client_getter"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "cls",
+      "value",
+      "text"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "content_length",
+      "payload",
+      "client",
+      "device_id",
+      "result"
+    ]
+  ],
+  "constants": [
+    "_read_body",
+    "_get_remote_client",
+    "kind",
+    "json_ok",
+    "data",
+    "json_err",
+    "code",
+    "message",
+    "strip",
+    "re",
+    "match",
+    "^[0-9A-Za-z][0-9A-Za-z._+\\-]*$",
+    "other",
+    "ALLOWED_OS_NAMES",
+    "STARTUP_PATH",
+    "headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Length",
+        "0"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "TypeError",
+        "ValueError"
+      ]
+    },
+    "_json_err",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Missing JSON body"
+      ]
+    },
+    "MAX_BODY_BYTES",
+    {
+      "_type": "tuple",
+      "items": [
+        413,
+        "Activity payload is too large"
+      ]
+    },
+    "json",
+    "loads",
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "JSONDecodeError",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid JSON"
+      ]
+    },
+    "normalize_device_id",
+    {
+      "_type": "tuple",
+      "items": [
+        "deviceId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid deviceId"
+      ]
+    },
+    "report_app_startup",
+    "_normalize_app_version",
+    {
+      "_type": "tuple",
+      "items": [
+        "appVersion"
+      ]
+    },
+    "_normalize_os_name",
+    {
+      "_type": "tuple",
+      "items": [
+        "os"
+      ]
+    },
+    "aicanvas",
+    {
+      "_type": "tuple",
+      "items": [
+        "app_version",
+        "os_name",
+        "product_code"
+      ]
+    },
+    "_json_ok",
+    {
+      "success": false,
+      "recorded": false,
+      "reason": "service_unavailable"
+    },
+    "origin",
+    "has_location",
+    "backend.services.app_activity_route_service",
+    "AppActivityRouteService",
+    "__qualname__",
+    "/api/v2/app-activity/startup",
+    4096,
+    {
+      "_type": "set",
+      "items": [
+        "windows",
+        "other",
+        "chromeos",
+        "macos",
+        "linux"
+      ]
+    },
+    "AppActivityRouteService.__init__",
+    "AppActivityRouteService._json_ok",
+    "AppActivityRouteService._json_err",
+    "AppActivityRouteService._normalize_app_version",
+    "AppActivityRouteService._normalize_os_name",
+    "handle_post",
+    "AppActivityRouteService.handle_post",
+    "backend/services/app_activity_route_service.py",
+    "<module backend.services.app_activity_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "read_body",
+        "remote_client_getter"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "value",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "content_length",
+        "payload",
+        "client",
+        "device_id",
+        "result"
+      ]
+    }
+  ]
+}

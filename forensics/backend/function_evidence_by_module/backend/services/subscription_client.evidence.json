@@ -1,0 +1,1933 @@
+{
+  "module": "backend.services.subscription_client",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/subscription_client.py"
+    ],
+    "routes": [
+      "/api/subscription/status",
+      "/api/subscription/model-catalog",
+      "/api/subscription/activate",
+      "/api/app-activity/startup"
+    ],
+    "qualnames": [
+      "SubscriptionRemoteClient.__init__.<locals>.<lambda>",
+      "subscription.tls_context_ready",
+      "^[A-Za-z0-9._:-]+$",
+      "subscription.remote_request_failed",
+      "subscription.remote_response_invalid_json",
+      "urllib.error",
+      "urllib.parse",
+      "urllib.request",
+      "backend.services",
+      "backend.services.subscription_client",
+      "SubscriptionRemoteClient.__init__",
+      "SubscriptionRemoteClient._emit_diagnostic",
+      "SubscriptionRemoteClient.normalize_install_id",
+      "SubscriptionRemoteClient.normalize_device_id",
+      "SubscriptionRemoteClient.extract_install_id_from_request",
+      "SubscriptionRemoteClient.extract_device_id_from_request",
+      "SubscriptionRemoteClient.subscription_required_payload",
+      "SubscriptionRemoteClient._request_json",
+      "SubscriptionRemoteClient._request_binary",
+      "SubscriptionRemoteClient._extract_payload_dict",
+      "SubscriptionRemoteClient._normalize_status",
+      "SubscriptionRemoteClient.fetch_subscription_status",
+      "SubscriptionRemoteClient.fetch_model_catalog",
+      "SubscriptionRemoteClient.activate_cdkey",
+      "SubscriptionRemoteClient.report_app_startup",
+      "SubscriptionRemoteClient.evaluate_install_active",
+      "SubscriptionRemoteClient._fetch_status_payload",
+      "SubscriptionRemoteClient.is_install_entitled_for_model",
+      "<module backend.services.subscription_client>"
+    ],
+    "diagnostic_strings": [
+      "errorType",
+      "winerror",
+      "winError",
+      "timeout_seconds",
+      "SUBSCRIPTION_REQUIRED",
+      "err_required",
+      "required_message",
+      "timeout",
+      "error",
+      "HTTPError",
+      "URLError",
+      "subscription.remote_request_failed",
+      "_safe_error_metadata",
+      "errors",
+      "subscription.remote_response_invalid_json",
+      "MISSING_INSTALL_ID",
+      "SERVICE_UNAVAILABLE",
+      "urllib.error",
+      "subscription_required_payload",
+      "SubscriptionRemoteClient.subscription_required_payload"
+    ],
+    "string_count": 242
+  },
+  "functions": [
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__1__safe_error_metadata",
+      "simple_name": "_safe_error_metadata",
+      "symbol": "_impl_backend$services$subscription_client$$$function__1__safe_error_metadata",
+      "address": "0x0000000100e66bc4",
+      "size_to_next_symbol": 6348,
+      "instruction_lines": 1587,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c4150",
+          "cold_index": 1,
+          "size_to_next_symbol": 128
+        },
+        {
+          "address": "0x00000001024c41d0",
+          "cold_index": 2,
+          "size_to_next_symbol": 124
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "string": 6,
+        "exception": 8,
+        "subscript": 4,
+        "call": 3,
+        "sequence": 1,
+        "iteration": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_TYPE1",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$subscription_client$$$function__1__safe_error_metadata.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$subscription_client$$$function__1__safe_error_metadata.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$re",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__2__log_subscription_diagnostic",
+      "simple_name": "_log_subscription_diagnostic",
+      "symbol": "_impl_backend$services$subscription_client$$$function__2__log_subscription_diagnostic",
+      "address": "0x0000000100e6900c",
+      "size_to_next_symbol": 1712,
+      "instruction_lines": 428,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c4358",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "call": 2,
+        "exception": 3,
+        "attribute": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$json",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_UNICODE_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$subscription_client$$$function__2__log_subscription_diagnostic.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$subscription_client$$$function__2__log_subscription_diagnostic.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__3___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$subscription_client$$$function__3___init__",
+      "address": "0x0000000100e6987c",
+      "size_to_next_symbol": 6224,
+      "instruction_lines": 1556,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c4378",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "attribute": 19,
+        "string": 7,
+        "call": 11,
+        "exception": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 7
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$subscription_client$$$function__3___init__.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$subscription_client$$$function__3___init__$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$outbound_http_transport",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$subscription_client$$$function__3___init__.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$subscription_client$$$function__3___init__$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$outbound_http_transport",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__4__emit_diagnostic",
+      "simple_name": "_emit_diagnostic",
+      "symbol": "_impl_backend$services$subscription_client$$$function__4__emit_diagnostic",
+      "address": "0x0000000100e6b240",
+      "size_to_next_symbol": 1892,
+      "instruction_lines": 473,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient._emit_diagnostic"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "exception": 6,
+        "attribute": 1,
+        "dict": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__5_normalize_install_id",
+      "simple_name": "normalize_install_id",
+      "symbol": "_impl_backend$services$subscription_client$$$function__5_normalize_install_id",
+      "address": "0x0000000100e6bce4",
+      "size_to_next_symbol": 2188,
+      "instruction_lines": 547,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient.normalize_install_id"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "string": 1,
+        "attribute": 1,
+        "call": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_CBOOL_LONG_DIGIT",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$re",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$re",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__6_normalize_device_id",
+      "simple_name": "normalize_device_id",
+      "symbol": "_impl_backend$services$subscription_client$$$function__6_normalize_device_id",
+      "address": "0x0000000100e6c570",
+      "size_to_next_symbol": 2188,
+      "instruction_lines": 547,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient.normalize_device_id"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "exception": 3,
+        "string": 1,
+        "attribute": 1,
+        "call": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_CBOOL_LONG_DIGIT",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$re",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$re",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__7_extract_install_id_from_request",
+      "simple_name": "extract_install_id_from_request",
+      "symbol": "_impl_backend$services$subscription_client$$$function__7_extract_install_id_from_request",
+      "address": "0x0000000100e6cdfc",
+      "size_to_next_symbol": 4024,
+      "instruction_lines": 1006,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient.extract_install_id_from_request"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "call": 8,
+        "exception": 4,
+        "sequence": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$urllib",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__8_extract_device_id_from_request",
+      "simple_name": "extract_device_id_from_request",
+      "symbol": "_impl_backend$services$subscription_client$$$function__8_extract_device_id_from_request",
+      "address": "0x0000000100e6e16c",
+      "size_to_next_symbol": 4824,
+      "instruction_lines": 1206,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient.extract_device_id_from_request"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "attribute": 13,
+        "call": 12,
+        "exception": 4,
+        "sequence": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 13
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$urllib",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__9_subscription_required_payload",
+      "simple_name": "subscription_required_payload",
+      "symbol": "_impl_backend$services$subscription_client$$$function__9_subscription_required_payload",
+      "address": "0x0000000100e6f444",
+      "size_to_next_symbol": 2120,
+      "instruction_lines": 530,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient.subscription_required_payload"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "exception": 2,
+        "string": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 6
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__10__request_json",
+      "simple_name": "_request_json",
+      "symbol": "_impl_backend$services$subscription_client$$$function__10__request_json",
+      "address": "0x0000000100e6fc8c",
+      "size_to_next_symbol": 12816,
+      "instruction_lines": 3204,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient._request_json"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "attribute": 23,
+        "exception": 31,
+        "call": 26,
+        "sequence": 6,
+        "string": 8,
+        "dict": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 23
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 10
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 7
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 6
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$urllib",
+          "count": 4
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 3
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$_safe_error_metadata",
+          "count": 3
+        },
+        {
+          "symbol": "_impl___main__$$$helper_function__unpack_dict",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$urllib",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$_safe_error_metadata",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$json",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$outbound_http_transport",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__11__request_binary",
+      "simple_name": "_request_binary",
+      "symbol": "_impl_backend$services$subscription_client$$$function__11__request_binary",
+      "address": "0x0000000100e73058",
+      "size_to_next_symbol": 16900,
+      "instruction_lines": 4225,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient._request_binary"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "attribute": 25,
+        "call": 26,
+        "string": 16,
+        "exception": 31,
+        "sequence": 5,
+        "dict": 7,
+        "iteration": 8
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 25
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 16
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 9
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 9
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 8
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 5
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 5
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$urllib",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 4
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$urllib",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$_safe_error_metadata",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$outbound_http_transport",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$MODEL_CATALOG_RESPONSE_HEADERS",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__12__extract_payload_dict",
+      "simple_name": "_extract_payload_dict",
+      "symbol": "_impl_backend$services$subscription_client$$$function__12__extract_payload_dict",
+      "address": "0x0000000100e77380",
+      "size_to_next_symbol": 1508,
+      "instruction_lines": 377,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient._extract_payload_dict"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "dict": 1,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__13__normalize_status",
+      "simple_name": "_normalize_status",
+      "symbol": "_impl_backend$services$subscription_client$$$function__13__normalize_status",
+      "address": "0x0000000100e77964",
+      "size_to_next_symbol": 2344,
+      "instruction_lines": 586,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient._normalize_status"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "call": 4,
+        "comparison": 3,
+        "string": 2,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_OBJECT",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__14_fetch_subscription_status",
+      "simple_name": "fetch_subscription_status",
+      "symbol": "_impl_backend$services$subscription_client$$$function__14_fetch_subscription_status",
+      "address": "0x0000000100e7828c",
+      "size_to_next_symbol": 2360,
+      "instruction_lines": 590,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient.fetch_subscription_status"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "call": 3,
+        "exception": 2,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__15_fetch_model_catalog",
+      "simple_name": "fetch_model_catalog",
+      "symbol": "_impl_backend$services$subscription_client$$$function__15_fetch_model_catalog",
+      "address": "0x0000000100e78bc4",
+      "size_to_next_symbol": 3092,
+      "instruction_lines": 773,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient.fetch_model_catalog"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "call": 5,
+        "exception": 2,
+        "string": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__16_activate_cdkey",
+      "simple_name": "activate_cdkey",
+      "symbol": "_impl_backend$services$subscription_client$$$function__16_activate_cdkey",
+      "address": "0x0000000100e797d8",
+      "size_to_next_symbol": 3092,
+      "instruction_lines": 773,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient.activate_cdkey"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "call": 4,
+        "attribute": 2,
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__17_report_app_startup",
+      "simple_name": "report_app_startup",
+      "symbol": "_impl_backend$services$subscription_client$$$function__17_report_app_startup",
+      "address": "0x0000000100e7a3ec",
+      "size_to_next_symbol": 3688,
+      "instruction_lines": 922,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient.report_app_startup"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "call": 7,
+        "string": 3,
+        "subscript": 3,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__18_evaluate_install_active",
+      "simple_name": "evaluate_install_active",
+      "symbol": "_impl_backend$services$subscription_client$$$function__18_evaluate_install_active",
+      "address": "0x0000000100e7b254",
+      "size_to_next_symbol": 5008,
+      "instruction_lines": 1252,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient.evaluate_install_active"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "call": 8,
+        "exception": 3,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 28
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$SUBSCRIPTION_NETWORK_HELP_MESSAGE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_client$SUBSCRIPTION_NETWORK_HELP_MESSAGE",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__19__fetch_status_payload",
+      "simple_name": "_fetch_status_payload",
+      "symbol": "_impl_backend$services$subscription_client$$$function__19__fetch_status_payload",
+      "address": "0x0000000100e7c708",
+      "size_to_next_symbol": 1208,
+      "instruction_lines": 302,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient._fetch_status_payload"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_client",
+      "function_path": "function__20_is_install_entitled_for_model",
+      "simple_name": "is_install_entitled_for_model",
+      "symbol": "_impl_backend$services$subscription_client$$$function__20_is_install_entitled_for_model",
+      "address": "0x0000000100e7cbc0",
+      "size_to_next_symbol": 5740,
+      "instruction_lines": 1435,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SubscriptionRemoteClient.is_install_entitled_for_model"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_client.py"
+      ],
+      "module_routes": [
+        "/api/subscription/status",
+        "/api/subscription/model-catalog",
+        "/api/subscription/activate",
+        "/api/app-activity/startup"
+      ],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "call": 12,
+        "exception": 3,
+        "string": 2,
+        "comparison": 1,
+        "iteration": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 7
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND1",
+          "count": 1
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

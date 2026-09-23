@@ -1,0 +1,3000 @@
+{
+  "module": "backend.services.hot_update_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/hot_update_service.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "HotUpdateService.__init__.<locals>.<lambda>",
+      "HotUpdateService.version_parts.<locals>.<genexpr>",
+      "双击启动.command",
+      ".git",
+      "当前不是可热更新包，缺少 .git 目录",
+      "AI-CanvasPro-AutoUpdate/2.0",
+      "application/json, application/octet-stream;q=0.9, */*;q=0.8",
+      "application/vnd.github+json, application/json;q=0.9, */*;q=0.8",
+      ".blockmap",
+      ".yml",
+      ".yaml",
+      ".json",
+      ".exe",
+      ".msi",
+      ".zip",
+      ".dmg",
+      ".appimage",
+      ".deb",
+      ".rpm",
+      ".tar.gz",
+      "HotUpdateService.select_github_release_download_url.<locals>.score",
+      "HotUpdateService.select_github_release_download_url.<locals>.score.<locals>.<genexpr>",
+      "HotUpdateService._schedule_restart.<locals>._restart",
+      "urllib.request",
+      "backend.services",
+      "backend.services.hot_update_service",
+      "https://github.com/ashuoAI/SHUO-Canvas/releases/latest/download/latest.json",
+      "https://github.com/ashuoAI/SHUO-Canvas/releases/latest",
+      "https://api.github.com/repos/ashuoAI/SHUO-Canvas/releases/latest",
+      "HotUpdateService.__init__",
+      "HotUpdateService.decode_proc_output",
+      "HotUpdateService.normalize_version",
+      "HotUpdateService.version_parts",
+      "HotUpdateService.is_remote_version_newer",
+      "HotUpdateService.is_local_version_newer",
+      "HotUpdateService.get_update_platform_key",
+      "HotUpdateService.get_restart_script_path",
+      "HotUpdateService.get_git_remotes",
+      "HotUpdateService.select_git_remote",
+      "HotUpdateService.hot_update_status",
+      "HotUpdateService.fetch_update_manifest",
+      "HotUpdateService.fetch_latest_github_release",
+      "HotUpdateService.select_manifest_download_url",
+      "HotUpdateService.is_downloadable_release_asset_name",
+      "HotUpdateService.select_github_release_download_url",
+      "HotUpdateService.get_manifest_preview_video_url",
+      "HotUpdateService.extract_preview_video_url_from_notes",
+      "HotUpdateService.build_github_release_update_info",
+      "HotUpdateService.build_local_update_preview",
+      "HotUpdateService.build_update_info",
+      "HotUpdateService.get_cached_update_info",
+      "HotUpdateService._set_cached_update_info",
+      "HotUpdateService.do_update_check",
+      "HotUpdateService.check_for_updates",
+      "HotUpdateService.update_check_loop",
+      "HotUpdateService._schedule_restart",
+      "HotUpdateService.apply_hot_update",
+      ".0",
+      "<module backend.services.hot_update_service>"
+    ],
+    "diagnostic_strings": [
+      "errors",
+      "timeout",
+      "error"
+    ],
+    "string_count": 281
+  },
+  "functions": [
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__1___init__",
+      "address": "0x0000000100b847e0",
+      "size_to_next_symbol": 5660,
+      "instruction_lines": 1415,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b50b0",
+          "cold_index": 1,
+          "size_to_next_symbol": 20
+        }
+      ],
+      "co_varnames_candidate": [
+        "__class__"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 17,
+        "string": 5,
+        "call": 9,
+        "exception": 3,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 12
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 2
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Function_New",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$hot_update_service$$$function__1___init__.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d84",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$hot_update_service$$$function__1___init__.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$threading",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__1___init__$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__1___init__$$$function__1_lambda",
+      "address": "0x0000000100b8607c",
+      "size_to_next_symbol": 1328,
+      "instruction_lines": 332,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__2_decode_proc_output",
+      "simple_name": "decode_proc_output",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__2_decode_proc_output",
+      "address": "0x0000000100b8667c",
+      "size_to_next_symbol": 2760,
+      "instruction_lines": 690,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "manifest",
+        "include_current",
+        "remote_version",
+        "git_info",
+        "has_update",
+        "message",
+        "hot",
+        "release_url",
+        "download_url",
+        "info",
+        "preview_video_url"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.decode_proc_output"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 7,
+        "attribute": 2,
+        "string": 2,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_VECTORCALL",
+          "count": 1
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__3_normalize_version",
+      "simple_name": "normalize_version",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__3_normalize_version",
+      "address": "0x0000000100b875dc",
+      "size_to_next_symbol": 1232,
+      "instruction_lines": 308,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "value"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.normalize_version"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__4_version_parts",
+      "simple_name": "version_parts",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__4_version_parts",
+      "address": "0x0000000100b87aac",
+      "size_to_next_symbol": 1804,
+      "instruction_lines": 451,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "value",
+        "text",
+        "parts"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.version_parts"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 3,
+        "attribute": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$re",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d84",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$re",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__5_is_remote_version_newer",
+      "simple_name": "is_remote_version_newer",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__5_is_remote_version_newer",
+      "address": "0x0000000100b88a58",
+      "size_to_next_symbol": 3352,
+      "instruction_lines": 838,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "local_version",
+        "remote_version",
+        "local",
+        "remote",
+        "local_parts",
+        "remote_parts",
+        "length",
+        "padded_remote",
+        "padded_local"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.is_remote_version_newer"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "call": 5,
+        "exception": 2,
+        "comparison": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_BUILTIN_LEN",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_SUB_OBJECT_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_TUPLE_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_OBJECT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__6_is_local_version_newer",
+      "simple_name": "is_local_version_newer",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__6_is_local_version_newer",
+      "address": "0x0000000100b89770",
+      "size_to_next_symbol": 1208,
+      "instruction_lines": 302,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "cls",
+        "local_version",
+        "remote_version"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.is_local_version_newer"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__7_get_update_platform_key",
+      "simple_name": "get_update_platform_key",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__7_get_update_platform_key",
+      "address": "0x0000000100b89c28",
+      "size_to_next_symbol": 1812,
+      "instruction_lines": 453,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "machine"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.get_update_platform_key"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "dict": 1,
+        "call": 2,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__8_get_restart_script_path",
+      "simple_name": "get_restart_script_path",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__8_get_restart_script_path",
+      "address": "0x0000000100b8a33c",
+      "size_to_next_symbol": 1180,
+      "instruction_lines": 295,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "manifest",
+        "key",
+        "value"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.get_restart_script_path"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__9_get_git_remotes",
+      "simple_name": "get_git_remotes",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__9_get_git_remotes",
+      "address": "0x0000000100b8a7d8",
+      "size_to_next_symbol": 2276,
+      "instruction_lines": 569,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.get_git_remotes"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 8,
+        "call": 3,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$subprocess",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_DEEP_COPY_TUPLE_GUIDED",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$subprocess",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__10_select_git_remote",
+      "simple_name": "select_git_remote",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__10_select_git_remote",
+      "address": "0x0000000100b8b1e0",
+      "size_to_next_symbol": 2040,
+      "instruction_lines": 510,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "asset",
+        "name",
+        "value",
+        "index",
+        "suffix",
+        "must_include",
+        "preferred"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.select_git_remote"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 4,
+        "call": 1,
+        "attribute": 1,
+        "iteration": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE_COMPLAINT",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__11_hot_update_status",
+      "simple_name": "hot_update_status",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__11_hot_update_status",
+      "address": "0x0000000100b8bc6c",
+      "size_to_next_symbol": 2884,
+      "instruction_lines": 721,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "remote",
+        "restart_script"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.hot_update_status"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 2,
+        "exception": 2,
+        "dict": 2,
+        "call": 3,
+        "filesystem": 2,
+        "sequence": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 12
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_POSIXPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_FILE_ISDIR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_FILE_ISFILE",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__12_fetch_update_manifest",
+      "simple_name": "fetch_update_manifest",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__12_fetch_update_manifest",
+      "address": "0x0000000100b8c7b0",
+      "size_to_next_symbol": 3824,
+      "instruction_lines": 956,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "notes",
+        "match"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.fetch_update_manifest"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "exception": 10,
+        "call": 9,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$urllib",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$outbound_http_transport",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$urllib",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$outbound_http_transport",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__13_fetch_latest_github_release",
+      "simple_name": "fetch_latest_github_release",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__13_fetch_latest_github_release",
+      "address": "0x0000000100b8daa4",
+      "size_to_next_symbol": 4148,
+      "instruction_lines": 1037,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "force",
+        "include_current",
+        "info",
+        "manifest"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.fetch_latest_github_release"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "exception": 10,
+        "call": 9,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_COPY",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$urllib",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$outbound_http_transport",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$urllib",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$outbound_http_transport",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__14_select_manifest_download_url",
+      "simple_name": "select_manifest_download_url",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__14_select_manifest_download_url",
+      "address": "0x0000000100b8ead8",
+      "size_to_next_symbol": 2420,
+      "instruction_lines": 605,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "release",
+        "assets",
+        "valid_assets",
+        "platform_key",
+        "preferred",
+        "must_include",
+        "score",
+        "selected"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.select_manifest_download_url"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "dict": 2,
+        "call": 5,
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__15_is_downloadable_release_asset_name",
+      "simple_name": "is_downloadable_release_asset_name",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__15_is_downloadable_release_asset_name",
+      "address": "0x0000000100b8f44c",
+      "size_to_next_symbol": 2652,
+      "instruction_lines": 663,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "name",
+        "text"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.is_downloadable_release_asset_name"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "call": 6,
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__16_select_github_release_download_url",
+      "simple_name": "select_github_release_download_url",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__16_select_github_release_download_url",
+      "address": "0x0000000100b8fea8",
+      "size_to_next_symbol": 5928,
+      "instruction_lines": 1482,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "remotes",
+        "name"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.select_github_release_download_url"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "call": 10,
+        "sequence": 10,
+        "exception": 5,
+        "string": 6,
+        "comparison": 2,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_LIST2",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST3",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$hot_update_service$$$function__16_select_github_release_download_url$$$function__1_score",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__16_select_github_release_download_url$$$function__1_score",
+      "simple_name": "score",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__16_select_github_release_download_url$$$function__1_score",
+      "address": "0x0000000100b91628",
+      "size_to_next_symbol": 5528,
+      "instruction_lines": 1382,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024b5108",
+          "cold_index": 1,
+          "size_to_next_symbol": 80
+        },
+        {
+          "address": "0x00000001024b5158",
+          "cold_index": 2,
+          "size_to_next_symbol": 108
+        },
+        {
+          "address": "0x00000001024b51c4",
+          "cold_index": 3,
+          "size_to_next_symbol": 64
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "HotUpdateService.select_github_release_download_url.<locals>.score"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "string": 4,
+        "exception": 6,
+        "iteration": 2,
+        "call": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL_SINGLE",
+          "count": 2
+        },
+        {
+          "symbol": "_CLEAR_ERROR_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Cell_New0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Generator_New",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_ANY",
+          "count": 1
+        },
+        {
+          "symbol": "_INPLACE_OPERATION_ADD_LONG_DIGIT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d54",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$hot_update_service$$$function__16_select_github_release_download_url$$$function__1_score.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$hot_update_service$$$function__16_select_github_release_download_url$$$function__1_score.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$hot_update_service$$$function__16_select_github_release_download_url$$$function__1_score.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__17_get_manifest_preview_video_url",
+      "simple_name": "get_manifest_preview_video_url",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__17_get_manifest_preview_video_url",
+      "address": "0x0000000100b933a4",
+      "size_to_next_symbol": 3300,
+      "instruction_lines": 825,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "remotes_raw"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.get_manifest_preview_video_url"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "attribute": 2,
+        "call": 2,
+        "string": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyObject_GC_Link",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__18_extract_preview_video_url_from_notes",
+      "simple_name": "extract_preview_video_url_from_notes",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__18_extract_preview_video_url_from_notes",
+      "address": "0x0000000100b94088",
+      "size_to_next_symbol": 2048,
+      "instruction_lines": 512,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "raw",
+        "enc"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.extract_preview_video_url_from_notes"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 2,
+        "string": 1,
+        "call": 3
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__19_build_github_release_update_info",
+      "simple_name": "build_github_release_update_info",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__19_build_github_release_update_info",
+      "address": "0x0000000100b94888",
+      "size_to_next_symbol": 7888,
+      "instruction_lines": 1972,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "info"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.build_github_release_update_info"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 19,
+        "call": 18,
+        "string": 7,
+        "sequence": 3,
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 19
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 13
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 10
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 7
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__20_build_local_update_preview",
+      "simple_name": "build_local_update_preview",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__20_build_local_update_preview",
+      "address": "0x0000000100b96758",
+      "size_to_next_symbol": 4132,
+      "instruction_lines": 1033,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "hot",
+        "remote",
+        "restart_script",
+        "fetch",
+        "err",
+        "reset"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.build_local_update_preview"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "exception": 6,
+        "call": 5,
+        "dict": 1,
+        "sequence": 1,
+        "string": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 19
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_GET_ITEM1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__21_build_update_info",
+      "simple_name": "build_update_info",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__21_build_update_info",
+      "address": "0x0000000100b9777c",
+      "size_to_next_symbol": 8292,
+      "instruction_lines": 2073,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "release",
+        "include_current",
+        "remote_version",
+        "has_update",
+        "message",
+        "release_url",
+        "notes",
+        "download_url",
+        "info",
+        "preview_video_url"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.build_update_info"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 21,
+        "call": 20,
+        "string": 7,
+        "sequence": 3,
+        "exception": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 21
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 13
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 12
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 9
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__22_get_cached_update_info",
+      "simple_name": "get_cached_update_info",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__22_get_cached_update_info",
+      "address": "0x0000000100b997e0",
+      "size_to_next_symbol": 2764,
+      "instruction_lines": 691,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "headers",
+        "req",
+        "resp"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.get_cached_update_info"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 6,
+        "call": 4
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__23__set_cached_update_info",
+      "simple_name": "_set_cached_update_info",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__23__set_cached_update_info",
+      "address": "0x0000000100b9a2ac",
+      "size_to_next_symbol": 2568,
+      "instruction_lines": 642,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "restart_script",
+        "self"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService._set_cached_update_info"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 7,
+        "call": 4,
+        "attribute": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__24_do_update_check",
+      "simple_name": "do_update_check",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__24_do_update_check",
+      "address": "0x0000000100b9acb4",
+      "size_to_next_symbol": 4024,
+      "instruction_lines": 1006,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "force",
+        "include_current"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.do_update_check"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "call": 11,
+        "attribute": 4,
+        "exception": 11
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_EXCEPTION_WITH_TYPE",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__25_check_for_updates",
+      "simple_name": "check_for_updates",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__25_check_for_updates",
+      "address": "0x0000000100b9bc6c",
+      "size_to_next_symbol": 1268,
+      "instruction_lines": 317,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "info",
+        "preview",
+        "version"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.check_for_updates"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__26_update_check_loop",
+      "simple_name": "update_check_loop",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__26_update_check_loop",
+      "address": "0x0000000100b9c160",
+      "size_to_next_symbol": 1944,
+      "instruction_lines": 486,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "manifest",
+        "platforms",
+        "entry"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.update_check_loop"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "call": 3,
+        "exception": 5,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$time",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$time",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__27__schedule_restart",
+      "simple_name": "_schedule_restart",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__27__schedule_restart",
+      "address": "0x0000000100b9ca1c",
+      "size_to_next_symbol": 1608,
+      "instruction_lines": 402,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "directory",
+        "local_version",
+        "is_dev_build",
+        "update_manifest_url",
+        "update_release_url",
+        "update_release_api_url",
+        "update_branch",
+        "remote_priority",
+        "update_interval_sec",
+        "initial_delay_sec"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService._schedule_restart"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "attribute": 1,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Function_New",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$threading",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$threading",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__27__schedule_restart$$$function__1__restart",
+      "simple_name": "_restart",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__27__schedule_restart$$$function__1__restart",
+      "address": "0x0000000100b9d064",
+      "size_to_next_symbol": 2324,
+      "instruction_lines": 581,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "HotUpdateService._schedule_restart.<locals>._restart"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "call": 4,
+        "exception": 5,
+        "attribute": 2,
+        "string": 2,
+        "sequence": 1,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$time",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$subprocess",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_IMPORT_HARD_OS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$time",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$subprocess",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.hot_update_service",
+      "function_path": "function__28_apply_hot_update",
+      "simple_name": "apply_hot_update",
+      "symbol": "_impl_backend$services$hot_update_service$$$function__28_apply_hot_update",
+      "address": "0x0000000100b9d978",
+      "size_to_next_symbol": 6532,
+      "instruction_lines": 1633,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "restart_script",
+        "_restart"
+      ],
+      "qualname_candidates": [
+        "HotUpdateService.apply_hot_update"
+      ],
+      "module_source_paths": [
+        "backend/services/hot_update_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 23,
+        "call": 16,
+        "exception": 4,
+        "comparison": 2,
+        "sequence": 2,
+        "filesystem": 1,
+        "string": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 23
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$subprocess",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_DEEP_COPY_TUPLE_GUIDED",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_FILE_ISFILE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$hot_update_service$subprocess",
+          "count": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2034 @@
+{
+  "module": "backend.services.smart_clip_route_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/smart_clip_route_service.py"
+    ],
+    "routes": [
+      "/api/v2/video/smart_clip/status",
+      "/api/v2/video/smart_clip"
+    ],
+    "qualnames": [
+      "SmartClipRouteService.__init__.<locals>.<lambda>",
+      "scenedetect.detectors",
+      "..",
+      "../",
+      "..\\",
+      "。请在 venv 中执行 pip install -r requirements.txt",
+      ".jpg",
+      ".mp4",
+      "SmartClipRouteService._run_job.<locals>.<lambda>",
+      "urllib.parse",
+      "backend.services.smart_clip_route_service",
+      "SmartClipRouteService.<lambda>",
+      "SmartClipRouteService.__init__",
+      "SmartClipRouteService._json_ok",
+      "SmartClipRouteService._json_err",
+      "SmartClipRouteService._parse_json_object",
+      "SmartClipRouteService._startupinfo",
+      "SmartClipRouteService._output_dir",
+      "SmartClipRouteService._ffmpeg",
+      "SmartClipRouteService._ffprobe",
+      "SmartClipRouteService._require_scene_dependencies",
+      "SmartClipRouteService._new_job_id",
+      "SmartClipRouteService.cleanup",
+      "SmartClipRouteService._update",
+      "SmartClipRouteService._validate_src_path",
+      "SmartClipRouteService._run_process",
+      "SmartClipRouteService._ffprobe_duration_sec",
+      "SmartClipRouteService._ffprobe_video_size",
+      "SmartClipRouteService._run_job",
+      "SmartClipRouteService._handle_status",
+      "SmartClipRouteService._handle_start",
+      "SmartClipRouteService.handle_get",
+      "SmartClipRouteService.handle_post",
+      "<module backend.services.smart_clip_route_service>"
+    ],
+    "diagnostic_strings": [
+      "Invalid JSON",
+      "Missing src",
+      "Invalid src path",
+      "Source video not found",
+      "timeout",
+      "TimeoutExpired",
+      "error",
+      "errors",
+      "FFmpeg process timeout",
+      "FFmpeg processing failed: ",
+      "unknown error",
+      "person_selection_error",
+      "keyframeSelectionError",
+      "Missing jobId",
+      "Job not found",
+      "src_error",
+      "error_text"
+    ],
+    "string_count": 347
+  },
+  "functions": [
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__1___init__",
+      "address": "0x0000000100dd5328",
+      "size_to_next_symbol": 3616,
+      "instruction_lines": 904,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "attribute": 15,
+        "exception": 4,
+        "call": 2,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 14
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$SmartClipSegmentPlanner",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$smart_clip_route_service$$$function__1___init__$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$threading",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$SmartClipSegmentPlanner",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$smart_clip_route_service$$$function__1___init__$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$threading",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__4__json_ok",
+      "simple_name": "_json_ok",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__4__json_ok",
+      "address": "0x0000000100dd637c",
+      "size_to_next_symbol": 156,
+      "instruction_lines": 39,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._json_ok"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {},
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__5__json_err",
+      "simple_name": "_json_err",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__5__json_err",
+      "address": "0x0000000100dd6418",
+      "size_to_next_symbol": 1464,
+      "instruction_lines": 366,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._json_err"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__6__parse_json_object",
+      "simple_name": "_parse_json_object",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__6__parse_json_object",
+      "address": "0x0000000100dd69d0",
+      "size_to_next_symbol": 2408,
+      "instruction_lines": 602,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._parse_json_object"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "exception": 9,
+        "sequence": 3,
+        "call": 3,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$SmartClipRouteService",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$json",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$SmartClipRouteService",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__8__output_dir",
+      "simple_name": "_output_dir",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__8__output_dir",
+      "address": "0x0000000100dd78c0",
+      "size_to_next_symbol": 996,
+      "instruction_lines": 249,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._output_dir"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "call": 1,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_ABSPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__9__ffmpeg",
+      "simple_name": "_ffmpeg",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__9__ffmpeg",
+      "address": "0x0000000100dd7ca4",
+      "size_to_next_symbol": 1272,
+      "instruction_lines": 318,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._ffmpeg"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "call": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__10__ffprobe",
+      "simple_name": "_ffprobe",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__10__ffprobe",
+      "address": "0x0000000100dd819c",
+      "size_to_next_symbol": 1272,
+      "instruction_lines": 318,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._ffprobe"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "call": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__11__require_scene_dependencies",
+      "simple_name": "_require_scene_dependencies",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__11__require_scene_dependencies",
+      "address": "0x0000000100dd8694",
+      "size_to_next_symbol": 1668,
+      "instruction_lines": 417,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._require_scene_dependencies"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "exception": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_IMPORT_MODULE5",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592e14",
+          "count": 3
+        },
+        {
+          "symbol": "_IMPORT_NAME_OR_MODULE",
+          "count": 3
+        },
+        {
+          "symbol": "_IMPORT_NAME_FROM_MODULE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__12__new_job_id",
+      "simple_name": "_new_job_id",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__12__new_job_id",
+      "address": "0x0000000100dd8d18",
+      "size_to_next_symbol": 1452,
+      "instruction_lines": 363,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._new_job_id"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "string": 2,
+        "call": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__13_cleanup",
+      "simple_name": "cleanup",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__13_cleanup",
+      "address": "0x0000000100dd92c4",
+      "size_to_next_symbol": 7096,
+      "instruction_lines": 1774,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService.cleanup"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "exception": 22,
+        "string": 3,
+        "call": 8,
+        "sequence": 2,
+        "iteration": 5,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 6
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL_SINGLE",
+          "count": 2
+        },
+        {
+          "symbol": "_CLEAR_ERROR_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR_INFALLIBLE",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__14__update",
+      "simple_name": "_update",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__14__update",
+      "address": "0x0000000100ddb620",
+      "size_to_next_symbol": 4780,
+      "instruction_lines": 1195,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._update"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 8,
+        "call": 6,
+        "iteration": 6,
+        "dict": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "_DICT_ITERITEMS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__15__validate_src_path",
+      "simple_name": "_validate_src_path",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__15__validate_src_path",
+      "address": "0x0000000100ddc9f0",
+      "size_to_next_symbol": 3476,
+      "instruction_lines": 869,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._validate_src_path"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "attribute": 5,
+        "call": 10,
+        "sequence": 4,
+        "exception": 2,
+        "string": 1,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 5
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_OS_PATH_NORMPATH",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__16__run_process",
+      "simple_name": "_run_process",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__16__run_process",
+      "address": "0x0000000100ddd784",
+      "size_to_next_symbol": 3856,
+      "instruction_lines": 964,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c06b8",
+          "cold_index": 1,
+          "size_to_next_symbol": 116
+        },
+        {
+          "address": "0x00000001024c072c",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._run_process"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "attribute": 7,
+        "exception": 15,
+        "call": 3,
+        "iteration": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 7
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$subprocess",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__16__run_process.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__16__run_process.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__16__run_process.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__16__run_process.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$subprocess",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__17__ffprobe_duration_sec",
+      "simple_name": "_ffprobe_duration_sec",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__17__ffprobe_duration_sec",
+      "address": "0x0000000100dde7b8",
+      "size_to_next_symbol": 3512,
+      "instruction_lines": 878,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c079c",
+          "cold_index": 1,
+          "size_to_next_symbol": 124
+        },
+        {
+          "address": "0x00000001024c0818",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        },
+        {
+          "address": "0x00000001024c0888",
+          "cold_index": 3,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._ffprobe_duration_sec"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 6,
+        "call": 4,
+        "sequence": 1,
+        "iteration": 2,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_VECTORCALL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__17__ffprobe_duration_sec.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__17__ffprobe_duration_sec.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__17__ffprobe_duration_sec.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__17__ffprobe_duration_sec.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__17__ffprobe_duration_sec.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__17__ffprobe_duration_sec.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__18__ffprobe_video_size",
+      "simple_name": "_ffprobe_video_size",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__18__ffprobe_video_size",
+      "address": "0x0000000100ddf570",
+      "size_to_next_symbol": 5492,
+      "instruction_lines": 1373,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c08f8",
+          "cold_index": 1,
+          "size_to_next_symbol": 124
+        },
+        {
+          "address": "0x00000001024c0974",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        },
+        {
+          "address": "0x00000001024c09e4",
+          "cold_index": 3,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._ffprobe_video_size"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "exception": 7,
+        "call": 9,
+        "comparison": 2,
+        "sequence": 2,
+        "iteration": 2,
+        "dict": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$json",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__18__ffprobe_video_size.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__18__ffprobe_video_size.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__18__ffprobe_video_size.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__19__run_job",
+      "simple_name": "_run_job",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__19__run_job",
+      "address": "0x0000000100de0e14",
+      "size_to_next_symbol": 57236,
+      "instruction_lines": 14309,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._run_job"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "attribute": 45,
+        "string": 58,
+        "exception": 76,
+        "call": 70,
+        "iteration": 31,
+        "sequence": 19,
+        "subscript": 8,
+        "comparison": 15,
+        "dict": 4,
+        "filesystem": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 45
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 36
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 35
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 33
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 25
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 23
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 17
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 14
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 14
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 13
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 13
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 11
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 10
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 10
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 9
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 9
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 8
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT",
+          "count": 8
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 7
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$normalize_smart_clip_max_segments",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$SMART_CLIP_DEFAULT_SEGMENTS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$normalize_smart_clip_fps",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$SMART_CLIP_DEFAULT_FPS",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$normalize_smart_clip_max_segment_duration",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$normalize_smart_clip_output_mode",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$SMART_CLIP_OUTPUT_MODE_KEYFRAMES",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$SMART_CLIP_OUTPUT_MODE_ANALYSIS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_backend$services$smart_clip_route_service$$$function__19__run_job$$$function__1_lambda",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$subprocess",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__19__run_job$$$function__1_lambda",
+      "simple_name": "lambda",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__19__run_job$$$function__1_lambda",
+      "address": "0x0000000100def988",
+      "size_to_next_symbol": 4232,
+      "instruction_lines": 1058,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c0a64",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024c0a74",
+          "cold_index": 2,
+          "size_to_next_symbol": 16
+        },
+        {
+          "address": "0x00000001024c0a84",
+          "cold_index": 3,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "string": 7,
+        "exception": 6,
+        "call": 4,
+        "attribute": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_FORMAT_UNBOUND_CLOSURE_ERROR",
+          "count": 7
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 7
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 3
+        },
+        {
+          "symbol": "_TO_FLOAT",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_MULT_OBJECT_FLOAT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_ADD_OBJECT_FLOAT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__19__run_job$$$function__1_lambda.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__19__run_job$$$function__1_lambda.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__19__run_job$$$function__1_lambda.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__19__run_job$$$function__1_lambda.cold.3",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__19__run_job$$$function__1_lambda.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__19__run_job$$$function__1_lambda.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__20__handle_status",
+      "simple_name": "_handle_status",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__20__handle_status",
+      "address": "0x0000000100df0a10",
+      "size_to_next_symbol": 5544,
+      "instruction_lines": 1386,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._handle_status"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "attribute": 12,
+        "call": 13,
+        "exception": 9,
+        "string": 3,
+        "sequence": 1,
+        "subscript": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 12
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$urllib",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST1",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_SUBSCRIPT_CONST",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$urllib",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__21__handle_start",
+      "simple_name": "_handle_start",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__21__handle_start",
+      "address": "0x0000000100df20dc",
+      "size_to_next_symbol": 8280,
+      "instruction_lines": 2070,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c0a94",
+          "cold_index": 1,
+          "size_to_next_symbol": 116
+        },
+        {
+          "address": "0x00000001024c0b08",
+          "cold_index": 2,
+          "size_to_next_symbol": 112
+        }
+      ],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService._handle_start"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "attribute": 12,
+        "exception": 11,
+        "call": 18,
+        "iteration": 6,
+        "dict": 2,
+        "subscript": 1,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 12
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 11
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_UNPACK_ITERATOR",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_ITERATOR_CHECK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_UNPACK_NEXT",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__21__handle_start.cold.2",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$smart_clip_route_service$$$function__21__handle_start.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$smart_clip_route_service$normalize_smart_clip_output_mode",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__22_handle_get",
+      "simple_name": "handle_get",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__22_handle_get",
+      "address": "0x0000000100df4134",
+      "size_to_next_symbol": 1304,
+      "instruction_lines": 326,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService.handle_get"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "comparison": 1,
+        "string": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.smart_clip_route_service",
+      "function_path": "function__23_handle_post",
+      "simple_name": "handle_post",
+      "symbol": "_impl_backend$services$smart_clip_route_service$$$function__23_handle_post",
+      "address": "0x0000000100df464c",
+      "size_to_next_symbol": 1444,
+      "instruction_lines": 361,
+      "cold_blocks": [],
+      "co_varnames_candidate": [],
+      "qualname_candidates": [
+        "SmartClipRouteService.handle_post"
+      ],
+      "module_source_paths": [
+        "backend/services/smart_clip_route_service.py"
+      ],
+      "module_routes": [
+        "/api/v2/video/smart_clip/status",
+        "/api/v2/video/smart_clip"
+      ],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 2,
+        "comparison": 1,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

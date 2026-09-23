@@ -1,0 +1,19 @@
+MODULE: backend.services.canvas_collaboration.compatibility
+CHUNK_SIZE: 303
+
+ROUTES:
+
+SOURCE_PATHS:
+backend/services/canvas_collaboration/compatibility.py
+
+CONSTANT STRINGS:
+Application releases, room wire protocol and deployed identity API are separate.
+origin
+has_location
+PROTOCOL
+1aDOCUMENT_SCHEMA
+IDENTITY_PROTOCOL
+0.7.13
+IDENTITY_VERSION
+backend/services/canvas_collaboration/compatibility.py
+<module backend.services.canvas_collaboration.compatibility>

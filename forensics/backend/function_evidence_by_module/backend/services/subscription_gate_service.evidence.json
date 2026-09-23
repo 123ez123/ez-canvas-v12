@@ -1,0 +1,1867 @@
+{
+  "module": "backend.services.subscription_gate_service",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/subscription_gate_service.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "SubscriptionGateService._get_cached_vip_allow_decision.<locals>.<genexpr>",
+      "SubscriptionGateService._check_vip_subscription_gate_uncached.<locals>.<genexpr>",
+      "backend.services.subscription_gate_service",
+      "SubscriptionGateService.__init__",
+      "SubscriptionGateService.extract_install_id_from_request",
+      "SubscriptionGateService.normalize_vip_model_id",
+      "SubscriptionGateService.extract_entitled_model_ids",
+      "SubscriptionGateService.extract_catalog_model_entitlements",
+      "SubscriptionGateService.extract_expires_at",
+      "SubscriptionGateService._cache_key",
+      "SubscriptionGateService.clear_vip_allow_cache",
+      "SubscriptionGateService._get_cached_vip_allow_decision",
+      "SubscriptionGateService._cache_vip_allow_decision",
+      "SubscriptionGateService._extract_device_id_from_request",
+      "SubscriptionGateService._mark_first_vip_gate_success_log",
+      "SubscriptionGateService._log_first_vip_gate_success",
+      "SubscriptionGateService.check_vip_subscription_gate",
+      "SubscriptionGateService._check_vip_subscription_gate_uncached",
+      "SubscriptionGateService._is_install_entitled_for_model",
+      "SubscriptionGateService.build_subscription_denial_payload",
+      ".0",
+      "<module backend.services.subscription_gate_service>"
+    ],
+    "diagnostic_strings": [
+      "error_model_not_entitled",
+      "requiredModelId",
+      "required_provider_model_id",
+      "subscription_required_payload",
+      "required_model_id"
+    ],
+    "string_count": 154
+  },
+  "functions": [
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__1___init__",
+      "simple_name": "__init__",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__1___init__",
+      "address": "0x0000000100e945d4",
+      "size_to_next_symbol": 8308,
+      "instruction_lines": 2077,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c507c",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [
+        "self",
+        "client",
+        "status_active",
+        "status_none",
+        "error_model_not_entitled",
+        "model_name_map",
+        "model_id_normalizer",
+        "active_only_model_ids",
+        "cache_max",
+        "cache_ttl_seconds",
+        "now",
+        "success_logger"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService.__init__"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 23,
+        "call": 15,
+        "string": 5,
+        "exception": 9,
+        "dict": 1,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_SET_ATTRIBUTE",
+          "count": 15
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 9
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 8
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 5
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_gate_service$OrderedDict",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_gate_service$threading",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$subscription_gate_service$$$function__1___init__.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_gate_service$OrderedDict",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_gate_service$threading",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_gate_service$time",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__2_extract_install_id_from_request",
+      "simple_name": "extract_install_id_from_request",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__2_extract_install_id_from_request",
+      "address": "0x0000000100e96d74",
+      "size_to_next_symbol": 1268,
+      "instruction_lines": 317,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "handler",
+        "payload"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService.extract_install_id_from_request"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 2,
+        "attribute": 1,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__3_normalize_vip_model_id",
+      "simple_name": "normalize_vip_model_id",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__3_normalize_vip_model_id",
+      "address": "0x0000000100e97268",
+      "size_to_next_symbol": 3560,
+      "instruction_lines": 890,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "value",
+        "s",
+        "normalized"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService.normalize_vip_model_id"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "string": 3,
+        "call": 6,
+        "exception": 3,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 5
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_gate_service$re",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_gate_service$re",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__4_extract_entitled_model_ids",
+      "simple_name": "extract_entitled_model_ids",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__4_extract_entitled_model_ids",
+      "address": "0x0000000100e98174",
+      "size_to_next_symbol": 3960,
+      "instruction_lines": 990,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "payload",
+        "base",
+        "raw",
+        "out",
+        "item",
+        "text"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService.extract_entitled_model_ids"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "call": 5,
+        "sequence": 3,
+        "string": 3,
+        "exception": 7,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 3
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_LIST_APPEND0",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592f7c",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025929b8",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592994",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_CURRENT_EXCEPTION_TYPE0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__5_extract_catalog_model_entitlements",
+      "simple_name": "extract_catalog_model_entitlements",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__5_extract_catalog_model_entitlements",
+      "address": "0x0000000100e991bc",
+      "size_to_next_symbol": 5664,
+      "instruction_lines": 1416,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "payload",
+        "base",
+        "raw",
+        "out",
+        "seen",
+        "item",
+        "model_id",
+        "provider_model_id",
+        "key"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService.extract_catalog_model_entitlements"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "call": 9,
+        "string": 5,
+        "exception": 7,
+        "sequence": 4,
+        "iteration": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 8
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 6
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 4
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 4
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_AND_CLEAR_STOP_ITERATION_OCCURRED",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592da8",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d9c",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__6_extract_expires_at",
+      "simple_name": "extract_expires_at",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__6_extract_expires_at",
+      "address": "0x0000000100e9a7dc",
+      "size_to_next_symbol": 3712,
+      "instruction_lines": 928,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "payload",
+        "base",
+        "raw",
+        "n"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService.extract_expires_at"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "call": 6,
+        "exception": 6,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_BINARY_OPERATION_TRUEDIV_OBJECT_OBJECT_LONG",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__7__cache_key",
+      "simple_name": "_cache_key",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__7__cache_key",
+      "address": "0x0000000100e9b99c",
+      "size_to_next_symbol": 2604,
+      "instruction_lines": 651,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "install_id",
+        "device_id",
+        "install",
+        "device"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService._cache_key"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "string": 4,
+        "attribute": 2,
+        "call": 2,
+        "exception": 2,
+        "sequence": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592ee0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__8_clear_vip_allow_cache",
+      "simple_name": "clear_vip_allow_cache",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__8_clear_vip_allow_cache",
+      "address": "0x0000000100e9c3c8",
+      "size_to_next_symbol": 5372,
+      "instruction_lines": 1343,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "install_id",
+        "device_id",
+        "install",
+        "key",
+        "cache_key"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService.clear_vip_allow_cache"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 9,
+        "call": 10,
+        "exception": 7,
+        "string": 3,
+        "sequence": 1,
+        "iteration": 2,
+        "subscript": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 9
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_LIST",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_ITERATOR_INFALLIBLE",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 1
+        },
+        {
+          "symbol": "_CONSIDER_THREADING",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__9__get_cached_vip_allow_decision",
+      "simple_name": "_get_cached_vip_allow_decision",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__9__get_cached_vip_allow_decision",
+      "address": "0x0000000100e9dcd4",
+      "size_to_next_symbol": 13708,
+      "instruction_lines": 3427,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "install_id",
+        "model_id",
+        "device_id",
+        "provider_model_id",
+        "install",
+        "device",
+        "model",
+        "key",
+        "cached",
+        "status",
+        "now_ts",
+        "cached_at",
+        "expires_at",
+        "entitled_ids",
+        "required_provider_model_id",
+        "model_entitlements"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService._get_cached_vip_allow_decision"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 26,
+        "call": 28,
+        "string": 6,
+        "exception": 16,
+        "comparison": 7,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 26
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 12
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 9
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 6
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 6
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 5
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 3
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 3
+        },
+        {
+          "symbol": "_RELEASE_ERROR_OCCURRED_STATE",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 3
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Cell_NewEmpty",
+          "count": 2
+        },
+        {
+          "symbol": "_RICH_COMPARE_GT_NBOOL_OBJECT_LONG",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 2
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$subscription_gate_service$$$function__9__get_cached_vip_allow_decision$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__10__cache_vip_allow_decision",
+      "simple_name": "_cache_vip_allow_decision",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__10__cache_vip_allow_decision",
+      "address": "0x0000000100ea1f38",
+      "size_to_next_symbol": 6464,
+      "instruction_lines": 1616,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "install_id",
+        "payload",
+        "entitled_ids",
+        "model_entitlements",
+        "device_id",
+        "install",
+        "device",
+        "key",
+        "entry"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService._cache_vip_allow_decision"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "call": 11,
+        "exception": 7,
+        "string": 3,
+        "sequence": 4,
+        "subscript": 1,
+        "iteration": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 6
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_LIST",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592fd0",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__11__extract_device_id_from_request",
+      "simple_name": "_extract_device_id_from_request",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__11__extract_device_id_from_request",
+      "address": "0x0000000100ea399c",
+      "size_to_next_symbol": 4628,
+      "instruction_lines": 1157,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024c50cc",
+          "cold_index": 1,
+          "size_to_next_symbol": 16
+        }
+      ],
+      "co_varnames_candidate": [
+        "self",
+        "handler",
+        "payload",
+        "fallback_install_id",
+        "extractor"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService._extract_device_id_from_request"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 6,
+        "string": 5,
+        "call": 8,
+        "exception": 11
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 6
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 5
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 4
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 3
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_GETATTR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookupStr",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_PyDictLookup",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$subscription_gate_service$$$function__11__extract_device_id_from_request.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$subscription_gate_service$$$function__11__extract_device_id_from_request.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__12__mark_first_vip_gate_success_log",
+      "simple_name": "_mark_first_vip_gate_success_log",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__12__mark_first_vip_gate_success_log",
+      "address": "0x0000000100ea4bb0",
+      "size_to_next_symbol": 4736,
+      "instruction_lines": 1184,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "install_id",
+        "install"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService._mark_first_vip_gate_success_log"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "exception": 9,
+        "call": 8,
+        "string": 2,
+        "subscript": 1,
+        "iteration": 1,
+        "comparison": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_gate_service$time",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_NO_ARGS",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592bbc",
+          "count": 1
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 1
+        },
+        {
+          "symbol": "_FORMAT_UNBOUND_LOCAL_ERROR",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Err_NormalizeException",
+          "count": 1
+        },
+        {
+          "symbol": "_CHAIN_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$subscription_gate_service$time",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__13__log_first_vip_gate_success",
+      "simple_name": "_log_first_vip_gate_success",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__13__log_first_vip_gate_success",
+      "address": "0x0000000100ea5e30",
+      "size_to_next_symbol": 4340,
+      "instruction_lines": 1085,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "decision",
+        "status",
+        "reason"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService._log_first_vip_gate_success"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 11,
+        "call": 11,
+        "exception": 6,
+        "string": 3,
+        "comparison": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 11
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS1",
+          "count": 4
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 3
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_NE_NBOOL_OBJECT_UNICODE",
+          "count": 1
+        },
+        {
+          "symbol": "_LOOKUP_BUILTIN",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__14_check_vip_subscription_gate",
+      "simple_name": "check_vip_subscription_gate",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__14_check_vip_subscription_gate",
+      "address": "0x0000000100ea6f24",
+      "size_to_next_symbol": 4936,
+      "instruction_lines": 1234,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "handler",
+        "payload",
+        "required_model_id",
+        "required_provider_model_id",
+        "install_id",
+        "device_id",
+        "model_id",
+        "provider_model_id",
+        "cached_decision"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService.check_vip_subscription_gate"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 4,
+        "exception": 7,
+        "call": 11,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS4",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 2
+        },
+        {
+          "symbol": "_LOOKUP_SPECIAL",
+          "count": 2
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 2
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 2
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_POS_ARGS3",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_NO_ARGS_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS3",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__15__check_vip_subscription_gate_uncached",
+      "simple_name": "_check_vip_subscription_gate_uncached",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__15__check_vip_subscription_gate_uncached",
+      "address": "0x0000000100ea826c",
+      "size_to_next_symbol": 6920,
+      "instruction_lines": 1730,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "install_id",
+        "device_id",
+        "model_id",
+        "provider_model_id",
+        "decision",
+        "active_only_gate",
+        "entitled_ids",
+        "model_entitlements",
+        "entitled",
+        "identity_matches",
+        "model_name"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService._check_vip_subscription_gate_uncached"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 8,
+        "call": 10,
+        "dict": 5,
+        "exception": 6,
+        "sequence": 3,
+        "string": 2,
+        "iteration": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 10
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 8
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592904",
+          "count": 5
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 4
+        },
+        {
+          "symbol": "_DICT_GET_ITEM1",
+          "count": 4
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_Nuitka_Cell_New1",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS1_KW_SPLIT",
+          "count": 2
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TUPLE_EMPTY",
+          "count": 2
+        },
+        {
+          "symbol": "_BUILTIN_FORMAT",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": [
+        {
+          "symbol": "_MAKE_GENERATOR_backend$services$subscription_gate_service$$$function__15__check_vip_subscription_gate_uncached$$$genexpr__1_genexpr",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__16__is_install_entitled_for_model",
+      "simple_name": "_is_install_entitled_for_model",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__16__is_install_entitled_for_model",
+      "address": "0x0000000100eaa898",
+      "size_to_next_symbol": 1996,
+      "instruction_lines": 499,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "install_id",
+        "model_id",
+        "device_id"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService._is_install_entitled_for_model"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "attribute": 3,
+        "exception": 6,
+        "call": 2
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_ARGS2_KW_SPLIT",
+          "count": 1
+        },
+        {
+          "symbol": "_PUBLISH_CURRENT_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_EXCEPTION_MATCH_BOOL",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_ARGS2",
+          "count": 1
+        },
+        {
+          "symbol": "_RERAISE_EXCEPTION",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x1025930f0",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    },
+    {
+      "module": "backend.services.subscription_gate_service",
+      "function_path": "function__17_build_subscription_denial_payload",
+      "simple_name": "build_subscription_denial_payload",
+      "symbol": "_impl_backend$services$subscription_gate_service$$$function__17_build_subscription_denial_payload",
+      "address": "0x0000000100eab064",
+      "size_to_next_symbol": 3652,
+      "instruction_lines": 913,
+      "cold_blocks": [],
+      "co_varnames_candidate": [
+        "self",
+        "decision",
+        "denial"
+      ],
+      "qualname_candidates": [
+        "SubscriptionGateService.build_subscription_denial_payload"
+      ],
+      "module_source_paths": [
+        "backend/services/subscription_gate_service.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "dict": 7,
+        "subscript": 5,
+        "attribute": 3,
+        "exception": 2,
+        "call": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_DICT_GET_ITEM1",
+          "count": 6
+        },
+        {
+          "symbol": "_SET_SUBSCRIPT",
+          "count": 5
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 3
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592cc4",
+          "count": 1
+        },
+        {
+          "symbol": "_TO_DICT",
+          "count": 1
+        },
+        {
+          "symbol": "_MAKE_DICT_EMPTY",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [],
+      "backend_support_calls": []
+    }
+  ]
+}

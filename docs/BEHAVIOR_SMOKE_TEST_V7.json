@@ -1,0 +1,67 @@
+{
+  "total": 15,
+  "passed": 15,
+  "failed": 0,
+  "results": [
+    {
+      "name": "dreamina_text2image_args",
+      "ok": true
+    },
+    {
+      "name": "dreamina_video_queue",
+      "ok": true
+    },
+    {
+      "name": "dreamina_image_upscale_validation",
+      "ok": true
+    },
+    {
+      "name": "dreamina_import_login",
+      "ok": true
+    },
+    {
+      "name": "dreamina_login_runtime",
+      "ok": true
+    },
+    {
+      "name": "collab_reject_secret",
+      "ok": true
+    },
+    {
+      "name": "collaboration_sqlite_transaction_flow",
+      "ok": true
+    },
+    {
+      "name": "person_embedding_normalization",
+      "ok": true
+    },
+    {
+      "name": "person_yolox_decode_shape",
+      "ok": true
+    },
+    {
+      "name": "person_orientation_front",
+      "ok": true
+    },
+    {
+      "name": "person_orientation_unknown",
+      "ok": true
+    },
+    {
+      "name": "dreamina_model_alias",
+      "ok": true
+    },
+    {
+      "name": "media_ratio",
+      "ok": true
+    },
+    {
+      "name": "media_time_format",
+      "ok": true
+    },
+    {
+      "name": "all_python_compile",
+      "ok": true
+    }
+  ]
+}

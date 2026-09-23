@@ -1,0 +1,77 @@
+{
+  "files": [
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/VALIDATE_V7.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/comfyui_route_service.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/dreamina_route_service.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/dreamina_cli_service_state.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/person_replacement_inference_helpers.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/runninghub_definition_service.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/story_document_route_service.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/person_replacement_model_pack_route_service.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/local_media_processing_route_service.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/dreamina_cli_io_helpers.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/comfyui_route_service_helpers.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/dreamina_cli_service_helpers.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/person_replacement_identity_service.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/canvas_collaboration/room_service_contract.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/canvas_collaboration/room_service_sqlite.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/canvas_collaboration/assets.py",
+      "ok": true
+    },
+    {
+      "file": "forensics/backend/reconstructed_behavior_v7/backend/services/canvas_collaboration/document.py",
+      "ok": true
+    }
+  ],
+  "summary": {
+    "total": 17,
+    "ok": 17,
+    "failed": 0
+  }
+}

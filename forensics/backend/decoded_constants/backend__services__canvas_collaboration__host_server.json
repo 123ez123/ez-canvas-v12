@@ -1,0 +1,853 @@
+{
+  "module": "backend.services.canvas_collaboration.host_server",
+  "declared_count": 258,
+  "decoded_count": 258,
+  "decoded_bytes": 4625,
+  "chunk_size": 4626,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "target",
+      "daemon",
+      "name"
+    ],
+    [
+      ",",
+      ":"
+    ],
+    [
+      "ensure_ascii",
+      "separators"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "Accept-Encoding",
+      ""
+    ],
+    [
+      "compresslevel"
+    ],
+    [
+      "Content-Encoding",
+      "gzip"
+    ],
+    [
+      "Content-Type",
+      "application/json; charset=utf-8"
+    ],
+    [
+      "Cache-Control",
+      "no-store"
+    ],
+    [
+      "Content-Length",
+      "0"
+    ],
+    [
+      "Authorization",
+      ""
+    ],
+    [
+      "Bearer "
+    ],
+    [
+      "X-Canvas-Asset",
+      "{}"
+    ],
+    [
+      "action"
+    ],
+    [
+      "data"
+    ],
+    [
+      "Content-Type",
+      "application/octet-stream"
+    ],
+    [
+      "ValueError",
+      "TypeError",
+      "KeyError"
+    ],
+    [
+      "server_side",
+      "do_handshake_on_connect"
+    ],
+    [
+      "cursor"
+    ],
+    [
+      "clientId"
+    ],
+    [
+      "BaseHTTPRequestHandler",
+      "ThreadingHTTPServer"
+    ],
+    [
+      "CollaborationError",
+      "PROTOCOL",
+      "VERSION",
+      "require"
+    ],
+    [
+      "create_host_tls"
+    ],
+    [
+      "CollaborationService"
+    ],
+    [
+      "RoomEvents"
+    ],
+    [
+      "persistent_host_identity"
+    ],
+    [
+      "bind_host_server"
+    ],
+    [
+      "__class__"
+    ],
+    [
+      "self",
+      "data_dir",
+      "authority",
+      "identity_token",
+      "bind_host",
+      "replace_port",
+      "identity"
+    ],
+    [
+      "self",
+      "data_dir",
+      "authority",
+      "identity_token",
+      "bind_host",
+      "transport_identity",
+      "replace_port",
+      "identity",
+      "tls",
+      "host",
+      "Handler",
+      "Server"
+    ],
+    [
+      "self",
+      "ticket",
+      "peer",
+      "now"
+    ],
+    [
+      "self",
+      "connection"
+    ],
+    [
+      "self",
+      "addresses"
+    ],
+    [
+      "self",
+      "host"
+    ],
+    [
+      "host"
+    ],
+    [
+      "self",
+      "binary",
+      "size",
+      "authorization",
+      "actor",
+      "raw",
+      "data",
+      "result",
+      "body",
+      "error",
+      "host"
+    ],
+    [
+      "self",
+      "request",
+      "client_address",
+      "host",
+      "__class__"
+    ],
+    [
+      "__class__",
+      "host"
+    ],
+    [
+      "self",
+      "connection",
+      "address",
+      "tls",
+      "__class__"
+    ],
+    [
+      "__class__",
+      "tls"
+    ],
+    [
+      "self",
+      "_args"
+    ],
+    [
+      "self",
+      "actor",
+      "room",
+      "path"
+    ],
+    [
+      "self",
+      "code",
+      "result",
+      "raw"
+    ],
+    [
+      "self",
+      "actor",
+      "data",
+      "snapshot",
+      "cursor",
+      "result"
+    ],
+    [
+      "self",
+      "__class__"
+    ]
+  ],
+  "constants": [
+    "persistent_host_identity",
+    "_initialize",
+    "port",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "server",
+    "server_close",
+    "threading",
+    "Thread",
+    "serve_forever",
+    "canvas-collaboration-host",
+    {
+      "_type": "tuple",
+      "items": [
+        "target",
+        "daemon",
+        "name"
+      ]
+    },
+    "start",
+    "hostId",
+    "host_id",
+    "bind_host",
+    "authority",
+    "ticket",
+    "own_ticket",
+    "verify",
+    "actorId",
+    "owner_actor",
+    "CollaborationService",
+    "rooms",
+    "closed",
+    "RoomEvents",
+    "events",
+    "RLock",
+    "dispatch_lock",
+    "time",
+    "monotonic",
+    "last_owner_activity",
+    "failed_verifications",
+    "Lock",
+    "verification_lock",
+    "sockets",
+    "socket_lock",
+    "create_host_tls",
+    "fingerprint",
+    "BaseHTTPRequestHandler",
+    "__prepare__",
+    "Handler",
+    "__getitem__",
+    "%s.__prepare__() must return a mapping, not %s",
+    "<metaclass>",
+    "backend.services.canvas_collaboration.host_server",
+    "CanvasHost._initialize.<locals>.Handler",
+    "__qualname__",
+    "HTTP/1.1",
+    "protocol_version",
+    "setup",
+    "CanvasHost._initialize.<locals>.Handler.setup",
+    "log_message",
+    "CanvasHost._initialize.<locals>.Handler.log_message",
+    "reply",
+    "CanvasHost._initialize.<locals>.Handler.reply",
+    "do_GET",
+    "CanvasHost._initialize.<locals>.Handler.do_GET",
+    "do_POST",
+    "CanvasHost._initialize.<locals>.Handler.do_POST",
+    "__orig_bases__",
+    "ThreadingHTTPServer",
+    "Server",
+    "CanvasHost._initialize.<locals>.Server",
+    "hasattr",
+    "socket",
+    "SO_EXCLUSIVEADDRUSE",
+    "allow_reuse_address",
+    "server_bind",
+    "CanvasHost._initialize.<locals>.Server.server_bind",
+    "get_request",
+    "CanvasHost._initialize.<locals>.Server.get_request",
+    "finish_request",
+    "CanvasHost._initialize.<locals>.Server.finish_request",
+    "bind_host_server",
+    "daemon_threads",
+    "server_address",
+    "request",
+    "settimeout",
+    {
+      "_type": "tuple",
+      "items": [
+        20
+      ]
+    },
+    "setsockopt",
+    "IPPROTO_TCP",
+    "TCP_NODELAY",
+    "do_handshake",
+    "json",
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        {
+          "_type": "tuple",
+          "items": [
+            ",",
+            ":"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii",
+        "separators"
+      ]
+    },
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    "send_response",
+    "gzip",
+    "headers",
+    {
+      "_type": "tuple",
+      "items": [
+        "Accept-Encoding",
+        ""
+      ]
+    },
+    "compress",
+    {
+      "_type": "tuple",
+      "items": [
+        1
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "compresslevel"
+      ]
+    },
+    "send_header",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Encoding",
+        "gzip"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        "application/json; charset=utf-8"
+      ]
+    },
+    "Content-Length",
+    "raw",
+    {
+      "_type": "tuple",
+      "items": [
+        "Cache-Control",
+        "no-store"
+      ]
+    },
+    "end_headers",
+    "wfile",
+    "write",
+    "/api/collaboration/v1/info",
+    404,
+    {
+      "success": false,
+      "code": "NOT_FOUND"
+    },
+    200,
+    "success",
+    "host",
+    "protocol",
+    "PROTOCOL",
+    "documentSchema",
+    "VERSION",
+    "require",
+    "HOST_OFFLINE",
+    "房主已结束开房",
+    410,
+    "/api/collaboration/v1/asset",
+    "/api/collaboration/v1/rpc",
+    "NOT_FOUND",
+    "不支持的协作接口",
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Length",
+        "0"
+      ]
+    },
+    1048576,
+    18874368,
+    "REQUEST_LIMIT",
+    "请求过大",
+    413,
+    {
+      "_type": "tuple",
+      "items": [
+        "Authorization",
+        ""
+      ]
+    },
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "Bearer "
+      ]
+    },
+    "ACTIVATION_REQUIRED",
+    "需要已激活的画布身份",
+    401,
+    "authenticate",
+    {
+      "_type": "slice",
+      "items": [
+        7,
+        null,
+        null
+      ]
+    },
+    "client_address",
+    "rfile",
+    "INVALID_REQUEST",
+    "请求不完整",
+    "loads",
+    {
+      "_type": "tuple",
+      "items": [
+        "X-Canvas-Asset",
+        "{}"
+      ]
+    },
+    "请求格式无效",
+    {
+      "_type": "tuple",
+      "items": [
+        "action"
+      ]
+    },
+    {
+      "_type": "frozenset",
+      "items": [
+        "assetGet",
+        "assetPut"
+      ]
+    },
+    "素材操作无效",
+    "binary",
+    "pop",
+    {
+      "_type": "tuple",
+      "items": [
+        "binary",
+        null
+      ]
+    },
+    "rpc",
+    "action",
+    "assetGet",
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        200
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "Content-Type",
+        "application/octet-stream"
+      ]
+    },
+    "X-Canvas-Asset",
+    {
+      "success": true
+    },
+    "CollaborationError",
+    "close_connection",
+    "status",
+    "code",
+    "message",
+    {
+      "_type": "tuple",
+      "items": [
+        "ValueError",
+        "TypeError",
+        "KeyError"
+      ]
+    },
+    400,
+    {
+      "success": false,
+      "code": "INVALID_REQUEST",
+      "message": "协作请求格式无效"
+    },
+    503,
+    {
+      "success": false,
+      "code": "HOST_UNAVAILABLE",
+      "message": "房主服务暂时不可用"
+    },
+    "SOL_SOCKET",
+    "tls",
+    "wrap_socket",
+    {
+      "_type": "tuple",
+      "items": [
+        true,
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "server_side",
+        "do_handshake_on_connect"
+      ]
+    },
+    "add",
+    "discard",
+    "assetFinalize",
+    "finalize_upload",
+    {
+      "action": "observe"
+    },
+    "wait",
+    {
+      "_type": "tuple",
+      "items": [
+        "cursor"
+      ]
+    },
+    "cursor",
+    "host_rpc",
+    "actor",
+    "publish",
+    {
+      "_type": "tuple",
+      "items": [
+        "clientId"
+      ]
+    },
+    "presence",
+    60,
+    "items",
+    30,
+    "RATE_LIMIT",
+    "无效身份请求过多",
+    429,
+    "register_local_asset",
+    "sorted",
+    "getaddrinfo",
+    "gethostname",
+    "AF_INET",
+    "ipaddress",
+    "ip_address",
+    4,
+    "is_loopback",
+    "is_link_local",
+    "127.0.0.1",
+    "url",
+    "https://127.0.0.1:",
+    "addresses",
+    "https://",
+    ":",
+    "self",
+    "shutdown",
+    "SHUT_RDWR",
+    "stop_hosting",
+    "Dedicated opt-in LAN listener; exposes no local files, settings or desktop APIs.",
+    "origin",
+    "has_location",
+    "http.server",
+    {
+      "_type": "tuple",
+      "items": [
+        "BaseHTTPRequestHandler",
+        "ThreadingHTTPServer"
+      ]
+    },
+    "document",
+    {
+      "_type": "tuple",
+      "items": [
+        "CollaborationError",
+        "PROTOCOL",
+        "VERSION",
+        "require"
+      ]
+    },
+    "network",
+    {
+      "_type": "tuple",
+      "items": [
+        "create_host_tls"
+      ]
+    },
+    "room_service",
+    {
+      "_type": "tuple",
+      "items": [
+        "CollaborationService"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "RoomEvents"
+      ]
+    },
+    "host_identity",
+    {
+      "_type": "tuple",
+      "items": [
+        "persistent_host_identity"
+      ]
+    },
+    "host_ports",
+    {
+      "_type": "tuple",
+      "items": [
+        "bind_host_server"
+      ]
+    },
+    "CanvasHost",
+    {
+      "bind_host": "0.0.0.0",
+      "replace_port": false
+    },
+    "CanvasHost.__init__",
+    "CanvasHost._initialize",
+    "CanvasHost.rpc",
+    "CanvasHost.authenticate",
+    "CanvasHost.register_local_asset",
+    "descriptor",
+    "CanvasHost.descriptor",
+    "CanvasHost.close",
+    "backend/services/canvas_collaboration/host_server.py",
+    "<module backend.services.canvas_collaboration.host_server>",
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data_dir",
+        "authority",
+        "identity_token",
+        "bind_host",
+        "replace_port",
+        "identity"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "data_dir",
+        "authority",
+        "identity_token",
+        "bind_host",
+        "transport_identity",
+        "replace_port",
+        "identity",
+        "tls",
+        "host",
+        "Handler",
+        "Server"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "ticket",
+        "peer",
+        "now"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "connection"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "addresses"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "host"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "host"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "binary",
+        "size",
+        "authorization",
+        "actor",
+        "raw",
+        "data",
+        "result",
+        "body",
+        "error",
+        "host"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "request",
+        "client_address",
+        "host",
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__",
+        "host"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "connection",
+        "address",
+        "tls",
+        "__class__"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "__class__",
+        "tls"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "_args"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "actor",
+        "room",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "code",
+        "result",
+        "raw"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "actor",
+        "data",
+        "snapshot",
+        "cursor",
+        "result"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "__class__"
+      ]
+    }
+  ]
+}

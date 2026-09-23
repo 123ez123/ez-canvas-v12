@@ -1,0 +1,606 @@
+{
+  "module": "backend.services.canvas_shortcuts_route_service",
+  "declared_count": 134,
+  "decoded_count": 134,
+  "decoded_bytes": 2739,
+  "chunk_size": 2740,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "utf-8-sig"
+    ],
+    [
+      "schemaVersion"
+    ],
+    [
+      "items"
+    ],
+    [
+      "subtitle",
+      ""
+    ],
+    [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    [
+      "enabled"
+    ],
+    [
+      "icon"
+    ],
+    [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "template"
+    ],
+    [
+      "cover",
+      ""
+    ],
+    [
+      "data:image/png;base64,",
+      "data:image/jpeg;base64,",
+      "data:image/webp;base64,"
+    ],
+    [
+      "kind"
+    ],
+    [
+      "nodeType"
+    ],
+    [
+      "ai-text",
+      "ai-image",
+      "ai-video",
+      "ai-audio"
+    ],
+    [
+      "nodes"
+    ],
+    [
+      "edges"
+    ],
+    [
+      "id"
+    ],
+    [
+      "type"
+    ],
+    [
+      "sourceId"
+    ],
+    [
+      "targetId"
+    ],
+    [
+      "OSError",
+      "ValueError"
+    ],
+    [
+      "developerMode"
+    ],
+    [
+      "catalog"
+    ],
+    [
+      "ensure_ascii",
+      "indent",
+      "allow_nan"
+    ],
+    [
+      "utf-8"
+    ],
+    [
+      "revision"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "dir",
+      "delete"
+    ],
+    [
+      "ValueError",
+      "TypeError"
+    ],
+    [
+      "self",
+      "file_getter",
+      "is_dev_build"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "self",
+      "path",
+      "stream",
+      "raw",
+      "catalog"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "data",
+      "error"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "body",
+      "temporary",
+      "payload",
+      "catalog",
+      "raw",
+      "current",
+      "stream",
+      "error"
+    ],
+    [
+      "catalog",
+      "items",
+      "seen",
+      "item",
+      "key",
+      "limit",
+      "value",
+      "subtitle",
+      "cover",
+      "action",
+      "graph",
+      "nodes",
+      "edges",
+      "ids",
+      "node",
+      "edge"
+    ]
+  ],
+  "constants": [
+    "_file_getter",
+    "_is_dev_build",
+    "threading",
+    "Lock",
+    "_lock",
+    "kind",
+    "json_err",
+    "code",
+    "message",
+    {
+      "catalog": null,
+      "revision": ""
+    },
+    "MAX_BYTES",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "raw",
+    "快捷方式配置过大",
+    "json",
+    "loads",
+    "decode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8-sig"
+      ]
+    },
+    "validate",
+    "catalog",
+    "revision",
+    "hashlib",
+    "sha256",
+    "hexdigest",
+    {
+      "_type": "tuple",
+      "items": [
+        "schemaVersion"
+      ]
+    },
+    "不支持的快捷方式配置版本",
+    {
+      "_type": "tuple",
+      "items": [
+        "items"
+      ]
+    },
+    "快捷方式最多 64 项",
+    "无效的快捷方式",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": [
+            "id",
+            100
+          ]
+        },
+        {
+          "_type": "tuple",
+          "items": [
+            "name",
+            50
+          ]
+        },
+        {
+          "_type": "tuple",
+          "items": [
+            "badge",
+            24
+          ]
+        }
+      ]
+    },
+    "item",
+    "badge",
+    "strip",
+    "快捷方式名称或标识无效",
+    "id",
+    "seen",
+    "快捷方式标识重复",
+    {
+      "_type": "tuple",
+      "items": [
+        "subtitle",
+        ""
+      ]
+    },
+    "副标题最多 80 字",
+    "add",
+    "category",
+    {
+      "_type": "tuple",
+      "items": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ]
+    },
+    "请选择文本、图片、视频或音频分类",
+    {
+      "_type": "tuple",
+      "items": [
+        "enabled"
+      ]
+    },
+    "快捷方式显示状态无效",
+    {
+      "_type": "tuple",
+      "items": [
+        "icon"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "text",
+        "image",
+        "video",
+        "audio",
+        "template"
+      ]
+    },
+    "快捷方式图标无效",
+    {
+      "_type": "tuple",
+      "items": [
+        "cover",
+        ""
+      ]
+    },
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        {
+          "_type": "tuple",
+          "items": [
+            "data:image/png;base64,",
+            "data:image/jpeg;base64,",
+            "data:image/webp;base64,"
+          ]
+        }
+      ]
+    },
+    "封面须为 PNG、JPEG 或 WebP 图片",
+    "action",
+    "快捷方式内容无效",
+    {
+      "_type": "tuple",
+      "items": [
+        "kind"
+      ]
+    },
+    "node",
+    {
+      "_type": "tuple",
+      "items": [
+        "nodeType"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ai-text",
+        "ai-image",
+        "ai-video",
+        "ai-audio"
+      ]
+    },
+    "不支持的快捷节点类型",
+    "graph",
+    "模板内容无效",
+    {
+      "_type": "tuple",
+      "items": [
+        "nodes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "edges"
+      ]
+    },
+    "模板需要 1～256 个节点",
+    "模板连线无效",
+    {
+      "_type": "tuple",
+      "items": [
+        "id"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "type"
+      ]
+    },
+    "模板节点无效",
+    "ids",
+    "模板节点标识重复",
+    {
+      "_type": "tuple",
+      "items": [
+        "sourceId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "targetId"
+      ]
+    },
+    "模板连线引用了未包含的节点",
+    "不支持的快捷方式类型",
+    "PATH",
+    "_read",
+    "json_ok",
+    "data",
+    {
+      "_type": "tuple",
+      "items": [
+        "OSError",
+        "ValueError"
+      ]
+    },
+    "_error",
+    500,
+    {
+      "_type": "tuple",
+      "items": [
+        403,
+        "仅本地 .dev 文件存在且开启开发者模式时可管理快捷方式"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        413,
+        "快捷方式配置过大"
+      ]
+    },
+    "无效的快捷方式配置",
+    {
+      "_type": "tuple",
+      "items": [
+        "developerMode"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        403,
+        "请开启开发者模式"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "catalog"
+      ]
+    },
+    "dumps",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        2,
+        false
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii",
+        "indent",
+        "allow_nan"
+      ]
+    },
+    "encode",
+    {
+      "_type": "tuple",
+      "items": [
+        "utf-8"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "revision"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        409,
+        "配置已被其他窗口修改，请重新打开管理界面"
+      ]
+    },
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    "tempfile",
+    "NamedTemporaryFile",
+    {
+      "_type": "tuple",
+      "items": [
+        "dir",
+        "delete"
+      ]
+    },
+    "write",
+    "flush",
+    "fsync",
+    "fileno",
+    "replace",
+    {
+      "_type": "tuple",
+      "items": [
+        "ValueError",
+        "TypeError"
+      ]
+    },
+    400,
+    "temporary",
+    "unlink",
+    "origin",
+    "has_location",
+    "os",
+    "backend.services.canvas_shortcuts_route_service",
+    "Local shortcut catalog. Reads are public; authoring requires the .dev marker.",
+    "CanvasShortcutsRouteService",
+    "__qualname__",
+    "/api/v2/canvas-shortcuts",
+    16777216,
+    "CanvasShortcutsRouteService.__init__",
+    "CanvasShortcutsRouteService._error",
+    "CanvasShortcutsRouteService._read",
+    "CanvasShortcutsRouteService.validate",
+    "handle_get",
+    "CanvasShortcutsRouteService.handle_get",
+    "handle_post",
+    "CanvasShortcutsRouteService.handle_post",
+    "backend/services/canvas_shortcuts_route_service.py",
+    "<module backend.services.canvas_shortcuts_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "file_getter",
+        "is_dev_build"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "stream",
+        "raw",
+        "catalog"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "data",
+        "error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "body",
+        "temporary",
+        "payload",
+        "catalog",
+        "raw",
+        "current",
+        "stream",
+        "error"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "catalog",
+        "items",
+        "seen",
+        "item",
+        "key",
+        "limit",
+        "value",
+        "subtitle",
+        "cover",
+        "action",
+        "graph",
+        "nodes",
+        "edges",
+        "ids",
+        "node",
+        "edge"
+      ]
+    }
+  ]
+}

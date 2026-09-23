@@ -1,0 +1,68 @@
+[
+  {
+    "file": "backend/services/canvas_collaboration/assets.py",
+    "ok": true,
+    "functions": 4,
+    "classes": 0
+  },
+  {
+    "file": "backend/services/canvas_collaboration/room_service_contract.py",
+    "ok": true,
+    "functions": 19,
+    "classes": 1
+  },
+  {
+    "file": "backend/services/comfyui_route_service.py",
+    "ok": true,
+    "functions": 31,
+    "classes": 1
+  },
+  {
+    "file": "backend/services/comfyui_route_service_helpers.py",
+    "ok": true,
+    "functions": 8,
+    "classes": 0
+  },
+  {
+    "file": "backend/services/dreamina_cli_service_helpers.py",
+    "ok": true,
+    "functions": 45,
+    "classes": 0
+  },
+  {
+    "file": "backend/services/dreamina_route_service.py",
+    "ok": true,
+    "functions": 14,
+    "classes": 1
+  },
+  {
+    "file": "backend/services/local_media_processing_route_service.py",
+    "ok": true,
+    "functions": 37,
+    "classes": 1
+  },
+  {
+    "file": "backend/services/person_replacement_identity_service.py",
+    "ok": true,
+    "functions": 13,
+    "classes": 1
+  },
+  {
+    "file": "backend/services/person_replacement_model_pack_route_service.py",
+    "ok": true,
+    "functions": 25,
+    "classes": 1
+  },
+  {
+    "file": "backend/services/runninghub_definition_service.py",
+    "ok": true,
+    "functions": 1,
+    "classes": 0
+  },
+  {
+    "file": "backend/services/story_document_route_service.py",
+    "ok": true,
+    "functions": 17,
+    "classes": 2
+  }
+]

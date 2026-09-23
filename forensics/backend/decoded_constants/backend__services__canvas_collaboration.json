@@ -1,0 +1,57 @@
+{
+  "module": "backend.services.canvas_collaboration",
+  "declared_count": 13,
+  "decoded_count": 13,
+  "decoded_bytes": 465,
+  "chunk_size": 466,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      "NUITKA_PACKAGE_backend",
+      "/not_existing"
+    ],
+    [
+      "NUITKA_PACKAGE_backend_services",
+      "/not_existing"
+    ],
+    [
+      "NUITKA_PACKAGE_backend_services_canvas_collaboration",
+      "/not_existing"
+    ]
+  ],
+  "constants": [
+    "Host-owned canvas rooms. No desktop capability or provider credentials are shared.",
+    "join",
+    "environ",
+    {
+      "_type": "tuple",
+      "items": [
+        "NUITKA_PACKAGE_backend",
+        "/not_existing"
+      ]
+    },
+    "services/canvas_collaboration",
+    {
+      "_type": "tuple",
+      "items": [
+        "NUITKA_PACKAGE_backend_services",
+        "/not_existing"
+      ]
+    },
+    "canvas_collaboration",
+    {
+      "_type": "tuple",
+      "items": [
+        "NUITKA_PACKAGE_backend_services_canvas_collaboration",
+        "/not_existing"
+      ]
+    },
+    "origin",
+    "has_location",
+    "submodule_search_locations",
+    "backend/services/canvas_collaboration/__init__.py",
+    "<module backend.services.canvas_collaboration>"
+  ]
+}

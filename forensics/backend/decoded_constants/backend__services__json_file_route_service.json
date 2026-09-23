@@ -1,0 +1,1718 @@
+{
+  "module": "backend.services.json_file_route_service",
+  "declared_count": 373,
+  "decoded_count": 373,
+  "decoded_bytes": 9088,
+  "chunk_size": 9089,
+  "status": "ok",
+  "errors": [],
+  "code_objects": [],
+  "string_tuples": [
+    [
+      ".json"
+    ],
+    [
+      "exist_ok"
+    ],
+    [
+      "ensure_ascii",
+      "indent"
+    ],
+    [
+      "canvases"
+    ],
+    [
+      "nodes",
+      "edges",
+      "assets",
+      "storyboard3dProjects"
+    ],
+    [
+      "list",
+      "dict"
+    ],
+    [
+      "key",
+      "reverse"
+    ],
+    [
+      "id"
+    ],
+    [
+      "nodes"
+    ],
+    [
+      "localPath",
+      "originalLocalPath",
+      "videoUrl",
+      "audioUrl",
+      "imageUrl",
+      "src"
+    ],
+    [
+      "\\",
+      "/"
+    ],
+    [
+      "output/"
+    ],
+    [
+      "/"
+    ],
+    [
+      "data/uploads/"
+    ],
+    [
+      "data/assets/"
+    ],
+    [
+      "kind"
+    ],
+    [
+      "id_from_filename"
+    ],
+    [
+      "keep_blank_values"
+    ],
+    [
+      "asc",
+      "desc"
+    ],
+    [
+      "min_value"
+    ],
+    [
+      "min_value",
+      "max_value"
+    ],
+    [
+      "projectId"
+    ],
+    [
+      "canvasId"
+    ],
+    [
+      "mediaKind"
+    ],
+    [
+      "updatedAt"
+    ],
+    [
+      "createdAt"
+    ],
+    [
+      "projectName",
+      "未命名画布"
+    ],
+    [
+      "activeCanvasId",
+      "canvas_1"
+    ],
+    [
+      "allowEmptyOverwrite"
+    ],
+    [
+      "scope"
+    ],
+    [
+      "name"
+    ],
+    [
+      "/api/v2/projects/"
+    ],
+    [
+      "/save"
+    ],
+    [
+      "/api/v2/user/"
+    ],
+    [
+      "/api/v2/user/presets"
+    ],
+    [
+      "/api/v2/assets/"
+    ],
+    [
+      "prefix",
+      "directory",
+      "not_found_message"
+    ],
+    [
+      "/api/v2/workflows/"
+    ],
+    [
+      "parse_qs",
+      "unquote",
+      "urlparse"
+    ],
+    [
+      "MediaFileRouteService"
+    ],
+    [
+      ".aicanvas",
+      ".json"
+    ],
+    [
+      ""
+    ],
+    [
+      ".0",
+      "_",
+      "target"
+    ],
+    [
+      ".0",
+      "ext",
+      "lower_name"
+    ],
+    [
+      "item"
+    ],
+    [
+      "self",
+      "canvas_dir_getter",
+      "assets_dir_getter",
+      "workflows_dir_getter",
+      "user_dir_getter",
+      "read_user_settings",
+      "write_user_settings",
+      "atomic_write_json",
+      "start_file_save_migration",
+      "get_file_save_migration_status",
+      "output_dir_getter",
+      "uploads_dir_getter"
+    ],
+    [
+      "cls",
+      "asset",
+      "paths",
+      "push",
+      "node",
+      "nodes",
+      "key"
+    ],
+    [
+      "self",
+      "path",
+      "prefix",
+      "directory",
+      "not_found_message",
+      "filename",
+      "file_path"
+    ],
+    [
+      "self",
+      "path",
+      "filename",
+      "file_path",
+      "backup_path"
+    ],
+    [
+      "query",
+      "key",
+      "default",
+      "values"
+    ],
+    [
+      "self",
+      "asset",
+      "saw_local_media_path",
+      "path",
+      "local_path"
+    ],
+    [
+      "code",
+      "message"
+    ],
+    [
+      "data"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "assets",
+      "raw_query",
+      "query",
+      "kind",
+      "project_id",
+      "canvas_id",
+      "media_kind",
+      "order",
+      "offset",
+      "limit",
+      "filtered",
+      "asset",
+      "total",
+      "items",
+      "next_offset",
+      "has_more"
+    ],
+    [
+      "self",
+      "directory",
+      "id_from_filename",
+      "items",
+      "filename",
+      "path",
+      "data"
+    ],
+    [
+      "self",
+      "canvas_dir",
+      "files",
+      "filename",
+      "path"
+    ],
+    [
+      "self",
+      "handler",
+      "raw_path",
+      "query",
+      "job_id",
+      "exc"
+    ],
+    [
+      "path",
+      "default",
+      "file"
+    ],
+    [
+      "self",
+      "path",
+      "filename",
+      "project_path",
+      "recovered"
+    ],
+    [
+      "self",
+      "path",
+      "filename",
+      "safe_name",
+      "file_path",
+      "backup_path"
+    ],
+    [
+      "local_path",
+      "text"
+    ],
+    [
+      "value"
+    ],
+    [
+      "value",
+      "default",
+      "min_value",
+      "max_value",
+      "next_value"
+    ],
+    [
+      "body",
+      "data"
+    ],
+    [
+      "body"
+    ],
+    [
+      "path",
+      "archive_path"
+    ],
+    [
+      "path",
+      "index"
+    ],
+    [
+      "cls",
+      "path"
+    ],
+    [
+      "data",
+      "canvases",
+      "canvas",
+      "key",
+      "value"
+    ],
+    [
+      "cls",
+      "filename",
+      "name",
+      "lower_name",
+      "ext"
+    ],
+    [
+      "path",
+      "file"
+    ],
+    [
+      "cls",
+      "path",
+      "index",
+      "backup_path"
+    ],
+    [
+      "self",
+      "path",
+      "body",
+      "filename",
+      "file_path",
+      "data",
+      "error",
+      "new_name",
+      "new_filename",
+      "new_path",
+      "rename_pairs",
+      "old_backup",
+      "new_backup",
+      "moved_pairs",
+      "source",
+      "target"
+    ],
+    [
+      "cls",
+      "root_dir",
+      "filename",
+      "allowed_extensions",
+      "safe_name",
+      "root_abs",
+      "target_abs"
+    ],
+    [
+      "filename",
+      "allowed_extensions",
+      "name",
+      "lower_name"
+    ],
+    [
+      "filename"
+    ],
+    [
+      "cls",
+      "filename"
+    ],
+    [
+      "self",
+      "body",
+      "data",
+      "error",
+      "asset_id",
+      "filename"
+    ],
+    [
+      "self",
+      "body",
+      "data",
+      "error",
+      "name",
+      "filename",
+      "path",
+      "payload",
+      "exc",
+      "allow_empty_overwrite",
+      "primary_corrupted",
+      "previous_data"
+    ],
+    [
+      "self",
+      "path",
+      "body",
+      "filename",
+      "safe_name",
+      "data",
+      "error",
+      "exc",
+      "file_path",
+      "previous_data"
+    ],
+    [
+      "self",
+      "body",
+      "data",
+      "error",
+      "workflow_id",
+      "filename"
+    ],
+    [
+      "self",
+      "body",
+      "data",
+      "error",
+      "exc"
+    ],
+    [
+      "path"
+    ],
+    [
+      "cls",
+      "data"
+    ],
+    [
+      "self",
+      "virtual_path",
+      "local_path",
+      "root_dir",
+      "rel_path",
+      "abs_path"
+    ],
+    [
+      "path",
+      "data",
+      "file"
+    ],
+    [
+      "self",
+      "path",
+      "previous_data",
+      "index",
+      "source_path",
+      "source_data"
+    ],
+    [
+      "self",
+      "handler",
+      "path"
+    ],
+    [
+      "self",
+      "handler",
+      "path",
+      "body"
+    ],
+    [
+      "value",
+      "text",
+      "paths"
+    ],
+    [
+      "paths"
+    ]
+  ],
+  "constants": [
+    "_get_canvas_dir",
+    "_get_assets_dir",
+    "_get_workflows_dir",
+    "_get_user_dir",
+    "_read_user_settings",
+    "_write_user_settings",
+    "_start_file_save_migration",
+    "_get_file_save_migration_status",
+    "_atomic_write_json",
+    "_get_output_dir",
+    "_get_uploads_dir",
+    "threading",
+    "RLock",
+    "_project_json_lock",
+    "_user_json_lock",
+    "kind",
+    "json_ok",
+    "data",
+    "json_err",
+    "code",
+    "message",
+    "json",
+    "loads",
+    "JSONDecodeError",
+    "JsonFileRouteService",
+    "_json_err",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid JSON"
+      ]
+    },
+    "_safe_flat_filename",
+    {
+      "_type": "tuple",
+      "items": [
+        ".json"
+      ]
+    },
+    "_PROJECT_FILE_EXTENSIONS",
+    "unquote",
+    "strip",
+    "\u0000",
+    "splitdrive",
+    "lower_name",
+    "endswith",
+    "<genexpr>",
+    "JsonFileRouteService._safe_flat_filename.<locals>.<genexpr>",
+    "join",
+    "commonpath",
+    "re",
+    "sub",
+    "[\\\\/:*?\"<>|]",
+    "utf-8-sig",
+    "load",
+    {
+      "_type": "tuple",
+      "items": [
+        null,
+        null,
+        null
+      ]
+    },
+    "makedirs",
+    {
+      "_type": "tuple",
+      "items": [
+        true
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "exist_ok"
+      ]
+    },
+    "utf-8",
+    "dump",
+    {
+      "_type": "tuple",
+      "items": [
+        false,
+        2
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "ensure_ascii",
+        "indent"
+      ]
+    },
+    ".bak",
+    "Project JSON must be an object",
+    "canvases",
+    {
+      "_type": "tuple",
+      "items": [
+        "canvases"
+      ]
+    },
+    "Project canvases must be an array",
+    {
+      "_type": "tuple",
+      "items": [
+        "nodes",
+        "edges",
+        "assets",
+        "storyboard3dProjects"
+      ]
+    },
+    "canvas",
+    {
+      "_type": "tuple",
+      "items": [
+        "list",
+        "dict"
+      ]
+    },
+    "_validate_project_payload",
+    "_read_json_file",
+    ".bak.",
+    "_PROJECT_BACKUP_LIMIT",
+    "cls",
+    "_project_backup_path",
+    "_read_project_file",
+    "self",
+    ".corrupt-",
+    "time",
+    "time_ns",
+    "shutil",
+    "copy2",
+    "canvas_dir",
+    "files",
+    "filename",
+    "_project_name_from_filename",
+    "mtime",
+    "getmtime",
+    "sort",
+    "<lambda>",
+    "JsonFileRouteService._list_projects.<locals>.<lambda>",
+    {
+      "_type": "tuple",
+      "items": [
+        "key",
+        "reverse"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        17,
+        null,
+        null
+      ]
+    },
+    "_resolve_flat_file_path",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid request"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        404,
+        "Project not found"
+      ]
+    },
+    "_json_ok",
+    "_read_valid_project_backup",
+    {
+      "_type": "tuple",
+      "items": [
+        409,
+        "Project data file is unavailable or corrupted"
+      ]
+    },
+    "directory",
+    "_load_json_file",
+    {
+      "_type": "tuple",
+      "items": [
+        "id"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        null,
+        -5,
+        null
+      ]
+    },
+    "id",
+    "items",
+    "max",
+    "min",
+    "MediaFileRouteService",
+    "normalize_virtual_local_path",
+    "push",
+    "JsonFileRouteService._asset_primary_media_paths.<locals>.push",
+    {
+      "_type": "tuple",
+      "items": [
+        "nodes"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "localPath",
+        "originalLocalPath",
+        "videoUrl",
+        "audioUrl",
+        "imageUrl",
+        "src"
+      ]
+    },
+    "node",
+    "paths",
+    "append",
+    "replace",
+    {
+      "_type": "tuple",
+      "items": [
+        "\\",
+        "/"
+      ]
+    },
+    "/_derived/",
+    ".thumb.",
+    ".display.",
+    "_normalize_virtual_path",
+    "_looks_like_preview_derivative",
+    "startswith",
+    {
+      "_type": "tuple",
+      "items": [
+        "output/"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        7,
+        null,
+        null
+      ]
+    },
+    "lstrip",
+    {
+      "_type": "tuple",
+      "items": [
+        "/"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data/uploads/"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        13,
+        null,
+        null
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data/assets/"
+      ]
+    },
+    {
+      "_type": "slice",
+      "items": [
+        12,
+        null,
+        null
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "kind"
+      ]
+    },
+    "generation-history",
+    "_asset_primary_media_paths",
+    "_virtual_media_path_exists",
+    "saw_local_media_path",
+    "_list_json_objects",
+    {
+      "_type": "tuple",
+      "items": [
+        "id_from_filename"
+      ]
+    },
+    "parse_qs",
+    "urlparse",
+    "query",
+    {
+      "_type": "tuple",
+      "items": [
+        "keep_blank_values"
+      ]
+    },
+    "_first_query_value",
+    "projectId",
+    "canvasId",
+    "mediaKind",
+    "order",
+    "desc",
+    {
+      "_type": "tuple",
+      "items": [
+        "asc",
+        "desc"
+      ]
+    },
+    "_parse_int",
+    "offset",
+    "0",
+    {
+      "_type": "tuple",
+      "items": [
+        0
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "min_value"
+      ]
+    },
+    "limit",
+    "80",
+    80,
+    {
+      "_type": "tuple",
+      "items": [
+        1,
+        200
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "min_value",
+        "max_value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "projectId"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "canvasId"
+      ]
+    },
+    "media_kind",
+    {
+      "_type": "tuple",
+      "items": [
+        "mediaKind"
+      ]
+    },
+    "_generation_history_media_exists",
+    "filtered",
+    "JsonFileRouteService._list_assets.<locals>.<lambda>",
+    "total",
+    "nextOffset",
+    "hasMore",
+    {
+      "_type": "tuple",
+      "items": [
+        "updatedAt"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "createdAt"
+      ]
+    },
+    "settings.json",
+    "_user_json_backup_path",
+    {
+      "_type": "tuple",
+      "items": [
+        409,
+        "User data file is unavailable or corrupted"
+      ]
+    },
+    "_parse_json_object",
+    {
+      "_type": "tuple",
+      "items": [
+        "projectName",
+        "未命名画布"
+      ]
+    },
+    "未命名画布",
+    "_safe_name",
+    "_DEFAULT_PROJECT_FILE_EXTENSION",
+    "activeCanvasId",
+    {
+      "_type": "tuple",
+      "items": [
+        "activeCanvasId",
+        "canvas_1"
+      ]
+    },
+    "nodes",
+    "edges",
+    "viewport",
+    400,
+    {
+      "_type": "tuple",
+      "items": [
+        "allowEmptyOverwrite"
+      ]
+    },
+    "_project_has_meaningful_content",
+    {
+      "_type": "tuple",
+      "items": [
+        409,
+        "Refusing to replace a non-empty project with an empty snapshot"
+      ]
+    },
+    "_preserve_corrupt_project_file",
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "Failed to preserve corrupted project data"
+      ]
+    },
+    "_write_project_backup_chain",
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "Failed to back up project data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "Failed to save project data"
+      ]
+    },
+    "success",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Asset ID required"
+      ]
+    },
+    ".json",
+    "_write_json_file",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Workflow ID required"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "scope"
+      ]
+    },
+    "private",
+    "scope",
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Invalid filename"
+      ]
+    },
+    "_parse_json_value",
+    "settings",
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "Failed to back up user data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "Failed to save user data"
+      ]
+    },
+    {
+      "success": true
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        404,
+        "File save migration is unavailable"
+      ]
+    },
+    409,
+    500,
+    "jobId",
+    404,
+    "remove",
+    "_project_backup_paths",
+    "os",
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "Failed to delete project data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        400,
+        "Name required"
+      ]
+    },
+    "normcase",
+    "rename_pairs",
+    {
+      "_type": "tuple",
+      "items": [
+        409,
+        "Project already exists"
+      ]
+    },
+    "rename",
+    "moved_pairs",
+    {
+      "_type": "tuple",
+      "items": [
+        500,
+        "Failed to rename project data"
+      ]
+    },
+    "JsonFileRouteService._rename_project.<locals>.<genexpr>",
+    "/api/v2/projects",
+    "_list_projects",
+    {
+      "_type": "tuple",
+      "items": [
+        "/api/v2/projects/"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "/save"
+      ]
+    },
+    "_load_project",
+    "/api/v2/assets",
+    "_list_assets",
+    "/api/v2/workflows",
+    "/api/v2/user/file-save-paths/migration/status",
+    "_load_file_save_migration_status",
+    {
+      "_type": "tuple",
+      "items": [
+        "/api/v2/user/"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "/api/v2/user/presets"
+      ]
+    },
+    "_load_user_json",
+    "/api/v2/projects/save",
+    "_save_project",
+    "/api/v2/assets/save",
+    "_save_asset",
+    "/api/v2/workflows/save",
+    "_save_workflow",
+    "/api/v2/user/file-save-paths/migration/start",
+    "_start_file_save_migration_job",
+    "_save_user_json",
+    "_delete_project_file",
+    {
+      "_type": "tuple",
+      "items": [
+        "/api/v2/assets/"
+      ]
+    },
+    "_delete_json_file",
+    "/api/v2/assets/",
+    "Asset not found",
+    {
+      "_type": "tuple",
+      "items": [
+        "prefix",
+        "directory",
+        "not_found_message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "/api/v2/workflows/"
+      ]
+    },
+    "/api/v2/workflows/",
+    "Workflow not found",
+    "_rename_project",
+    "origin",
+    "has_location",
+    "urllib.parse",
+    {
+      "_type": "tuple",
+      "items": [
+        "parse_qs",
+        "unquote",
+        "urlparse"
+      ]
+    },
+    "backend.services.media_file_route_service",
+    {
+      "_type": "tuple",
+      "items": [
+        "MediaFileRouteService"
+      ]
+    },
+    "backend.services.json_file_route_service",
+    "__qualname__",
+    {
+      "_type": "tuple",
+      "items": [
+        ".aicanvas",
+        ".json"
+      ]
+    },
+    ".aicanvas",
+    5,
+    {
+      "start_file_save_migration": null,
+      "get_file_save_migration_status": null,
+      "output_dir_getter": null,
+      "uploads_dir_getter": null
+    },
+    "JsonFileRouteService.__init__",
+    "JsonFileRouteService._json_ok",
+    "JsonFileRouteService._json_err",
+    "JsonFileRouteService._parse_json_object",
+    "JsonFileRouteService._parse_json_value",
+    "_safe_json_filename",
+    "JsonFileRouteService._safe_json_filename",
+    "_valid_json_path_fragment",
+    "JsonFileRouteService._valid_json_path_fragment",
+    "_safe_project_path_fragment",
+    "JsonFileRouteService._safe_project_path_fragment",
+    "JsonFileRouteService._safe_flat_filename",
+    "JsonFileRouteService._resolve_flat_file_path",
+    "JsonFileRouteService._project_name_from_filename",
+    "JsonFileRouteService._safe_name",
+    {
+      "_type": "tuple",
+      "items": [
+        null
+      ]
+    },
+    "JsonFileRouteService._load_json_file",
+    "JsonFileRouteService._write_json_file",
+    "JsonFileRouteService._read_json_file",
+    "JsonFileRouteService._user_json_backup_path",
+    "JsonFileRouteService._validate_project_payload",
+    "JsonFileRouteService._project_has_meaningful_content",
+    "JsonFileRouteService._read_project_file",
+    "JsonFileRouteService._project_backup_path",
+    "JsonFileRouteService._project_backup_paths",
+    "JsonFileRouteService._read_valid_project_backup",
+    "JsonFileRouteService._write_project_backup_chain",
+    "JsonFileRouteService._preserve_corrupt_project_file",
+    "JsonFileRouteService._list_projects",
+    "JsonFileRouteService._load_project",
+    {
+      "id_from_filename": false
+    },
+    "JsonFileRouteService._list_json_objects",
+    {
+      "_type": "tuple",
+      "items": [
+        ""
+      ]
+    },
+    "JsonFileRouteService._first_query_value",
+    {
+      "min_value": null,
+      "max_value": null
+    },
+    "JsonFileRouteService._parse_int",
+    "JsonFileRouteService._normalize_virtual_path",
+    "JsonFileRouteService._asset_primary_media_paths",
+    "JsonFileRouteService._looks_like_preview_derivative",
+    "JsonFileRouteService._virtual_media_path_exists",
+    "JsonFileRouteService._generation_history_media_exists",
+    "JsonFileRouteService._list_assets",
+    "JsonFileRouteService._load_user_json",
+    "JsonFileRouteService._save_project",
+    "JsonFileRouteService._save_asset",
+    "JsonFileRouteService._save_workflow",
+    "JsonFileRouteService._save_user_json",
+    "JsonFileRouteService._start_file_save_migration_job",
+    "JsonFileRouteService._load_file_save_migration_status",
+    "JsonFileRouteService._delete_json_file",
+    "JsonFileRouteService._delete_project_file",
+    "JsonFileRouteService._rename_project",
+    "handle_get",
+    "JsonFileRouteService.handle_get",
+    "handle_post",
+    "JsonFileRouteService.handle_post",
+    "handle_delete",
+    "JsonFileRouteService.handle_delete",
+    "handle_patch",
+    "JsonFileRouteService.handle_patch",
+    "backend/services/json_file_route_service.py",
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "_",
+        "target"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        ".0",
+        "ext",
+        "lower_name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "item"
+      ]
+    },
+    "<module backend.services.json_file_route_service>",
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "canvas_dir_getter",
+        "assets_dir_getter",
+        "workflows_dir_getter",
+        "user_dir_getter",
+        "read_user_settings",
+        "write_user_settings",
+        "atomic_write_json",
+        "start_file_save_migration",
+        "get_file_save_migration_status",
+        "output_dir_getter",
+        "uploads_dir_getter"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "asset",
+        "paths",
+        "push",
+        "node",
+        "nodes",
+        "key"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "prefix",
+        "directory",
+        "not_found_message",
+        "filename",
+        "file_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "filename",
+        "file_path",
+        "backup_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "query",
+        "key",
+        "default",
+        "values"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "asset",
+        "saw_local_media_path",
+        "path",
+        "local_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "code",
+        "message"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "assets",
+        "raw_query",
+        "query",
+        "kind",
+        "project_id",
+        "canvas_id",
+        "media_kind",
+        "order",
+        "offset",
+        "limit",
+        "filtered",
+        "asset",
+        "total",
+        "items",
+        "next_offset",
+        "has_more"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "directory",
+        "id_from_filename",
+        "items",
+        "filename",
+        "path",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "canvas_dir",
+        "files",
+        "filename",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "raw_path",
+        "query",
+        "job_id",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path",
+        "default",
+        "file"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "filename",
+        "project_path",
+        "recovered"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "filename",
+        "safe_name",
+        "file_path",
+        "backup_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "local_path",
+        "text"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "default",
+        "min_value",
+        "max_value",
+        "next_value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "body",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "body"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path",
+        "archive_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path",
+        "index"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "data",
+        "canvases",
+        "canvas",
+        "key",
+        "value"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "filename",
+        "name",
+        "lower_name",
+        "ext"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path",
+        "file"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "path",
+        "index",
+        "backup_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "body",
+        "filename",
+        "file_path",
+        "data",
+        "error",
+        "new_name",
+        "new_filename",
+        "new_path",
+        "rename_pairs",
+        "old_backup",
+        "new_backup",
+        "moved_pairs",
+        "source",
+        "target"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "root_dir",
+        "filename",
+        "allowed_extensions",
+        "safe_name",
+        "root_abs",
+        "target_abs"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "filename",
+        "allowed_extensions",
+        "name",
+        "lower_name"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "filename"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "filename"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "body",
+        "data",
+        "error",
+        "asset_id",
+        "filename"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "body",
+        "data",
+        "error",
+        "name",
+        "filename",
+        "path",
+        "payload",
+        "exc",
+        "allow_empty_overwrite",
+        "primary_corrupted",
+        "previous_data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "body",
+        "filename",
+        "safe_name",
+        "data",
+        "error",
+        "exc",
+        "file_path",
+        "previous_data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "body",
+        "data",
+        "error",
+        "workflow_id",
+        "filename"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "body",
+        "data",
+        "error",
+        "exc"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "cls",
+        "data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "virtual_path",
+        "local_path",
+        "root_dir",
+        "rel_path",
+        "abs_path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "path",
+        "data",
+        "file"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "path",
+        "previous_data",
+        "index",
+        "source_path",
+        "source_data"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "self",
+        "handler",
+        "path",
+        "body"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "value",
+        "text",
+        "paths"
+      ]
+    },
+    {
+      "_type": "tuple",
+      "items": [
+        "paths"
+      ]
+    }
+  ]
+}

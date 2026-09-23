@@ -1,0 +1,88 @@
+MODULE: backend.services.app_activity_route_service
+CHUNK_SIZE: 1316
+
+ROUTES:
+/api/v2/app-activity/startup
+
+SOURCE_PATHS:
+backend/services/app_activity_route_service.py
+
+CONSTANT STRINGS:
+_read_body
+_get_remote_client
+kind
+json_ok
+data
+json_err
+code
+message
+strip
+re
+match
+^[0-9A-Za-z][0-9A-Za-z._+\-]*$
+other
+ALLOWED_OS_NAMES
+STARTUP_PATH
+headers
+Content-Length
+TypeError
+ValueError
+_json_err
+Missing JSON body
+MAX_BODY_BYTES
+Activity payload is too large
+json
+loads
+decode
+utf-8
+JSONDecodeError
+Invalid JSON
+normalize_device_id
+deviceId
+Invalid deviceId
+report_app_startup
+_normalize_app_version
+appVersion
+_normalize_os_name
+os
+aicanvas
+app_version
+os_name
+product_code
+_json_ok
+success
+recorded
+reason
+paservice_unavailable
+origin
+has_location
+backend.services.app_activity_route_service
+AppActivityRouteService
+__qualname__
+/api/v2/app-activity/startup
+macos
+windows
+chromeos
+linux
+AppActivityRouteService.__init__
+AppActivityRouteService._json_ok
+AppActivityRouteService._json_err
+AppActivityRouteService._normalize_app_version
+AppActivityRouteService._normalize_os_name
+handle_post
+AppActivityRouteService.handle_post
+backend/services/app_activity_route_service.py
+<module backend.services.app_activity_route_service>
+self
+read_body
+remote_client_getter
+cls
+value
+text
+handler
+path
+content_length
+payload
+client
+device_id
+result

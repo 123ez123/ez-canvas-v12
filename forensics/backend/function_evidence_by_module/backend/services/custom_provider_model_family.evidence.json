@@ -1,0 +1,210 @@
+{
+  "module": "backend.services.custom_provider_model_family",
+  "module_evidence": {
+    "source_paths": [
+      "backend/services/custom_provider_model_family.py"
+    ],
+    "routes": [],
+    "qualnames": [
+      "wanneng1.1",
+      "quanneng2.0",
+      "b-quannengship2.0",
+      "^(?:sd2\\.0|seedance-2\\.0)-(?:480p(?:-fast)?|720p(?:-fast|-drama)?|1080p)$",
+      "<module backend.services.custom_provider_model_family>"
+    ],
+    "diagnostic_strings": [],
+    "string_count": 35
+  },
+  "functions": [
+    {
+      "module": "backend.services.custom_provider_model_family",
+      "function_path": "function__1_classify_custom_provider_model_family",
+      "simple_name": "classify_custom_provider_model_family",
+      "symbol": "_impl_backend$services$custom_provider_model_family$$$function__1_classify_custom_provider_model_family",
+      "address": "0x00000001009b80c0",
+      "size_to_next_symbol": 2572,
+      "instruction_lines": 643,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024ad220",
+          "cold_index": 1,
+          "size_to_next_symbol": 172
+        }
+      ],
+      "co_varnames_candidate": [
+        "model_id",
+        "normalized"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/custom_provider_model_family.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 5,
+        "dict": 3,
+        "attribute": 2,
+        "call": 3,
+        "string": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 4
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 3
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 3
+        },
+        {
+          "symbol": "_LOOKUP_ATTRIBUTE",
+          "count": 2
+        },
+        {
+          "symbol": "_CALL_FUNCTION_NO_ARGS",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_model_family$SEEDANCE2_CUSTOM_PROVIDER_FAMILY",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_BUILTIN_UNICODE1",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "dyld_stub_binder+0x102592d60",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_model_family$$$function__1_classify_custom_provider_model_family.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_METHOD_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_CHECK_IF_TRUE",
+          "count": 1
+        },
+        {
+          "symbol": "_popFrameStack",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_model_family$$$function__1_classify_custom_provider_model_family.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_model_family$SEEDANCE2_CUSTOM_PROVIDER_FAMILY",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "module": "backend.services.custom_provider_model_family",
+      "function_path": "function__2_is_seedance2_custom_provider_model",
+      "simple_name": "is_seedance2_custom_provider_model",
+      "symbol": "_impl_backend$services$custom_provider_model_family$$$function__2_is_seedance2_custom_provider_model",
+      "address": "0x00000001009b8cb0",
+      "size_to_next_symbol": 1376,
+      "instruction_lines": 344,
+      "cold_blocks": [
+        {
+          "address": "0x00000001024ad2cc",
+          "cold_index": 1,
+          "size_to_next_symbol": 172
+        }
+      ],
+      "co_varnames_candidate": [
+        "model_id"
+      ],
+      "qualname_candidates": [],
+      "module_source_paths": [
+        "backend/services/custom_provider_model_family.py"
+      ],
+      "module_routes": [],
+      "operation_fingerprint": {
+        "exception": 3,
+        "call": 1,
+        "comparison": 1,
+        "dict": 1
+      },
+      "top_native_calls": [
+        {
+          "symbol": "_Nuitka_Py_unicodekeys_lookup_unicode",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_TRACEBACK",
+          "count": 2
+        },
+        {
+          "symbol": "_MAKE_FUNCTION_FRAME",
+          "count": 1
+        },
+        {
+          "symbol": "_CALL_FUNCTION_WITH_SINGLE_ARG",
+          "count": 1
+        },
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_model_family$SEEDANCE2_CUSTOM_PROVIDER_FAMILY",
+          "count": 1
+        },
+        {
+          "symbol": "_RICH_COMPARE_EQ_OBJECT_OBJECT_OBJECT",
+          "count": 1
+        },
+        {
+          "symbol": "_Nuitka_Frame_AttachLocals",
+          "count": 1
+        },
+        {
+          "symbol": "_GET_STRING_DICT_VALUE",
+          "count": 1
+        },
+        {
+          "symbol": "_impl_backend$services$custom_provider_model_family$$$function__2_is_seedance2_custom_provider_model.cold.1",
+          "count": 1
+        },
+        {
+          "symbol": "_RAISE_CURRENT_EXCEPTION_NAME_ERROR",
+          "count": 1
+        }
+      ],
+      "backend_direct_calls": [
+        {
+          "symbol": "_impl_backend$services$custom_provider_model_family$$$function__2_is_seedance2_custom_provider_model.cold.1",
+          "count": 1
+        }
+      ],
+      "backend_support_calls": [
+        {
+          "symbol": "_module_var_accessor_backend$services$custom_provider_model_family$SEEDANCE2_CUSTOM_PROVIDER_FAMILY",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

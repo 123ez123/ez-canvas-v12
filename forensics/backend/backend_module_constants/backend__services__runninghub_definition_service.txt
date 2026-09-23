@@ -1,0 +1,67 @@
+MODULE: backend.services.runninghub_definition_service
+CHUNK_SIZE: 1356
+
+ROUTES:
+/api/openapi/getJsonApiFormat
+/api/webapp/apiCallDemo
+
+SOURCE_PATHS:
+backend/services/runninghub_definition_service.py
+
+CONSTANT STRINGS:
+resourceId
+strip
+sourceType
+providerProfileId
+apiKey
+re
+fullmatch
+[0-9]{1,30}
+ RunningHub ID
+runninghub-ai-app
+runninghub-workflow
+ RunningHub API Key
+Authorization
+Bearer 
+/api/webapp/apiCallDemo
+webappId
+params
+headers
+timeout
+allow_redirects
+post
+/api/openapi/getJsonApiFormat
+workflowId
+json
+status_code
+HTTP 
+code
+msg
+message
+replace
+[redacted]
+data
+webappName
+nodeInfoList
+covers
+accessEncrypted
+prompt
+response
+Read RunningHub publication definitions without exposing credentials in local URLs.
+origin
+has_location
+fetch_runninghub_definition
+backend/services/runninghub_definition_service.py
+<module backend.services.runninghub_definition_service>
+requests_module
+json_ok
+json_err
+base_urls
+resource_id
+source_type
+profile_id
+api_key
+base_url
+payload
+definition
+fields
