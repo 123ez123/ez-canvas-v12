@@ -509,7 +509,7 @@ function findAutoCreateModel(_0x4e02f5 = {}, _0x2b662b = "", _0x4826ca = {}) {
     return null;
   }
   const _0x18651e = _0x4e02f5.params && typeof _0x4e02f5.params === "object" && !Array.isArray(_0x4e02f5.params) ? Object.keys(_0x4e02f5.params) : [];
-  if (_0x413f89 && _0x18651e.length === 0) {
+  if (_0x18651e.length === 0 && (_0x413f89 || _0x4e02f5.agentReservation !== true)) {
     return null;
   }
   const _0x52a1cf = _0x5bc3c8 ? "video" : "image";

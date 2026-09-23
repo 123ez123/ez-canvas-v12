@@ -3,6 +3,7 @@ import { t } from "../../i18n/index.js";
 import { initEmptyCanvasShortcuts } from "../canvasShortcuts/emptyCanvasShortcuts.js";
 import { initEmptyCanvasOnboarding } from "../canvasOnboarding/emptyCanvasOnboarding.js";
 import { beginModalInteraction } from "../../services/modalInteractionScope.js";
+import { isLocalUnrestricted, LOCAL_UNRESTRICTED_MODE } from "../localEntitlements.js";
 export function isSubscriptionAuthorizationClearAvailable(_0x926bf = globalThis.window) {
   const _0x547157 = Boolean(_0x926bf?.AI_CANVAS_IS_DEV_BUILD || _0x926bf?.LOCAL_DEV_BUILD);
   return _0x547157 && _0x926bf?.DEV_MODE === true;
@@ -108,6 +109,7 @@ export function createAppPanels({
   refreshManifestModelNodeUis: _0x5c4991,
   subscriptionIdentityTimeoutMs = 15000
 } = {}) {
+  document.body?.classList.toggle("local-unrestricted-mode", LOCAL_UNRESTRICTED_MODE);
   const _0x19d012 = "https://api.ashuoai.com/static/contact/wechat.png";
   const _0x5d12d8 = "yumengashuo";
   const _0xe959fb = "https://api.ashuoai.com/static/contact/fankui.jpg";
@@ -287,11 +289,14 @@ export function createAppPanels({
     function _0xaf88d5(_0x59c49e) {
       const _0x51d924 = _0x59c49e || _0x140cb4();
       if (elementById) {
-        elementById.textContent = t(resolveSubscriptionStatusMessageKey(_0x51d924));
+        elementById.textContent = isLocalUnrestricted(_0x51d924) ? "本地模式 · 应用功能已开放" : t(resolveSubscriptionStatusMessageKey(_0x51d924));
       }
       if (elementById2) {
-        elementById2.textContent = "" + t("settings.subscription.expirePrefix") + _0x22b481(_0x51d924.expiresAt);
+        elementById2.textContent = isLocalUnrestricted(_0x51d924) ? "" : "" + t("settings.subscription.expirePrefix") + _0x22b481(_0x51d924.expiresAt);
       }
+      if (elementById3) elementById3.closest(".settings-section").hidden = isLocalUnrestricted(_0x51d924);
+      if (elementById4) elementById4.hidden = isLocalUnrestricted(_0x51d924);
+      if (elementById6) elementById6.hidden = isLocalUnrestricted(_0x51d924);
       if (elementById6) {
         _0x1d0a65(elementById6, elementById7, _0x51d924.contactText, _0x51d924.contactUrl || "", _0x51d924.contactWechat || _0x5d12d8, elementById8);
       }
@@ -300,7 +305,7 @@ export function createAppPanels({
       if (!elementById5) {
         return;
       }
-      elementById5.hidden = !isSubscriptionAuthorizationClearAvailable(window);
+      elementById5.hidden = isLocalUnrestricted(_0x546cfe()) || !isSubscriptionAuthorizationClearAvailable(window);
     }
     function _0x546cfe() {
       return _0x21d5ae.getStateRaw().subscription || _0x140cb4();
@@ -668,6 +673,10 @@ export function createAppPanels({
     }
     async function _0x203450(_0x8a9c3 = _0x7548b, _0x18daa2 = "", _0x307a04 = null) {
       const _0x364a70 = _0x546cfe();
+      if (isLocalUnrestricted(_0x364a70)) {
+        window.showToast?.(String(_0x307a04?.message || _0x307a04?.error || _0x307a04?.recoveryCode || "Provider 当前不可用"), "error");
+        return;
+      }
       const _0x21cd54 = typeof _0x28c66b === "function" ? _0x28c66b(_0x8a9c3, _0x364a70, _0x18daa2) : _0x457258(_0x364a70);
       if (_0x21cd54) {
         const _0x244c25 = String(_0x307a04?.message || "").trim();
@@ -691,6 +700,10 @@ export function createAppPanels({
       onSuccess = null
     } = {}) => {
       const _0x3742d2 = _0x546cfe();
+      if (isLocalUnrestricted(_0x3742d2)) {
+        onSuccess?.();
+        return;
+      }
       if (typeof _0x28c66b === "function" && _0x28c66b(modelId, _0x3742d2, provider)) {
         return;
       }

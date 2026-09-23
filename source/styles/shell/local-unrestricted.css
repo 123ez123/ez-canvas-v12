@@ -1,0 +1,7 @@
+/* The local entitlement mode makes legacy paid-tier badges misleading. */
+.local-unrestricted-mode .workspace-mode-vip-badge,
+.local-unrestricted-mode .rh-ai-app-source-vip,
+.local-unrestricted-mode .story-model-vip,
+.local-unrestricted-mode .audio-voice-global-model-vip {
+  display: none !important;
+}

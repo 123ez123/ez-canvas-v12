@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import mimetypes
 import os
@@ -38,6 +37,7 @@ from persistence_v9 import CompatPersistenceV9
 from smart_clip_v9 import SmartClipCompatV9
 from video_matting_v9 import safe_response as video_matting_safe_response
 from v12_extensions import register_v12_extensions
+from output_download_v12 import download_public_media, UnsafeOutputUrl, OutputTooLarge, OutputDownloadFailed
 
 RECOVERY_VERSION = "V12"
 APP_VERSION = "0.7.14"
@@ -50,22 +50,13 @@ class AllowAllSubscriptionGate:
         return decision
 
 class SafeDreaminaRunner:
-    """Deterministic offline provider used by default.
-
-    It validates the recovered state machine without touching a real Dreamina account.
-    """
-    def __init__(self):
-        self.results: dict[str, dict[str, Any]] = {}
+    """Unavailable runner; never fabricate a provider login or generation."""
     def submit(self, subcommand, args, payload):
-        raw = json.dumps({"subcommand": subcommand, "args": args, "payload": payload}, ensure_ascii=False, sort_keys=True, default=str)
-        sid = "recovery-" + hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
-        result = {"success": True, "submitId": sid, "status": "submitted", "recoveryStub": True, "taskType": subcommand}
-        self.results[sid] = {"success": True, "submitId": sid, "genStatus": "success", "status": "success", "outputs": [], "recoveryStub": True}
-        return result
+        return {"success": False, "recoveryCode": "MODEL_RUNTIME_UNAVAILABLE", "message": "Dreamina runtime is not configured"}
     def query(self, submit_id, auto_download=False):
-        return dict(self.results.get(submit_id) or {"success": False, "submitId": submit_id, "genStatus": "failed", "message": "Unknown recovery-stub submitId"})
+        return {"success": False, "submitId": submit_id, "genStatus": "failed", "recoveryCode": "MODEL_RUNTIME_UNAVAILABLE", "message": "Dreamina runtime is not configured"}
     def login(self, mode="headless"):
-        return {"success": True, "loggedIn": True, "phase": "success", "mode": mode, "recoveryStub": True}
+        return {"success": False, "loggedIn": False, "phase": "failed", "recoveryCode": "MODEL_RUNTIME_UNAVAILABLE", "message": "Dreamina runtime is not configured"}
 
 class SimpleHandler:
     def __init__(self, headers=None):
@@ -139,6 +130,8 @@ def make_app() -> FastAPI:
         response.headers["X-SHUO-Recovery-Source"] = "evidence-reconstructed"
         # Required by the recovered Electron startup probe.
         response.headers["X-AICanvas-Server"] = "AI CanvasPro"
+        if request.url.path == "/" or request.url.path.endswith((".html", ".js", ".mjs", ".css")):
+            response.headers["Cache-Control"] = "no-store"
         return response
 
     @app.get("/api/v2/_recovery/health")
@@ -148,7 +141,7 @@ def make_app() -> FastAPI:
             "version": APP_VERSION,
             "recoveryVersion": RECOVERY_VERSION,
             "nativeRuntimePreserved": True,
-            "providerMode": "offline-stub",
+            "providerMode": "unconfigured",
             "pid": os.getpid(),
         }
 
@@ -158,6 +151,15 @@ def make_app() -> FastAPI:
 
     @app.api_route("/api/v2/dreamina/{tail:path}", methods=["GET", "POST"])
     async def dreamina_route(request: Request, tail: str):
+        unavailable = {"success": False, "error": "Dreamina runtime is not configured", "recoveryCode": "MODEL_RUNTIME_UNAVAILABLE"}
+        if request.method == "POST" and tail in {
+            "text2image", "image2image", "image_upscale", "text2video", "image2video",
+            "frames2video", "multiframe2video", "multimodal2video",
+            "login", "relogin", "login/web", "login/import",
+        }:
+            return JSONResponse(unavailable, status_code=503)
+        if request.method == "GET" and tail == "query_result" and request.query_params.get("submitId"):
+            return JSONResponse(unavailable, status_code=503)
         path = request.url.path
         if request.url.query:
             raw_path = path + "?" + request.url.query
@@ -183,8 +185,8 @@ def make_app() -> FastAPI:
     @app.post("/api/v2/runninghubwf/definition")
     async def runninghub_definition(request: Request):
         payload = await _json_body(request)
-        if not _external_network_enabled():
-            return JSONResponse({"error": "V12 safe mode blocks external RunningHub calls", "recoveryCode": "EXTERNAL_NETWORK_DISABLED"}, status_code=503)
+        if not str(payload.get("apiKey") or payload.get("api_key") or "").strip():
+            return JSONResponse({"success": False, "error": "RunningHub API Key is not configured", "recoveryCode": "PROVIDER_NOT_CONFIGURED"}, status_code=503)
         import requests
         result = fetch_runninghub_definition(
             payload,
@@ -398,7 +400,9 @@ def make_app() -> FastAPI:
             return JSONResponse({"error":"File save migration is unavailable"},status_code=404)
         try:
             value=persistence.load_user_json(user_path)
-            if value is None:return JSONResponse({"error":"Not found"},status_code=404)
+            if value is None:
+                if user_path == "settings.json": return {}
+                return JSONResponse({"error":"Not found"},status_code=404)
             return value
         except ValueError as exc:return JSONResponse({"error":str(exc)},status_code=400)
 
@@ -437,29 +441,26 @@ def make_app() -> FastAPI:
         try:max_bytes=int(payload.get("maxBytes") or 256*1024*1024)
         except Exception:max_bytes=256*1024*1024
         max_bytes=max(1,min(max_bytes,1024*1024*1024))
-        from urllib.parse import urlparse
-        parsed=urlparse(url)
-        blob=None;content_type="application/octet-stream"
+        blob=None;download_path=None;content_type="application/octet-stream"
         if url.startswith('/'):
             local=(state_dir/url.lstrip('/')).resolve()
             if state_dir.resolve() not in (local,*local.parents) or not local.exists():return JSONResponse({"error":"Output source not found"},status_code=404)
             if local.stat().st_size>max_bytes:return JSONResponse({"error":"File too large"},status_code=413)
             blob=local.read_bytes();content_type=mimetypes.guess_type(local.name)[0] or content_type
-        elif parsed.scheme in {"http","https"}:
-            if not _external_network_enabled():return JSONResponse({"error":"V12 safe mode blocks external output downloads","recoveryCode":"EXTERNAL_NETWORK_DISABLED"},status_code=503)
-            import urllib.request
-            try:
-                with urllib.request.urlopen(url,timeout=30) as resp:
-                    content_type=str(resp.headers.get("content-type") or content_type).split(';',1)[0];blob=resp.read(max_bytes+1)
-            except Exception as exc:return JSONResponse({"error":"Download failed: "+str(exc)},status_code=502)
-            if len(blob)>max_bytes:return JSONResponse({"error":"File too large"},status_code=413)
+        elif url.startswith(('https://','http://')):
+            try:download_path,content_type=download_public_media(url,persistence.output_dir,max_bytes)
+            except UnsafeOutputUrl as exc:return JSONResponse({"error":str(exc)},status_code=400)
+            except OutputTooLarge as exc:return JSONResponse({"error":str(exc)},status_code=413)
+            except OutputDownloadFailed as exc:return JSONResponse({"error":str(exc)},status_code=502)
         else:return JSONResponse({"error":"Invalid output URL"},status_code=400)
         ext=str(payload.get("ext") or "").strip().lstrip('.').lower()
         if not ext:
             ext=(mimetypes.guess_extension(content_type) or '.bin').lstrip('.')
         ext=''.join(ch for ch in ext if ch.isalnum())[:12] or 'bin'
-        name=f"output_{int(time.time()*1000)}_{uuid.uuid4().hex[:8]}.{ext}";path=persistence.output_dir/name;path.write_bytes(blob)
-        rel=path.relative_to(state_dir).as_posix();return {"success":True,"filename":name,"localPath":rel,"url":"/"+rel,"sizeBytes":len(blob)}
+        name=f"output_{int(time.time()*1000)}_{uuid.uuid4().hex[:8]}.{ext}";path=persistence.output_dir/name
+        if download_path is not None:download_path.replace(path)
+        else:path.write_bytes(blob)
+        rel=path.relative_to(state_dir).as_posix();return {"success":True,"filename":name,"localPath":rel,"url":"/"+rel,"sizeBytes":path.stat().st_size}
 
     # --- V9: complete selected media route family ---
     @app.post("/api/v2/video/smart_clip")

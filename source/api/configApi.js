@@ -99,7 +99,20 @@ function buildObjectStorageSecureKey(_0xce6b36, _0x741727 = "") {
 }
 function getSecureSettingsApi() {
   if (!desktopBridge.isElectron && !desktopBridge.isChromeShell) {
-    return null;
+    const routes = {
+      get: "/api/v2/desktop/secure-settings/get",
+      set: "/api/v2/desktop/secure-settings/set",
+      delete: "/api/v2/desktop/secure-settings/delete"
+    };
+    const call = async (operation, payload) => {
+      const response = await post(routes[operation], payload);
+      return response.success ? response.data : { available: false, ok: false };
+    };
+    return {
+      get: payload => call("get", payload),
+      set: payload => call("set", payload),
+      delete: payload => call("delete", payload)
+    };
   }
   const secureSettings = desktopBridge.secureSettings;
   if (secureSettings && typeof secureSettings.get === "function" && typeof secureSettings.set === "function" && typeof secureSettings.delete === "function") {

@@ -5,7 +5,11 @@ from pathlib import Path
 HERE=Path(__file__).resolve().parent; ROOT=HERE.parent; DOCS=ROOT/'docs'
 STATE=Path(tempfile.mkdtemp(prefix='shuo-v12-workflow-'))
 
-def wait_port(port=8777,timeout=15):
+def free_port():
+    with socket.socket() as sock:
+        sock.bind(('127.0.0.1',0));return sock.getsockname()[1]
+
+def wait_port(port,timeout=15):
     end=time.time()+timeout
     while time.time()<end:
         try:
@@ -26,14 +30,15 @@ def create_fixtures():
 
 def main():
     create_fixtures()
-    env=os.environ.copy(); env['SHUO_V12_STATE_DIR']=str(STATE)
-    proc=subprocess.Popen([sys.executable,'-m','uvicorn','app:app','--host','127.0.0.1','--port','8777','--log-level','error'],cwd=HERE,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
-    comfy=subprocess.Popen([sys.executable,'-m','uvicorn','mock_comfyui_v12:app','--host','127.0.0.1','--port','8188','--log-level','error'],cwd=HERE,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+    port=free_port();comfy_port=free_port()
+    env=os.environ.copy(); env['SHUO_V12_STATE_DIR']=str(STATE);env['V12_TEST_API_BASE']=f'http://127.0.0.1:{port}';env['V12_TEST_COMFY_BASE']=f'http://127.0.0.1:{comfy_port}'
+    proc=subprocess.Popen([sys.executable,'-m','uvicorn','app:app','--host','127.0.0.1','--port',str(port),'--log-level','error'],cwd=HERE,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,encoding='utf-8',errors='replace')
+    comfy=subprocess.Popen([sys.executable,'-m','uvicorn','mock_comfyui_v12:app','--host','127.0.0.1','--port',str(comfy_port),'--log-level','error'],cwd=HERE,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,encoding='utf-8',errors='replace')
     try:
-        if not wait_port():
+        if not wait_port(port):
             out,err=proc.communicate(timeout=2); raise RuntimeError('V12 server did not start: '+err[-3000:])
-        if not wait_port(8188): raise RuntimeError('Mock ComfyUI did not start')
-        cp=subprocess.run(['node',str(HERE/'workflow_replay_v12.mjs')],cwd=ROOT,capture_output=True,text=True,timeout=180)
+        if not wait_port(comfy_port): raise RuntimeError('Mock ComfyUI did not start')
+        cp=subprocess.run(['node',str(HERE/'workflow_replay_v12.mjs')],cwd=ROOT,env=env,capture_output=True,text=True,encoding='utf-8',errors='replace',timeout=180)
         try: result=json.loads(cp.stdout)
         except Exception: result={'version':'V12','passed':0,'total':0,'parseError':True,'stdout':cp.stdout,'stderr':cp.stderr,'returncode':cp.returncode}
         result['returncode']=cp.returncode

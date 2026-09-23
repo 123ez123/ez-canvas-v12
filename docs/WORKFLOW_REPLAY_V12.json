@@ -1,9 +1,494 @@
 {
   "version": "V12",
-  "passed": 0,
-  "total": 0,
-  "parseError": true,
-  "stdout": null,
-  "stderr": "",
-  "returncode": 1
+  "passed": 32,
+  "total": 32,
+  "passPercent": 100,
+  "modules": {
+    "Startup & Settings": {
+      "passedWeight": 5,
+      "totalWeight": 5,
+      "passed": 5,
+      "total": 5,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "Project & Canvas": {
+      "passedWeight": 3,
+      "totalWeight": 3,
+      "passed": 3,
+      "total": 3,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "Project Package": {
+      "passedWeight": 1,
+      "totalWeight": 1,
+      "passed": 1,
+      "total": 1,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "Assets": {
+      "passedWeight": 6,
+      "totalWeight": 6,
+      "passed": 6,
+      "total": 6,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "Story Workspace": {
+      "passedWeight": 2,
+      "totalWeight": 2,
+      "passed": 2,
+      "total": 2,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "AI Image": {
+      "passedWeight": 2,
+      "totalWeight": 2,
+      "passed": 2,
+      "total": 2,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "AI Video": {
+      "passedWeight": 1,
+      "totalWeight": 1,
+      "passed": 1,
+      "total": 1,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "Media Processing": {
+      "passedWeight": 6,
+      "totalWeight": 6,
+      "passed": 6,
+      "total": 6,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "ComfyUI Protocol": {
+      "passedWeight": 2,
+      "totalWeight": 2,
+      "passed": 2,
+      "total": 2,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "Person Replacement": {
+      "passedWeight": 2,
+      "totalWeight": 2,
+      "passed": 2,
+      "total": 2,
+      "failures": [],
+      "scorePercent": 100
+    },
+    "Outputs": {
+      "passedWeight": 2,
+      "totalWeight": 2,
+      "passed": 2,
+      "total": 2,
+      "failures": [],
+      "scorePercent": 100
+    }
+  },
+  "results": [
+    {
+      "module": "Startup & Settings",
+      "name": "runtime-info",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 91,
+      "value": {
+        "version": "0.7.14",
+        "recoveryVersion": "V12"
+      }
+    },
+    {
+      "module": "Startup & Settings",
+      "name": "api-config-roundtrip",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 30,
+      "value": {
+        "marker": 1790204860936
+      }
+    },
+    {
+      "module": "Startup & Settings",
+      "name": "user-settings-roundtrip",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 12,
+      "value": {
+        "marker": 1790204860936,
+        "theme": "dark"
+      }
+    },
+    {
+      "module": "Startup & Settings",
+      "name": "shortcuts-roundtrip",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 8,
+      "value": {
+        "catalog": {
+          "save": "Cmd+S",
+          "undo": "Cmd+Z"
+        },
+        "revision": 11,
+        "developerMode": true
+      }
+    },
+    {
+      "module": "Startup & Settings",
+      "name": "prompt-preset-roundtrip",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 10,
+      "value": {
+        "keys": [
+          "items"
+        ]
+      }
+    },
+    {
+      "module": "Project & Canvas",
+      "name": "project-save-load-canvas",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 8,
+      "value": {
+        "filename": "V12 Workflow 1790204860936.aicanvas",
+        "nodes": 2,
+        "edges": 1
+      }
+    },
+    {
+      "module": "Project & Canvas",
+      "name": "project-list-rename-reload",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 11,
+      "value": {
+        "count": 1,
+        "rename": {
+          "success": true,
+          "filename": "V12 Renamed 1790204860936.aicanvas",
+          "name": "V12 Renamed 1790204860936",
+          "projectName": "V12 Renamed 1790204860936"
+        }
+      }
+    },
+    {
+      "module": "Project Package",
+      "name": "stage-discard-aicpkg",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 9,
+      "value": {
+        "stageId": "88921fd93ab44405a34e55ce6b7986b8",
+        "sizeBytes": 7,
+        "removed": true
+      }
+    },
+    {
+      "module": "Assets",
+      "name": "asset-save-list",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 9,
+      "value": {
+        "saved": true,
+        "count": 1
+      }
+    },
+    {
+      "module": "Assets",
+      "name": "asset-categories-roundtrip",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 8,
+      "value": {
+        "categories": [
+          "character",
+          "scene"
+        ],
+        "displayNames": {
+          "character": "角色",
+          "scene": "场景"
+        },
+        "parents": {}
+      }
+    },
+    {
+      "module": "Assets",
+      "name": "asset-thumbnail",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 83,
+      "value": {
+        "success": true,
+        "url": "/thumbs/assets/asset_v12_1790204860936.png",
+        "localPath": "C:\\Users\\liurongyi\\AppData\\Local\\Temp\\shuo-v12-workflow-1_2ooiv0\\thumbs\\assets\\asset_v12_1790204860936.png",
+        "filename": "asset_v12_1790204860936.png"
+      }
+    },
+    {
+      "module": "Assets",
+      "name": "image-derivatives",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 44,
+      "value": {
+        "success": true,
+        "localPath": "output/v12_fixture.png",
+        "originalLocalPath": "output/v12_fixture.png",
+        "displayLocalPath": "output/image-derivatives/a656c86c4d3d54b8/display.jpg",
+        "thumbLocalPath": "output/image-derivatives/a656c86c4d3d54b8/thumb.jpg",
+        "originalWidth": 640,
+        "originalHeight": 360
+      }
+    },
+    {
+      "module": "Assets",
+      "name": "grid-crop",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 13,
+      "value": {
+        "tiles": 4
+      }
+    },
+    {
+      "module": "Story Workspace",
+      "name": "workspace-roundtrip",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 7,
+      "value": {
+        "characters": 1,
+        "scenes": 1
+      }
+    },
+    {
+      "module": "Story Workspace",
+      "name": "document-txt-extract",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 7,
+      "value": {
+        "characters": 20,
+        "extension": ".txt"
+      }
+    },
+    {
+      "module": "AI Image",
+      "name": "dreamina-status",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 2,
+      "value": {
+        "loggedIn": false
+      }
+    },
+    {
+      "module": "AI Image",
+      "name": "text-to-image-unconfigured",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 3,
+      "value": {
+        "rejected": true,
+        "message": "Dreamina runtime is not configured"
+      }
+    },
+    {
+      "module": "AI Video",
+      "name": "text-to-video-unconfigured",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 2,
+      "value": {
+        "rejected": true,
+        "message": "Dreamina runtime is not configured"
+      }
+    },
+    {
+      "module": "Media Processing",
+      "name": "video-meta",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 102,
+      "value": {
+        "duration": 3,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "module": "Media Processing",
+      "name": "first-frame",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 95,
+      "value": {
+        "success": true,
+        "posterLocalPath": "output/VideoThumbs/vthumb_1bb7aac006e68e0b9f28fe98cf6c27bb3a568733.jpg",
+        "thumbLocalPath": "output/VideoThumbs/vthumb_1bb7aac006e68e0b9f28fe98cf6c27bb3a568733.jpg",
+        "posterUrl": "/output/VideoThumbs/vthumb_1bb7aac006e68e0b9f28fe98cf6c27bb3a568733.jpg",
+        "thumbUrl": "/output/VideoThumbs/vthumb_1bb7aac006e68e0b9f28fe98cf6c27bb3a568733.jpg"
+      }
+    },
+    {
+      "module": "Media Processing",
+      "name": "storyboard-frames",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 418,
+      "value": {
+        "frames": 3
+      }
+    },
+    {
+      "module": "Media Processing",
+      "name": "reverse-video",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 389,
+      "value": {
+        "localPath": "output/ReverseVideo/reverse_1790204862055_4656.mp4"
+      }
+    },
+    {
+      "module": "Media Processing",
+      "name": "separate-audio-video",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 252,
+      "value": {
+        "video": "output/SeparateVideo/video_1790204862384_2138.mp4",
+        "audio": "output/SeparateAudio/audio_1790204862384_1681.mp3"
+      }
+    },
+    {
+      "module": "Media Processing",
+      "name": "smart-clip-keyframes",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 270,
+      "value": {
+        "segments": 2,
+        "status": "ready"
+      }
+    },
+    {
+      "module": "ComfyUI Protocol",
+      "name": "connection-probe",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 32,
+      "value": {
+        "ok": true,
+        "label": "ComfyUI 本地",
+        "steps": [
+          {
+            "id": "config",
+            "ok": true
+          },
+          {
+            "id": "service",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "module": "ComfyUI Protocol",
+      "name": "prompt-history-proxy",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 28,
+      "value": {
+        "promptId": "v12-mock-prompt",
+        "history": true
+      }
+    },
+    {
+      "module": "Person Replacement",
+      "name": "workspace-roundtrip",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 9,
+      "value": {
+        "shots": 1
+      }
+    },
+    {
+      "module": "Person Replacement",
+      "name": "model-pack-status",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 3,
+      "value": {
+        "installed": false,
+        "missing": 0
+      }
+    },
+    {
+      "module": "Outputs",
+      "name": "save-binary-output",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 6,
+      "value": {
+        "success": true,
+        "filename": "output_1790204862895_b855c520.bin",
+        "localPath": "output/output_1790204862895_b855c520.bin",
+        "url": "/output/output_1790204862895_b855c520.bin",
+        "sizeBytes": 5,
+        "kind": "v12-test"
+      }
+    },
+    {
+      "module": "Outputs",
+      "name": "output-list",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 5,
+      "value": {
+        "count": 3
+      }
+    },
+    {
+      "module": "Project & Canvas",
+      "name": "project-delete",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 7,
+      "value": {
+        "deleted": "V12 Renamed 1790204860936.aicanvas"
+      }
+    },
+    {
+      "module": "Assets",
+      "name": "asset-delete",
+      "passed": true,
+      "weight": 1,
+      "durationMs": 3,
+      "value": {
+        "deleted": "asset_v12_1790204860936"
+      }
+    }
+  ],
+  "returncode": 0,
+  "telemetry": {
+    "requests": 49,
+    "statusCounts": {
+      "200": 47,
+      "503": 2
+    },
+    "recoveryCodeCounts": {}
+  }
 }

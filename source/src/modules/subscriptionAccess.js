@@ -2,6 +2,7 @@ import { fetchUserSettingsFromServer, saveUserSettingsToServer } from "../../api
 import { fetchSubscriptionStatus, activateCdkey, clearSubscriptionAuthorization as clearSubscriptionAuthorization2 } from "../../api/subscriptionApi.js";
 import { t } from "../i18n/index.js";
 import { desktopBridge } from "../services/desktopBridge.js";
+import { canUseFeature, isLocalUnrestricted, LOCAL_UNRESTRICTED_MODE_ID } from "./localEntitlements.js";
 const subscriptionGateManifest = {
   schemaVersion: "1.0",
   gates: [{
@@ -250,14 +251,18 @@ function normalizeSubscriptionContactText(_0x6394b2) {
 export function createDefaultSubscriptionState() {
   return {
     loading: false,
-    status: "none",
+    status: "active",
+    mode: LOCAL_UNRESTRICTED_MODE_ID,
+    plan: "local-unrestricted",
+    authorized: true,
+    subscriptionRequired: false,
     expiresAt: null,
     entitledModelKeys: [],
     entitledModelIds: [],
     planCodes: [],
     planNames: [],
     licensedProductCodes: [],
-    authorizationTier: "none",
+    authorizationTier: "annual-vip",
     error: null,
     lastSyncAt: 0,
     contactText: "",
@@ -325,7 +330,7 @@ export function resolveSubscriptionAuthorizationTier(_0x586f21) {
   }
 }
 export function isSubscriptionActive(_0x5182e1) {
-  return resolveSubscriptionAuthorizationTier(_0x5182e1) !== "none";
+  return isLocalUnrestricted(_0x5182e1) || resolveSubscriptionAuthorizationTier(_0x5182e1) !== "none";
 }
 export function resolveVipGateModelId(_0x1546de, _0x3c06d1 = "") {
   const vipModelId = normalizeVipModelId(_0x1546de);
@@ -372,6 +377,9 @@ export function setLocalVipUnlocked(_0x23651d) {
 export function isModelAllowed(_0x51ba7b, _0x3e3909, _0x482fba = "") {
   const _0x2aa738 = String(_0x51ba7b || "").trim();
   const vipGateModelId = resolveVipGateModelId(_0x2aa738, _0x482fba);
+  if (canUseFeature(vipGateModelId, _0x3e3909)) {
+    return true;
+  }
   if (!isVipModel(vipGateModelId)) {
     return true;
   }
@@ -565,6 +573,10 @@ export function normalizeSubscriptionPayload(_0x1b9b51) {
   }
   const _0x3e5182 = {
     ...defaultSubscriptionState,
+    mode: String(_0x29c355?.mode || "legacy"),
+    plan: String(_0x29c355?.plan || ""),
+    authorized: _0x29c355?.authorized === true,
+    subscriptionRequired: _0x29c355?.subscriptionRequired !== false,
     status: _0x3c61fc,
     expiresAt: subscriptionExpiresAt,
     entitledModelKeys: _0x3923d7,

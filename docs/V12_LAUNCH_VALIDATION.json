@@ -15,9 +15,9 @@
       "name": "direct-v12-launcher",
       "ok": true,
       "detail": {
-        "port": 12476,
+        "port": 5161,
         "rootBytes": 154265,
-        "cssBytes": 2318,
+        "cssBytes": 2372,
         "jsBytes": 347,
         "serverHeader": "AI CanvasPro"
       }
@@ -26,9 +26,9 @@
       "name": "electron-server-shim",
       "ok": true,
       "detail": {
-        "port": 12648,
+        "port": 5341,
         "rootBytes": 154265,
-        "cssBytes": 2318,
+        "cssBytes": 2372,
         "jsBytes": 347,
         "serverHeader": "AI CanvasPro"
       }
@@ -47,5 +47,5 @@
       }
     }
   ],
-  "timestamp": 1790155974
+  "timestamp": 1790167557
 }

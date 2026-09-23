@@ -8,14 +8,22 @@ import json
 import mimetypes
 import os
 import platform
+import re
 import secrets
 import time
 import uuid
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 from fastapi import Request, UploadFile, File
 from fastapi.responses import JSONResponse, Response, StreamingResponse
+from starlette.datastructures import UploadFile as StarletteUploadFile
+
+from local_entitlements import local_entitlement_payload
+from runninghub_transport_v12 import local_media_upload, proxy_request, workflow_request
+from provider_proxy_v12 import apimart_image_upload, provider_request
+from secure_settings_v12 import available as secure_storage_available, protect as protect_setting, unprotect as unprotect_setting
 
 APP_VERSION = "0.7.14"
 RECOVERY_VERSION = "V12"
@@ -166,16 +174,20 @@ def register_v12_extensions(app, *, persistence, state_dir: Path, output_dir: Pa
 
     @app.get("/api/v2/subscription/status")
     async def subscription_status(installId: str = ""):
-        return {"success":True,"active":True,"authorized":True,"plan":"recovery","installId":installId,"recoveryBypass":True}
+        return local_entitlement_payload(installId)
+
+    @app.get("/api/v2/runtime/entitlements")
+    async def runtime_entitlements():
+        return local_entitlement_payload()
 
     @app.post("/api/v2/subscription/activate")
     async def subscription_activate(request: Request):
         payload=await _body_json(request)
-        return {"success":True,"active":True,"authorized":True,"plan":"recovery","installId":str(payload.get("installId") or ""),"recoveryBypass":True}
+        return local_entitlement_payload(str(payload.get("installId") or ""))
 
     @app.post("/api/v2/subscription/authorization/clear")
     async def subscription_clear(request: Request):
-        return {"success":True,"cleared":True,"recoveryBypass":True}
+        return {**local_entitlement_payload(), "cleared": False}
 
     @app.get("/api/v2/update/check")
     async def update_check(force: str = "", includeCurrent: str = ""):
@@ -362,15 +374,59 @@ def register_v12_extensions(app, *, persistence, state_dir: Path, output_dir: Pa
     async def object_storage_upload():
         return JSONResponse({"error":"External object storage upload disabled in safe recovery mode","recoveryCode":"EXTERNAL_NETWORK_DISABLED"},status_code=503)
 
-    # RunningHub/proxy contracts are registered so whole-app replacement yields an explicit
-    # limitation instead of 404. Live remote execution is intentionally not fabricated.
+    # Only the official RunningHub sites are reachable through these recovered contracts.
     @app.api_route("/api/v2/runninghubwf/{tail:path}",methods=["GET","POST"])
-    async def runninghub_remaining(tail: str):
-        return JSONResponse({"error":"Live RunningHub execution disabled in safe recovery mode","operation":tail,"recoveryCode":"EXTERNAL_NETWORK_DISABLED"},status_code=503)
+    async def runninghub_remaining(tail: str, request: Request):
+        if request.method != "POST" or tail not in {"run", "query", "cancel"}:
+            return JSONResponse({"error":"Unsupported RunningHub operation","operation":tail,"recoveryCode":"UNKNOWN_OPERATION"},status_code=404)
+        return await asyncio.to_thread(workflow_request, tail, await _body_json(request))
 
     @app.api_route("/api/v2/proxy/{tail:path}",methods=["GET","POST","DELETE"])
-    async def proxy_remaining(tail: str):
-        return JSONResponse({"error":"External provider proxy disabled in safe recovery mode","operation":tail,"recoveryCode":"EXTERNAL_NETWORK_DISABLED"},status_code=503)
+    async def proxy_remaining(tail: str, request: Request):
+        if tail == "upload-local-media" and request.method == "POST":
+            payload=await _body_json(request)
+            raw=str(payload.get("localPath") or "").replace("\\","/").lstrip("/")
+            parts=raw.split("/")
+            if not raw or any(part in {"", ".", ".."} for part in parts) or not raw.lower().startswith(("output/", "data/assets/", "data/uploads/", "thumbs/")) or str(payload.get("mediaKind") or "") != "video" or str(payload.get("multipartField") or "file") != "file":
+                return JSONResponse({"error":"Invalid local media path","recoveryCode":"INVALID_REQUEST"},status_code=400)
+            source=(state_dir / Path(*parts)).resolve()
+            if state_dir.resolve() not in (source,*source.parents):
+                return JSONResponse({"error":"Invalid local media path","recoveryCode":"INVALID_REQUEST"},status_code=400)
+            if not source.is_file():
+                return JSONResponse({"error":"Local media not found","recoveryCode":"SOURCE_NOT_FOUND"},status_code=404)
+            try: limit=min(256*1024*1024,max(1,int(payload.get("maxBytes") or 256*1024*1024)))
+            except (ValueError,TypeError,OverflowError):
+                return JSONResponse({"error":"Invalid upload size limit","recoveryCode":"INVALID_REQUEST"},status_code=400)
+            if source.stat().st_size > limit:
+                return JSONResponse({"error":"Local media exceeds upload limit","recoveryCode":"UPLOAD_TOO_LARGE"},status_code=413)
+            filename=Path(str(payload.get("filename") or source.name).replace("\\","/")).name
+            return await asyncio.to_thread(local_media_upload,str(request.query_params.get("apiUrl") or ""),str(request.headers.get("Authorization") or ""),source,filename)
+        if tail == "apimart-upload" and request.method == "POST":
+            if len(await request.body()) > 64 * 1024 * 1024:
+                return JSONResponse({"error":"Upload too large","recoveryCode":"INVALID_REQUEST"},status_code=413)
+            form=await request.form()
+            upload=form.get("file")
+            if not isinstance(upload,StarletteUploadFile):
+                return JSONResponse({"error":"Missing upload file","recoveryCode":"INVALID_REQUEST"},status_code=400)
+            return await asyncio.to_thread(
+                apimart_image_upload,str(form.get("apiUrl") or ""),str(form.get("apiKey") or ""),
+                str(upload.filename or "upload.png"),str(upload.content_type or "application/octet-stream"),await upload.read(),
+            )
+        is_json = "application/json" in str(request.headers.get("Content-Type") or "").lower()
+        payload = await _body_json(request) if request.method == "POST" and is_json else None
+        data = await request.body() if request.method == "POST" and payload is None else None
+        if data is not None and len(data) > 64 * 1024 * 1024:
+            return JSONResponse({"error":"Upload too large","recoveryCode":"INVALID_REQUEST"},status_code=413)
+        api_url=str(request.query_params.get("apiUrl") or (payload or {}).get("apiUrl") or "")
+        try: host=urlsplit(api_url).hostname
+        except ValueError: host=None
+        if host in {"www.runninghub.cn","www.runninghub.ai"}:
+            return await asyncio.to_thread(
+                proxy_request, tail, request.method, api_url,
+                str(request.headers.get("Authorization") or ""), payload, data,
+                str(request.headers.get("Content-Type") or ""),
+            )
+        return await asyncio.to_thread(provider_request,tail,request.method,api_url,dict(request.headers),payload=payload,data=data)
 
     @app.api_route("/api/v2/custom-providers/{tail:path}",methods=["GET","POST","DELETE"])
     @app.api_route("/api/v2/custom-providers",methods=["GET","POST","DELETE"])
@@ -441,19 +497,47 @@ def register_v12_extensions(app, *, persistence, state_dir: Path, output_dir: Pa
 
     @app.post("/api/v2/desktop/secure-settings/get")
     async def secure_get(request: Request):
-        p=await _body_json(request); key=str(p.get("key") or ""); value=_safe_json(secure_settings_path,{}).get(key)
-        return {"success":True,"value":value}
+        p=await _body_json(request)
+        if not secure_storage_available(): return {"success":True,"ok":True,"available":False,"values":{}}
+        stored=_safe_json(secure_settings_path,{})
+        if not isinstance(stored,dict): stored={}
+        keys=p.get("keys")
+        requested=keys if isinstance(keys,list) else [str(p.get("key") or "")]
+        values={}
+        try:
+            for key in requested:
+                if not isinstance(key,str) or key not in stored: continue
+                values[key]=unprotect_setting(stored[key])
+                if not str(stored[key]).startswith("dpapi:"):
+                    stored[key]=protect_setting(values[key])
+                    _atomic_json(secure_settings_path,stored)
+        except (OSError,ValueError,RuntimeError):
+            return {"success":False,"ok":False,"available":False,"values":{}}
+        if isinstance(keys,list): return {"success":True,"ok":True,"available":True,"values":values}
+        return {"success":True,"ok":True,"available":True,"value":values.get(requested[0])}
 
     @app.post("/api/v2/desktop/secure-settings/set")
     async def secure_set(request: Request):
-        p=await _body_json(request); key=str(p.get("key") or ""); d=_safe_json(secure_settings_path,{})
-        if key:d[key]=p.get("value");_atomic_json(secure_settings_path,d)
-        return {"success":True}
+        p=await _body_json(request); key=str(p.get("key") or "")
+        if not secure_storage_available() or not re.fullmatch(r"[A-Za-z0-9._:-]{1,160}",key):
+            return {"success":False,"ok":False,"available":secure_storage_available()}
+        try:
+            d=_safe_json(secure_settings_path,{})
+            if not isinstance(d,dict): d={}
+            d[key]=protect_setting(str(p.get("value") or ""));_atomic_json(secure_settings_path,d)
+        except (OSError,ValueError,RuntimeError):
+            return {"success":False,"ok":False,"available":False}
+        return {"success":True,"ok":True,"available":True}
 
     @app.post("/api/v2/desktop/secure-settings/delete")
     async def secure_delete(request: Request):
-        p=await _body_json(request); key=str(p.get("key") or ""); d=_safe_json(secure_settings_path,{})
-        d.pop(key,None);_atomic_json(secure_settings_path,d);return {"success":True}
+        p=await _body_json(request); key=str(p.get("key") or "")
+        if not secure_storage_available() or not re.fullmatch(r"[A-Za-z0-9._:-]{1,160}",key):
+            return {"success":False,"ok":False,"available":secure_storage_available()}
+        d=_safe_json(secure_settings_path,{})
+        if not isinstance(d,dict): d={}
+        d.pop(key,None);_atomic_json(secure_settings_path,d)
+        return {"success":True,"ok":True,"available":True}
 
     @app.post("/api/v2/desktop/clipboard/read-text")
     async def clipboard_read_text(): return {"success":True,"text":virtual_clipboard["text"]}

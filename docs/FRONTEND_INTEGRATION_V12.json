@@ -1,8 +1,113 @@
 {
-  "passed": 0,
-  "total": 0,
-  "parseError": true,
-  "stdout": null,
-  "stderr": "Failed to create project: ApiError: Forbidden: request origin is not allowed\n    at ApiError.fromHttpStatus (file:///D:/codex/%E6%97%A0%E9%99%90%E7%94%BB%E5%B8%83/SHUO_Canvas_Source_Recovery_V12/source/api/errors/ApiError.js:178:12)\n    at parseGenericError (file:///D:/codex/%E6%97%A0%E9%99%90%E7%94%BB%E5%B8%83/SHUO_Canvas_Source_Recovery_V12/source/api/errors/ErrorParser.js:214:21)\n    at parseError (file:///D:/codex/%E6%97%A0%E9%99%90%E7%94%BB%E5%B8%83/SHUO_Canvas_Source_Recovery_V12/source/api/errors/ErrorParser.js:93:34)\n    at file:///D:/codex/%E6%97%A0%E9%99%90%E7%94%BB%E5%B8%83/SHUO_Canvas_Source_Recovery_V12/source/api/requester.js:201:117\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async fetchWithTimeout (file:///D:/codex/%E6%97%A0%E9%99%90%E7%94%BB%E5%B8%83/SHUO_Canvas_Source_Recovery_V12/source/api/requester.js:65:12)\n    at async requester (file:///D:/codex/%E6%97%A0%E9%99%90%E7%94%BB%E5%B8%83/SHUO_Canvas_Source_Recovery_V12/source/api/requester.js:183:14)\n    at async Module.createProject (file:///D:/codex/%E6%97%A0%E9%99%90%E7%94%BB%E5%B8%83/SHUO_Canvas_Source_Recovery_V12/source/api/legacyProjectsApi.js:19:5)\n    at async file:///D:/codex/%E6%97%A0%E9%99%90%E7%94%BB%E5%B8%83/SHUO_Canvas_Source_Recovery_V12/compat_server_v12/frontend_integration_v12.mjs:25:80\n    at async test (file:///D:/codex/%E6%97%A0%E9%99%90%E7%94%BB%E5%B8%83/SHUO_Canvas_Source_Recovery_V12/compat_server_v12/frontend_integration_v12.mjs:17:46) {\n  type: 'FORBIDDEN',\n  provider: 'local',\n  code: undefined,\n  retryable: false,\n  raw: { error: 'Forbidden: request origin is not allowed' },\n  status: 403\n}\n",
-  "returncode": 1
+  "passed": 12,
+  "total": 12,
+  "results": [
+    {
+      "name": "v12:runtime",
+      "passed": true,
+      "value": {
+        "version": "0.7.14",
+        "appVersion": "0.7.14",
+        "isDevBuild": false,
+        "isAdvancedMode": true,
+        "platform": "windows",
+        "arch": "AMD64",
+        "recoveryVersion": "V12",
+        "nativeBackend": false,
+        "compatBackend": true
+      }
+    },
+    {
+      "name": "v12:config",
+      "passed": true,
+      "value": {
+        "marker": 1790204858971
+      }
+    },
+    {
+      "name": "v12:canvas-shortcuts",
+      "passed": true,
+      "value": {
+        "catalog": {
+          "save": "Cmd+S"
+        },
+        "revision": 7,
+        "developerMode": true
+      }
+    },
+    {
+      "name": "v12:subscription",
+      "passed": true,
+      "value": {
+        "active": true,
+        "plan": "local-unrestricted",
+        "gateCount": 15
+      }
+    },
+    {
+      "name": "v12:update",
+      "passed": true,
+      "value": {
+        "success": true,
+        "updateAvailable": false,
+        "currentVersion": "0.7.14",
+        "latestVersion": "0.7.14",
+        "recoveryMode": true
+      }
+    },
+    {
+      "name": "v12:director-camera",
+      "passed": true,
+      "value": {
+        "hasToken": true,
+        "pose": null
+      }
+    },
+    {
+      "name": "v12:legacy-projects",
+      "passed": true,
+      "value": {
+        "id": "legacy-1790204858971",
+        "count": 1
+      }
+    },
+    {
+      "name": "v12:dreamina-status",
+      "passed": true,
+      "value": {
+        "loggedIn": false
+      }
+    },
+    {
+      "name": "v12:dreamina-unconfigured",
+      "passed": true,
+      "value": {
+        "rejected": true,
+        "message": "Dreamina runtime is not configured"
+      }
+    },
+    {
+      "name": "v12:person-model-status",
+      "passed": true,
+      "value": {
+        "installed": false
+      }
+    },
+    {
+      "name": "v12:user-settings",
+      "passed": true,
+      "value": {
+        "theme": "dark",
+        "marker": 1790204858971
+      }
+    },
+    {
+      "name": "v12:project-crud",
+      "passed": true,
+      "value": {
+        "filename": "V12 Frontend 1790204858971.aicanvas"
+      }
+    }
+  ],
+  "returncode": 0
 }

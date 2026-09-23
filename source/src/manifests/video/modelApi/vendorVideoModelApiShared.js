@@ -766,7 +766,7 @@ export const RUNNINGHUB_SEEDANCE_2_MODE_FIELD = Object.freeze({
   placement: "mode",
   variant: "sectionMenu",
   label: "模式选择",
-  defaultValue: "multimodal2video",
+  defaultValue: "text2video",
   options: Object.freeze([Object.freeze({
     value: "text2video",
     label: "文生视频"

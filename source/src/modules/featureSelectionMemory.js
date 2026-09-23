@@ -1,6 +1,7 @@
 import { RH_VIDEO_BASIC_MODEL_ID, getModelManifest, listModelManifests, resolveModelExecution, sanitizeModelUiSchemaParams } from "../manifests/index.js";
 import { STORYBOARD_SCRIPT_TEXT_MODEL, STORYBOARD_SCRIPT_TEXT_PROVIDER } from "../core/storyboardScriptFactory.js";
 import { MODEL_PROVIDER_PROFILE_MEMORY_KEY, getModelProviderProfileIds, getModelProviderProfileMemoryKey, normalizeModelProviderProfileId, sanitizeModelProviderProfileMemory } from "./modelProviderProfileSelection.js";
+import { getProviderConfig } from "../../api/configApi.js";
 export const FEATURE_SELECTIONS_STORAGE_KEY = "v2-feature-selections";
 const MODEL_PARAMS_MEMORY_KEY = "generationParamsByModel";
 const NODE_MODEL_PARAMS_MEMORY_TYPES = new Set(["ai-image", "ai-video", "ai-audio", "storyboard-script"]);
@@ -41,6 +42,36 @@ const NODE_DEFAULT_SELECTIONS = {
     provider: STORYBOARD_SCRIPT_TEXT_PROVIDER
   }
 };
+const IMAGE_CONFIGURED_FALLBACKS = [
+  { configId: "runninghub", keyField: "modelApiKey", provider: "runninghub", model: "runninghub-model/seedream-v4" },
+  { configId: "bailian", keyField: "apiKey", provider: "bailian", model: "bailian/qwen-image-3.0" },
+  { configId: "grsai", keyField: "apiKey", provider: "grsai", model: "grsai/gpt-image-2.5" },
+  { configId: "ppio", keyField: "apiKey", provider: "ppio", model: "ppio/seedream-4.0" },
+  { configId: "volcengine", keyField: "apiKey", provider: "volcengine", model: "volcengine/seedream-4.0" },
+  { configId: "agnes-domestic", keyField: "apiKey", provider: "agnes", model: "agnes/agnes-image-2.0-flash" }
+];
+const TEXT_CONFIGURED_FALLBACKS = [
+  { configId: "runninghub", keyField: "modelApiKey", provider: "runninghub", model: "deepseek/deepseek-v4-flash" },
+  { configId: "bailian", keyField: "apiKey", provider: "bailian", model: "bailian/qwen3.7-flash" },
+  { configId: "ppio", keyField: "apiKey", provider: "ppio", model: "deepseek/deepseek-v3.2" },
+  { configId: "volcengine", keyField: "apiKey", provider: "volcengine", model: "volcengine/doubao-seed-2-0-lite-260428" },
+  { configId: "agnes-domestic", keyField: "apiKey", provider: "agnes", model: "agnes/agnes-2.5-flash" }
+];
+const VIDEO_CONFIGURED_FALLBACKS = [
+  { configId: "runninghub", keyField: "modelApiKey", provider: "runninghub", model: "runninghub-model/sparkvideo-2.0-mini" },
+  { configId: "apimart", keyField: "apiKey", provider: "apimart", model: "apimart/doubao-seedance-2.0-fast" },
+  { configId: "bailian", keyField: "apiKey", provider: "bailian", model: "bailian/wan3.0-video" },
+  { configId: "minimax", keyField: "apiKey", provider: "minimax", model: "minimax/hailuo-h3" },
+  { configId: "volcengine", keyField: "apiKey", provider: "volcengine", model: "volcengine/seedance-2.0-fast" }
+];
+const KEYED_MODEL_PROVIDERS = new Set(["runninghub", "runninghubwf", "apimart", "bailian", "grsai", "ppio", "volcengine", "minimax", "agnes", "openai", "binghuo"]);
+function selectionHasMissingKey(model, provider) {
+  const providerId = String(provider || "").trim();
+  if (!KEYED_MODEL_PROVIDERS.has(providerId) && !providerId.startsWith("custom_")) return false;
+  const configId = providerId === "runninghubwf" ? providerId : normalizeModelProviderProfileId(model) || providerId;
+  const config = getProviderConfig(configId);
+  return !String(providerId === "runninghub" ? config.modelApiKey : config.apiKey || "").trim();
+}
 const NODE_MEMORY_SELECTION_FIELDS = {
   "ai-text": ["model", "provider"],
   "ai-image": ["model", "provider", "imageSize", "aspectRatio", "batchSize", "rhResolution", "rhInstanceType"],
@@ -500,6 +531,37 @@ export function applyFeatureSelectionsToNodeData(_0x127d34, _0x6fae52) {
     }
     _0x1e2704[_0x290941] = _0x3e633f;
   }
+  if (_0x1cf284 === "ai-image" && !hasOwnField(_0x127d34, "model") && !hasOwnField(_0x127d34, "provider") &&
+      selectionHasMissingKey(_0x1e2704.model, _0x1e2704.provider)) {
+    const fallback = IMAGE_CONFIGURED_FALLBACKS.find(candidate =>
+      String(getProviderConfig(candidate.configId)?.[candidate.keyField] || "").trim() && hasModelManifest(candidate.model));
+    if (fallback) {
+      _0x1e2704.model = fallback.model;
+      _0x1e2704.provider = fallback.provider;
+    }
+  }
+  if (_0x1cf284 === "ai-text" && !hasOwnField(_0x127d34, "model") && !hasOwnField(_0x127d34, "provider") &&
+      selectionHasMissingKey(_0x1e2704.model, _0x1e2704.provider)) {
+    const fallback = TEXT_CONFIGURED_FALLBACKS.find(candidate =>
+      String(getProviderConfig(candidate.configId)?.[candidate.keyField] || "").trim() && hasModelManifest(candidate.model));
+    if (fallback) {
+      _0x1e2704.model = fallback.model;
+      _0x1e2704.provider = fallback.provider;
+    }
+  }
+  if (_0x1cf284 === "ai-video" && !hasOwnField(_0x127d34, "model") && !hasOwnField(_0x127d34, "provider") &&
+      selectionHasMissingKey(_0x1e2704.model, _0x1e2704.provider)) {
+    const fallback = VIDEO_CONFIGURED_FALLBACKS.find(candidate =>
+      String(getProviderConfig(candidate.configId)?.[candidate.keyField] || "").trim() && hasModelManifest(candidate.model));
+    if (fallback) {
+      _0x1e2704.model = fallback.model;
+      _0x1e2704.provider = fallback.provider;
+      delete _0x1e2704.resolution;
+      delete _0x1e2704.rhInstanceType;
+      delete _0x1e2704.mode;
+      delete _0x1e2704.dreaminaRouteMode;
+    }
+  }
   const hasOwnField2 = hasOwnField(_0x127d34, "model");
   const hasOwnField3 = hasOwnField(_0x127d34, "audioWorkflowKey");
   if (_0x1cf284 === "ai-audio" && hasOwnField2 && !hasOwnField3 && hasUsableValue(_0x1e2704.model)) {
@@ -521,6 +583,16 @@ export function applyFeatureSelectionsToNodeData(_0x127d34, _0x6fae52) {
     _0x1e2704.model = String(_0x1e2704.audioWorkflowKey).trim();
   }
   const modelScopedParamsToNodeData = applyModelScopedParamsToNodeData(_0x127d34, _0x1e2704, _0x5ee653, _0x1cf284);
+  if (_0x1cf284 === "ai-video" && !hasOwnField(_0x127d34, "model") && !hasOwnField(_0x127d34, "provider") &&
+      modelScopedParamsToNodeData.model === "runninghub-model/sparkvideo-2.0-mini") {
+    const model = modelScopedParamsToNodeData.model;
+    const params = {...getPlainParams(modelScopedParamsToNodeData.generationParams), rh_seedance_2_mode: "text2video"};
+    modelScopedParamsToNodeData.generationParams = params;
+    modelScopedParamsToNodeData[MODEL_PARAMS_MEMORY_KEY] = {
+      ...getPlainParams(modelScopedParamsToNodeData[MODEL_PARAMS_MEMORY_KEY]),
+      [model]: params
+    };
+  }
   return applyModelProviderProfileToNodeData(_0x127d34, modelScopedParamsToNodeData, _0x5ee653);
 }
 export function captureFeatureSelectionsFromNodePatch(_0x356983, _0x5ac10f, _0x18a3d4) {

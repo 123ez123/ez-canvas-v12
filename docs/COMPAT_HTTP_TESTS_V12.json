@@ -87,7 +87,7 @@
             "id": "asset1",
             "name": "Hero",
             "category": "character",
-            "updatedAt": 1790155972577,
+            "updatedAt": 1790204856227,
             "filename": "asset1.json"
           }
         ],
@@ -100,7 +100,7 @@
       "name": "asset_stage_discard",
       "passed": true,
       "value": {
-        "stageId": "781f9f60d5834c4aa02fee96b478d41a"
+        "stageId": "bf42de1c93c04cdda896fc63b2f99a16"
       }
     },
     {
@@ -108,13 +108,13 @@
       "passed": true,
       "value": {
         "success": true,
-        "stageId": "cdf79c5d96bd48728e483d867d56c4cd",
+        "stageId": "6c76d1ce7d1b449bb13dc00b6ad9fb6d",
         "filename": "hello.txt",
-        "storedFilename": "cdf79c5d96bd48728e483d867d56c4cd-hello.txt",
+        "storedFilename": "6c76d1ce7d1b449bb13dc00b6ad9fb6d-hello.txt",
         "sizeBytes": 5,
         "contentType": "text/plain",
-        "localPath": "data/assets/_deferred/cdf79c5d96bd48728e483d867d56c4cd-hello.txt",
-        "url": "/data/assets/_deferred/cdf79c5d96bd48728e483d867d56c4cd-hello.txt"
+        "localPath": "data/assets/_deferred/6c76d1ce7d1b449bb13dc00b6ad9fb6d-hello.txt",
+        "url": "/data/assets/_deferred/6c76d1ce7d1b449bb13dc00b6ad9fb6d-hello.txt"
       }
     },
     {
@@ -122,8 +122,8 @@
       "passed": true,
       "value": {
         "deleted": [
-          "output/output_1790155972709_20037a78.txt",
-          "output/output_1790155972727_0b895a35.txt"
+          "output/output_1790204856322_58ee60c7.txt",
+          "output/output_1790204856334_22a125de.txt"
         ]
       }
     },
@@ -180,7 +180,7 @@
       "name": "route_inventory_v12",
       "passed": true,
       "value": {
-        "routes": 144
+        "routes": 145
       }
     },
     {
@@ -238,6 +238,8 @@
       "passed": true,
       "value": {
         "success": true,
+        "ok": true,
+        "available": true,
         "value": "secret"
       }
     },
@@ -246,7 +248,7 @@
       "passed": true,
       "value": {
         "tiles": 6,
-        "thumb": "output/image-derivatives/be170653c57bd774/thumb.jpg"
+        "thumb": "output/image-derivatives/987c00ee379b05e6/thumb.jpg"
       }
     },
     {
@@ -265,6 +267,6 @@
       }
     }
   ],
-  "generatedAt": 1790155973.9647517,
+  "generatedAt": 1790204857.302427,
   "stateDirWasTemporary": true
 }

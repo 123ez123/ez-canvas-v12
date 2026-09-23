@@ -13,6 +13,7 @@ import { RH_AI_APP_FOOTER_PARAM_LIMIT, buildRunningHubAiAppManifestBundle, creat
 import { buildComfyUiWorkflowManifestBundle, createComfyUiWorkflowComponentDrafts, formatComfyUiComponentLabel, summarizeComfyUiWorkflowBundle } from "../comfyuiWorkflow/comfyUiWorkflowImport.js";
 import { renderComfyUiLocalWorkflowLogoHtml, renderRunningHubAiAppLogoHtml } from "../../components/shared/customAiAppLogo.js";
 import { RH_AI_APP_VIP_MODEL_ID } from "../subscriptionAccess.js";
+import { LOCAL_UNRESTRICTED_MODE } from "../localEntitlements.js";
 import { RUNNINGHUB_DOMESTIC_PROFILE_ID, RUNNINGHUB_INTERNATIONAL_PROFILE_ID, normalizeRunningHubModelApiProfileId } from "../runningHubProviderProfiles.js";
 import { getRunningHubInstanceTypeLabel } from "../runningHubInstanceTypes.js";
 import { createRhAiAppConfigRepository } from "./rhAiAppConfigRepository.js";
@@ -1476,6 +1477,7 @@ class RunningHubAiAppManager {
     return isRunningHubSource(normalizeSourceType(_0x289a57));
   }
   _isRunningHubAiAppAuthorized() {
+    if (LOCAL_UNRESTRICTED_MODE) return true;
     const window = globalThis.window;
     const isModelAllowedBySubscription = window?.isModelAllowedBySubscription;
     if (typeof isModelAllowedBySubscription !== "function") {

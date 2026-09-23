@@ -1,6 +1,6 @@
 {
   "version": "V12",
-  "serverRouteTemplates": 124,
+  "serverRouteTemplates": 125,
   "methodRouteStats": {
     "implemented": 62,
     "limited": 12,
@@ -4781,6 +4781,7 @@
     {
       "route": "/api/v2/desktop/secure-settings/delete",
       "sources": [
+        "api/configApi.js",
         "electron/desktopHttpBridge.js",
         "src/services/desktopBridge.js"
       ],
@@ -4817,6 +4818,7 @@
     {
       "route": "/api/v2/desktop/secure-settings/get",
       "sources": [
+        "api/configApi.js",
         "electron/desktopHttpBridge.js",
         "src/services/desktopBridge.js"
       ],
@@ -4853,6 +4855,7 @@
     {
       "route": "/api/v2/desktop/secure-settings/set",
       "sources": [
+        "api/configApi.js",
         "electron/desktopHttpBridge.js",
         "src/services/desktopBridge.js"
       ],

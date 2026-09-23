@@ -10,11 +10,18 @@ steps=[
  ('frontend_integration',[sys.executable,str(HERE/'run_frontend_integration_v12.py')]),
  ('workflow_replay',[sys.executable,str(HERE/'run_workflow_replay_v12.py')]),
  ('legacy_unit_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_contracts.py')]),
+ ('local_entitlement_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_local_entitlements.py')]),
+ ('first_run_user_settings_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_first_run_user_settings.py')]),
+ ('runninghub_transport_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_runninghub_transport.py')]),
+ ('provider_proxy_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_provider_proxy_v12.py')]),
+ ('output_download_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_output_download_v12.py')]),
+ ('secure_settings_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_secure_settings_v12.py')]),
+ ('frontend_unit_tests',['node','--test',str(HERE/'tests'/'frontend_startup_v12.test.mjs'),str(HERE/'tests'/'local_entitlements_v12.test.mjs'),str(HERE/'tests'/'config_secure_storage_v12.test.mjs'),str(HERE/'tests'/'image_default_provider_v12.test.mjs')]),
  ('inheritance',[sys.executable,str(HERE/'validate_inheritance_v12.py')]),
 ]
 rows=[]
 for name,cmd in steps:
-    cp=subprocess.run(cmd,cwd=ROOT,capture_output=True,text=True,timeout=180)
+    cp=subprocess.run(cmd,cwd=ROOT,capture_output=True,text=True,encoding='utf-8',errors='replace',timeout=180)
     rows.append({'name':name,'passed':cp.returncode==0,'returncode':cp.returncode,'stdoutTail':cp.stdout[-4000:],'stderrTail':cp.stderr[-2000:]})
     print(f"[{ 'PASS' if cp.returncode==0 else 'FAIL' }] {name}")
 result={'passed':sum(x['passed'] for x in rows),'total':len(rows),'steps':rows}

@@ -13,6 +13,7 @@ import { resolveGenerationButtonMode, shouldAllowCancel } from "../core/generati
 import { cancelTask, submitTask } from "../core/generationTaskRuntime.js";
 import { createTaskBatchCancellationController } from "../core/taskBatchExecution.js";
 import { t } from "../i18n/index.js";
+import { LOCAL_UNRESTRICTED_MODE } from "./localEntitlements.js";
 import { AUDIO_VOICE_ASR_PROVIDER_IDS, assertAudioVoiceAsrResult, getAudioVoiceAsrProvider, getAudioVoiceAsrProviderOptions, normalizeAudioVoiceAsrProvider } from "./audioVoiceAsrProviders.js";
 export { normalizeAudioVoiceAsrProvider } from "./audioVoiceAsrProviders.js";
 import { translateManifestText } from "../i18n/manifestText.js";
@@ -2073,6 +2074,7 @@ export function initAudioVoicePanel({
     }
   }
   function _0x2a7137(_0x164b67 = null) {
+    if (LOCAL_UNRESTRICTED_MODE) return true;
     const isModelAllowedBySubscription = windowObject?.isModelAllowedBySubscription;
     if (typeof isModelAllowedBySubscription === "function" && isModelAllowedBySubscription(AUDIO_VOICE_STUDIO_VIP_MODEL_ID, AUDIO_VOICE_STUDIO_VIP_PROVIDER)) {
       return true;
