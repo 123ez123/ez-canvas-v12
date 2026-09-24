@@ -432,8 +432,24 @@ def register_v12_extensions(app, *, persistence, state_dir: Path, output_dir: Pa
         if data is not None and len(data) > 64 * 1024 * 1024:
             return JSONResponse({"error":"Upload too large","recoveryCode":"INVALID_REQUEST"},status_code=413)
         api_url=str(request.query_params.get("apiUrl") or (payload or {}).get("apiUrl") or "")
-        try: host=urlsplit(api_url).hostname
-        except ValueError: host=None
+        try:
+            parsed_url = urlsplit(api_url)
+            host = parsed_url.hostname
+        except ValueError:
+            parsed_url = None
+            host = None
+        # Older desktop configurations used the api.* aliases.  Canonicalize only a
+        # fully valid, credential-free HTTPS URL to the same www.* endpoints that
+        # the installed desktop client uses before applying the strict transport.
+        runninghub_compat_hosts = {
+            "api.runninghub.cn": "www.runninghub.cn",
+            "api.runninghub.ai": "www.runninghub.ai",
+        }
+        if (host in runninghub_compat_hosts and parsed_url is not None
+                and parsed_url.scheme == "https" and parsed_url.port is None
+                and not parsed_url.username and not parsed_url.password and not parsed_url.fragment):
+            api_url = parsed_url._replace(netloc=runninghub_compat_hosts[host]).geturl()
+            host = runninghub_compat_hosts[host]
         if host in {"www.runninghub.cn","www.runninghub.ai"}:
             return await asyncio.to_thread(
                 proxy_request, tail, request.method, api_url,

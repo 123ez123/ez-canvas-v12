@@ -170,3 +170,35 @@ def test_text_event_stream_is_forwarded_without_echoing_key(tmp_path, monkeypatc
     assert response.status_code == 200
     assert "data: [DONE]" in response.text
     assert "synthetic-test-key" not in response.text
+
+@pytest.mark.parametrize(("endpoint", "expected"), [
+    ("https://www.runninghub.cn/openapi/v2/run/ai-app/2047787809091620866", "https://www.runninghub.cn/openapi/v2/run/ai-app/2047787809091620866"),
+    ("https://www.runninghub.ai/openapi/v2/run/ai-app/2047787809091620866", "https://www.runninghub.ai/openapi/v2/run/ai-app/2047787809091620866"),
+    ("https://api.runninghub.cn/openapi/v2/run/ai-app/2047787809091620866", "https://www.runninghub.cn/openapi/v2/run/ai-app/2047787809091620866"),
+    ("https://api.runninghub.ai/openapi/v2/run/ai-app/2047787809091620866", "https://www.runninghub.ai/openapi/v2/run/ai-app/2047787809091620866"),
+])
+def test_runninghub_ai_app_endpoint_is_accepted_by_generic_proxy(endpoint, expected, tmp_path, monkeypatch):
+    monkeypatch.setenv("SHUO_V12_STATE_DIR", str(tmp_path))
+    calls = []
+
+    def upstream(method, url, **kwargs):
+        calls.append((method, url, kwargs))
+        return type("Remote", (), {
+            "status_code": 200,
+            "headers": {"Content-Type": "application/json"},
+            "content": b'{"code":0,"data":{"taskId":"task-hd"}}',
+            "json": lambda self: {"code": 0, "data": {"taskId": "task-hd"}},
+        })()
+
+    monkeypatch.setattr(requests, "request", upstream)
+    response = TestClient(make_app()).post("/api/v2/proxy/image", json={
+        "apiUrl": endpoint,
+        "apiKey": "synthetic-test-key",
+        "nodeInfoList": [],
+        "instanceType": "plus",
+    })
+
+    assert response.status_code == 200
+    assert response.json()["data"]["taskId"] == "task-hd"
+    assert calls[0][0:2] == ("POST", expected)
+    assert calls[0][2]["headers"]["Authorization"] == "Bearer synthetic-test-key"
