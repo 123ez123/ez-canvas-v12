@@ -221,7 +221,7 @@ def make_app() -> FastAPI:
     @app.post("/api/v2/person-replacement/detect")
     async def person_detect(request: Request):
         try:
-            return person_inference._detect_people(await request.body())
+            return person_inference._detect_people(_normalize_person_detection_request(await request.body()))
         except FileNotFoundError as exc:
             return JSONResponse({"error": str(exc)}, status_code=404)
         except (ValueError, RuntimeError) as exc:
@@ -534,6 +534,23 @@ def _resolve_media_path(value: Any, state_dir: Path) -> str:
         return str(path)
     safe = Path(*[part for part in path.parts if part not in ("..", ".")])
     return str((state_dir / safe).resolve())
+
+
+def _normalize_person_detection_request(body: bytes) -> bytes:
+    """Accept the restored renderer's ``confidence`` field used by the V12 UI.
+
+    The recovered inference helper uses the native service name
+    ``confidenceThreshold``.  Translating only when that canonical field is
+    absent keeps callers that already use it unchanged.
+    """
+    try:
+        payload = json.loads((body or b"").decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError):
+        return body
+    if not isinstance(payload, dict) or "confidenceThreshold" in payload or "confidence" not in payload:
+        return body
+    payload["confidenceThreshold"] = payload["confidence"]
+    return json.dumps(payload, ensure_ascii=False).encode("utf-8")
 
 
 
