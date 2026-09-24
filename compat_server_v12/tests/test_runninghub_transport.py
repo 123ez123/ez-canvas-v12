@@ -4,6 +4,7 @@ import sys
 from pathlib import Path
 
 import requests
+import pytest
 from fastapi.testclient import TestClient
 
 HERE = Path(__file__).resolve().parents[1]
@@ -20,6 +21,72 @@ class UpstreamResponse:
 
     def json(self):
         return self.payload
+
+
+@pytest.mark.parametrize("app_id", [
+    "2041741496667348994",  # V5.4 video edit
+    "2062515720147259393",  # Bernini replacement
+    "2064961300823896065",  # Scail 2 V1
+    "2065463417577762818",  # Scail V2
+    "2055639633148563458",  # commercial digital human
+    "1989779993284800514",  # person full angle
+    "2050165249344585729",  # advanced voice clone
+    "2047787809091620866",  # HD video
+])
+def test_former_vip_ai_apps_reach_official_runninghub(tmp_path, monkeypatch, app_id):
+    monkeypatch.setenv("SHUO_V12_STATE_DIR", str(tmp_path))
+    calls = []
+
+    def upstream(method, url, **kwargs):
+        calls.append((method, url, kwargs))
+        return UpstreamResponse({"code": 0, "data": {"taskId": "synthetic-task"}})
+
+    monkeypatch.setattr(requests, "request", upstream)
+    client = TestClient(make_app())
+    submit = client.post("/api/v2/proxy/image", json={
+        "apiUrl": f"https://www.runninghub.cn/openapi/v2/run/ai-app/{app_id}",
+        "apiKey": "synthetic-test-key",
+        "nodeInfoList": [],
+    })
+    assert submit.status_code == 200
+    assert calls[-1][0:2] == ("POST", f"https://www.runninghub.cn/openapi/v2/run/ai-app/{app_id}")
+    assert "apiUrl" not in calls[-1][2]["json"]
+
+    query = client.post("/api/v2/proxy/image", json={
+        "apiUrl": "https://www.runninghub.cn/openapi/v2/query",
+        "apiKey": "synthetic-test-key",
+        "taskId": "synthetic-task",
+    })
+    assert query.status_code == 200
+    assert calls[-1][1] == "https://www.runninghub.cn/openapi/v2/query"
+
+
+def test_former_vip_task_create_reaches_official_runninghub(tmp_path, monkeypatch):
+    monkeypatch.setenv("SHUO_V12_STATE_DIR", str(tmp_path))
+    calls = []
+
+    def upstream(method, url, **kwargs):
+        calls.append((method, url, kwargs))
+        return UpstreamResponse({"code": 0, "data": {"taskId": "synthetic-task"}})
+
+    monkeypatch.setattr(requests, "request", upstream)
+    client = TestClient(make_app())
+    submit = client.post("/api/v2/runninghubwf/run", json={
+        "apiKey": "synthetic-test-key",
+        "providerProfileId": "runninghub",
+        "workflowId": "2092941359513694209",
+        "nodeInfoList": [],
+    })
+    query = client.post("/api/v2/runninghubwf/query", json={
+        "apiKey": "synthetic-test-key",
+        "providerProfileId": "runninghub",
+        "taskId": "synthetic-task",
+    })
+    assert submit.status_code == query.status_code == 200
+    assert [call[1] for call in calls] == [
+        "https://www.runninghub.cn/task/openapi/create",
+        "https://www.runninghub.cn/task/openapi/outputs",
+    ]
 
 
 def test_runninghub_connection_probes_reach_only_official_hosts(tmp_path, monkeypatch):
