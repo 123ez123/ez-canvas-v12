@@ -4,6 +4,7 @@ import argparse
 import json
 import mimetypes
 import os
+import shutil
 import sys
 import tempfile
 import time
@@ -106,15 +107,15 @@ def make_app() -> FastAPI:
     )
     dreamina = DreaminaRouteService(dreamina_cli, AllowAllSubscriptionGate(), "seedance-2.5")
     comfy = ComfyUiRouteService()
-    orientation_model_path = ROOT / "source" / "assets" / "person-replacement-orientation" / "pp_lcnet_x1_0_pedestrian_attribute.aicmodel"
-    person_pack = PersonReplacementModelPackRouteService(lambda: str(assets_dir), str(orientation_model_path))
+    orientation_model_source = ROOT / "source" / "assets" / "person-replacement-orientation" / "pp_lcnet_x1_0_pedestrian_attribute.aicmodel"
+    person_pack = PersonReplacementModelPackRouteService(lambda: str(assets_dir), str(orientation_model_source))
     person_inference = PersonReplacementInferenceReconstruction(
         model_path=str(assets_dir / "person-replacement-model-pack" / "models" / "object_detection_yolox_2022nov.onnx"),
         reid_model_path=str(assets_dir / "person-replacement-model-pack" / "models" / "osnet_x0_25_msmt17.onnx"),
-        # The bundled .aicmodel is a desktop runtime format, not an ONNX model.
-        # Keep the verified metadata visible, while returning "unknown" orientation
-        # until a compatible Web inference runtime is supplied.
-        orientation_model_path="",
+        # The bundled model contains an ONNX graph despite its .aicmodel suffix.
+        # Stage it outside a Unicode workspace path: some Windows OpenCV builds only
+        # fail when parsing the model file lazily at the first forward pass.
+        orientation_model_path=_stage_orientation_model(orientation_model_source, state_dir),
         media_resolver=lambda value: _resolve_media_path(value, state_dir),
     )
     media = LocalMediaProcessingRouteService(
@@ -534,6 +535,35 @@ def _resolve_media_path(value: Any, state_dir: Path) -> str:
         return str(path)
     safe = Path(*[part for part in path.parts if part not in ("..", ".")])
     return str((state_dir / safe).resolve())
+
+
+def _stage_orientation_model(source: Path, state_dir: Path) -> str:
+    """Copy the bundled ONNX-compatible orientation model to a Windows-safe cache.
+
+    Python can copy the original file from a Unicode workspace path, but some
+    OpenCV Windows builds cannot reopen that path when they parse the network.
+    ``PROGRAMDATA`` is normally ASCII and gives the cache a stable lifetime;
+    callers may override it with ``SHUO_V12_MODEL_CACHE_DIR``.
+    """
+    if not source.is_file():
+        return ""
+    configured = str(os.environ.get("SHUO_V12_MODEL_CACHE_DIR") or "").strip()
+    if configured:
+        cache_root = Path(configured).expanduser()
+    elif os.name == "nt":
+        cache_root = Path(os.environ.get("PROGRAMDATA") or (Path(tempfile.gettempdir()) / "EZCanvas")) / "EZCanvas" / "model-cache"
+    else:
+        cache_root = state_dir / "model-cache"
+    try:
+        cache_root.mkdir(parents=True, exist_ok=True)
+        target = cache_root / "paddleclas-pp-lcnet-x1-0-pedestrian-attribute.onnx"
+        if not target.is_file() or target.stat().st_size != source.stat().st_size:
+            temporary = target.with_suffix(".tmp")
+            shutil.copy2(source, temporary)
+            temporary.replace(target)
+        return str(target)
+    except OSError:
+        return ""
 
 
 def _normalize_person_detection_request(body: bytes) -> bytes:
