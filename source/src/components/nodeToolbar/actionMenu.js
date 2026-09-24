@@ -59,12 +59,6 @@ export function createToolbarActionDescription(_0x41e111) {
   element.textContent = _0x41e111;
   return element;
 }
-export function createToolbarActionVipBadge(_0x4bf2b7 = "VIP") {
-  const element = document.createElement("span");
-  element.className = "node-toolbar-action-vip-badge";
-  element.textContent = _0x4bf2b7;
-  return element;
-}
 export function createToolbarActionPopupAnchorPositionGetter(_0x2c4335, _0x8ae829 = {}) {
   const _0x13b386 = Number.isFinite(Number(_0x8ae829.gap)) ? Number(_0x8ae829.gap) : 12;
   const _0x4b4c34 = _0x43b3d9 => {

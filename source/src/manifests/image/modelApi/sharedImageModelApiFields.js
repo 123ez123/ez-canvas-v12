@@ -357,8 +357,8 @@ export const GRSAI_GPT_IMAGE_2_MODE_FIELD = Object.freeze({
     selectedLabel: "常规"
   }), Object.freeze({
     value: "vip",
-    label: "VIP",
-    selectedLabel: "VIP"
+    label: "增强",
+    selectedLabel: "增强"
   })])
 });
 export const GRSAI_GPT_IMAGE_2_IMAGE_SIZE_FIELD = Object.freeze({
@@ -374,7 +374,7 @@ export const GRSAI_GPT_IMAGE_2_IMAGE_SIZE_FIELD = Object.freeze({
       field: "mode",
       values: ["normal"]
     }),
-    tooltip: "VIP"
+    tooltip: "需使用增强模式"
   }), Object.freeze({
     value: "4K",
     label: "4K",
@@ -382,7 +382,7 @@ export const GRSAI_GPT_IMAGE_2_IMAGE_SIZE_FIELD = Object.freeze({
       field: "mode",
       values: ["normal"]
     }),
-    tooltip: "VIP"
+    tooltip: "需使用增强模式"
   })])
 });
 export const GRSAI_NANO_BANANA_IMAGE_SIZE_FIELD = Object.freeze({
@@ -800,7 +800,7 @@ export const MODE_VIP_FIELD = Object.freeze({
   defaultValue: "vip",
   options: Object.freeze([Object.freeze({
     value: "vip",
-    label: "VIP"
+    label: "增强"
   })])
 });
 export const MODE_NORMAL_VT_CL_VIP_FIELD = Object.freeze({
@@ -816,7 +816,7 @@ export const MODE_NORMAL_VT_CL_VIP_FIELD = Object.freeze({
     label: "CL"
   }), Object.freeze({
     value: "vip",
-    label: "VIP"
+    label: "增强"
   })])
 });
 export const RUNNINGHUB_MODEL_ROUTE_FIELD = Object.freeze({

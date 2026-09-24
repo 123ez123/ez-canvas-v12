@@ -43,7 +43,7 @@ const NANO_BANANA_MODE_OPTIONS = Object.freeze({
     tooltip: ""
   }), Object.freeze({
     mode: NANO_BANANA_MODES.VIP,
-    label: "VIP",
+    label: "增强",
     tooltip: ""
   })]),
   [NANO_BANANA_FAMILIES.NANOBANANA_2]: Object.freeze([Object.freeze({

@@ -1,13 +1,13 @@
 import { RH_INSTANCE_FIELD, createRunningHubVideoExecutionManifest, createRunningHubVideoModelManifest } from "../../shared/runningHubVideoManifestShared.js";
 export const RH_VIDEO_HD_VIP_MODEL_ID = "runninghub/2047787809091620866";
 export const RH_VIDEO_HD_VIP_EXECUTION_ID = "runninghub.workflow.video-hd-vip.v1";
-export const RH_VIDEO_HD_VIP_HELP_TOOLTIP = ["视频高清 VIP 用法", "接入 [[red:源视频]]，作为生成后的高清增强步骤", "质量模式偏整体细节修复；锐化模式偏增强边缘和清晰感", "适合在内容、口型、人物替换都确认后最后处理", "不要用它替代内容编辑；它主要做画质增强"].join("\n");
+export const RH_VIDEO_HD_VIP_HELP_TOOLTIP = ["视频高清增强用法", "接入 [[red:源视频]]，作为生成后的高清增强步骤", "质量模式偏整体细节修复；锐化模式偏增强边缘和清晰感", "适合在内容、口型、人物替换都确认后最后处理", "不要用它替代内容编辑；它主要做画质增强"].join("\n");
 export const rhVideoHdVipModelManifest = createRunningHubVideoModelManifest({
   modelId: RH_VIDEO_HD_VIP_MODEL_ID,
   executionId: RH_VIDEO_HD_VIP_EXECUTION_ID,
   uiPlacement: ["toolbar"],
-  displayName: "视频高清 VIP",
-  description: "RunningHub 视频高清 VIP 工作流",
+  displayName: "视频高清增强",
+  description: "RunningHub 视频高清增强工作流",
   vip: true,
   subscriptionAliases: ["video_hd_vip", "video_hd.pro", "ai-app/2047787809091620866", "2047787809091620866"],
   extensions: Object.freeze({
@@ -62,7 +62,7 @@ export const rhVideoHdVipModelManifest = createRunningHubVideoModelManifest({
 });
 export const rhVideoHdVipExecutionManifest = createRunningHubVideoExecutionManifest({
   id: RH_VIDEO_HD_VIP_EXECUTION_ID,
-  label: "视频高清 VIP",
+  label: "视频高清增强",
   workflowId: "2047787809091620866",
   submitMode: "openapi-v2-ai-app",
   queryMode: "openapi-v2-query",

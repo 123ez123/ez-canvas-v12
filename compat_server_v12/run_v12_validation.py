@@ -20,7 +20,7 @@ steps=[
  ('person_replacement_api_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_person_replacement_api_v12.py')]),
  ('orientation_model_cache_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_orientation_model_cache_v12.py')]),
  ('web_media_task_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_web_media_tasks_v12.py')]),
- ('frontend_unit_tests',['node','--test',str(HERE/'tests'/'frontend_startup_v12.test.mjs'),str(HERE/'tests'/'local_entitlements_v12.test.mjs'),str(HERE/'tests'/'config_secure_storage_v12.test.mjs'),str(HERE/'tests'/'image_default_provider_v12.test.mjs'),str(HERE/'tests'/'image_ratio_policy_v12.test.mjs'),str(HERE/'tests'/'video_output_recovery_v12.test.mjs'),str(HERE/'tests'/'web_media_task_bridge_v12.test.mjs')]),
+ ('frontend_unit_tests',['node','--test',str(HERE/'tests'/'frontend_startup_v12.test.mjs'),str(HERE/'tests'/'local_entitlements_v12.test.mjs'),str(HERE/'tests'/'config_secure_storage_v12.test.mjs'),str(HERE/'tests'/'image_default_provider_v12.test.mjs'),str(HERE/'tests'/'image_ratio_policy_v12.test.mjs'),str(HERE/'tests'/'video_output_recovery_v12.test.mjs'),str(HERE/'tests'/'web_media_task_bridge_v12.test.mjs'),str(HERE/'tests'/'vip_badges_v12.test.mjs')]),
  ('inheritance',[sys.executable,str(HERE/'validate_inheritance_v12.py')]),
 ]
 rows=[]

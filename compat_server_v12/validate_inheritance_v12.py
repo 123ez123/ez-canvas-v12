@@ -25,6 +25,18 @@ INTENTIONAL_SOURCE_CHANGES={
     'src/modules/runninghubAiApp/RunningHubAiAppManager.js',
     'style.css',
     'styles/shell/local-unrestricted.css',
+    'index.html',
+    'src/components/nodeToolbar/actionMenu.js',
+    'src/components/nodeToolbar/videoActions/hdAction.js',
+    'src/components/shared/modelProviderProfileControl.js',
+    'src/components/shared/nodeModelMenu.js',
+    'src/manifests/image/modelApi/grsaiImageModelApiManifests.js',
+    'src/manifests/image/modelApi/sharedImageModelApiFields.js',
+    'src/manifests/video/dreamina/dreaminaVideoManifest.js',
+    'src/manifests/video/runninghub/runningHubVideoHdVipManifest.js',
+    'src/modules/nanoBananaModeRules.js',
+    'src/modules/storyWorkspace/storyWorkspace.js',
+    'src/modules/workspaceModeCoordinator.js',
 }
 
 def file_hash(p): return hashlib.sha256(p.read_bytes()).hexdigest()

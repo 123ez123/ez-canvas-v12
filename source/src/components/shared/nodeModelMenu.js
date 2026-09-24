@@ -30,9 +30,6 @@ function renderBadge(_0x59ebd5 = {}) {
   if (_0x59ebd5.badgeHtml) {
     return _0x59ebd5.badgeHtml;
   }
-  if (_0x59ebd5.vip) {
-    return "<span class=\"floating-menu-badge floating-menu-badge-warning\">VIP</span>";
-  }
   if (_0x59ebd5.disabled) {
     return "<span class=\"floating-menu-badge floating-menu-badge-danger\">" + escapeNodeMenuHtml(translateManifestText("不可用")) + "</span>";
   }

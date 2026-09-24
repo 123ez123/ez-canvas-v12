@@ -1,4 +1,4 @@
-import { appendToolbarActionMenuTitle, createRunningHubActionIcon, createToolbarActionDescription, createToolbarActionMenuBody, createToolbarActionMenuItem, createToolbarActionTitle, createToolbarActionTitleRow, createToolbarActionVipBadge, createToolbarActionPopupAnchorPositionGetter, positionToolbarActionSubmenuAbove } from "../actionMenu.js";
+import { appendToolbarActionMenuTitle, createRunningHubActionIcon, createToolbarActionDescription, createToolbarActionMenuBody, createToolbarActionMenuItem, createToolbarActionTitle, createToolbarActionTitleRow, createToolbarActionPopupAnchorPositionGetter, positionToolbarActionSubmenuAbove } from "../actionMenu.js";
 import { t } from "../../../i18n/index.js";
 import { showProviderApiKeyMissingToast } from "../../../modules/providerApiKeyMissingToast.js";
 const VIDEO_HD_LEGACY_PROMPT_LABEL = "高清修复视频";
@@ -228,9 +228,6 @@ export function bindVideoHdAction(_0x2dd84a) {
         const toolbarActionTitleRow = createToolbarActionTitleRow();
         const toolbarActionTitle = createToolbarActionTitle(videoHdOptionTitle(_0x25c02f));
         toolbarActionTitleRow.appendChild(toolbarActionTitle);
-        if (_0x25c02f.vip) {
-          toolbarActionTitleRow.appendChild(createToolbarActionVipBadge());
-        }
         toolbarActionMenuBody.appendChild(toolbarActionTitleRow);
         toolbarActionMenuBody.appendChild(createToolbarActionDescription(videoHdOptionDesc(_0x25c02f)));
         toolbarActionMenuItem.appendChild(toolbarActionMenuBody);

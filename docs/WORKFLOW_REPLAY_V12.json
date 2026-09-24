@@ -99,7 +99,7 @@
       "name": "runtime-info",
       "passed": true,
       "weight": 1,
-      "durationMs": 102,
+      "durationMs": 129,
       "value": {
         "version": "0.7.14",
         "recoveryVersion": "V12"
@@ -110,9 +110,9 @@
       "name": "api-config-roundtrip",
       "passed": true,
       "weight": 1,
-      "durationMs": 38,
+      "durationMs": 46,
       "value": {
-        "marker": 1790227231705
+        "marker": 1790229404493
       }
     },
     {
@@ -120,9 +120,9 @@
       "name": "user-settings-roundtrip",
       "passed": true,
       "weight": 1,
-      "durationMs": 12,
+      "durationMs": 16,
       "value": {
-        "marker": 1790227231705,
+        "marker": 1790229404493,
         "theme": "dark"
       }
     },
@@ -131,7 +131,7 @@
       "name": "shortcuts-roundtrip",
       "passed": true,
       "weight": 1,
-      "durationMs": 11,
+      "durationMs": 14,
       "value": {
         "catalog": {
           "save": "Cmd+S",
@@ -146,7 +146,7 @@
       "name": "prompt-preset-roundtrip",
       "passed": true,
       "weight": 1,
-      "durationMs": 14,
+      "durationMs": 21,
       "value": {
         "keys": [
           "items"
@@ -158,9 +158,9 @@
       "name": "project-save-load-canvas",
       "passed": true,
       "weight": 1,
-      "durationMs": 11,
+      "durationMs": 12,
       "value": {
-        "filename": "V12 Workflow 1790227231705.aicanvas",
+        "filename": "V12 Workflow 1790229404493.aicanvas",
         "nodes": 2,
         "edges": 1
       }
@@ -170,14 +170,14 @@
       "name": "project-list-rename-reload",
       "passed": true,
       "weight": 1,
-      "durationMs": 17,
+      "durationMs": 21,
       "value": {
         "count": 1,
         "rename": {
           "success": true,
-          "filename": "V12 Renamed 1790227231705.aicanvas",
-          "name": "V12 Renamed 1790227231705",
-          "projectName": "V12 Renamed 1790227231705"
+          "filename": "V12 Renamed 1790229404493.aicanvas",
+          "name": "V12 Renamed 1790229404493",
+          "projectName": "V12 Renamed 1790229404493"
         }
       }
     },
@@ -186,9 +186,9 @@
       "name": "stage-discard-aicpkg",
       "passed": true,
       "weight": 1,
-      "durationMs": 12,
+      "durationMs": 14,
       "value": {
-        "stageId": "ac3b259d1c3948f7a0430b5c7d9378e8",
+        "stageId": "a85212f384c4466984700bebccc6697e",
         "sizeBytes": 7,
         "removed": true
       }
@@ -198,7 +198,7 @@
       "name": "asset-save-list",
       "passed": true,
       "weight": 1,
-      "durationMs": 9,
+      "durationMs": 12,
       "value": {
         "saved": true,
         "count": 1
@@ -227,12 +227,12 @@
       "name": "asset-thumbnail",
       "passed": true,
       "weight": 1,
-      "durationMs": 94,
+      "durationMs": 104,
       "value": {
         "success": true,
-        "url": "/thumbs/assets/asset_v12_1790227231705.png",
-        "localPath": "C:\\Users\\liurongyi\\AppData\\Local\\Temp\\shuo-v12-workflow-z3z95wnv\\thumbs\\assets\\asset_v12_1790227231705.png",
-        "filename": "asset_v12_1790227231705.png"
+        "url": "/thumbs/assets/asset_v12_1790229404493.png",
+        "localPath": "C:\\Users\\liurongyi\\AppData\\Local\\Temp\\shuo-v12-workflow-2_pjwbp8\\thumbs\\assets\\asset_v12_1790229404493.png",
+        "filename": "asset_v12_1790229404493.png"
       }
     },
     {
@@ -240,13 +240,13 @@
       "name": "image-derivatives",
       "passed": true,
       "weight": 1,
-      "durationMs": 52,
+      "durationMs": 66,
       "value": {
         "success": true,
         "localPath": "output/v12_fixture.png",
         "originalLocalPath": "output/v12_fixture.png",
-        "displayLocalPath": "output/image-derivatives/854c37324ddf507a/display.jpg",
-        "thumbLocalPath": "output/image-derivatives/854c37324ddf507a/thumb.jpg",
+        "displayLocalPath": "output/image-derivatives/4afe57bc6281056f/display.jpg",
+        "thumbLocalPath": "output/image-derivatives/4afe57bc6281056f/thumb.jpg",
         "originalWidth": 640,
         "originalHeight": 360
       }
@@ -256,7 +256,7 @@
       "name": "grid-crop",
       "passed": true,
       "weight": 1,
-      "durationMs": 13,
+      "durationMs": 24,
       "value": {
         "tiles": 4
       }
@@ -266,7 +266,7 @@
       "name": "workspace-roundtrip",
       "passed": true,
       "weight": 1,
-      "durationMs": 10,
+      "durationMs": 11,
       "value": {
         "characters": 1,
         "scenes": 1
@@ -277,7 +277,7 @@
       "name": "document-txt-extract",
       "passed": true,
       "weight": 1,
-      "durationMs": 6,
+      "durationMs": 10,
       "value": {
         "characters": 20,
         "extension": ".txt"
@@ -298,7 +298,7 @@
       "name": "text-to-image-unconfigured",
       "passed": true,
       "weight": 1,
-      "durationMs": 4,
+      "durationMs": 3,
       "value": {
         "rejected": true,
         "message": "Dreamina runtime is not configured"
@@ -320,7 +320,7 @@
       "name": "video-meta",
       "passed": true,
       "weight": 1,
-      "durationMs": 117,
+      "durationMs": 141,
       "value": {
         "duration": 3,
         "width": 640,
@@ -332,13 +332,13 @@
       "name": "first-frame",
       "passed": true,
       "weight": 1,
-      "durationMs": 99,
+      "durationMs": 154,
       "value": {
         "success": true,
-        "posterLocalPath": "output/VideoThumbs/vthumb_0a4fc1a803edd410491fdbc4fa64f948320dab2c.jpg",
-        "thumbLocalPath": "output/VideoThumbs/vthumb_0a4fc1a803edd410491fdbc4fa64f948320dab2c.jpg",
-        "posterUrl": "/output/VideoThumbs/vthumb_0a4fc1a803edd410491fdbc4fa64f948320dab2c.jpg",
-        "thumbUrl": "/output/VideoThumbs/vthumb_0a4fc1a803edd410491fdbc4fa64f948320dab2c.jpg"
+        "posterLocalPath": "output/VideoThumbs/vthumb_d442f6a72039148eb690fb7c013217da1fbe7838.jpg",
+        "thumbLocalPath": "output/VideoThumbs/vthumb_d442f6a72039148eb690fb7c013217da1fbe7838.jpg",
+        "posterUrl": "/output/VideoThumbs/vthumb_d442f6a72039148eb690fb7c013217da1fbe7838.jpg",
+        "thumbUrl": "/output/VideoThumbs/vthumb_d442f6a72039148eb690fb7c013217da1fbe7838.jpg"
       }
     },
     {
@@ -346,7 +346,7 @@
       "name": "storyboard-frames",
       "passed": true,
       "weight": 1,
-      "durationMs": 409,
+      "durationMs": 585,
       "value": {
         "frames": 3
       }
@@ -356,9 +356,9 @@
       "name": "reverse-video",
       "passed": true,
       "weight": 1,
-      "durationMs": 422,
+      "durationMs": 537,
       "value": {
-        "localPath": "output/ReverseVideo/reverse_1790227232906_6386.mp4"
+        "localPath": "output/ReverseVideo/reverse_1790229406106_1221.mp4"
       }
     },
     {
@@ -366,10 +366,10 @@
       "name": "separate-audio-video",
       "passed": true,
       "weight": 1,
-      "durationMs": 252,
+      "durationMs": 490,
       "value": {
-        "video": "output/SeparateVideo/video_1790227233263_3605.mp4",
-        "audio": "output/SeparateAudio/audio_1790227233263_5818.mp3"
+        "video": "output/SeparateVideo/video_1790229406575_6516.mp4",
+        "audio": "output/SeparateAudio/audio_1790229406575_5094.mp3"
       }
     },
     {
@@ -377,7 +377,7 @@
       "name": "smart-clip-keyframes",
       "passed": true,
       "weight": 1,
-      "durationMs": 288,
+      "durationMs": 522,
       "value": {
         "segments": 2,
         "status": "ready"
@@ -388,7 +388,7 @@
       "name": "connection-probe",
       "passed": true,
       "weight": 1,
-      "durationMs": 40,
+      "durationMs": 53,
       "value": {
         "ok": true,
         "label": "ComfyUI 本地",
@@ -409,7 +409,7 @@
       "name": "prompt-history-proxy",
       "passed": true,
       "weight": 1,
-      "durationMs": 25,
+      "durationMs": 13,
       "value": {
         "promptId": "v12-mock-prompt",
         "history": true
@@ -420,7 +420,7 @@
       "name": "workspace-roundtrip",
       "passed": true,
       "weight": 1,
-      "durationMs": 7,
+      "durationMs": 12,
       "value": {
         "shots": 1
       }
@@ -430,7 +430,7 @@
       "name": "model-pack-status",
       "passed": true,
       "weight": 1,
-      "durationMs": 34,
+      "durationMs": 45,
       "value": {
         "installed": false,
         "missing": 0
@@ -441,12 +441,12 @@
       "name": "save-binary-output",
       "passed": true,
       "weight": 1,
-      "durationMs": 5,
+      "durationMs": 10,
       "value": {
         "success": true,
-        "filename": "output_1790227233824_6431ca1c.bin",
-        "localPath": "output/output_1790227233824_6431ca1c.bin",
-        "url": "/output/output_1790227233824_6431ca1c.bin",
+        "filename": "output_1790229407573_10975e52.bin",
+        "localPath": "output/output_1790229407573_10975e52.bin",
+        "url": "/output/output_1790229407573_10975e52.bin",
         "sizeBytes": 5,
         "kind": "v12-test"
       }
@@ -456,7 +456,7 @@
       "name": "output-list",
       "passed": true,
       "weight": 1,
-      "durationMs": 4,
+      "durationMs": 7,
       "value": {
         "count": 3
       }
@@ -466,9 +466,9 @@
       "name": "project-delete",
       "passed": true,
       "weight": 1,
-      "durationMs": 5,
+      "durationMs": 9,
       "value": {
-        "deleted": "V12 Renamed 1790227231705.aicanvas"
+        "deleted": "V12 Renamed 1790229404493.aicanvas"
       }
     },
     {
@@ -476,9 +476,9 @@
       "name": "asset-delete",
       "passed": true,
       "weight": 1,
-      "durationMs": 4,
+      "durationMs": 3,
       "value": {
-        "deleted": "asset_v12_1790227231705"
+        "deleted": "asset_v12_1790229404493"
       }
     }
   ],

@@ -26,7 +26,7 @@ export function buildModelProviderProfileBadgesHtml(_0x1eeae, {
   vip = false
 } = {}) {
   const modelProviderProfileIds = getModelProviderProfileIds(_0x1eeae);
-  if (!modelProviderProfileIds.length && !vip) {
+  if (!modelProviderProfileIds.length) {
     return "";
   }
   const _0x16682e = modelProviderProfileIds.map(_0x21fcc1 => {
@@ -35,8 +35,7 @@ export function buildModelProviderProfileBadgesHtml(_0x1eeae, {
     const _0x5642f9 = _0xc697ba ? "model-provider-profile-badge--international" : "model-provider-profile-badge--domestic";
     return "<span class=\"floating-menu-badge floating-menu-badge-inline model-provider-profile-badge " + _0x5642f9 + "\">" + escapeNodeMenuHtml(getModelProviderProfileShortLabel(_0x21fcc1)) + "</span>";
   }).join("");
-  const _0x1344f1 = vip ? "<span class=\"floating-menu-badge floating-menu-badge-inline floating-menu-badge-warning\">VIP</span>" : "";
-  return "<span class=\"model-provider-profile-badges\">" + _0x16682e + _0x1344f1 + "</span>";
+  return "<span class=\"model-provider-profile-badges\">" + _0x16682e + "</span>";
 }
 function getProviderProfileAdapterType(_0x4c1526) {
   if (getModelManifest(_0x4c1526)?.adapterType === "workflow") {

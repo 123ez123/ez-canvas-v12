@@ -1394,9 +1394,6 @@ export function initAudioVoicePanel({
       const el11 = createEl("span", "audio-voice-global-model-body fmi-content");
       el11.append(createEl("span", "audio-voice-global-model-name fmi-title", _0x1ee913.label || _0x1ee913.id), createEl("span", "audio-voice-global-model-subtitle fmi-sub", _0x1ee913.subtitle || _0x1ee913.id));
       el10.append(audioVoiceModelIcon, el11);
-      if (_0x1ee913.vip) {
-        el10.appendChild(createEl("span", "audio-voice-global-model-vip", "VIP"));
-      }
       return el10;
     };
     if (audioVoicePanelModelOptions.length) {
