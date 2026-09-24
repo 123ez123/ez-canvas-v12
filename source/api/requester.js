@@ -257,8 +257,8 @@ export function post(_0x4cb731, _0x5f1296, _0x4a89f8 = {}) {
   return requester({
     url: _0x4cb731,
     method: "POST",
+    ..._0x4a89f8,
     headers: _0x38973a,
-    body: _0x253095,
-    ..._0x4a89f8
+    body: _0x253095
   });
 }

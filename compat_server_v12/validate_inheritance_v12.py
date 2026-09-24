@@ -9,6 +9,7 @@ INTENTIONAL_SOURCE_CHANGES={
     'api/configApi.js',
     'api/imageRatioPolicy.js',
     'api/localMediaTaskApi.js',
+    'api/requester.js',
     'src/components/SourceVideoNode.js',
     'src/components/video-node/taskOrchestrationModule.js',
     'src/components/video-node/videoOutputRecoveryEligibility.js',
