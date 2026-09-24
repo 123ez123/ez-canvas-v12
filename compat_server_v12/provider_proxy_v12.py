@@ -14,7 +14,7 @@ PROVIDER_HOSTS = frozenset({
     "api.minimaxi.com", "api.minimax.io", "api.agnes-ai.cn",
     "apihub.agnes-ai.com", "api.7tai.cc", "ark.cn-beijing.volces.com",
     "openspeech.bytedance.com", "grsai.dakka.com.cn", "grsaiapi.com",
-    "llm.runninghub.cn",
+    "llm.runninghub.cn", "llm.runninghub.ai",
 })
 PUBLIC_IMAGE_UPLOAD_URLS = frozenset({"https://uguu.se/upload", "https://telegra.ph/upload"})
 

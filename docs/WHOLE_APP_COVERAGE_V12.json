@@ -1,6 +1,6 @@
 {
   "version": "V12",
-  "serverRouteTemplates": 125,
+  "serverRouteTemplates": 128,
   "methodRouteStats": {
     "implemented": 62,
     "limited": 12,
@@ -12,14 +12,14 @@
     "implementedPercent": 83.8
   },
   "routeLiteralStats": {
-    "implemented": 110,
-    "limited": 88,
+    "implemented": 113,
+    "limited": 85,
     "captured": 0,
     "missing": 0,
     "total": 198,
     "contractCovered": 198,
     "contractCoveragePercent": 100.0,
-    "implementedPercent": 55.6
+    "implementedPercent": 57.1
   },
   "methodRouteDetails": [
     {
@@ -3724,8 +3724,14 @@
         "electron/desktopHttpBridge.js",
         "src/services/desktopBridge.js"
       ],
-      "level": "limited",
+      "level": "implemented",
       "matched": [
+        {
+          "path": "/api/v2/desktop/media-task/cancel",
+          "methods": [
+            "POST"
+          ]
+        },
         {
           "path": "/api/v2/desktop/{tail:path}",
           "methods": [
@@ -3754,8 +3760,14 @@
         "electron/desktopHttpBridge.js",
         "src/services/desktopBridge.js"
       ],
-      "level": "limited",
+      "level": "implemented",
       "matched": [
+        {
+          "path": "/api/v2/desktop/media-task/enqueue",
+          "methods": [
+            "POST"
+          ]
+        },
         {
           "path": "/api/v2/desktop/{tail:path}",
           "methods": [
@@ -3784,8 +3796,14 @@
         "electron/desktopHttpBridge.js",
         "src/services/desktopBridge.js"
       ],
-      "level": "limited",
+      "level": "implemented",
       "matched": [
+        {
+          "path": "/api/v2/desktop/media-task/list",
+          "methods": [
+            "POST"
+          ]
+        },
         {
           "path": "/api/v2/desktop/{tail:path}",
           "methods": [

@@ -16,6 +16,8 @@ steps=[
  ('provider_proxy_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_provider_proxy_v12.py')]),
  ('output_download_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_output_download_v12.py')]),
  ('secure_settings_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_secure_settings_v12.py')]),
+ ('person_replacement_migration_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_person_replacement_migration_v12.py')]),
+ ('web_media_task_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_web_media_tasks_v12.py')]),
  ('frontend_unit_tests',['node','--test',str(HERE/'tests'/'frontend_startup_v12.test.mjs'),str(HERE/'tests'/'local_entitlements_v12.test.mjs'),str(HERE/'tests'/'config_secure_storage_v12.test.mjs'),str(HERE/'tests'/'image_default_provider_v12.test.mjs'),str(HERE/'tests'/'image_ratio_policy_v12.test.mjs'),str(HERE/'tests'/'video_output_recovery_v12.test.mjs')]),
  ('inheritance',[sys.executable,str(HERE/'validate_inheritance_v12.py')]),
 ]

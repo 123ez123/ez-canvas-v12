@@ -92,6 +92,20 @@ def test_provider_json_generation_headers_and_host_safety(tmp_path, monkeypatch)
     assert invalid.status_code == 400 and len(calls) == 4
 
 
+@pytest.mark.parametrize("endpoint", ["https://llm.runninghub.cn/v1/chat/completions", "https://llm.runninghub.ai/v1/chat/completions"])
+def test_runninghub_llm_chat_endpoint_is_accepted(endpoint, tmp_path, monkeypatch):
+    monkeypatch.setenv("SHUO_V12_STATE_DIR", str(tmp_path))
+    calls = []
+    def upstream(method, url, **kwargs):
+        calls.append((method, url, kwargs))
+        return type("Remote", (), {"status_code": 200, "headers": {"Content-Type": "application/json"}, "content": b'{"choices":[]}'})()
+    monkeypatch.setattr(requests, "request", upstream)
+    response = TestClient(make_app()).post("/api/v2/proxy/completions", json={
+        "apiUrl": endpoint, "apiKey": "synthetic-test-key", "model": "anthropic/claude-opus-4.8", "messages": [],
+    })
+    assert response.status_code == 200 and calls[0][1] == endpoint
+
+
 def test_apimart_image_upload_contract(tmp_path, monkeypatch):
     monkeypatch.setenv("SHUO_V12_STATE_DIR", str(tmp_path))
     calls = []

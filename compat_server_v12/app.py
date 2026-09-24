@@ -38,6 +38,7 @@ from smart_clip_v9 import SmartClipCompatV9
 from video_matting_v9 import safe_response as video_matting_safe_response
 from v12_extensions import register_v12_extensions
 from output_download_v12 import download_public_media, UnsafeOutputUrl, OutputTooLarge, OutputDownloadFailed
+from person_replacement_migration_v12 import migrate_legacy_pack
 
 RECOVERY_VERSION = "V12"
 APP_VERSION = "0.7.14"
@@ -105,10 +106,14 @@ def make_app() -> FastAPI:
     )
     dreamina = DreaminaRouteService(dreamina_cli, AllowAllSubscriptionGate(), "seedance-2.5")
     comfy = ComfyUiRouteService()
-    person_pack = PersonReplacementModelPackRouteService(lambda: str(assets_dir))
+    orientation_model_path = ROOT / "source" / "assets" / "person-replacement-orientation" / "pp_lcnet_x1_0_pedestrian_attribute.aicmodel"
+    person_pack = PersonReplacementModelPackRouteService(lambda: str(assets_dir), str(orientation_model_path))
     person_inference = PersonReplacementInferenceReconstruction(
-        model_path=str(assets_dir / "person-replacement-model-pack" / "models" / "yolox_s.onnx"),
-        reid_model_path=str(assets_dir / "person-replacement-model-pack" / "models" / "osnet_x0_25.onnx"),
+        model_path=str(assets_dir / "person-replacement-model-pack" / "models" / "object_detection_yolox_2022nov.onnx"),
+        reid_model_path=str(assets_dir / "person-replacement-model-pack" / "models" / "osnet_x0_25_msmt17.onnx"),
+        # The bundled .aicmodel is a desktop runtime format, not an ONNX model.
+        # Keep the verified metadata visible, while returning "unknown" orientation
+        # until a compatible Web inference runtime is supplied.
         orientation_model_path="",
         media_resolver=lambda value: _resolve_media_path(value, state_dir),
     )
@@ -206,7 +211,12 @@ def make_app() -> FastAPI:
 
     @app.post("/api/v2/person-replacement/model-pack/install")
     async def person_pack_install(request: Request):
-        return _adapt_result(person_pack.handle_post("/api/v2/person-replacement/model-pack/install", await request.body()))
+        result = migrate_legacy_pack(assets_dir)
+        if not result["success"]:
+            return JSONResponse(result, status_code=404)
+        status = _adapt_result(person_pack.handle_get("/api/v2/person-replacement/model-pack/status"))
+        status.headers["X-SHUO-Model-Migrated"] = "true" if result.get("migrated") else "false"
+        return status
 
     @app.post("/api/v2/person-replacement/detect")
     async def person_detect(request: Request):
@@ -257,6 +267,17 @@ def make_app() -> FastAPI:
         except ValueError as exc:
             return JSONResponse({"error": str(exc)}, status_code=500)
         if value is None:
+            # The renderer starts at this identity when no project is selected.
+            # Materialize it once so startup does not enter its persistence-blocked
+            # path after a 404 and discard future automatic snapshots.
+            if Path(filename).stem == "default_v2_project":
+                value = {
+                    "projectName": "default_v2_project",
+                    "activeCanvasId": "canvas_1",
+                    "canvases": [{"id": "canvas_1", "name": "默认画布", "nodes": [], "edges": [], "viewport": {"x": 0, "y": 0, "zoom": 1.1}}],
+                }
+                persistence.save_project({"filename": "default_v2_project.aicanvas", "data": value, "allowEmptyOverwrite": True})
+                return value
             return JSONResponse({"error": "Project not found"}, status_code=404)
         return value
 

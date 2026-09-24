@@ -24,6 +24,7 @@ from local_entitlements import local_entitlement_payload
 from runninghub_transport_v12 import local_media_upload, proxy_request, workflow_request
 from provider_proxy_v12 import apimart_image_upload, provider_request
 from secure_settings_v12 import available as secure_storage_available, protect as protect_setting, unprotect as unprotect_setting
+from web_media_tasks_v12 import WebMediaTasksV12
 
 APP_VERSION = "0.7.14"
 RECOVERY_VERSION = "V12"
@@ -80,6 +81,19 @@ def register_v12_extensions(app, *, persistence, state_dir: Path, output_dir: Pa
     recent_projects_path = v12_dir / "recent-projects.json"
     virtual_clipboard = {"text": "", "files": []}
     director_sessions: dict[str, dict[str, Any]] = {}
+
+    def _read_secret(key: str) -> str:
+        try:
+            value = _safe_json(secure_settings_path, {}).get(key, "")
+            return unprotect_setting(value) if value else ""
+        except (OSError, ValueError, RuntimeError):
+            return ""
+
+    media_tasks = WebMediaTasksV12(
+        state_dir=state_dir, output_dir=output_dir,
+        resolve_path=lambda value: _state_media_path(value, state_dir),
+        read_secret=_read_secret, read_config=lambda: _safe_json(api_config_path, {}),
+    )
 
     @app.middleware("http")
     async def v12_telemetry(request: Request, call_next):
@@ -495,6 +509,20 @@ def register_v12_extensions(app, *, persistence, state_dir: Path, output_dir: Pa
     @app.get("/api/v2/desktop/app/update-state")
     async def desktop_update_state(): return {"success":True,"state":"idle","updateAvailable":False}
 
+    @app.post("/api/v2/desktop/media-task/enqueue")
+    async def media_task_enqueue(request: Request):
+        result = media_tasks.enqueue(await _body_json(request))
+        return JSONResponse(result, status_code=200 if result.get("success") else 400)
+
+    @app.post("/api/v2/desktop/media-task/list")
+    async def media_task_list(request: Request):
+        return media_tasks.list(await _body_json(request))
+
+    @app.post("/api/v2/desktop/media-task/cancel")
+    async def media_task_cancel(request: Request):
+        result = media_tasks.cancel(await _body_json(request))
+        return JSONResponse(result, status_code=200 if result.get("success") else 404)
+
     @app.post("/api/v2/desktop/secure-settings/get")
     async def secure_get(request: Request):
         p=await _body_json(request)
@@ -564,7 +592,18 @@ def register_v12_extensions(app, *, persistence, state_dir: Path, output_dir: Pa
 
     @app.post("/api/v2/desktop/project/write-recovery-snapshot")
     async def recovery_snapshot_write(request: Request):
-        p=await _body_json(request);_atomic_json(recovery_snapshot_path,p);return {"success":True}
+        p=await _body_json(request)
+        _atomic_json(recovery_snapshot_path,p)
+        multi_data=p.get("multiData") if isinstance(p.get("multiData"),dict) else p.get("data") if isinstance(p.get("data"),dict) else None
+        if isinstance(multi_data,dict) and isinstance(multi_data.get("canvases"),list):
+            project_id=str(p.get("projectId") or "default_v2_project").strip() or "default_v2_project"
+            project_name=str(p.get("projectName") or project_id).strip() or project_id
+            try:
+                saved=persistence.save_project({"projectId":project_id,"projectName":project_name,"filename":project_id+".aicanvas","data":{**multi_data,"projectName":project_name},"allowEmptyOverwrite":True})
+            except (ValueError,RuntimeError) as exc:
+                return JSONResponse({"success":False,"error":str(exc)},status_code=400)
+            return {"success":True,"project":saved}
+        return {"success":True}
 
     @app.post("/api/v2/desktop/project/clear-recovery-snapshot")
     async def recovery_snapshot_clear(): recovery_snapshot_path.unlink(missing_ok=True);return {"success":True}

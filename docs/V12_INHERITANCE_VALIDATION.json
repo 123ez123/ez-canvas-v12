@@ -1,7 +1,7 @@
 {
   "version": "V12",
   "baseline": "V12 git HEAD",
-  "sourceFilesBaseline": 2396,
+  "sourceFilesBaseline": 2397,
   "sourceFilesV12": 2397,
   "intentionalSourceChanges": [
     "api/configApi.js",
@@ -27,9 +27,7 @@
   ],
   "unexpectedChangedSourceFiles": [],
   "missingSourceFiles": [],
-  "addedSourceFiles": [
-    "src/components/video-node/videoOutputRecoveryEligibility.js"
-  ],
+  "addedSourceFiles": [],
   "unexpectedAddedSourceFiles": [],
   "preservedSourceExceptIntentional": true,
   "runtimeIdentical": true,

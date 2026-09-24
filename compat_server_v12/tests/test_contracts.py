@@ -30,8 +30,21 @@ def test_comfy_history_validation():
 def test_person_pack_status():
     r=client.get('/api/v2/person-replacement/model-pack/status');assert r.status_code==200;body=r.json();assert body['packId']=='person-replacement-model-pack';assert 'models' in body
 
-def test_person_pack_install_native_required():
-    r=client.post('/api/v2/person-replacement/model-pack/install',json={});assert r.status_code==501;assert r.json()['recoveryCode']=='NATIVE_REQUIRED'
+def test_person_pack_install_no_longer_uses_native_required():
+    r=client.post('/api/v2/person-replacement/model-pack/install',json={});assert r.status_code in {200,404};assert r.json().get('recoveryCode')!='NATIVE_REQUIRED'
+
+def test_default_project_is_materialized_and_recovery_snapshot_persists(tmp_path, monkeypatch):
+    monkeypatch.setenv('SHUO_V12_STATE_DIR',str(tmp_path))
+    from app import make_app
+    isolated=TestClient(make_app())
+    first=isolated.get('/api/v2/projects/default_v2_project.aicanvas')
+    assert first.status_code==200 and first.json()['canvases'][0]['id']=='canvas_1'
+    snapshot={'projectId':'default_v2_project','projectName':'我的画布','multiData':{'activeCanvasId':'canvas_1','canvases':[{'id':'canvas_1','name':'默认画布','nodes':[{'id':'node-1','type':'text'}],'edges':[],'viewport':{'x':12,'y':34,'zoom':1.2}}]}}
+    saved=isolated.post('/api/v2/desktop/project/write-recovery-snapshot',json=snapshot)
+    assert saved.status_code==200 and saved.json()['project']['success']
+    restored=isolated.get('/api/v2/projects/default_v2_project.aicanvas').json()
+    assert restored['canvases'][0]['nodes'][0]['id']=='node-1'
+    assert restored['canvases'][0]['viewport']['zoom']==1.2
 
 def test_media_missing_src():
     r=client.post('/api/v2/video/meta',json={});assert r.status_code==400

@@ -87,7 +87,7 @@
             "id": "asset1",
             "name": "Hero",
             "category": "character",
-            "updatedAt": 1790215905845,
+            "updatedAt": 1790220310971,
             "filename": "asset1.json"
           }
         ],
@@ -100,7 +100,7 @@
       "name": "asset_stage_discard",
       "passed": true,
       "value": {
-        "stageId": "4965794f9d3d480a9bdf1f443681496d"
+        "stageId": "2a3864d8f04244e4b77cf0015ad2238c"
       }
     },
     {
@@ -108,13 +108,13 @@
       "passed": true,
       "value": {
         "success": true,
-        "stageId": "f343f172670a49ca965a12f7f10a2264",
+        "stageId": "7c24c3806a644876a7c9a42063d4bf32",
         "filename": "hello.txt",
-        "storedFilename": "f343f172670a49ca965a12f7f10a2264-hello.txt",
+        "storedFilename": "7c24c3806a644876a7c9a42063d4bf32-hello.txt",
         "sizeBytes": 5,
         "contentType": "text/plain",
-        "localPath": "data/assets/_deferred/f343f172670a49ca965a12f7f10a2264-hello.txt",
-        "url": "/data/assets/_deferred/f343f172670a49ca965a12f7f10a2264-hello.txt"
+        "localPath": "data/assets/_deferred/7c24c3806a644876a7c9a42063d4bf32-hello.txt",
+        "url": "/data/assets/_deferred/7c24c3806a644876a7c9a42063d4bf32-hello.txt"
       }
     },
     {
@@ -122,8 +122,8 @@
       "passed": true,
       "value": {
         "deleted": [
-          "output/output_1790215905963_fc7f8955.txt",
-          "output/output_1790215905978_41f6f5f2.txt"
+          "output/output_1790220311107_e17f5911.txt",
+          "output/output_1790220311128_ad1449e3.txt"
         ]
       }
     },
@@ -180,7 +180,7 @@
       "name": "route_inventory_v12",
       "passed": true,
       "value": {
-        "routes": 145
+        "routes": 148
       }
     },
     {
@@ -248,7 +248,7 @@
       "passed": true,
       "value": {
         "tiles": 6,
-        "thumb": "output/image-derivatives/fddc744b77ad4585/thumb.jpg"
+        "thumb": "output/image-derivatives/ef78ab3b1f4bd4c8/thumb.jpg"
       }
     },
     {
@@ -267,6 +267,6 @@
       }
     }
   ],
-  "generatedAt": 1790215907.2219563,
+  "generatedAt": 1790220312.4252179,
   "stateDirWasTemporary": true
 }
