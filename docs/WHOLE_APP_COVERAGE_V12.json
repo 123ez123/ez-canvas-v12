@@ -13,13 +13,13 @@
   },
   "routeLiteralStats": {
     "implemented": 113,
-    "limited": 85,
+    "limited": 86,
     "captured": 0,
     "missing": 0,
-    "total": 198,
-    "contractCovered": 198,
+    "total": 199,
+    "contractCovered": 199,
     "contractCoveragePercent": 100.0,
-    "implementedPercent": 57.1
+    "implementedPercent": 56.8
   },
   "methodRouteDetails": [
     {
@@ -3693,6 +3693,35 @@
       "route": "/api/v2/desktop/local-preview",
       "sources": [
         "src/services/desktopBridge.js"
+      ],
+      "level": "limited",
+      "matched": [
+        {
+          "path": "/api/v2/desktop/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        },
+        {
+          "path": "/api/v2/{tail:path}",
+          "methods": [
+            "DELETE",
+            "GET",
+            "PATCH",
+            "POST",
+            "PUT"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/media-task",
+      "sources": [
+        "api/localMediaTaskApi.js"
       ],
       "level": "limited",
       "matched": [

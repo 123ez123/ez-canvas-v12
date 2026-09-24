@@ -6,6 +6,7 @@
   "intentionalSourceChanges": [
     "api/configApi.js",
     "api/imageRatioPolicy.js",
+    "api/localMediaTaskApi.js",
     "package.json",
     "server.py",
     "src/components/SourceVideoNode.js",

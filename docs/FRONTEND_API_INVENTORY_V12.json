@@ -2,7 +2,7 @@
   "version": "V12",
   "methodSpecificCallSites": 79,
   "uniqueMethodRoutes": 74,
-  "uniqueRouteLiterals": 198,
+  "uniqueRouteLiterals": 199,
   "methodRoutes": [
     {
       "method": "GET",
@@ -862,6 +862,12 @@
       "route": "/api/v2/desktop/local-preview",
       "sources": [
         "src/services/desktopBridge.js"
+      ]
+    },
+    {
+      "route": "/api/v2/desktop/media-task",
+      "sources": [
+        "api/localMediaTaskApi.js"
       ]
     },
     {

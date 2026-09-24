@@ -8,6 +8,7 @@ INTENTIONAL_SOURCE_CHANGES={
     'server.py', 'package.json',
     'api/configApi.js',
     'api/imageRatioPolicy.js',
+    'api/localMediaTaskApi.js',
     'src/components/SourceVideoNode.js',
     'src/components/video-node/taskOrchestrationModule.js',
     'src/components/video-node/videoOutputRecoveryEligibility.js',

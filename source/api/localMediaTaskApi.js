@@ -3,6 +3,14 @@ import { desktopBridge } from "../src/services/desktopBridge.js";
 import { normalizeLocalPath } from "../src/utils/localMediaPath.js";
 import { requester } from "./requester.js";
 const TERMINAL_STATUSES = new Set(["complete", "failed", "cancelled"]);
+// The desktop bridge is absent when EZ Canvas is opened in a normal browser.
+// Voice Studio's AUC task has a V12 HTTP implementation, so retain a narrow
+// fallback for that one task without changing the native-only behavior used by
+// the other local media editors.
+const WEB_MEDIA_TASK_KINDS = new Set(["audioVoiceAnalyze"]);
+const WEB_MEDIA_TASK_ENDPOINT = "/api/v2/desktop/media-task";
+const WEB_MEDIA_TASK_POLL_INTERVAL_MS = 500;
+const webMediaTaskIds = new Set();
 const DIAGNOSTIC_SRC_TAIL_LENGTH = 96;
 const SOURCE_REQUIRED_KINDS = new Set(["audioCut", "audioWaveform", "audioVoiceAnalyze", "audioVoiceCompose", "videoAudioSeparate", "videoAudioMux", "videoCut", "mediaClipExport", "videoFirstFrame", "videoPoster", "videoReverse", "videoToGif"]);
 const MULTI_SOURCE_KINDS = new Set(["videoCompose", "audioCompose"]);
@@ -205,6 +213,98 @@ function getMediaTaskBridge() {
     return null;
   }
 }
+function canUseWebMediaTask(_0x2e83f5 = {}) {
+  return WEB_MEDIA_TASK_KINDS.has(String(_0x2e83f5?.kind || "").trim());
+}
+async function requestWebMediaTask(_0x29fd22, _0x4b7675 = {}) {
+  return await requester({
+    url: WEB_MEDIA_TASK_ENDPOINT + _0x29fd22,
+    method: "POST",
+    provider: "local",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify(_0x4b7675),
+    timeout: 30000
+  });
+}
+async function enqueueWebMediaTask(_0x4df988 = {}) {
+  const _0x58ba28 = await requestWebMediaTask("/enqueue", _0x4df988);
+  const _0x39ca8d = String(_0x58ba28?.taskId || _0x58ba28?.id || "").trim();
+  if (!_0x58ba28?.success || !_0x39ca8d) {
+    throw new Error(_0x58ba28?.error || "Web media task could not be started");
+  }
+  webMediaTaskIds.add(_0x39ca8d);
+  return _0x58ba28;
+}
+async function listWebMediaTasks(_0x213f5b = {}) {
+  return await requestWebMediaTask("/list", _0x213f5b);
+}
+function taskItemsFromResponse(_0x46be7a = {}) {
+  return Array.isArray(_0x46be7a?.tasks) ? _0x46be7a.tasks : Array.isArray(_0x46be7a?.items) ? _0x46be7a.items : [];
+}
+function waitForWebMediaTask(_0x4637df, {
+  timeout = 0,
+  diagnosticPayload = {}
+} = {}) {
+  const _0x279c29 = String(_0x4637df || "").trim();
+  return new Promise((_0x20aee2, _0x28a347) => {
+    let _0x5c3cee = false;
+    const _0x2b27e3 = Date.now();
+    const _0x553ba0 = async () => {
+      if (_0x5c3cee) {
+        return;
+      }
+      try {
+        const _0x1fda6c = await listWebMediaTasks({
+          limit: 120
+        });
+        const _0x3115c4 = taskItemsFromResponse(_0x1fda6c).find(_0x21bb6b => String(_0x21bb6b?.taskId || _0x21bb6b?.id || "") === _0x279c29);
+        const _0x498a98 = String(_0x3115c4?.status || "");
+        if (TERMINAL_STATUSES.has(_0x498a98)) {
+          _0x5c3cee = true;
+          webMediaTaskIds.delete(_0x279c29);
+          if (_0x498a98 === "complete") {
+            _0x20aee2(_0x3115c4?.result || {});
+          } else {
+            const error = new Error(_0x3115c4?.error || (_0x498a98 === "cancelled" ? "Media task cancelled" : "Media task failed"));
+            logMediaTaskFailure("media_task.wait_failed", diagnosticPayload, {
+              ..._0x3115c4,
+              taskId: _0x279c29,
+              status: _0x498a98,
+              error: error
+            });
+            _0x28a347(error);
+          }
+          return;
+        }
+      } catch (error_1d55a5) {
+        _0x5c3cee = true;
+        webMediaTaskIds.delete(_0x279c29);
+        logMediaTaskFailure("media_task.wait_failed", diagnosticPayload, {
+          taskId: _0x279c29,
+          status: "poll_failed",
+          error: error_1d55a5
+        });
+        _0x28a347(error_1d55a5);
+        return;
+      }
+      if (timeout > 0 && Date.now() - _0x2b27e3 >= timeout) {
+        _0x5c3cee = true;
+        const error = new Error("Media task timeout");
+        logMediaTaskFailure("media_task.wait_failed", diagnosticPayload, {
+          taskId: _0x279c29,
+          status: "timeout",
+          error: error
+        });
+        _0x28a347(error);
+        return;
+      }
+      setTimeout(_0x553ba0, WEB_MEDIA_TASK_POLL_INTERVAL_MS);
+    };
+    _0x553ba0();
+  });
+}
 export function canUseElectronMediaTask() {
   return !!getMediaTaskBridge();
 }
@@ -214,6 +314,12 @@ export function waitForElectronMediaTask(_0x2d4395, {
 } = {}) {
   const mediaTaskBridge = getMediaTaskBridge();
   const _0x6299c0 = String(_0x2d4395 || "").trim();
+  if (!mediaTaskBridge && webMediaTaskIds.has(_0x6299c0)) {
+    return waitForWebMediaTask(_0x6299c0, {
+      timeout: timeout,
+      diagnosticPayload: diagnosticPayload
+    });
+  }
   if (!mediaTaskBridge || !_0x6299c0) {
     const error = new Error("Electron media task API unavailable");
     logMediaTaskFailure("media_task.wait_failed", diagnosticPayload, {
@@ -284,7 +390,7 @@ export function waitForElectronMediaTask(_0x2d4395, {
 }
 export async function enqueueElectronMediaTask(_0x3b4ccb = {}, _0x341521 = {}) {
   const mediaTaskBridge = getMediaTaskBridge();
-  if (!mediaTaskBridge) {
+  if (!mediaTaskBridge && !canUseWebMediaTask(_0x3b4ccb)) {
     return null;
   }
   const _0x27fba6 = validateMediaTaskSources(_0x3b4ccb);
@@ -300,7 +406,7 @@ export async function enqueueElectronMediaTask(_0x3b4ccb = {}, _0x341521 = {}) {
   }
   let _0x54dd34;
   try {
-    _0x54dd34 = await mediaTaskBridge.enqueue(_0x3b4ccb);
+    _0x54dd34 = mediaTaskBridge ? await mediaTaskBridge.enqueue(_0x3b4ccb) : await enqueueWebMediaTask(_0x3b4ccb);
   } catch (error_2beef3) {
     logMediaTaskFailure("media_task.enqueue_failed", _0x3b4ccb, {
       status: "enqueue_failed",
@@ -323,6 +429,14 @@ export async function enqueueElectronMediaTask(_0x3b4ccb = {}, _0x341521 = {}) {
 export async function cancelElectronMediaTask(_0x29da22) {
   const mediaTaskBridge = getMediaTaskBridge();
   if (!mediaTaskBridge) {
+    const _0x33a2b4 = String(_0x29da22 || "").trim();
+    if (webMediaTaskIds.has(_0x33a2b4)) {
+      const result = await requestWebMediaTask("/cancel", {
+        taskId: _0x33a2b4
+      });
+      webMediaTaskIds.delete(_0x33a2b4);
+      return result;
+    }
     return {
       ok: false,
       error: "Electron media task API unavailable"
@@ -335,6 +449,9 @@ export async function cancelElectronMediaTask(_0x29da22) {
 export async function listElectronMediaTasks(_0x4da2c2 = {}) {
   const mediaTaskBridge = getMediaTaskBridge();
   if (!mediaTaskBridge) {
+    if (webMediaTaskIds.size > 0) {
+      return await listWebMediaTasks(_0x4da2c2);
+    }
     return {
       tasks: []
     };
