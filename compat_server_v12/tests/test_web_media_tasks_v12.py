@@ -3,6 +3,7 @@ from __future__ import annotations
 import sys
 import time
 from pathlib import Path
+import requests
 
 HERE = Path(__file__).resolve().parents[1]
 if str(HERE) not in sys.path:
@@ -96,3 +97,22 @@ def test_doubao_asr_surfaces_header_failure_without_parsing_empty_body(tmp_path,
     import pytest
     with pytest.raises(RuntimeError, match="permission denied"):
         queue._transcribe_doubao(audio, 1)
+
+
+def test_doubao_asr_retries_connection_reset_with_same_request_id(tmp_path, monkeypatch):
+    audio = tmp_path / "voice.mp3"; audio.write_bytes(b"audio")
+    queue = WebMediaTasksV12(state_dir=tmp_path, output_dir=tmp_path / "output", resolve_path=lambda value: value, read_secret=lambda _key: "key", read_config=lambda: {})
+    calls = []
+    def fake_post(url, *, headers, json, timeout):
+        calls.append((url, headers.copy(), json))
+        if len(calls) == 1:
+            raise requests.ConnectionError("connection reset")
+        if url.endswith("/submit"):
+            return _Response(headers={"X-Api-Status-Code": "20000000", "X-Tt-Logid": "trace-2"})
+        return _Response(headers={"X-Api-Status-Code": "20000000"}, payload={"result": {"utterances": [{"start_time": 0, "end_time": 1, "text": "重试成功"}]}})
+    monkeypatch.setattr("web_media_tasks_v12.requests.post", fake_post)
+    monkeypatch.setattr("web_media_tasks_v12.time.sleep", lambda _seconds: None)
+    segments = queue._transcribe_doubao(audio, 1)
+    assert len(calls) == 3
+    assert calls[0][1]["X-Api-Request-Id"] == calls[1][1]["X-Api-Request-Id"]
+    assert segments[0]["sourceText"] == "重试成功"

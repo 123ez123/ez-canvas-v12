@@ -87,6 +87,25 @@ class WebMediaTasksV12:
                 "appKey": str(volcengine.get("asrAppKey") or ""), "accessKey": str(volcengine.get("asrAccessKey") or "")}
 
     @staticmethod
+    def _post_doubao(url: str, *, headers: dict, payload: dict, attempts: int = 4):
+        """Retry transient AUC connection resets with the same idempotent request id."""
+        last_error = None
+        for attempt in range(max(1, attempts)):
+            try:
+                response = requests.post(url, headers=headers, json=payload, timeout=60)
+                if response.status_code in {429, 500, 502, 503, 504} and attempt + 1 < attempts:
+                    response.close()
+                    time.sleep(0.6 * (attempt + 1))
+                    continue
+                return response
+            except (requests.ConnectionError, requests.Timeout) as exc:
+                last_error = exc
+                if attempt + 1 < attempts:
+                    time.sleep(0.6 * (attempt + 1))
+                    continue
+        raise RuntimeError(f"Doubao ASR network connection failed after {attempts} attempts") from last_error
+
+    @staticmethod
     def _segments(payload: dict, duration_sec: float) -> list[dict]:
         data = payload.get("result") if isinstance(payload.get("result"), dict) else payload.get("data") if isinstance(payload.get("data"), dict) else payload
         rows = data.get("utterances") or data.get("segments") or [] if isinstance(data, dict) else []
@@ -112,7 +131,7 @@ class WebMediaTasksV12:
         else: headers.update({"X-Api-App-Key": config["appKey"], "X-Api-Access-Key": config["accessKey"]})
         body = {"user": {"uid": "ez-canvas"}, "audio": {"data": base64.b64encode(audio.read_bytes()).decode("ascii"), "format": "mp3", "codec": "mp3", "rate": 16000}, "request": {"model_name": "bigmodel", "show_utterances": True, "enable_speaker_info": True, "enable_itn": True, "enable_punc": True, "enable_ddc": False}}
         base = config["baseUrl"].removesuffix("/submit").removesuffix("/query")
-        submit = requests.post(base + "/submit", headers=headers, json=body, timeout=60)
+        submit = self._post_doubao(base + "/submit", headers=headers, payload=body)
         submit.raise_for_status()
         # AUC v3 reports submit success in headers and intentionally has an
         # empty body.  Treating it as JSON either hides an authorization error
@@ -130,7 +149,7 @@ class WebMediaTasksV12:
             query_headers["X-Tt-Logid"] = log_id
         deadline = time.monotonic() + 600
         while time.monotonic() < deadline:
-            query = requests.post(base + "/query", headers=query_headers, json={}, timeout=40)
+            query = self._post_doubao(base + "/query", headers=query_headers, payload={})
             query.raise_for_status()
             query_status = str(query.headers.get("X-Api-Status-Code") or "").strip()
             query_message = str(query.headers.get("X-Api-Message") or "").strip()
