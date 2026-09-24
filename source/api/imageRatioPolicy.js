@@ -290,7 +290,7 @@ export function pickClosestRatio(_0x1f4181, _0x10964b, _0x34af26 = DEFAULT_RATIO
     }
   }
   let _0x5d3e41 = _0x37e246[0];
-  let ratioOptionValue = getRatioOptionValue(_0x5d3e41) || 1;
+  const ratioOptionValue = getRatioOptionValue(_0x5d3e41) || 1;
   let _0x475720 = Math.abs(_0x1f86f5 - ratioOptionValue);
   for (let _0x1d15da = 1; _0x1d15da < _0x37e246.length; _0x1d15da += 1) {
     const _0x13bbf3 = _0x37e246[_0x1d15da];
@@ -302,7 +302,6 @@ export function pickClosestRatio(_0x1f4181, _0x10964b, _0x34af26 = DEFAULT_RATIO
     if (_0x2d5607 < _0x475720) {
       _0x475720 = _0x2d5607;
       _0x5d3e41 = _0x13bbf3;
-      ratioOptionValue = ratioOptionValue;
     }
   }
   return _0x5d3e41.label;

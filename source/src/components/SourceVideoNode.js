@@ -37,6 +37,7 @@ import { acquireLocalVideoPlaybackObjectUrlResult, releaseLocalVideoPlaybackObje
 import { revokeTrackedMediaObjectUrl } from "../services/mediaObjectUrlRegistry.js";
 import { createVideoNodeUpdatePerf } from "./video-node/videoNodeUpdatePerf.js";
 import { createVideoGenerationErrorCard } from "./video-node/videoGenerationErrorCard.js";
+import { isFailedVideoOutputLocalization } from "./video-node/videoOutputRecoveryEligibility.js";
 import { openSourceVideoFullscreenPreview } from "./video-node/sourceVideoFullscreenPreview.js";
 import { hasSourceVideoRecoveryWork, isClientFetchableMediaUrl, isDesktopRenderer, isSourceVideoInteractionBusy, scheduleSourceVideoIdleTask, shouldFetchVideoMetaForNodeInfo, sourceVideoText } from "./source-video/sourceVideoRuntime.js";
 import { buildSourceVideoUploadSizePatch, createVideoCapturePreviewUrl, readVideoFileNaturalSize, waitForNextPaint } from "./source-video/sourceVideoUploadMedia.js";
@@ -2812,7 +2813,7 @@ export class SourceVideoNode {
       return false;
     }
     const _0x1313b3 = String(_0x41671c.rhTaskStatus || "").trim().toLowerCase();
-    if (["success", "failed", "idle", "cancelled"].includes(_0x1313b3)) {
+    if (["success", "idle", "cancelled"].includes(_0x1313b3) || _0x1313b3 === "failed" && !isFailedVideoOutputLocalization(_0x41671c)) {
       return false;
     }
     return isRunningHubVideoTask(_0x41671c);
@@ -2837,7 +2838,7 @@ export class SourceVideoNode {
       return false;
     }
     const _0x5bbdff = String(_0x23db03.asyncTaskProvider || _0x23db03.provider || "").trim().toLowerCase();
-    if (!_0x5bbdff || _0x5bbdff === "runninghubwf" || _0x5bbdff === "runninghub" || _0x5bbdff === "dreamina") {
+    if (!_0x5bbdff || _0x5bbdff === "runninghubwf" || _0x5bbdff === "dreamina" || _0x5bbdff === "runninghub" && !isFailedVideoOutputLocalization(_0x23db03)) {
       return false;
     }
     const _0x17c8a7 = String(_0x23db03.asyncTaskKind || "").trim().toLowerCase();
@@ -2845,7 +2846,7 @@ export class SourceVideoNode {
       return false;
     }
     const _0x289bdc = String(_0x23db03.asyncTaskStatus || "").trim().toLowerCase();
-    if (["success", "failed", "idle", "cancelled"].includes(_0x289bdc)) {
+    if (["success", "idle", "cancelled"].includes(_0x289bdc) || _0x289bdc === "failed" && !isFailedVideoOutputLocalization(_0x23db03)) {
       return false;
     }
     return true;
@@ -3022,6 +3023,14 @@ export class SourceVideoNode {
     if (this._rhResumePromise && this._rhResumeTaskId === _0x2468e5) {
       return;
     }
+    if (isFailedVideoOutputLocalization(_data)) {
+      this._failedOutputRecoveryAttempts ||= new Set();
+      const attemptKey = `workflow:${_0x2468e5}`;
+      if (this._failedOutputRecoveryAttempts.has(attemptKey)) {
+        return;
+      }
+      this._failedOutputRecoveryAttempts.add(attemptKey);
+    }
     const _0x79f5bd = Number(_data?.rhTaskStartedAt || _data?.generationStartTime || 0) || Date.now();
     const _0x4d8575 = String(_data?.model || "").trim().toLowerCase();
     const _0x5c66e0 = _data?.rhTaskUseOpenapiQuery === true;
@@ -3169,6 +3178,14 @@ export class SourceVideoNode {
     }
     if (this._asyncResumePromise && this._asyncResumeTaskId === _0x59d516) {
       return;
+    }
+    if (isFailedVideoOutputLocalization(_data)) {
+      this._failedOutputRecoveryAttempts ||= new Set();
+      const attemptKey = `async:${_0x59d516}`;
+      if (this._failedOutputRecoveryAttempts.has(attemptKey)) {
+        return;
+      }
+      this._failedOutputRecoveryAttempts.add(attemptKey);
     }
     const _0x1f9c35 = Number(_data?.asyncTaskStartedAt || _data?.generationStartTime || 0) || Date.now();
     const _0x289318 = this._resolveAsyncResumePayload(_data);

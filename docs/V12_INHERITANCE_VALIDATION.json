@@ -1,12 +1,16 @@
 {
   "version": "V12",
   "baseline": "V12 git HEAD",
-  "sourceFilesBaseline": 2394,
-  "sourceFilesV12": 2396,
+  "sourceFilesBaseline": 2396,
+  "sourceFilesV12": 2397,
   "intentionalSourceChanges": [
     "api/configApi.js",
+    "api/imageRatioPolicy.js",
     "package.json",
     "server.py",
+    "src/components/SourceVideoNode.js",
+    "src/components/video-node/taskOrchestrationModule.js",
+    "src/components/video-node/videoOutputRecoveryEligibility.js",
     "src/manifests/video/modelApi/vendorVideoModelApiShared.js",
     "src/modules/app/appPanels.js",
     "src/modules/app/projectLifecycle.js",
@@ -24,8 +28,7 @@
   "unexpectedChangedSourceFiles": [],
   "missingSourceFiles": [],
   "addedSourceFiles": [
-    "src/modules/localEntitlements.js",
-    "styles/shell/local-unrestricted.css"
+    "src/components/video-node/videoOutputRecoveryEligibility.js"
   ],
   "unexpectedAddedSourceFiles": [],
   "preservedSourceExceptIntentional": true,

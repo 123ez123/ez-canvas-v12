@@ -35,6 +35,7 @@ import { resolveVideoSubmitInputMaterials } from "./videoSubmitInputMaterials.js
 import { applySegmentRetakeSubmitParameterPolicy, applySegmentRetakeTaskPayload, clearSegmentRetakeSessionOnSuccess, createSegmentRetakeGenerationLifecycle } from "../../modules/videoRetake/segmentRetakeGenerationLifecycle.js";
 import { applyVideoNodeAdaptiveAspectRatio } from "./videoNodeAdaptiveAspectRatio.js";
 import { getRhAiAppVideoResultMediaKey, hasObviouslyInvalidAsyncVideoResult, isRhAiAppVideoNodeData } from "./videoResultNodeData.js";
+import { isFailedVideoOutputLocalization } from "./videoOutputRecoveryEligibility.js";
 const DREAMINA_UPLOAD_DURATION_ERROR_TOAST_MS = 9000;
 function videoTaskText(_0x2f788d, _0x3ddc8b = {}) {
   return t("videoTask." + _0x2f788d, _0x3ddc8b);
@@ -423,7 +424,7 @@ export function createVideoNodeTaskOrchestrationModule(_0x357fae) {
         return false;
       }
       const _0x356c72 = String(payload?.rhTaskStatus || "").trim().toLowerCase();
-      if (_0x356c72 === "success" || _0x356c72 === "failed" || _0x356c72 === "idle" || _0x356c72 === "cancelled") {
+      if (_0x356c72 === "success" || _0x356c72 === "idle" || _0x356c72 === "cancelled" || _0x356c72 === "failed" && !isFailedVideoOutputLocalization(payload)) {
         return false;
       }
       return true;
@@ -434,7 +435,8 @@ export function createVideoNodeTaskOrchestrationModule(_0x357fae) {
         return false;
       }
       const _0x39313a = this._inferAsyncProviderFromModel(payload?.model, payload?.asyncTaskProvider || payload?.provider || "");
-      if (!_0x39313a || _0x39313a === "runninghubwf" || _0x39313a === "runninghub" || _0x39313a === "dreamina") {
+      const failedLocalSave = isFailedVideoOutputLocalization(payload);
+      if (!_0x39313a || _0x39313a === "runninghubwf" || _0x39313a === "dreamina" || _0x39313a === "runninghub" && !failedLocalSave) {
         return false;
       }
       const _0x4dbd2f = String(payload?.asyncTaskKind || "").trim().toLowerCase();
@@ -443,7 +445,7 @@ export function createVideoNodeTaskOrchestrationModule(_0x357fae) {
       }
       const _0x3fe613 = String(payload?.asyncTaskStatus || "").trim().toLowerCase();
       const isRecoverableCustomProviderLocalTimeout2 = _0x3fe613 === "failed" && isRecoverableCustomProviderLocalTimeout(payload);
-      if (_0x3fe613 === "success" && !hasObviouslyInvalidAsyncVideoResult(payload) || _0x3fe613 === "failed" && !isRecoverableCustomProviderLocalTimeout2 || _0x3fe613 === "idle" || _0x3fe613 === "cancelled") {
+      if (_0x3fe613 === "success" && !hasObviouslyInvalidAsyncVideoResult(payload) || _0x3fe613 === "failed" && !isRecoverableCustomProviderLocalTimeout2 && !failedLocalSave || _0x3fe613 === "idle" || _0x3fe613 === "cancelled") {
         return false;
       }
       return true;
@@ -1184,6 +1186,14 @@ export function createVideoNodeTaskOrchestrationModule(_0x357fae) {
       if (this._rhResumeTaskId === _0x72d819 && this._rhResumePromise) {
         return;
       }
+      if (isFailedVideoOutputLocalization(_data)) {
+        this._failedOutputRecoveryAttempts ??= new Set();
+        const recoveryKey = 'workflow:' + _0x72d819;
+        if (this._failedOutputRecoveryAttempts.has(recoveryKey)) {
+          return;
+        }
+        this._failedOutputRecoveryAttempts.add(recoveryKey);
+      }
       this._stopRunningHubRecovery(false);
       const _0x4f7e24 = Number(_data?.rhTaskStartedAt || _data?.generationStartTime || Date.now());
       const _0x4b7376 = _data?.rhTaskUseOpenapiQuery === true;
@@ -1360,10 +1370,18 @@ export function createVideoNodeTaskOrchestrationModule(_0x357fae) {
         this._stopAsyncRecovery(false);
         return;
       }
+      const recoveryKey = 'async:' + _0x8b1495;
+      if (isFailedVideoOutputLocalization(_data) && this._failedOutputRecoveryAttempts?.has(recoveryKey)) {
+        return;
+      }
       const _0x391f95 = this._getGenerationTaskRecoveryOwner();
       const _0x3aa43a = _0x391f95.claim("asyncModelApi", _0x8b1495);
       if (!_0x3aa43a.claimed) {
         return _0x3aa43a.promise;
+      }
+      if (isFailedVideoOutputLocalization(_data)) {
+        this._failedOutputRecoveryAttempts ??= new Set();
+        this._failedOutputRecoveryAttempts.add(recoveryKey);
       }
       const _0x5f0f6c = Number(_data?.asyncTaskStartedAt || _data?.generationStartTime || Date.now());
       const _0x5d7b2f = this._inferAsyncProviderFromModel(_data?.model, _data?.asyncTaskProvider || _data?.provider || "");

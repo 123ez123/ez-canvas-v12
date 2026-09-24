@@ -7,6 +7,10 @@ DOCS=ROOT/'docs'
 INTENTIONAL_SOURCE_CHANGES={
     'server.py', 'package.json',
     'api/configApi.js',
+    'api/imageRatioPolicy.js',
+    'src/components/SourceVideoNode.js',
+    'src/components/video-node/taskOrchestrationModule.js',
+    'src/components/video-node/videoOutputRecoveryEligibility.js',
     'src/modules/canvasProjectOperations.js',
     'src/modules/featureSelectionMemory.js',
     'src/modules/canvasCommands/graphCommands.js',
