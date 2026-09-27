@@ -510,7 +510,7 @@ def make_app() -> FastAPI:
     @app.api_route("/thumbs/{rel:path}", methods=["GET","HEAD"])
     async def serve_thumb(rel: str, request: Request): return _serve_state_file(persistence.thumb_dir, rel, request.method)
 
-    register_v12_extensions(app, persistence=persistence, state_dir=state_dir, output_dir=output_dir, assets_dir=assets_dir)
+    register_v12_extensions(app, persistence=persistence, state_dir=state_dir, output_dir=output_dir, assets_dir=assets_dir, local_media_operation=media.handle_post)
 
     # V12: serve the recovered original renderer from the same origin as the API.
     # Mount last so every explicit /api, /output, /data/assets and /thumbs route keeps priority.

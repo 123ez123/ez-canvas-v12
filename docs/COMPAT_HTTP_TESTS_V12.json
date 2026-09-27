@@ -87,7 +87,7 @@
             "id": "asset1",
             "name": "Hero",
             "category": "character",
-            "updatedAt": 1790229909807,
+            "updatedAt": 1790477091660,
             "filename": "asset1.json"
           }
         ],
@@ -100,7 +100,7 @@
       "name": "asset_stage_discard",
       "passed": true,
       "value": {
-        "stageId": "375689de75064a24a5fe45fe6bb17e26"
+        "stageId": "d16ef4f4991f4f75b5bd45725b474511"
       }
     },
     {
@@ -108,13 +108,13 @@
       "passed": true,
       "value": {
         "success": true,
-        "stageId": "a5c5e02ad7454ab3abe29f55cd2aa8fc",
+        "stageId": "28df96f394af4625b502f28cbcc8ed35",
         "filename": "hello.txt",
-        "storedFilename": "a5c5e02ad7454ab3abe29f55cd2aa8fc-hello.txt",
+        "storedFilename": "28df96f394af4625b502f28cbcc8ed35-hello.txt",
         "sizeBytes": 5,
         "contentType": "text/plain",
-        "localPath": "data/assets/_deferred/a5c5e02ad7454ab3abe29f55cd2aa8fc-hello.txt",
-        "url": "/data/assets/_deferred/a5c5e02ad7454ab3abe29f55cd2aa8fc-hello.txt"
+        "localPath": "data/assets/_deferred/28df96f394af4625b502f28cbcc8ed35-hello.txt",
+        "url": "/data/assets/_deferred/28df96f394af4625b502f28cbcc8ed35-hello.txt"
       }
     },
     {
@@ -122,8 +122,8 @@
       "passed": true,
       "value": {
         "deleted": [
-          "output/output_1790229909940_9a85ac9b.txt",
-          "output/output_1790229909961_2982c3e5.txt"
+          "output/output_1790477091794_537db544.txt",
+          "output/output_1790477091813_0729f505.txt"
         ]
       }
     },
@@ -248,7 +248,7 @@
       "passed": true,
       "value": {
         "tiles": 6,
-        "thumb": "output/image-derivatives/367df46c7a268cac/thumb.jpg"
+        "thumb": "output/image-derivatives/1ab96c443858d112/thumb.jpg"
       }
     },
     {
@@ -267,6 +267,6 @@
       }
     }
   ],
-  "generatedAt": 1790229911.4094012,
+  "generatedAt": 1790477093.1220558,
   "stateDirWasTemporary": true
 }

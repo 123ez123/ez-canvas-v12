@@ -314,7 +314,7 @@ export async function composeAudioVoiceTimelineNearNode({
     window.showToast?.(audioVoiceComposeText("invalidSource"), "error");
     return null;
   }
-  if (!canUseElectronMediaTask()) {
+  if (!canUseElectronMediaTask("audioVoiceCompose")) {
     window.showToast?.(audioVoiceComposeText("missingTask"), "error");
     return null;
   }

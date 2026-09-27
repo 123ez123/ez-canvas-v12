@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import base64
 import json
+import math
 import subprocess
 import threading
 import time
@@ -13,15 +14,16 @@ import requests
 
 
 class WebMediaTasksV12:
-    def __init__(self, *, state_dir: Path, output_dir: Path, resolve_path, read_secret, read_config):
+    def __init__(self, *, state_dir: Path, output_dir: Path, resolve_path, read_secret, read_config, local_media_operation=None):
         self.state_dir, self.output_dir = state_dir, output_dir
         self.resolve_path, self.read_secret, self.read_config = resolve_path, read_secret, read_config
+        self.local_media_operation = local_media_operation
         self._tasks: dict[str, dict] = {}
         self._lock = threading.Lock()
 
     def enqueue(self, payload: dict) -> dict:
         kind = str(payload.get("kind") or "").strip()
-        if kind != "audioVoiceAnalyze":
+        if kind not in {"audioVoiceAnalyze", "audioCut", "audioCompose", "audioVoiceCompose", "mediaClipExport", "videoReverse"}:
             return {"success": False, "error": f"Unsupported media task kind: {kind}"}
         task_id = str(payload.get("taskId") or f"media-task-{uuid.uuid4().hex}")
         task = {"id": task_id, "taskId": task_id, "kind": kind, "nodeId": str(payload.get("nodeId") or ""),
@@ -172,6 +174,11 @@ class WebMediaTasksV12:
         task = self._update(task_id, status="running", progress=0.02, stage="model-prepare", message="Preparing audio for subtitles", startedAt=int(time.time() * 1000))
         try:
             if not task or self._cancelled(task_id): raise RuntimeError("Cancelled")
+            if task["kind"] != "audioVoiceAnalyze":
+                result = self._run_edit(task["kind"], task["payload"])
+                if self._cancelled(task_id): raise RuntimeError("Cancelled")
+                self._update(task_id, status="complete", progress=1.0, message="Complete", result=result, finishedAt=int(time.time() * 1000))
+                return
             source = Path(self.resolve_path(task["payload"].get("src")))
             if not source.is_file(): raise FileNotFoundError("Source media not found")
             duration = self._probe_duration(source)
@@ -199,3 +206,70 @@ class WebMediaTasksV12:
         except Exception as exc:
             cancelled = self._cancelled(task_id) or str(exc) == "Cancelled"
             self._update(task_id, status="cancelled" if cancelled else "failed", message="Cancelled" if cancelled else "Failed", error="" if cancelled else str(exc)[:1000], finishedAt=int(time.time() * 1000))
+
+    def _local_operation(self, route: str, payload: dict) -> dict:
+        if self.local_media_operation is None:
+            raise RuntimeError("Local media operation is unavailable")
+        response = self.local_media_operation(route, json.dumps(payload).encode("utf-8"))
+        if not response or response.get("kind") != "json_ok":
+            raise RuntimeError(str((response or {}).get("message") or "Local media processing failed"))
+        return response["data"]
+
+    def _run_edit(self, kind: str, payload: dict) -> dict:
+        args = payload.get("args") or {}
+        if kind == "audioCut":
+            return self._local_operation("/api/v2/audio/cut", {**args, "src": payload.get("src")})
+        if kind == "audioCompose":
+            return self._local_operation("/api/v2/audio/compose", {**args, "srcs": payload.get("srcs") or args.get("srcs")})
+        if kind == "mediaClipExport":
+            return self._local_operation("/api/v2/video/clip_export", {**args, "src": payload.get("src")})
+        if kind == "videoReverse":
+            return self._local_operation("/api/v2/video/reverse", {"src": payload.get("src")})
+
+        # Port the desktop audioVoiceCompose timeline rules: each clip starts at
+        # its own time, gaps are silent, overlaps mix without normalization, and
+        # the source video is retained with only its audio replaced.
+        source = Path(self.resolve_path(payload.get("src") or args.get("src")))
+        if not source.is_file(): raise FileNotFoundError("Source media not found")
+        source_kind = args.get("sourceKind", payload.get("sourceKind", "video"))
+        output_kind = args.get("outputKind", payload.get("outputKind", source_kind))
+        if source_kind not in {"audio", "video"} or output_kind not in {"audio", "video"} or (source_kind == "audio" and output_kind == "video"):
+            raise ValueError("Invalid voice compose media kind")
+        raw_clips = args.get("clips", payload.get("clips"))
+        if not isinstance(raw_clips, list) or not 1 <= len(raw_clips) <= 100:
+            raise ValueError("Voice composition requires 1-100 clips")
+        clips = []
+        for clip in raw_clips:
+            local = Path(self.resolve_path(clip.get("src") or clip.get("localPath") or clip.get("path") or clip.get("audioUrl")))
+            if not local.is_file(): raise FileNotFoundError("Voice clip not found")
+            start = max(0, float(clip.get("startMs", clip.get("timelineStartMs", 0))) / 1000)
+            explicit = float(clip.get("durationMs") or 0) / 1000 or float(clip.get("durationSec") or 0)
+            duration = explicit or self._probe_duration(local) or (float(clip.get("endMs", clip.get("timelineEndMs", 0))) / 1000 - start)
+            if not math.isfinite(start) or not math.isfinite(duration) or duration <= 0:
+                raise ValueError("Invalid voice clip timing")
+            clips.append((local, start, duration))
+        duration = float(args.get("durationSec", payload.get("durationSec", 0)) or 0) or float(args.get("durationMs", payload.get("durationMs", 0)) or 0) / 1000 or self._probe_duration(source)
+        if not math.isfinite(duration) or duration <= 0: raise ValueError("Invalid voice composition duration")
+        video = output_kind == "video"
+        folder = self.output_dir / ("AudioVoiceVideo" if video else "AudioVoiceAudio")
+        folder.mkdir(parents=True, exist_ok=True)
+        target = folder / f"voice_compose_{uuid.uuid4().hex}.{'mp4' if video else 'm4a' if source_kind == 'video' else 'mp3'}"
+        command = ["ffmpeg", "-y"] + (["-i", str(source)] if video else [])
+        for local, _, _ in clips: command += ["-i", str(local)]
+        filters = []
+        for i, (_, start, length) in enumerate(clips):
+            offset = round(start * 1000)
+            filters.append(f"[{i + int(video)}:a]aformat=sample_rates=44100:channel_layouts=stereo,atrim=0:{length},asetpts=PTS-STARTPTS,adelay={offset}|{offset}[av{i}]")
+        mix = "[av0]apad" if len(clips) == 1 else "".join(f"[av{i}]" for i in range(len(clips))) + f"amix=inputs={len(clips)}:duration=longest:normalize=0,apad"
+        filters.append(mix + f",atrim=0:{duration}[a]")
+        command += ["-filter_complex", ";".join(filters)]
+        if video: command += ["-map", "0:v:0", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "fast", "-movflags", "+faststart"]
+        command += ["-map", "[a]", "-t", str(duration), "-c:a", "aac" if source_kind == "video" else "libmp3lame", "-b:a", "192k", str(target)]
+        self._run_command(command)
+        local = target.resolve().relative_to(self.state_dir.resolve()).as_posix()
+        result = {"success": True, "filename": target.name, "localPath": local, "path": local, "url": "/" + local, "audioDuration": duration}
+        if video:
+            meta = self._local_operation("/api/v2/video/meta", {"src": local})
+            result.update(videoDuration=duration, videoWidth=meta.get("width", 0), videoHeight=meta.get("height", 0), fps=meta.get("fps", 0))
+            result.update(self._local_operation("/api/v2/video/first_frame", {"src": local}))
+        return result

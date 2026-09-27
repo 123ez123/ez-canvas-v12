@@ -4,10 +4,8 @@ import { normalizeLocalPath } from "../src/utils/localMediaPath.js";
 import { requester } from "./requester.js";
 const TERMINAL_STATUSES = new Set(["complete", "failed", "cancelled"]);
 // The desktop bridge is absent when EZ Canvas is opened in a normal browser.
-// Voice Studio's AUC task has a V12 HTTP implementation, so retain a narrow
-// fallback for that one task without changing the native-only behavior used by
-// the other local media editors.
-const WEB_MEDIA_TASK_KINDS = new Set(["audioVoiceAnalyze"]);
+// Voice Studio edits and replacement shot exports have V12 HTTP handlers.
+const WEB_MEDIA_TASK_KINDS = new Set(["audioVoiceAnalyze", "audioCut", "audioCompose", "audioVoiceCompose", "mediaClipExport", "videoReverse"]);
 const WEB_MEDIA_TASK_ENDPOINT = "/api/v2/desktop/media-task";
 const WEB_MEDIA_TASK_POLL_INTERVAL_MS = 500;
 const webMediaTaskIds = new Set();
@@ -305,8 +303,8 @@ function waitForWebMediaTask(_0x4637df, {
     _0x553ba0();
   });
 }
-export function canUseElectronMediaTask() {
-  return !!getMediaTaskBridge();
+export function canUseElectronMediaTask(kind = "") {
+  return !!getMediaTaskBridge() || canUseWebMediaTask({ kind });
 }
 export function waitForElectronMediaTask(_0x2d4395, {
   timeout = 0,

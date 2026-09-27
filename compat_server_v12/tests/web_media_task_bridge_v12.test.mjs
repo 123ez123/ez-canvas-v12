@@ -24,7 +24,7 @@ globalThis.fetch = async (url, options = {}) => {
   throw new Error(`Unexpected request: ${path}`);
 };
 
-const { enqueueElectronMediaTask, waitForElectronMediaTask } = await import('../../source/api/localMediaTaskApi.js');
+const { canUseElectronMediaTask, enqueueElectronMediaTask, waitForElectronMediaTask } = await import('../../source/api/localMediaTaskApi.js');
 
 test('normal-browser Voice Studio falls back to the V12 media-task HTTP API', async () => {
   const task = await enqueueElectronMediaTask({
@@ -37,4 +37,23 @@ test('normal-browser Voice Studio falls back to the V12 media-task HTTP API', as
   assert.equal(result.segments[0].sourceText, '测试');
   assert.equal(requests[0].path, '/api/v2/desktop/media-task/enqueue');
   assert.equal(requests.filter(request => request.path.endsWith('/list')).length >= 2, true);
+});
+
+test('normal-browser Voice Studio submits sentence edits and final composition', async () => {
+  assert.equal(canUseElectronMediaTask(), false);
+  assert.equal(canUseElectronMediaTask('videoToGif'), false);
+  assert.equal(canUseElectronMediaTask('audioVoiceCompose'), true);
+  for (const payload of [
+    { kind: 'audioCut', src: 'output/voice.mp3', args: { start: 0, end: 1 } },
+    { kind: 'audioCompose', srcs: ['output/a.mp3', 'output/b.mp3'] },
+    { kind: 'mediaClipExport', src: 'output/source.mp4', args: { videoStart: 0, videoEnd: 1 } },
+    { kind: 'videoReverse', src: 'output/source.mp4' },
+    { kind: 'audioVoiceCompose', src: 'output/voice.mp4', args: {
+      clips: [{ src: 'output/a.mp3', startMs: 0, endMs: 1000 }], sourceKind: 'video'
+    } }
+  ]) {
+    const task = await enqueueElectronMediaTask(payload);
+    assert.ok(task?.taskId, `${payload.kind} must not silently return null`);
+    assert.deepEqual(requests.at(-1).body, payload);
+  }
 });

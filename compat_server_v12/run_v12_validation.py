@@ -12,6 +12,8 @@ steps=[
  ('legacy_unit_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_contracts.py')]),
  ('local_entitlement_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_local_entitlements.py')]),
  ('first_run_user_settings_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_first_run_user_settings.py')]),
+ ('canvas_shortcuts_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_canvas_shortcuts_v12.py')]),
+ ('windows_image_path_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_windows_image_paths.py')]),
  ('runninghub_transport_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_runninghub_transport.py')]),
  ('provider_proxy_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_provider_proxy_v12.py')]),
  ('output_download_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_output_download_v12.py')]),
@@ -20,6 +22,7 @@ steps=[
  ('person_replacement_api_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_person_replacement_api_v12.py')]),
  ('orientation_model_cache_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_orientation_model_cache_v12.py')]),
  ('web_media_task_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_web_media_tasks_v12.py')]),
+ ('web_voice_edit_tests',[sys.executable,'-m','pytest','-q',str(HERE/'tests'/'test_web_voice_edits_v12.py')]),
  ('frontend_unit_tests',['node','--test',str(HERE/'tests'/'frontend_startup_v12.test.mjs'),str(HERE/'tests'/'local_entitlements_v12.test.mjs'),str(HERE/'tests'/'config_secure_storage_v12.test.mjs'),str(HERE/'tests'/'image_default_provider_v12.test.mjs'),str(HERE/'tests'/'image_ratio_policy_v12.test.mjs'),str(HERE/'tests'/'requester_post_v12.test.mjs'),str(HERE/'tests'/'video_output_recovery_v12.test.mjs'),str(HERE/'tests'/'web_media_task_bridge_v12.test.mjs'),str(HERE/'tests'/'vip_badges_v12.test.mjs'),str(HERE/'tests'/'vip_runninghub_workflows_v12.test.mjs')]),
  ('inheritance',[sys.executable,str(HERE/'validate_inheritance_v12.py')]),
 ]

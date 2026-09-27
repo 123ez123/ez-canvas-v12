@@ -22,6 +22,7 @@ INTENTIONAL_SOURCE_CHANGES={
     'src/modules/localEntitlements.js',
     'src/modules/app/appPanels.js',
     'src/modules/audioVoicePanel.js',
+    'src/modules/VideoComposeController.js',  # Web Voice Studio composition capability check
     'src/modules/personReplacement/replacementStudioAccess.js',
     'src/modules/runninghubAiApp/RunningHubAiAppManager.js',
     'style.css',

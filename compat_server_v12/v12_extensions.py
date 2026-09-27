@@ -69,7 +69,7 @@ def _state_relative_path(path: Path, state_dir: Path) -> str:
     return path.resolve().relative_to(state_dir.resolve()).as_posix()
 
 
-def register_v12_extensions(app, *, persistence, state_dir: Path, output_dir: Path, assets_dir: Path):
+def register_v12_extensions(app, *, persistence, state_dir: Path, output_dir: Path, assets_dir: Path, local_media_operation=None):
     v12_dir = state_dir / "recovery-v12"
     v12_dir.mkdir(parents=True, exist_ok=True)
     telemetry_path = v12_dir / "request-telemetry.jsonl"
@@ -93,6 +93,7 @@ def register_v12_extensions(app, *, persistence, state_dir: Path, output_dir: Pa
         state_dir=state_dir, output_dir=output_dir,
         resolve_path=lambda value: _state_media_path(value, state_dir),
         read_secret=_read_secret, read_config=lambda: _safe_json(api_config_path, {}),
+        local_media_operation=local_media_operation,
     )
 
     @app.middleware("http")
@@ -178,7 +179,9 @@ def register_v12_extensions(app, *, persistence, state_dir: Path, output_dir: Pa
     @app.get("/api/v2/canvas-shortcuts")
     async def canvas_shortcuts_get():
         value=persistence.load_user_json("canvas-shortcuts.json")
-        return value if value is not None else {"catalog":{},"revision":0,"developerMode":True}
+        # Match the desktop first-run response: null selects the renderer's
+        # built-in catalog; an empty object fails its schemaVersion validation.
+        return value if value is not None else {"catalog":None,"revision":"","developerMode":True}
 
     @app.post("/api/v2/canvas-shortcuts")
     async def canvas_shortcuts_post(request: Request):
